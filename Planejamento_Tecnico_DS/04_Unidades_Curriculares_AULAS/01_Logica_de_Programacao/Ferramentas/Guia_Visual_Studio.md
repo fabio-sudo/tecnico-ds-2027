@@ -1,0 +1,208 @@
+# Guia do Visual Studio — passo a passo
+
+**Lógica de Programação e Algoritmos (LOG) · Técnico em Desenvolvimento de Sistemas · SENAI**
+
+> O **Visual Studio** é um **ambiente integrado de desenvolvimento** (IDE, na sigla em inglês). Num só programa você escreve o código, encontra os erros e executa o programa. A partir da Aula 3 você vai usá-lo para escrever seus programas em **C#**. A linguagem C# roda sobre o **.NET**, a plataforma gratuita da Microsoft que compila e executa os programas.
+
+**Onde usar:** nos computadores do laboratório. A escola usa o **Visual Studio Community**, a edição gratuita. Para instalar em casa: <https://visualstudio.microsoft.com/pt-br/vs/community/>.
+
+**Sobre as imagens:** as telas foram capturadas em 18/12/2026, no Visual Studio 2026 (versão 18) em português, com o tema escuro e o .NET 10. A edição usada na captura foi a **Enterprise**; no laboratório você vai usar a **Community**. Os menus e janelas deste guia são os mesmos do tutorial oficial da Microsoft para a Community, mas pode haver pequenas diferenças de cor e de posição. Se a sua tela estiver diferente, procure os mesmos nomes. Nas imagens, cobrimos as iniciais da conta e os caminhos de pastas do computador da captura. Os números em laranja foram colocados por nós para indicar onde clicar.
+
+---
+
+## 1. Antes de começar: instalação e configuração
+
+No laboratório, o Visual Studio e o .NET já estão instalados. Esta seção é para quem quiser instalar em casa.
+
+1. Baixe o **Visual Studio Community** no endereço acima e abra o instalador.
+2. No **Visual Studio Installer**, marque a carga de trabalho de **desenvolvimento da área de trabalho do .NET** (é o nome usado no tutorial oficial da Microsoft, citado no final deste guia). É ela que traz o modelo **Aplicativo do Console** e o .NET.
+3. Clique em **Instalar** e espere terminar.
+
+Para conferir se o .NET está instalado, abra o **Terminal** do Windows e digite `dotnet --version`. Aparece o número da versão. No computador da captura apareceu `10.0.100`.
+
+---
+
+## 2. Abrir o Visual Studio e começar um projeto
+
+Ao abrir o Visual Studio, aparece a janela **O que você deseja fazer?**. Clique em **Criar um projeto** (1).
+
+![Janela inicial com Criar um projeto destacado](img/vs_00_janela_inicial_recorte.png)
+
+Se o Visual Studio já estiver aberto, use o menu: **Arquivo** (1) **> Novo** (2) **> Projeto/Solução...** (3).
+
+![Menu Arquivo, Novo, Projeto/Solução](img/vs_01_menu_novo_projeto_recorte.png)
+
+---
+
+## 3. Escolher o modelo do projeto
+
+Na janela **Criar um novo projeto**:
+
+1. No filtro de tipo de projeto, escolha **Console** (1).
+2. Clique em **Aplicativo do Console** com a etiqueta **C#** (2). Atenção: existem outros com o mesmo nome, para Visual Basic e F#, e o **Aplicativo do Console (.NET Framework)**. Use o de **C#** sem "(.NET Framework)".
+3. Clique em **Próximo**, no canto inferior direito da janela.
+
+![Filtro Console e o modelo Aplicativo do Console em C#](img/vs_02_criar_projeto_console_recorte.png)
+
+---
+
+## 4. Dar nome e escolher a pasta
+
+Na janela **Configurar seu novo projeto**:
+
+1. Em **Nome do projeto** (1), escreva o nome pedido na atividade. Exemplo: `BoasVindas`. Use letras e números, sem espaços.
+2. Em **Local** (2), clique no botão **...** ao lado e escolha a sua pasta do dia, por exemplo `LOG\Aula03`.
+3. Clique em **Próximo**.
+
+![Nome do projeto e Local destacados](img/vs_03_configurar_projeto_recorte.png)
+
+> A frase **Projeto será criado em...**, embaixo, mostra a pasta onde o projeto vai ficar. Confira antes de seguir.
+
+---
+
+## 5. Informações adicionais
+
+1. Em **Estrutura** (1), deixe **.NET 10.0 (Suporte de Longo Prazo)**.
+2. Deixe **desmarcada** a opção **Não use instruções de nível superior** (2). Assim o programa começa curto, só com as linhas que mostram mensagens.
+3. Clique em **Criar**, no canto inferior direito.
+
+![Estrutura .NET 10.0 e a opção de instruções de nível superior](img/vs_04_informacoes_adicionais_recorte.png)
+
+---
+
+## 6. Conhecendo a tela
+
+O projeto abre com o arquivo **Program.cs** no editor. O modelo já vem com uma linha que mostra `Hello, World!` ("Olá, mundo!").
+
+![Tela do Visual Studio com as cinco áreas numeradas](img/vs_05_editor_hello_world.png)
+
+| Nº | Área | Para que serve |
+|---|---|---|
+| 1 | **Editor de código** | Onde você escreve o programa. Cada linha tem um número à esquerda. |
+| 2 | **Gerenciador de Soluções** | Mostra o projeto e os arquivos. Dois cliques em **Program.cs** abrem o arquivo no editor. |
+| 3 | Botão **Executar** (seta verde com o nome do projeto) | Compila e executa o programa. O atalho é **F5**. |
+| 4 | **Indicador de problemas** | Mostra se há erros. "Não foi encontrado nenhum problema" quer dizer que o código está sem erros. |
+| 5 | Janelas **Saída** e **Lista de Erros** | Mensagens do Visual Studio. As abas ficam embaixo: **Lista de Erros** e **Saída**. |
+
+> Se o Program.cs não aparecer no editor, dê dois cliques nele no **Gerenciador de Soluções** (2).
+
+---
+
+## 7. Executar o programa
+
+Clique no botão **Executar** (seta verde). Abre a janela **Console de Depuração**:
+
+- (1) as linhas que o programa escreveu;
+- (2) a frase **Pressione qualquer tecla para fechar esta janela...**. Feche o console (tecla qualquer ou o **X**) para voltar ao Visual Studio.
+
+![Console de depuração mostrando Hello, World!](img/vs_06_execucao_hello_recorte.png)
+
+> As linhas do meio (o caminho do programa e "encerrado com o código 0") são do Visual Studio, não do seu programa. Código **0** quer dizer que o programa terminou sem problemas.
+
+---
+
+## 8. Alterar a mensagem e executar de novo
+
+1. No editor, troque o texto **entre as aspas** (1). Exemplo:
+
+```csharp
+// Meu primeiro programa em C#
+Console.WriteLine("Olá, turma de Desenvolvimento de Sistemas!");
+Console.WriteLine("Este é o nosso primeiro programa em C#.");
+```
+
+2. Salve com **Ctrl + S**.
+3. Clique em **Executar** (2).
+
+![Editor com a nova mensagem](img/vs_07_editor_mensagem_recorte.png)
+
+O console mostra as duas linhas novas, na ordem em que estão no código (1):
+
+![Console mostrando a mensagem da turma](img/vs_08_execucao_mensagem_recorte.png)
+
+---
+
+## 9. Quando aparece um erro
+
+Se faltar um sinal, o Visual Studio avisa antes de executar:
+
+- (1) um **sublinhado vermelho** no lugar do erro;
+- (2) o **indicador** mostra quantos erros existem;
+- (3) a **Lista de Erros** mostra o código do erro, a descrição e a **linha**.
+
+![Erro de ponto e vírgula: sublinhado, indicador e Lista de Erros](img/vs_09_lista_de_erros.png)
+
+Para ir direto ao erro, dê **dois cliques** na linha dele na Lista de Erros. Corrija, salve e execute de novo.
+
+Erros mais comuns no começo (mensagens conferidas no .NET 10, em 18/12/2026):
+
+| Código | Mensagem | O que aconteceu | Como corrigir |
+|---|---|---|---|
+| CS1002 | `; esperado` | Faltou o ponto e vírgula no fim da linha. | Coloque `;` no fim. |
+| CS1026 | `) esperado` | Faltou fechar o parêntese. | Coloque `)` antes do `;`. |
+| CS1010 | `Newline em constante` | Faltou fechar as aspas do texto. | Coloque a aspa `"` no fim do texto. |
+| CS0117 | `"Console" não contém uma definição para "Writeline"` | Nome escrito com maiúscula ou minúscula errada. | Escreva `WriteLine`, com **W** e **L** maiúsculos. |
+| CS0103 | `O nome "console" não existe no contexto atual` | `Console` escrito com letra minúscula, ou texto sem aspas. | Escreva `Console` com **C** maiúsculo; ponha o texto entre aspas. |
+
+> Um erro pode gerar mais de uma mensagem. Por exemplo, quando falta a aspa do fim, aparecem CS1010, CS1002 e CS1026 na mesma linha. Corrija o primeiro e veja se os outros somem.
+
+---
+
+## 10. Abrir um projeto pronto
+
+O docente vai entregar projetos prontos (exemplos e arquivos para completar). Cada projeto é uma pasta com um arquivo `.csproj` e o `Program.cs`.
+
+1. Na janela inicial, clique em **Abrir um projeto ou uma solução** (veja a imagem da seção 2).
+2. Escolha o arquivo `.csproj` dentro da pasta do projeto e clique em **Abrir**.
+3. Dê dois cliques em **Program.cs** no **Gerenciador de Soluções**.
+
+Quando você abre um `.csproj` assim, ao fechar o Visual Studio ele pode perguntar se quer salvar a solução (arquivo `.slnx`). Tanto faz salvar ou não: o seu código fica no `Program.cs`, desde que você tenha salvado com **Ctrl + S**.
+
+---
+
+## 11. Criar e executar pelo terminal (dotnet)
+
+O botão **Executar** faz duas coisas: **compila** o código e **executa** o programa. O .NET também faz isso pelo terminal, com o comando `dotnet`. É assim que muitos programadores trabalham, e é o que você vai praticar na atividade complementar.
+
+1. Abra o **Terminal** do Windows e vá até a sua pasta do dia com `cd`. Exemplo: `cd LOG\Aula03`, a partir da pasta onde está a sua pasta `LOG`.
+2. Crie o projeto: `dotnet new console -n PlacarCLI`. O .NET cria a pasta `PlacarCLI` com o `Program.cs` dentro.
+3. Entre na pasta: `cd PlacarCLI`.
+4. Execute: `dotnet run`. Aparece `Hello, World!`.
+
+![Terminal com dotnet --version, dotnet new console, cd e dotnet run](img/vs_10_terminal_dotnet.png)
+
+Para mudar o programa, abra o arquivo no Bloco de Notas com `notepad Program.cs`, troque as mensagens, salve (**Ctrl + S**) e rode `dotnet run` de novo.
+
+| Comando | O que faz |
+|---|---|
+| `dotnet --version` | Mostra a versão do .NET instalada. |
+| `dotnet new console -n Nome` | Cria um projeto de console chamado *Nome*, numa pasta com o mesmo nome. |
+| `cd Nome` | Entra na pasta do projeto. |
+| `dotnet run` | Compila e executa o programa da pasta atual. |
+| `notepad Program.cs` | Abre o código no Bloco de Notas. |
+
+> **Sobre esta tela:** para a captura, a pasta de trabalho foi uma unidade de teste chamada `L:`, e os comandos foram executados por um script que mostra cada comando antes de rodá-lo; as respostas do .NET são as reais. No seu computador aparece o caminho da sua pasta.
+
+---
+
+## 12. Problemas comuns
+
+| Problema | O que fazer |
+|---|---|
+| Não acho o modelo **Aplicativo do Console** | Confira o filtro **Console** e procure a etiqueta **C#**. Se ainda não aparecer, falta a carga de trabalho do .NET (seção 1): chame o docente. |
+| Criei o projeto na pasta errada | Feche o Visual Studio, mova a pasta do projeto para `LOG\Aula03` e abra o `.csproj` de lá (seção 10). |
+| O Program.cs não está no editor | Dois cliques em **Program.cs** no **Gerenciador de Soluções**. |
+| O console abriu e fechou rápido | Execute pelo botão **Executar** (seta verde): o console espera você apertar uma tecla. |
+| Cliquei em **Executar** e apareceu um aviso sobre erros | O código tem erros. Se o aviso perguntar se quer executar a última versão que funcionou, responda **não**: senão roda o programa antigo, sem as suas mudanças. Abra a **Lista de Erros**, corrija e execute de novo (seção 9). |
+| As letras com acento aparecem estranhas | Salve o arquivo pelo Visual Studio (**Ctrl + S**). No Bloco de Notas, salve com a codificação **UTF-8**. |
+| A tela está diferente das imagens | Procure os mesmos nomes: **Criar um projeto**, **Aplicativo do Console**, **Gerenciador de Soluções**, **Lista de Erros**. |
+
+---
+
+## Para saber mais
+
+- Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.
+- Microsoft Learn. *Instalar o Visual Studio e escolher seus recursos preferenciais*: <https://learn.microsoft.com/pt-br/visualstudio/install/install-visual-studio>. Acesso em: 18 dez. 2026.
+- Microsoft Learn. *O modelo de aplicativo de console do C# gera instruções de nível superior*: <https://learn.microsoft.com/pt-br/dotnet/core/tutorials/top-level-templates>. Acesso em: 18 dez. 2026.
+- Microsoft Learn. *dotnet new* e *dotnet run* (referência dos comandos): <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-new> e <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-run>. Acesso em: 18 dez. 2026.
+- Microsoft Learn. *Erro do compilador CS1002* e *Erro do compilador CS0117*: <https://learn.microsoft.com/pt-br/dotnet/csharp/misc/cs1002> e <https://learn.microsoft.com/pt-br/dotnet/csharp/misc/cs0117>. Acesso em: 18 dez. 2026.
