@@ -1,6 +1,6 @@
 # Técnico em Desenvolvimento de Sistemas 2027 — planejamento e material das aulas
 
-Este repositório Git guarda o planejamento do curso e o material de cada aula, **na ordem do curso**: cada etapa aprovada é um commit com uma marca (tag). Ele fica **só neste computador**, sem servidor remoto.
+Este repositório Git guarda o planejamento do curso e o material de cada aula, **na ordem do curso**: cada etapa aprovada é um commit com uma marca (tag). Ele fica no computador do docente, com uma cópia **privada** no GitHub: https://github.com/fabio-sudo/tecnico-ds-2027 (só entra quem o docente convidar).
 
 Por onde começar:
 
@@ -46,12 +46,28 @@ No Terminal, nesta pasta:
 
 No Visual Studio, a janela de histórico do Git (a mesma mostrada aos alunos na Aula 5) mostra os mesmos commits e tags.
 
+## No GitHub
+
+| Para | Como |
+|---|---|
+| Baixar tudo em outro computador | `git clone https://github.com/fabio-sudo/tecnico-ds-2027.git` (pede o login do GitHub) |
+| Baixar sem usar o Git | Na página do repositório, botão **Code** > **Download ZIP**. Vem o material do ramo escolhido na página: `main` é o aprovado |
+| Pegar um arquivo só | Abra o arquivo na página e use o botão de baixar (**Download raw file**) |
+| Trazer as novidades para outro computador | `git pull` |
+| Enviar o que foi feito neste computador | `git push --all` e depois `git push --tags` |
+
+Baixe numa pasta de caminho curto, como `C:\Aulas`: há arquivos com caminho de quase 200 caracteres, e o Windows pode recusar os que passam de 260 no total.
+
+**Não convide alunos para este repositório:** ele tem os gabaritos, as avaliações, os planos de aula e os `Apresentacao.pptx` com as respostas nas anotações. O que cada aula entrega aos alunos está no `LEIA-ME.md` da pasta da aula, em "Distribuição aos alunos".
+
+Em outro computador, o painel do Power BI pede um ajuste: os parâmetros `CaminhoBase` e `CaminhoCronograma` apontam para as pastas do computador onde ele foi gerado.
+
 ## O que fica fora do repositório
 
 Está no arquivo `.gitignore`:
 
 - `_fontes/node_modules` (bibliotecas do Node, reinstaláveis com `npm install`) e `_fontes/build` (testes e capturas de trabalho, que podem trazer dados desta máquina);
-- os PDFs oficiais do SENAI (Plano de Curso e MSEP): continuam nas pastas, mas não entram no repositório;
+- os PDFs oficiais do SENAI (Plano de Curso e MSEP): continuam nas pastas, mas não entram no repositório. O texto deles, extraído para consulta dos scripts, está em `_fontes/extracao` (`plano_paginas.txt` e `msep_paginas.txt`): é mais um motivo para o repositório continuar privado;
 - os três repositórios Git prontos da Aula 5 (`AT04_RepositorioDoColega`, `Exemplo_PlacarFutsal` e `TreinoGit_FichaJogador_concluido`): o Git não guarda um repositório dentro de outro. O `_fontes/codigo_a005.py` os recria iguais, com os mesmos commits;
 - `_fontes/demo` (demonstração anterior ao briefing, que já é um repositório próprio) e os arquivos temporários do Office, do Windows e do Visual Studio.
 
