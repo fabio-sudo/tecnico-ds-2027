@@ -709,6 +709,52 @@ PRODUCAO_AULAS = {
                          'observação e registro) e `Material_do_Docente/`; os gabaritos '
                          '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
     },
+    8: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade prática guiada', 'AT01 — A parada nos boxes (Visual Studio)',
+             ['LOG-CB02', 'LOG-CB07', 'LOG-CB08']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: detetive do código (1 a 5 dedos, por equipe)',
+             ['LOG-CB07', 'LOG-CB08', 'LOG-CB09']),
+            (3, 'Atividade em dupla ou equipe', 'AT03 — Correção comentada do teste de mesa (papel)',
+             ['LOG-CB08', 'LOG-CB09']),
+            (4, 'Atividade individual', 'AT04 — O que falta no meu trabalho? (Terminal)', ['LOG-CB14']),
+            (5, 'Desafio profissional', 'AT05 — Prova prática da SA2: a entrega do classificador da P-07 (etapa 7)',
+             ['LOG-CB02', 'LOG-CB07', 'LOG-CB08', 'LOG-CB09', 'LOG-CB14', 'LOG-CS02']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A parada diz o que fazer',
+             ['LOG-CB07', 'LOG-CB08']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB02', 'LOG-CB07', 'LOG-CB08', 'LOG-CB09', 'LOG-CB14', 'LOG-CS02']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a revisão em quatro ideias, o exemplo resolvido '
+                      'do controle do videogame, os defeitos que se parecem, a bateria de casos e o commit da entrega. '
+                      'Guias das ferramentas da Aula 7, sem alteração',
+            'MAT-03': '44 slides em sequência didática (abertura de cada atividade), com notas; as respostas das 7 '
+                      'rodadas da AT02, da AT03 e da Parte B ficam só nas anotações, e o código da P-07 não aparece; '
+                      'Apresentacao.pdf para os alunos; gerado por _fontes/slides_log_a008.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = prova prática da SA2, em quatro partes) e a folha de '
+                      'autoavaliação da SA2; fluxograma do exemplo em Atividades/drawio',
+            'MAT-05': '2 projetos para o aluno (Exemplo_ControleDoVideogame, AT01_ParadaNosBoxes); 28 programas testados '
+                      'com o .NET 10 em 22/12/2026, sem erros nem avisos; gerados por _fontes/codigo_a008.py',
+            'MAT-06': 'Critérios e instrumentos da SA2 (bateria do docente com 12 casos, tabela de erros, lista de '
+                      'verificação, rubrica do CR06, registro vazio), o conferidor opcional Conferir_SA2.ps1 e o caso da '
+                      'recuperação paralela (compressor de ar), em .md e .pdf',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT01, da AT06, da SA2 e '
+                      'da recuperação, os fluxogramas no draw.io, o histórico real do Git e as versões com erro testadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com a rota da prova, a conversa de 4 minutos '
+                      'com cada aluno, o uso do conferidor e a tabela de problemas comuns',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, as pastas '
+                         '`Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides) e '
+                         '`Referencias.md`. Os guias das ferramentas são os da Aula 7. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` (bateria, conferidor, rubrica, registro e recuperação) e `Material_do_Docente/`; '
+                         'os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno. A folha da '
+                         'recuperação é entregue só a quem precisa dela.'),
+    },
 }
 
 

@@ -21,7 +21,7 @@ Por onde começar:
 | 7 | LOG-A005 v0.1 — Git local: versionando o trabalho; apresentação da SA2 | `LOG-A005` | Aprovada em 22/12/2026 |
 | 8 | LOG-A006 v0.1 — Decisões: if/else, operadores lógicos e tabela-verdade | `LOG-A006` | Aprovada em 22/12/2026 |
 | 9 | LOG-A007 v0.1 — Decisões encadeadas, teste de mesa e depuração | `LOG-A007` | Aprovada em 22/12/2026 |
-| 10 | LOG-A008 — Entrega da SA2: classificador da P-07 | ramo `aula-008` | A produzir |
+| 10 | LOG-A008 v0.1 — Entrega da SA2: classificador da P-07 | ramo `aula-008` | Aguardando validação |
 
 As datas de aprovação são as do registro em `Historico_de_Alteracoes.md`. Os commits das etapas 1 a 7 foram feitos em 22/12/2026, quando o repositório foi criado, na ordem acima: as datas dos commits são as da criação, e a data de cada aprovação está na mensagem. A partir da etapa 8, cada aula é produzida no seu ramo (com os commits de cada parte do trabalho) e juntada ao `main` na aprovação.
 
