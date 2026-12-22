@@ -447,6 +447,18 @@ HISTORICO = [
      'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
      'seção G do plano de aula. O ramo aula-006 foi juntado ao main, com a tag LOG-A006', 'Docente responsável',
      'v2.1'],
+    ['ALT-0035', date(2026, 12, 22), 'Aula 7 de LOG (LOG-A007) v0.1',
+     'Produção da aula completa: plano, material teórico, 50 slides, caderno AT01 a AT07, critérios e instrumentos, '
+     'gabarito, guia do docente e 5 projetos (25 programas testados com o .NET 10 em 22/12/2026; 1 não compila de '
+     'propósito). Status de produção: Aguardando validação',
+     'Etapa 5 do briefing, após a aprovação da Aula 6. Recorte definido pelo docente em 22/12/2026: faixa fictícia do '
+     'sensor para a recusa; depurador treinado com um jogo e depois na P-07; teste de mesa no papel, com tabela pronta',
+     'Equipe (Claude)', 'v2.2'],
+    ['ALT-0036', date(2026, 12, 22), 'Guias do draw.io, do Visual Studio e do Git (Ferramentas)',
+     'Seções novas, sem mudar as existentes: draw.io 13 (losangos em cascata), Visual Studio 14 (o depurador) e Git 18 '
+     '(os commits da Aula 7), com telas reais de 22/12/2026; PDFs regenerados',
+     'Necessário para a Aula 7 (conhecimentos 3.4.3, PC p. 29, e 4.3, PC p. 30). Os guias também servem a aulas '
+     'aprovadas: só houve acréscimos', 'Equipe (Claude)', 'v2.2'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
