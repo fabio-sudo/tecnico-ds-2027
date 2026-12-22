@@ -597,8 +597,12 @@ PRODUCAO_AULAS = {
                          'dela.'),
     },
     6: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (respostas só nas '
+                        'anotações, projeto da SA2 criado no Terminal, dois commits, leitura 6 NÃO CRÍTICO até a Aula 7, '
+                        'LOG-CS02 sem nível, casos de dúvida de S1 a S6, placar da AT01 sem nota).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Jogo: verdadeiro ou falso? (cartões V, F, E e OU, por equipe)',
              ['LOG-CB07']),

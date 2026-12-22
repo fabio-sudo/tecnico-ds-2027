@@ -1,6 +1,6 @@
 # LOG-A006 — Decisões: if/else, operadores lógicos e tabela-verdade
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** aprovada pelo docente responsável em 22/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -404,7 +404,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: uma estrutura nova por vez (`if`, depois `else`, depois o losango); a AT02 feita junto; exemplos de jogo e esporte; apoio com roteiro (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a barra de energia da Aula 5 vira código; o losango completa os símbolos das Aulas 1 e 2; o `Convert.ToDouble` segue o `Convert.ToInt32` da Aula 4; o programa da SA2 entra no repositório da Aula 5. |
 | Está registrada no cronograma? | Sim, LOG-A006 no cronograma mestre (ENC-0029, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
@@ -412,3 +412,4 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 |---|---|---|
 | — | 22/12/2026 | Recorte definido pelo docente: só CRÍTICO ou não; cartões V/F por equipe; recusa de leituras inválidas na Aula 7; o código da SA2 no repositório da SA1. |
 | v0.1 | 22/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 22/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

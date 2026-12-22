@@ -443,6 +443,10 @@ HISTORICO = [
      'O conversor tira a barra invertida do | escapado nas tabelas (ex.: o operador ||) e imprime os cartões da '
      'AT01 da Aula 6 em página quase inteira', 'Os .md das Aulas 1 a 5 e dos guias não têm | escapado: os PDFs deles '
      'não mudam', 'Equipe (Claude)', 'v2.0'],
+    ['ALT-0034', date(2026, 12, 22), 'Aula 6 de LOG (LOG-A006) v0.1', 'Status de produção: Aprovado',
+     'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
+     'seção G do plano de aula. O ramo aula-006 foi juntado ao main, com a tag LOG-A006', 'Docente responsável',
+     'v2.1'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
