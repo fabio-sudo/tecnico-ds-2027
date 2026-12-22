@@ -7,9 +7,12 @@ retângulo para processo, losango para decisão, com as duas saídas rotuladas S
 Os textos dos fluxogramas seguem os programas de codigo_a006.py, na mesma ordem dos testes.
 Uso: python drawio_a006.py
 """
+import math
+import re
 from xml.sax.saxutils import escape
 
-from drawio_a001 import EST_NOTA, EST_TERM, EST_TITULO, _arquivo, _celula
+from drawio_a001 import EST_NOTA, EST_TERM, EST_TITULO, _celula
+from drawio_a001 import _arquivo as _arquivo_a4
 from drawio_a002 import EST_ES, EST_PROC, EST_ROTULO
 from estilo import RAIZ
 
@@ -20,6 +23,17 @@ GAB = AULA / 'Material_do_Docente' / 'Gabaritos' / 'drawio'
 EST_DEC = 'rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;'
 EST_LIG = ('edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;strokeWidth=2;'
            'strokeColor=#333333;fontSize=14;fontStyle=1;labelBackgroundColor=#ffffff;')
+def _arquivo(nome_pagina, celulas):
+    """Como o das Aulas 1 e 2, mas com a página do tamanho do diagrama: com o Sim à direita, o diagrama passa da
+    largura do A4 e o draw.io o mostraria em duas páginas (e "Ajustar" reduziria o zoom para caber as duas)."""
+    xml = _arquivo_a4(nome_pagina, celulas)
+    geos = [tuple(float(v) for v in g) for g in
+            re.findall(r'<mxGeometry x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"', xml)]
+    largura = max([827] + [math.ceil((x + w + 40) / 10) * 10 for x, y, w, h in geos])
+    altura = max([600] + [math.ceil((y + h + 40) / 10) * 10 for x, y, w, h in geos])
+    return xml.replace('pageWidth="827" pageHeight="1169"', f'pageWidth="{largura}" pageHeight="{altura}"')
+
+
 ESTILO = {'T': EST_TERM, 'E': EST_ES, 'P': EST_PROC, 'D': EST_DEC}
 TAM = {'T': (140, 56), 'E': (280, 56), 'P': (280, 56), 'D': (280, 120)}
 CX = 330          # centro da coluna principal

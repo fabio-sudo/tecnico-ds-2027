@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 
 import capturas_drawio as cd
 import drawio_a006 as d6
-from drawio_a001 import _arquivo
+from drawio_a006 import _arquivo
 
 AULA = cd.LOG / 'Aula_006'
 D = AULA / 'Atividades' / 'drawio'
@@ -46,12 +46,14 @@ VAZIO = (800, 690)                       # um ponto vazio da área de desenho
 
 
 def fechar_banner(pg):
-    """Fecha o aviso "Adicione o draw.io ao seu assistente de IA", se aparecer (o X fica logo à direita do texto)."""
-    aviso = pg.get_by_text('assistente de IA')
-    b = aviso.first.bounding_box() if aviso.count() else None
-    if b:
-        pg.mouse.click(b['x'] + b['width'] + 26, b['y'] + b['height'] / 2)
-        pg.wait_for_timeout(400)
+    """Fecha o aviso "Adicione o draw.io ao seu assistente de IA", se aparecer: o X é a imagem dentro do aviso."""
+    x = pg.locator('.geBanner img')
+    for _ in range(6):
+        if x.count() and x.first.is_visible():
+            x.first.click()
+            pg.wait_for_timeout(1200)   # o aviso some com uma transição de 1 s
+            return
+        pg.wait_for_timeout(500)
 
 
 def abrir(pg, arquivo=None):
@@ -130,9 +132,21 @@ def guia(nav):
     pg.wait_for_timeout(300)
     pg.mouse.click(*VAZIO)
     pg.wait_for_timeout(500)
-    texto = pg.get_by_text('gols ≥ 3?', exact=True)
-    b = texto.first.bounding_box() if texto.count() else None
-    marca2 = (b['x'] - 70, b['y'] - 45, b['width'] + 140, b['height'] + 90, 2) if b else None
+    # aumentar o losango (80 x 80 no início): selecionar e arrastar o canto de baixo, à direita
+    t = pg.get_by_text('gols ≥ 3?', exact=True).first.bounding_box()
+    cx, cy = t['x'] + t['width'] / 2, t['y'] + t['height'] / 2
+    pg.mouse.click(cx, cy - 25)
+    pg.wait_for_timeout(400)
+    pg.mouse.move(cx + 40, cy + 40)
+    pg.mouse.down()
+    pg.mouse.move(cx + 80, cy + 60, steps=8)
+    pg.mouse.move(cx + 110, cy + 70, steps=8)
+    pg.mouse.up()
+    pg.wait_for_timeout(400)
+    pg.mouse.click(*VAZIO)
+    pg.wait_for_timeout(500)
+    l, t2 = cx - 40, cy - 40          # o canto de cima, à esquerda, não sai do lugar
+    marca2 = (l - 14, t2 - 14, 150 + 28, 110 + 28, 2)
     foto('drawio_16_losango_inserido', [(x - 4, y - 4, w + 8, h + 8, 1), marca2])
     pg.close()
 
