@@ -328,6 +328,7 @@ No Visual Studio, a solução passa a mostrar **dois projetos** no Gerenciador d
 |---|---|---|
 | Erro CS0029 "Não é possível converter implicitamente tipo "int" em "bool"" na linha do `if` | Usou `=` (atribuição) no lugar de `==` (comparação) | Troque por `==` |
 | Aviso CS0642 "Instrução empty possivelmente incorreta", e o bloco do `if` roda **sempre** (teste real: com energia 80, o aviso apareceu) | Ponto e vírgula depois do `)`: `if (energia <= 25);` | Apague o `;` depois do `)` |
+| Erro CS8641 "'else' não pode iniciar uma instrução" | Ponto e vírgula depois do `)` de um `if` que tem `else`, ou uma chave `}` faltando antes do `else` | Apague o `;` ou coloque a `}` que falta (conte as chaves `{` e `}`) |
 | Só a primeira linha depende do `if` | Esqueceu as chaves `{ }` | Coloque o bloco entre chaves, sempre |
 | O valor do limite sai errado (85 dá NÃO CRÍTICO) | Usou `>` no lugar de `>=` | O limite é "maior **ou igual**": `>=` |
 | Uma leitura com só um sensor alto sai NÃO CRÍTICO | Usou `&&` no lugar de `\|\|` | "Basta um sensor": `\|\|` |

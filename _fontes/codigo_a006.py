@@ -246,7 +246,9 @@ CASOS = {
     'AT04_FimDePartida_corrigido': CASOS_FIM,
     'Demonstracao_PassaDeFase': [('sem decisão ainda', [120, 50])],
     'SA2_AlertaP07': [(f'leitura {k}', list(v)) for k, v in enumerate(LEITURAS, 1)]
-                     + [('84.9 com ponto (erro comum)', ['84.9', '6,5'])],
+                     + [('84.9 com ponto (erro comum)', ['84.9', '6,5']),
+                        ('leitura impossível: -300 °C', ['-300', '2,0']),
+                        ('leitura impossível: 500 °C e -4 mm/s', ['500', '-4'])],
     'SA2_AlertaP07_com_E': [('leitura 5', ['85,0', '2,0']), ('leitura 7', ['72,0', '11,0']),
                             ('leitura 8', ['90,0', '12,5'])],
     'SA2_AlertaP07_com_maior': [('leitura 5', ['85,0', '2,0']), ('leitura 7', ['72,0', '11,0'])],

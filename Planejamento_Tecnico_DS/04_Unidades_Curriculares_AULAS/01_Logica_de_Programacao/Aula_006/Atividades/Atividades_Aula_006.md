@@ -9,7 +9,7 @@
 | AT01 | Jogo: verdadeiro ou falso? | Equipes de 4, com cartões | 18 min | E2 |
 | AT02 | Prática guiada: o bônus do artilheiro | Individual, no Visual Studio, junto com o docente | 25 min | E3 |
 | AT03 | O fluxograma do bônus do artilheiro | Individual, no draw.io | 20 min | E4 |
-| AT04 | Fim da partida de basquete 3x3: caça aos erros | Dupla, no Visual Studio | 20 min | E4 |
+| AT04 | Fim da partida de basquete 3x3: caça aos erros | Dupla, no Visual Studio | 18 min | E4 |
 | AT05 | **Desafio da SA2:** CRÍTICO ou não | Individual, no caderno, no draw.io, no Terminal e no Visual Studio | 53 min (45 na E5 e 8 de correção, na E6) | E5 |
 | AT06 | Complementar: quando a prensa está NORMAL? | Individual, no Visual Studio | 15 min | Para quem terminar a AT05 antes do tempo |
 | AT07 | Apoio: roteiro da AT05 com as telas esperadas | Individual, com o docente | 45 min | No lugar do enunciado da AT05, por indicação do docente |
@@ -156,7 +156,7 @@ Execute os 5 casos e preencha a tabela.
 
 - **Contextualização:** um colega fez o programa que avisa o fim de uma partida de basquete 3x3. Regra do exercício (simplificada): a partida termina quando o tempo chega a **10 minutos** **ou** quando um time chega a **21 pontos**. Nos testes, o placar não avisa o fim do jogo quando deveria.
 - **Objetivo:** encontrar e corrigir erros de operador lógico e de operador relacional numa condição, usando casos de teste com valores-limite.
-- **Tempo estimado:** 20 min (15 em dupla e 5 de correção).
+- **Tempo estimado:** 18 min (13 em dupla e 5 de correção).
 - **Recursos:** computador; Visual Studio; projeto `AT04_FimDePartida`; Material Teórico, seções 2 a 4 e 13.
 - **Conhecimentos envolvidos:** 3.3.3 Lógicos; 3.4.2 Composta (PC p. 29).
 - **Capacidades desenvolvidas:** LOG-CB07 — Aplicar operadores lógicos para avaliar e combinar condições booleanas (PC p. 29); LOG-CB08 — Utilizar estruturas condicionais para executar instruções com base em uma condição (PC p. 29).
