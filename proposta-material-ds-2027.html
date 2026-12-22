@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta material DS 2027</title>
+<meta name="claude:search" content="Proposta de material didático para o curso Técnico em Desenvolvimento de Sistemas em 2027, alinhada ao Plano de Curso e à Metodologia SENAI de Educação Profissional. Mostra um mapa do curso em estilo metrô, a arquitetura de um projeto integrador em C#, SQL Server, Docker, Cosmos DB e Azure, um exemplo de Situação de Aprendizagem com critérios e rubrica, a anatomia de uma aula, tipos de imagem explicativa e o calendário de 2027. Também é um plano de curso, roteiro de produção de apostila e guia do professor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mut:light-dark(#585f6a,#a5adb9);
+--rule:light-dark(#e2e4e8,#272c35);--panel:light-dark(#f4f5f7,#161a21);
+--red:#e6261f;--blue:light-dark(#0a5cff,#5b93ff);--amb:#ffb400;--grn:light-dark(#00a05a,#2fc77f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,4.5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.alt{background:var(--panel)}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .45em}
+h1{font-size:clamp(34px,5vw,52px);max-width:17em}
+h2{font-size:clamp(27px,3.4vw,38px);max-width:22em}
+h3{font-size:19px;line-height:1.25}
+p{margin:0 0 1em;max-width:70ch}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:62ch}
+.kick{color:var(--mut);font-weight:600;margin-bottom:14px}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+a{color:var(--blue)}
+ul{margin:0;padding-left:1.15em}li{margin:.25em 0}
+svg{display:block;max-width:100%;height:auto}
+.scroll{overflow-x:auto}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-family:ui-monospace,Consolas,"Cascadia Code",monospace;font-size:.92em}
+nav.scroll{display:flex;gap:6px 18px;padding-block:14px;border-block:1px solid var(--rule);margin-top:26px;font-weight:600;font-size:15px;white-space:nowrap}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:8px 0}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--blue);text-decoration:underline}
+.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin:22px 0 8px}
+.figs div{font-size:15px;color:var(--mut)}
+.figs b{display:block;font-size:clamp(30px,3.6vw,42px);line-height:1.05;color:var(--ink);font-weight:800}
+.map{min-width:760px}
+figure{margin:0}
+figcaption{font-size:14.5px;color:var(--mut);margin-top:10px;max-width:80ch}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px 36px;margin-top:26px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px 36px;margin-top:26px}
+.grid4 h3,.grid3 h3{padding-top:14px;border-top:3px solid var(--ink)}
+.dot{display:inline-block;width:16px;height:16px;border-radius:50%;border:4px solid var(--ink);vertical-align:-2px;margin-right:8px}
+.d1{background:var(--red)}.d2{background:var(--blue)}.d3{background:var(--amb)}
+.ent{margin-top:12px;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--rule)}
+th{font-size:14px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink)}
+td:first-child{font-weight:700}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;background:var(--panel);border:1px solid var(--rule);white-space:nowrap}
+.t1{background:var(--red);color:#fff;border-color:var(--red)}.t2{background:var(--blue);color:#fff;border-color:var(--blue)}.t3{background:var(--amb);color:#111;border-color:var(--amb)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:26px;border-top:3px solid var(--ink)}
+.steps>div{padding:18px 22px 6px 0}
+.steps>div+div{padding-left:22px;border-left:1px solid var(--rule)}
+.steps b{display:block;font-size:19px;margin-bottom:6px}
+.sa{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0 28px;margin-top:22px;border-top:3px solid var(--ink)}
+.sa>dt{font-weight:800;padding:14px 0;border-bottom:1px solid var(--rule)}
+.sa>dd{margin:0;padding:14px 0;border-bottom:1px solid var(--rule)}
+.sa>dd p:last-child{margin-bottom:0}
+@media(max-width:640px){.sa{grid-template-columns:minmax(0,1fr)}.sa>dt{border-bottom:0;padding-bottom:0}}
+.rub{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px;border:1px solid var(--rule)}
+.rub div{padding:12px 14px;font-size:15px}
+.rub div+div{border-left:1px solid var(--rule)}
+.rub b{display:block;font-size:14px;margin-bottom:4px}
+.rub div:last-child{background:light-dark(#e9f0ff,#16233d)}
+@media(max-width:640px){.rub{grid-template-columns:minmax(0,1fr)}.rub div+div{border-left:0;border-top:1px solid var(--rule)}}
+.bar{display:flex;margin-top:22px;border-radius:6px;overflow:hidden;min-height:58px}
+.bar span{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;padding:4px 6px;text-align:center;line-height:1.15;color:#fff}
+.bar .s1{background:var(--red)}.bar .s2{background:var(--ink);color:var(--bg)}.bar .s3{background:var(--blue)}.bar .s4{background:var(--rule);color:var(--ink)}.bar .s5{background:var(--amb);color:#111}.bar .s6{background:var(--grn)}.bar .s7{background:var(--mut)}
+.barkey{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 26px;margin-top:16px;font-size:15px}
+.barkey b{font-weight:800}
+@media(max-width:700px){.bar{flex-direction:column}.bar span{flex:auto!important;justify-content:flex-start;padding:10px 12px}}
+.codehead{display:flex;justify-content:space-between;align-items:center;margin-top:18px;background:var(--ink);color:var(--bg);padding:6px 6px 6px 14px;border-radius:8px 8px 0 0;font-size:14px;font-weight:600}
+.codehead button{font:inherit;font-weight:700;background:var(--bg);color:var(--ink);border:0;border-radius:6px;min-height:36px;min-width:72px;padding:6px 14px;cursor:pointer}
+.codehead button:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+pre{margin:0;background:var(--panel);border:1px solid var(--rule);border-top:0;border-radius:0 0 8px 8px;padding:14px 16px;font-size:14.5px;line-height:1.5}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:34px 36px;margin-top:26px}
+.gal figure svg{background:var(--bg);border:1px solid var(--rule);border-radius:8px}
+.gal h3{margin-top:14px;margin-bottom:4px}
+.gal p{font-size:15px;color:var(--mut);margin:0}
+.hrs{margin-top:18px}
+.hrs .row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;align-items:center;margin:7px 0;font-size:15px}
+.hrs .row i{display:block;height:24px;border-radius:4px;font-style:normal;color:#fff;font-weight:700;font-size:13px;line-height:24px;padding-left:8px;white-space:nowrap}
+.r1 i{background:var(--red)}.r2 i{background:var(--blue)}.r3 i{background:var(--amb);color:#111!important}
+.hol{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 36px;margin-top:22px}
+.hol ul{list-style:none;padding:0}
+.hol li{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+.hol li b{flex:none;width:7.2em}
+.warn{margin-top:22px;padding:16px 20px;background:var(--amb);color:#111;border-radius:8px;max-width:80ch;font-weight:600}
+.chk li{margin:.6em 0}
+.foot{font-size:14px;color:var(--mut);border-top:1px solid var(--rule);padding-top:18px;margin-top:10px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<p class="kick">Proposta de material · Técnico em Desenvolvimento de Sistemas · 2027</p>
+<h1>Um produto real atravessando os três semestres do curso</h1>
+<p class="lead">Todo o material gira em torno de um sistema de manutenção industrial, de uma empresa fictícia, construído em C# com .NET 10, SQL Server, Docker, Cosmos DB e Azure. Cada unidade curricular do Plano de Curso entrega uma peça desse sistema, e cada peça vira uma Situação de Aprendizagem no formato da MSEP, com critérios de avaliação ligados às capacidades.</p>
+<div class="figs">
+<div><b>1.200 h</b>3 semestres de 400 h</div>
+<div><b>12 UCs</b>no Plano de Curso 2023</div>
+<div><b>7 UCs</b>com C#/.NET no centro</div>
+<div><b>1 projeto</b>do primeiro ao último dia</div>
+</div>
+
+<figure>
+<div class="scroll">
+<svg class="map" viewBox="0 0 900 395" role="img" aria-label="Mapa do curso em estilo metrô: o 1º semestre passa por Lógica, Requisitos, Sistemas Operacionais, Redes com IoT, Marcação e Back-End I; o 2º por Banco de Dados, Back-End II, Front-End I, Marcação e Projetos I; o 3º por Front-End II, Mobile, IoT, Testes e Projetos II, terminando no Demo Day.">
+<g fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 80 H760 L822 142" stroke="var(--red)"/>
+<path d="M822 142 L760 205 H140 L78 267" stroke="var(--blue)"/>
+<path d="M78 267 L140 330 H800" stroke="var(--amb)"/>
+</g>
+<g font-family="Figtree,system-ui,sans-serif" fill="currentColor" text-anchor="middle">
+<text x="60" y="52" text-anchor="start" font-weight="800" font-size="15" fill="var(--red)">1º semestre · 400 h</text>
+<text x="760" y="177" text-anchor="end" font-weight="800" font-size="15" fill="var(--blue)">2º semestre · 400 h</text>
+<text x="160" y="302" text-anchor="start" font-weight="800" font-size="15">3º semestre · 400 h</text>
+</g>
+<g id="st" font-family="Figtree,system-ui,sans-serif" text-anchor="middle"></g>
+<g stroke="currentColor" stroke-width="4" fill="var(--bg)">
+<circle cx="800" cy="330" r="15"/><circle cx="800" cy="330" r="6" fill="currentColor"/>
+</g>
+</svg>
+</div>
+<figcaption>Mapa do curso conforme o quadro de 3 semestres do Plano de Curso. Círculo cheio: a UC usa a trilha C#/.NET; vazado: integração com as UCs dos colegas (HTML, CSS, React). A linha inteira é o mesmo projeto evoluindo.</figcaption>
+</figure>
+
+<nav class="scroll" aria-label="Seções">
+<a href="#achados">O que encontrei</a><a href="#ideia">A ideia</a><a href="#arquitetura">Arquitetura</a><a href="#ucs">UCs × tecnologia</a><a href="#msep">Pacote MSEP</a><a href="#sa">Exemplo de SA</a><a href="#aula">Uma aula</a><a href="#imagens">Imagens</a><a href="#cronograma">Cronograma 2027</a><a href="#mercado">Mercado</a><a href="#lab">Laboratório</a><a href="#producao">Produção</a>
+</nav>
+</div>
+</header>
+
+<section class="band alt" id="achados">
+<div class="wrap">
+<h2>A base já existe; falta um fio único, nuvem de verdade e critérios por capacidade</h2>
+<div class="grid4">
+<div>
+<h3>O Plano de Curso já pede nuvem, CI/CD e NoSQL</h3>
+<ul>
+<li>1.200 h em 3 semestres de 400 h (375 presenciais e 25 não presenciais em cada).</li>
+<li>Padrão de desempenho 3.1.7: "utilizando ferramentas de CI/CD".</li>
+<li>Banco de Dados pede SGBD relacional e não relacional.</li>
+<li>Back-End pede arquivos, notificações, relatórios, banco em memória, versionamento do banco e publicação.</li>
+<li>Linguagem é recomendação: as referências já trazem ASP.NET MVC e C#.Net para mobile.</li>
+</ul>
+</div>
+<div>
+<h3>A MSEP manda planejar por Situação de Aprendizagem</h3>
+<ul>
+<li>Plano de Ensino da UC → Situações de Aprendizagem → planos de aula.</li>
+<li>Cada SA tem contextualização, desafio e resultados esperados.</li>
+<li>Estratégias: situação-problema, estudo de caso, projeto, pesquisa aplicada.</li>
+<li>Critérios objetivos, dicotômicos ou graduais (rubricas, de preferência 4 níveis), ligados às capacidades.</li>
+</ul>
+</div>
+<div>
+<h3>Seu material tem o melhor fio prático; falta atualizar e avaliar por capacidade</h3>
+<ul>
+<li>FIC de 60 h: console → Git → Windows Forms em 3 camadas → API → Unity.</li>
+<li>34 apresentações, muitas feitas de prints (a aula 2 de API tem 10 slides e 49 palavras).</li>
+<li>SistemaDesktop em .NET Framework 4.8 com ADO.NET; API em .NET 8 com EF Core; app MAUI .NET 9 em MVVM.</li>
+<li>Avaliação por tópicos e participação, ainda sem critérios ligados a capacidades.</li>
+</ul>
+</div>
+<div>
+<h3>Os colegas já usam o padrão certo no Notion</h3>
+<ul>
+<li>17 trilhas, uma por UC, com aulas em páginas.</li>
+<li>Back-End C# com ASP.NET Core e PostgreSQL, em camadas Controller, DTO, Service, Repository.</li>
+<li>Já usam situação-problema (a TechStore de vendas e estoque).</li>
+<li>Front em React, Mobile em React Native/Expo.</li>
+<li>Para alinhar: manter as mesmas camadas e trocar só o banco para SQL Server (no EF Core é troca de provider). Vale combinar com a coordenação.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="ideia">
+<div class="wrap">
+<h2>Projeto Horizonte: o mesmo sistema cresce a cada semestre</h2>
+<p class="lead">A empresa fictícia Metalúrgica Horizonte controla manutenção em papel: máquinas param sem histórico e ninguém sabe que peças há no estoque. Manutenção industrial casa com o que o Plano pede (IoT em plantas industriais, nuvem, integração) e com o diálogo do SENAI com a indústria. Dá para trocar o tema, por exemplo agroindústria ou logística, sem trocar a arquitetura.</p>
+<div class="grid3">
+<div>
+<h3><span class="dot d1"></span>1º semestre: entender o problema e automatizar o básico</h3>
+<ul>
+<li>Briefing com o "cliente" (o professor no papel do gerente de manutenção).</li>
+<li>Histórias de usuário e quadro Kanban no GitHub Projects.</li>
+<li>App console em C# que lê o CSV de leituras das máquinas e gera alertas.</li>
+<li>Repositório com commits padronizados desde a 2ª semana.</li>
+<li>WSL2 e Docker instalados e testados; MQTT simulado na UC de Redes.</li>
+</ul>
+<p class="ent">Entrega: app console, backlog e repositório.</p>
+</div>
+<div>
+<h3><span class="dot d2"></span>2º semestre: dar ao sistema um banco e uma API</h3>
+<ul>
+<li>DER e normalização de ordens de serviço, máquinas, peças e técnicos.</li>
+<li>SQL Server em contêiner com procedures, triggers e jobs.</li>
+<li>API ASP.NET Core com EF Core, migrations, JWT e documentação OpenAPI.</li>
+<li>Upload de fotos, relatório em PDF e alertas ao vivo.</li>
+<li>Um docker compose sobe tudo; o Front-End dos colegas consome a API.</li>
+</ul>
+<p class="ent">Entrega: API publicada e banco versionado.</p>
+</div>
+<div>
+<h3><span class="dot d3"></span>3º semestre: levar para o campo, a fábrica e a nuvem</h3>
+<ul>
+<li>App .NET MAUI do técnico: OS offline, foto e GPS.</li>
+<li>ESP32 → MQTT → Worker .NET → Cosmos DB.</li>
+<li>Testes com xUnit, Testcontainers, Playwright e teste de estresse.</li>
+<li>GitHub Actions publica no Azure; custo estimado na calculadora do Azure.</li>
+<li>Demo Day com empresas convidadas.</li>
+</ul>
+<p class="ent">Entrega: sistema em produção e apresentação.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="arquitetura">
+<div class="wrap">
+<h2>Arquitetura: duas bases de dados porque os dados são de natureza diferente</h2>
+<p>As ordens de serviço têm relações e regras (SQL Server). As leituras dos sensores chegam o tempo todo, em JSON, sem esquema fixo (Cosmos DB). O aluno aprende por que escolher cada uma, que é exatamente a capacidade 1 de Banco de Dados.</p>
+<figure>
+<div class="scroll">
+<svg style="min-width:740px" viewBox="0 0 900 530" role="img" aria-label="Arquitetura do Projeto Horizonte: ESP32 publica leituras via MQTT no Mosquitto, um Worker .NET grava no Cosmos DB; Web React e app MAUI chamam a API ASP.NET Core, que tem Controllers, Services e Repositories, grava no SQL Server e no Blob Storage e consulta leituras no Cosmos DB; GitHub Actions faz build, testes, imagem Docker e deploy no Azure.">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<g font-family="Figtree,system-ui,sans-serif" fill="currentColor" text-anchor="middle">
+<rect x="215" y="22" width="675" height="405" rx="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6" opacity=".55"/>
+<text x="876" y="416" text-anchor="end" font-size="13" paint-order="stroke" stroke="var(--panel)" stroke-width="5">mesmo docker compose no laboratório · Azure em produção</text>
+<g stroke-width="2.5" fill="var(--panel)">
+<rect x="20" y="40" width="150" height="60" rx="8" stroke="var(--amb)"/>
+<rect x="230" y="40" width="150" height="60" rx="8" stroke="var(--amb)"/>
+<rect x="440" y="40" width="170" height="60" rx="8" stroke="var(--amb)"/>
+<rect x="690" y="40" width="190" height="60" rx="8" stroke="var(--amb)"/>
+<rect x="20" y="180" width="150" height="60" rx="8" stroke="currentColor"/>
+<rect x="20" y="300" width="150" height="60" rx="8" stroke="var(--amb)"/>
+<rect x="260" y="160" width="300" height="250" rx="12" stroke="var(--blue)"/>
+<rect x="650" y="180" width="230" height="60" rx="8" stroke="var(--blue)"/>
+<rect x="650" y="320" width="230" height="60" rx="8" stroke="var(--blue)"/>
+</g>
+<g stroke-width="1.5" fill="var(--bg)" stroke="var(--blue)">
+<rect x="282" y="200" width="256" height="44" rx="6"/>
+<rect x="282" y="270" width="256" height="44" rx="6"/>
+<rect x="282" y="340" width="256" height="44" rx="6"/>
+</g>
+<g font-weight="800" font-size="15">
+<text x="95" y="67">ESP32 + sensores</text><text x="305" y="67">Mosquitto</text><text x="525" y="67">Worker .NET</text><text x="785" y="67">Cosmos DB</text>
+<text x="95" y="207">Web React</text><text x="95" y="327">App .NET MAUI</text>
+<text x="410" y="187" font-size="16">API ASP.NET Core</text>
+<text x="765" y="207">Blob Storage</text><text x="765" y="347">SQL Server 2025</text>
+</g>
+<g font-size="13" opacity=".85">
+<text x="95" y="87">temperatura, vibração</text><text x="305" y="87">broker MQTT</text><text x="525" y="87">assina e valida</text><text x="785" y="87">leituras em JSON</text>
+<text x="95" y="227">UC Front-End</text><text x="95" y="347">técnico em campo</text>
+<text x="765" y="227">fotos das OS</text><text x="765" y="367">OS · máquinas · peças</text>
+</g>
+<g font-size="14"><text x="410" y="227"><tspan font-weight="800">Controllers</tspan> · recebem HTTP</text><text x="410" y="297"><tspan font-weight="800">Services</tspan> · regras de negócio</text><text x="410" y="367"><tspan font-weight="800">Repositories</tspan> · EF Core</text></g>
+<g stroke="currentColor" stroke-width="2" fill="none" marker-end="url(#ah)">
+<line x1="170" y1="70" x2="226" y2="70"/><line x1="380" y1="70" x2="436" y2="70"/><line x1="610" y1="70" x2="686" y2="70"/>
+<line x1="410" y1="244" x2="410" y2="266"/><line x1="410" y1="314" x2="410" y2="336"/>
+<line x1="170" y1="200" x2="256" y2="200"/><line x1="170" y1="330" x2="256" y2="330"/>
+<line x1="560" y1="210" x2="646" y2="210"/><line x1="560" y1="350" x2="646" y2="350"/>
+<polyline points="480,160 480,130 785,130 785,104"/>
+<line x1="256" y1="226" x2="174" y2="226" stroke-dasharray="5 4"/>
+<line x1="780" y1="470" x2="780" y2="431"/>
+<line x1="220" y1="492" x2="236" y2="492"/><line x1="440" y1="492" x2="456" y2="492"/><line x1="660" y1="492" x2="676" y2="492"/>
+</g>
+<g font-size="13" paint-order="stroke" stroke="var(--panel)" stroke-width="5" stroke-linejoin="round">
+<text x="198" y="62">MQTT</text><text x="408" y="62">tópico</text><text x="648" y="62">grava</text>
+<text x="213" y="192">HTTPS + JWT</text><text x="213" y="243">SignalR</text><text x="213" y="322">REST</text>
+<text x="603" y="202">upload</text><text x="603" y="342">SQL</text><text x="632" y="123">consulta leituras</text>
+<text x="790" y="455" text-anchor="start">publica</text>
+</g>
+<text x="20" y="458" text-anchor="start" font-weight="800" font-size="15">GitHub Actions a cada push</text>
+<g stroke="var(--amb)" stroke-width="2.5" fill="var(--panel)">
+<rect x="20" y="470" width="200" height="44" rx="22"/><rect x="240" y="470" width="200" height="44" rx="22"/><rect x="460" y="470" width="200" height="44" rx="22"/><rect x="680" y="470" width="200" height="44" rx="22"/>
+</g>
+<g font-size="14" font-weight="600"><text x="120" y="497">push ou pull request</text><text x="340" y="497">build + testes</text><text x="560" y="497">imagem Docker</text><text x="780" y="497">deploy no Azure</text></g>
+</g>
+</svg>
+</div>
+<figcaption>Cor do contorno = semestre em que a peça é construída: azul no 2º, amarelo no 3º. Localmente tudo roda em contêineres (SQL Server, emulador do Cosmos DB, Azurite para o Blob, Mosquitto); em produção, os mesmos contêineres vão para o Azure Container Apps com Azure SQL, Cosmos DB e Blob Storage.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band" id="ucs">
+<div class="wrap">
+<h2>Cada capacidade do Plano ganha uma ferramenta de mercado</h2>
+<p>Carga e semestre seguem o quadro de operacionalização em 3 semestres do Plano de Curso. A coluna do meio resume o que a ementa exige; a da direita, como entra no material.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Unidade curricular</th><th>Semestre · horas</th><th>O Plano pede</th><th>No material</th></tr></thead>
+<tbody id="uc"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="msep">
+<div class="wrap">
+<h2>O pacote de cada UC segue a hierarquia da MSEP</h2>
+<p>Mesma estrutura em todas as UCs, para o aluno reconhecer o caminho e a coordenação validar com facilidade.</p>
+<div class="steps">
+<div><b>Plano de Ensino da UC</b><ul><li>Análise do Plano de Curso, da UC e da turma.</li><li>Capacidades agrupadas por SA.</li><li>Carga horária e sequência.</li></ul></div>
+<div><b>Situações de Aprendizagem</b><ul><li>Contextualização, desafio, resultados esperados.</li><li>Critérios dicotômicos e graduais.</li><li>Instrumentos de avaliação.</li></ul></div>
+<div><b>Planos de aula</b><ul><li>Capacidades e conhecimentos da aula.</li><li>Estratégias, recursos e ambiente.</li><li>Critério e instrumento usados naquela aula.</li></ul></div>
+<div><b>Materiais da aula</b><ul><li>Página da aula (Notion) e slides.</li><li>Repositório modelo com branch de início.</li><li>Roteiro de laboratório e ticket de saída.</li><li>Guia do professor com respostas e erros comuns.</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="sa">
+<div class="wrap">
+<h2>Exemplo de Situação de Aprendizagem: API de Ordens de Serviço</h2>
+<p class="small mut">Exemplo ilustrativo: empresa e situação fictícias. Capacidades numeradas como na ementa de Programação Back-End do Plano de Curso.</p>
+<dl class="sa">
+<dt>UC e carga</dt><dd>Programação Back-End, 2º semestre · cerca de 40 h (10 aulas de 4 h) das 170 h do semestre.</dd>
+<dt>Estratégia</dt><dd>Situação-problema.</dd>
+<dt>Capacidades</dt><dd><p>Técnicas: 6. definir entrada, processamento e saída; 9. utilizar interações com base de dados; 12. desenvolver API para integração de dados entre plataformas; 13. desenvolver sistemas web de acordo com as regras de negócio.</p><p>Socioemocionais: demonstrar autogestão; demonstrar pensamento analítico.</p></dd>
+<dt>Contextualização</dt><dd><p>Na Metalúrgica Horizonte, as ordens de serviço são preenchidas em papel e digitadas numa planilha no fim do dia. Máquinas paradas ficam horas sem técnico designado, OS são encerradas sem registrar quem fez o serviço e o histórico de cada máquina se perde. O gerente de manutenção quer que o app dos técnicos e o painel web, que outra equipe está construindo, falem com um único back-end.</p></dd>
+<dt>Desafio</dt><dd><p>Sua equipe vai entregar a API de ordens de serviço: abrir, listar, atribuir técnico e encerrar uma OS, com os dados no SQL Server. Uma OS só pode ser encerrada com técnico responsável e data de conclusão, e a equipe do front-end precisa de um contrato documentado para começar a trabalhar sem esperar vocês.</p></dd>
+<dt>Resultados esperados</dt><dd><ul><li>Repositório com a API em ASP.NET Core, migrations do EF Core e docker compose.</li><li>Documentação OpenAPI e arquivo .http com os casos de teste.</li><li>README com como rodar, decisões tomadas e divisão de tarefas.</li></ul></dd>
+<dt>Critérios</dt><dd>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Critério</th><th>Tipo</th><th>Evidência</th></tr></thead>
+<tbody>
+<tr><td>Os endpoints respondem com o código HTTP correto em todos os casos do arquivo .http (200, 201, 204, 400, 404).</td><td>Dicotômico</td><td>Execução dos casos na frente do professor</td></tr>
+<tr><td>O banco é criado do zero apenas com as migrations do repositório.</td><td>Dicotômico</td><td>Banco recriado numa máquina limpa</td></tr>
+<tr><td>Uma OS não é encerrada sem técnico e data de conclusão.</td><td>Dicotômico</td><td>Requisição inválida devolve 400 com mensagem clara</td></tr>
+<tr><td>Nenhuma senha ou string de conexão no código versionado.</td><td>Dicotômico</td><td>Histórico do repositório</td></tr>
+<tr><td>Separação de responsabilidades entre Controller, Service e Repository.</td><td>Gradual</td><td>Revisão do pull request (rubrica abaixo)</td></tr>
+<tr><td>Organiza e cumpre as próprias tarefas do quadro Kanban.</td><td>Gradual, socioemocional</td><td>Ficha de observação e histórico do quadro</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin-top:18px;font-weight:700">Rubrica do critério de separação de responsabilidades</p>
+<div class="rub">
+<div><b>Nível 1</b>Regras de negócio e acesso ao banco dentro do Controller.</div>
+<div><b>Nível 2</b>As camadas existem, mas o Controller ainda decide regras.</div>
+<div><b>Nível 3</b>Cada camada cumpre sua função, com poucas exceções justificadas.</div>
+<div><b>Nível 4</b>Camadas limpas, injeção de dependência e interfaces que permitem testar o Service sem banco.</div>
+</div>
+</dd>
+<dt>Instrumentos</dt><dd>Prova prática (o próprio desafio), revisão de pull request com checklist, ficha de observação para as capacidades socioemocionais e autoavaliação ao final da SA.</dd>
+</dl>
+</div>
+</section>
+
+<section class="band alt" id="aula">
+<div class="wrap">
+<h2>Anatomia de uma aula de 4 horas: o aluno programa mais da metade do tempo</h2>
+<div class="bar" role="img" aria-label="Distribuição de 240 minutos: abertura 15, conceito 35, demonstração 50, intervalo 20, desafio prático 90, revisão em pares 15, fechamento 15.">
+<span class="s1" style="flex:15">15</span><span class="s2" style="flex:35">Conceito 35</span><span class="s3" style="flex:50">Demonstração 50</span><span class="s4" style="flex:20">Intervalo 20</span><span class="s5" style="flex:90">Desafio prático 90</span><span class="s6" style="flex:15">15</span><span class="s7" style="flex:15">15</span>
+</div>
+<div class="barkey">
+<div><b>Abertura, 15 min.</b> O problema do dia ligado à SA (mediação do significado).</div>
+<div><b>Conceito, 35 min.</b> Exposição dialogada com uma ou duas imagens que mostram o mecanismo.</div>
+<div><b>Demonstração, 50 min.</b> Código ao vivo, errando e corrigindo em voz alta.</div>
+<div><b>Desafio prático, 90 min.</b> Em dupla, no repositório da SA, com checklist.</div>
+<div><b>Revisão em pares, 15 min.</b> Uma dupla revisa o pull request da outra.</div>
+<div><b>Fechamento, 15 min.</b> Ticket de saída com 3 perguntas e o que fica para a próxima aula.</div>
+</div>
+
+<h3 style="margin-top:34px">Exemplo: aula 4 da SA, "primeiro GET com EF Core"</h3>
+<div class="grid3" style="margin-top:12px">
+<div><p><b>O aluno recebe</b></p><ul><li>Página da aula no Notion, com objetivo, imagem do fluxo e passo a passo.</li><li>Slides curtos com as mesmas imagens.</li><li>Branch <code>aula-04-inicio</code> no repositório modelo.</li><li>Roteiro do desafio com checklist e ticket de saída.</li></ul></div>
+<div><p><b>O professor recebe</b></p><ul><li>Plano de aula no formato MSEP.</li><li>Branch <code>aula-04-solucao</code> e os erros mais comuns.</li><li>Perguntas de mediação para cada bloco.</li><li>Critério da SA observado nesta aula.</li></ul></div>
+<div>
+<div class="codehead"><span>Program.cs, trecho da demonstração</span><button type="button" id="cp">Copiar</button></div>
+<pre><code id="code">app.MapGet("/ordens/{id:int}", async (int id, AppDbContext db) =&gt;
+    await db.Ordens.FindAsync(id) is { } os
+        ? Results.Ok(os)
+        : Results.NotFound());</code></pre>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="imagens">
+<div class="wrap">
+<h2>Imagens que explicam o mecanismo, não só prints de tela</h2>
+<p>Seis tipos de imagem cobrem quase todas as aulas. Todas seguem o mesmo padrão visual do mapa: uma cor por semestre, a mesma fonte, rótulos no próprio desenho e uma legenda dizendo o que olhar.</p>
+<div class="gal">
+
+<figure>
+<svg viewBox="0 0 320 225" role="img" aria-label="Diagrama de camadas: a requisição desce do Controller para o Service, para o Repository e para o banco.">
+<g font-family="Figtree,system-ui,sans-serif" font-size="14" fill="currentColor">
+<text x="20" y="24" font-weight="800">GET /ordens/7</text>
+<g fill="var(--panel)" stroke="var(--blue)" stroke-width="2"><rect x="20" y="38" width="170" height="34" rx="6"/><rect x="20" y="86" width="170" height="34" rx="6"/><rect x="20" y="134" width="170" height="34" rx="6"/></g>
+<g text-anchor="middle" font-weight="700"><text x="105" y="60">Controller</text><text x="105" y="108">Service</text><text x="105" y="156">Repository</text></g>
+<g stroke="currentColor" stroke-width="2"><line x1="105" y1="72" x2="105" y2="84"/><line x1="105" y1="120" x2="105" y2="132"/><line x1="105" y1="168" x2="105" y2="182"/></g>
+<path d="M70 190 v22 a35 8 0 0 0 70 0 v-22" fill="var(--panel)" stroke="currentColor" stroke-width="2"/><ellipse cx="105" cy="190" rx="35" ry="8" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+<g fill="var(--mut)" font-size="13"><text x="205" y="60">recebe e responde</text><text x="205" y="108">decide as regras</text><text x="205" y="156">fala com o banco</text><text x="150" y="208">SQL Server</text></g>
+</g></svg>
+<h3>Camadas e fluxo</h3><p>Para arquitetura, POO e qualquer código que passa por várias classes.</p>
+</figure>
+
+<figure>
+<svg viewBox="0 0 320 225" role="img" aria-label="Analogia: um contêiner de navio carrega o app, o .NET 10 e a configuração, e roda igual em qualquer porto.">
+<g font-family="Figtree,system-ui,sans-serif" fill="currentColor">
+<text x="160" y="28" text-anchor="middle" font-weight="800" font-size="15">mesma caixa, qualquer porto</text>
+<rect x="30" y="50" width="260" height="110" rx="4" fill="var(--blue)" opacity=".18"/>
+<rect x="30" y="50" width="260" height="110" rx="4" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<g stroke="var(--blue)" stroke-width="2" opacity=".45"><line x1="55" y1="56" x2="55" y2="154"/><line x1="80" y1="56" x2="80" y2="154"/><line x1="240" y1="56" x2="240" y2="154"/><line x1="265" y1="56" x2="265" y2="154"/></g>
+<g fill="var(--bg)" stroke="currentColor" stroke-width="2"><rect x="92" y="70" width="62" height="34" rx="4"/><rect x="164" y="70" width="66" height="34" rx="4"/><rect x="110" y="112" width="100" height="34" rx="4"/></g>
+<g text-anchor="middle" font-size="13" font-weight="700"><text x="123" y="92">app</text><text x="197" y="92">.NET 10</text><text x="160" y="134">configuração</text></g>
+<path d="M10 182 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="var(--blue)" stroke-width="2.5"/>
+<g text-anchor="middle" font-size="13" fill="var(--mut)"><text x="60" y="212">lab</text><text x="160" y="212">casa</text><text x="260" y="212">Azure</text></g>
+</g></svg>
+<h3>Analogia ilustrada</h3><p>Para conceitos abstratos: contêiner, API como garçom, índice como sumário de livro.</p>
+</figure>
+
+<figure>
+<svg viewBox="0 0 320 225" role="img" aria-label="Diagrama de sequência: o cliente envia POST /ordens, a API faz INSERT no banco e devolve 201 Created.">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<g font-family="Figtree,system-ui,sans-serif" fill="currentColor" text-anchor="middle" font-size="13">
+<g font-weight="800" font-size="14"><text x="50" y="24">Cliente</text><text x="160" y="24">API</text><text x="270" y="24">Banco</text></g>
+<g stroke="currentColor" stroke-dasharray="4 4" opacity=".5"><line x1="50" y1="34" x2="50" y2="210"/><line x1="160" y1="34" x2="160" y2="210"/><line x1="270" y1="34" x2="270" y2="210"/></g>
+<g stroke="currentColor" stroke-width="2" marker-end="url(#ah2)"><line x1="52" y1="70" x2="156" y2="70"/><line x1="162" y1="110" x2="266" y2="110"/><line x1="268" y1="145" x2="164" y2="145" stroke-dasharray="5 4"/></g>
+<line x1="158" y1="185" x2="54" y2="185" stroke="var(--blue)" stroke-width="3" marker-end="url(#ah2)"/>
+<text x="105" y="62">POST /ordens</text><text x="215" y="102">INSERT</text><text x="215" y="137">id = 42</text>
+<text x="105" y="177" font-weight="800" fill="var(--blue)">201 Created</text>
+</g></svg>
+<h3>Sequência</h3><p>Para HTTP, autenticação com JWT, MQTT e qualquer conversa entre sistemas.</p>
+</figure>
+
+<figure>
+<svg viewBox="0 0 320 225" role="img" aria-label="Diagrama de conjuntos: a interseção entre Ordens e Técnicos é o resultado do INNER JOIN.">
+<defs><clipPath id="cj"><circle cx="125" cy="105" r="72"/></clipPath></defs>
+<g font-family="Figtree,system-ui,sans-serif" fill="currentColor">
+<circle cx="195" cy="105" r="72" fill="var(--blue)" opacity=".85" clip-path="url(#cj)"/>
+<circle cx="125" cy="105" r="72" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<circle cx="195" cy="105" r="72" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<g font-weight="800" font-size="14" text-anchor="middle"><text x="92" y="110">Ordens</text><text x="230" y="110">Técnicos</text></g>
+<text x="160" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ambos</text>
+<text x="160" y="208" text-anchor="middle" font-size="14" font-weight="800">INNER JOIN</text>
+</g></svg>
+<h3>Conjuntos e estruturas</h3><p>Para JOINs, tipos de dados, vetores e matrizes, herança.</p>
+</figure>
+
+<figure>
+<svg viewBox="0 0 320 225" role="img" aria-label="Print anotado de uma IDE com três marcadores numerados apontando o explorador de soluções, a linha de código e o botão de executar.">
+<g font-family="Figtree,system-ui,sans-serif">
+<rect x="20" y="20" width="280" height="170" rx="8" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+<line x1="20" y1="42" x2="300" y2="42" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+<g fill="currentColor" opacity=".45"><circle cx="34" cy="31" r="4"/><circle cx="47" cy="31" r="4"/><circle cx="60" cy="31" r="4"/></g>
+<line x1="95" y1="42" x2="95" y2="190" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+<g fill="currentColor" opacity=".3"><rect x="30" y="56" width="52" height="7" rx="3"/><rect x="38" y="72" width="44" height="7" rx="3"/><rect x="38" y="88" width="40" height="7" rx="3"/><rect x="108" y="60" width="120" height="7" rx="3"/><rect x="120" y="76" width="150" height="7" rx="3"/><rect x="120" y="108" width="110" height="7" rx="3"/><rect x="108" y="124" width="60" height="7" rx="3"/></g>
+<rect x="104" y="88" width="186" height="14" rx="3" fill="none" stroke="var(--red)" stroke-width="2.5"/>
+<rect x="246" y="25" width="44" height="13" rx="3" fill="var(--grn)"/>
+<g fill="var(--red)"><circle cx="58" cy="124" r="12"/><circle cx="196" cy="150" r="12"/><circle cx="232" cy="31" r="12"/></g>
+<g stroke="var(--red)" stroke-width="2"><line x1="58" y1="112" x2="58" y2="98"/><line x1="196" y1="138" x2="196" y2="103"/></g>
+<g fill="#fff" font-weight="800" font-size="14" text-anchor="middle"><text x="58" y="129">1</text><text x="196" y="155">2</text><text x="232" y="36">3</text></g>
+<text x="20" y="212" font-size="13" fill="var(--mut)">1 explorador · 2 a linha certa · 3 executar</text>
+</g></svg>
+<h3>Print anotado</h3><p>Para instalar e configurar ferramentas: marcadores numerados que batem com o passo a passo.</p>
+</figure>
+
+<figure>
+<svg viewBox="0 0 320 225" role="img" aria-label="Comparação de código: antes com nomes curtos e sem significado, depois com nomes que explicam a regra.">
+<g font-family="Figtree,system-ui,sans-serif">
+<rect x="10" y="34" width="145" height="150" rx="8" fill="var(--panel)" stroke="var(--red)" stroke-width="2.5"/>
+<rect x="165" y="34" width="145" height="150" rx="8" fill="var(--panel)" stroke="var(--grn)" stroke-width="2.5"/>
+<g font-weight="800" font-size="14" fill="currentColor"><text x="18" y="24">antes</text><text x="173" y="24">depois</text></g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="12" fill="currentColor">
+<text x="20" y="62">int x = a*b/100;</text><text x="20" y="84">if (f(o))</text><text x="20" y="104">  g(o);</text>
+<text x="175" y="62">decimal desconto</text><text x="175" y="80">  = preco * taxa;</text><text x="175" y="104">if (PodeEncerrar(os))</text><text x="175" y="122">  Encerrar(os);</text>
+</g>
+<text x="160" y="208" text-anchor="middle" font-size="13" fill="var(--mut)">o mesmo código, lido em 3 segundos</text>
+</g></svg>
+<h3>Antes e depois</h3><p>Para código limpo, refatoração, correção de bugs e revisão de pull request.</p>
+</figure>
+
+</div>
+<p class="small mut" style="margin-top:26px">Ferramentas: diagramas em SVG editável (draw.io ou Excalidraw), prints anotados com ShareX, passo a passo curto em GIF com ScreenToGif. Os arquivos-fonte ficam no repositório do material.</p>
+</div>
+</section>
+
+<section class="band alt" id="cronograma">
+<div class="wrap">
+<h2>Cronograma 2027: carga por semestre e os feriados que tiram aula</h2>
+<p>Para uma turma que começa em fevereiro de 2027: 1º semestre em 2027-1, 2º em 2027-2 e 3º em 2028-1. Com 400 h por semestre, são cerca de 20 semanas de 20 h. Horas conforme o quadro de 3 semestres do Plano de Curso.</p>
+<div class="grid3" id="hrs"></div>
+
+<div class="hol">
+<div><h3>Feriados em dia útil, 1º semestre de 2027</h3><ul>
+<li><b>8 e 9/fev</b>segunda e terça, Carnaval</li>
+<li><b>10/fev</b>quarta de Cinzas, costuma ser meio período</li>
+<li><b>26/mar</b>sexta, Sexta-feira Santa</li>
+<li><b>21/abr</b>quarta, Tiradentes</li>
+<li><b>27/mai</b>quinta, Corpus Christi</li>
+<li><b>9/jul</b>sexta, data magna de SP (pode cair nas férias)</li>
+</ul></div>
+<div><h3>Feriados em dia útil, 2º semestre de 2027</h3><ul>
+<li><b>7/set</b>terça, Independência</li>
+<li><b>12/out</b>terça, Nossa Senhora Aparecida</li>
+<li><b>2/nov</b>terça, Finados</li>
+<li><b>15/nov</b>segunda, Proclamação da República</li>
+<li><b>1/mai, 20/nov, 25/dez</b>caem no sábado</li>
+</ul></div>
+</div>
+<p class="warn">Três feriados caem em terça-feira no 2º semestre. Se Back-End II tiver aula às terças, com 4 h por dia, perde 12 h; vale pedir outro dia na grade.</p>
+<p class="small mut">Datas a confirmar no calendário escolar SENAI-SP 2027 e nos feriados municipais. Com a grade horária da turma (que dia e horário cada UC ocupa), o cronograma aula a aula sai com as SAs encaixadas semana a semana.</p>
+</div>
+</section>
+
+<section class="band" id="mercado">
+<div class="wrap">
+<h2>Práticas de mercado entram como critério, não como palestra</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Prática</th><th>Quando entra</th><th>Como é cobrada</th></tr></thead>
+<tbody id="mk"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="lab">
+<div class="wrap">
+<h2>O laboratório precisa estar pronto antes de fevereiro</h2>
+<div class="grid3">
+<div><h3>Máquinas</h3><ul class="chk">
+<li>Docker Desktop exige virtualização ativa na BIOS, WSL2 e instalação como administrador: pedir ao suporte e testar com <code>docker run hello-world</code>.</li>
+<li>O SQL Server em contêiner pede pelo menos 2 GB de RAM livres; com API, broker e emulador do Cosmos juntos, 16 GB é o confortável.</li>
+<li>Em máquinas de 8 GB: só o SQL Server local e o Cosmos DB no Azure (a camada gratuita dá 1.000 RU/s e 25 GB).</li>
+</ul></div>
+<div><h3>Rede e contas</h3><ul class="chk">
+<li>Liberar Docker Hub e o registro da Microsoft (MCR), e as portas 1433 (SQL) e 1883 (MQTT), ou baixar as imagens antes da aula.</li>
+<li>GitHub Education para o professor e GitHub Classroom ou uma organização para a turma.</li>
+<li>Azure for Students: US$ 100 de crédito sem cartão, com verificação acadêmica do aluno.</li>
+<li>Kits ESP32 com sensores, que o próprio Plano recomenda para IoT.</li>
+</ul></div>
+<div><h3>Licenças</h3><ul class="chk">
+<li>Visual Studio Community e SQL Server Developer são gratuitos para estudo.</li>
+<li>QuestPDF tem licença comunitária gratuita.</li>
+<li>Evitar FluentAssertions 8, que passou a ser pago para uso comercial: usar Shouldly ou os asserts do xUnit.</li>
+<li>Versões-alvo: .NET 10 (LTS, suporte até 2028) e C# 14.</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="producao">
+<div class="wrap">
+<h2>Como produzimos: uma fonte, três saídas, uma SA piloto primeiro</h2>
+<div class="steps">
+<div><b>Fonte única</b>Texto em Markdown e imagens em SVG num repositório GitHub: versionado, revisável e reaproveitável a cada ano.</div>
+<div><b>Notion da escola</b>Importado no mesmo hub dos colegas, com exportação em PDF A3 como eles já fazem.</div>
+<div><b>Slides</b>Apresentações .pptx geradas do mesmo conteúdo, com o padrão visual do mapa.</div>
+<div><b>Código</b>Repositório modelo por SA, com branch de início por aula e a solução numa branch do professor.</div>
+</div>
+<h3 style="margin-top:34px">Ordem sugerida</h3>
+<ul>
+<li>Plano de Ensino da primeira UC que você assume em 2027, no formato MSEP.</li>
+<li>SA 1 completa dessa UC, com todos os planos de aula, páginas, slides, imagens, repositório e rubricas: é o piloto para validar o padrão com você e com a coordenação.</li>
+<li>Com o padrão aprovado, as demais SAs e UCs seguem no mesmo molde, aproveitando o que já existe no seu material (WinForms em 3 camadas, API com token, app MAUI, Pong no Unity como atividade extra).</li>
+</ul>
+<p class="foot">Fontes analisadas: Plano de Curso Técnico em Desenvolvimento de Sistemas (SENAI-SP, 2023); livro Metodologia SENAI de Educação Profissional; Plano de Ensino e material "Programação em C#" (FIC); página Materiais Desenvolvimento de Sistemas no Notion da escola.</p>
+</div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const st=[
+ [90,80,'Lógica','75 h · C# console',1],[215,80,'Requisitos','60 h · backlog',1],[340,80,'Sist. Op.','90 h · WSL2 + Docker',1],[465,80,'Redes IoT','75 h · MQTT',1],[590,80,'Marcação','45 h · HTML',0],[715,80,'Back-End I','55 h · POO em C#',1],
+ [700,205,'Banco de Dados','75 h · SQL Server',1],[580,205,'Back-End II','170 h · ASP.NET Core',1],[460,205,'Front-End I','80 h · React',0],[340,205,'Marcação','30 h · CSS',0],[220,205,'Projetos I','45 h · Scrum',1],
+ [170,330,'Front-End II','70 h · React',0],[295,330,'Mobile','120 h · .NET MAUI',1],[420,330,'IoT','75 h · ESP32 → Cosmos',1],[545,330,'Testes','45 h · xUnit',1],[670,330,'Projetos II','90 h · CI/CD Azure',1]
+];
+document.getElementById('st').innerHTML=st.map(([x,y,n,d,f])=>
+ `<circle cx="${x}" cy="${y}" r="8.5" fill="${f?'currentColor':'var(--bg)'}" stroke="currentColor" stroke-width="4"/>`+
+ `<text x="${x}" y="${y+30}" font-weight="800" font-size="15" fill="currentColor">${esc(n)}</text>`+
+ `<text x="${x}" y="${y+48}" font-size="12.5" fill="var(--mut)">${esc(d)}</text>`).join('')+
+ `<text x="800" y="368" font-weight="800" font-size="15" fill="currentColor">Demo Day</text><text x="800" y="386" font-size="12.5" fill="var(--mut)">sistema no ar</text>`;
+
+const uc=[
+ ['Lógica de Programação e Algoritmos','1','75 h','Algoritmos, vetores e matrizes, manipulação de arquivos, IDE, Git local e remoto, clean code','C# 14 em console com .NET 10; ler e gravar o CSV de leituras das máquinas; Git e GitHub desde a 2ª semana'],
+ ['Levantamento de Requisitos','1','60 h','Briefing, requisitos funcionais e não funcionais, Scrum, Kanban, Design Thinking','Entrevista com o "cliente" da Metalúrgica Horizonte; histórias de usuário e quadro no GitHub Projects'],
+ ['Sistemas Operacionais','1','90 h (75 + 15 EAD)','Windows e Linux, linha de comando, usuários e permissões, firewall, VPN, segurança, LGPD','WSL2 com Ubuntu, terminal, Docker Desktop, regra de firewall para a porta do SQL Server'],
+ ['Arquitetura de Redes com IoT','1','75 h','TCP/IP, portas, MQTT, HTTP/HTTPS, equipamentos de rede','Portas e redes do Docker; broker Mosquitto; requisições HTTP com arquivos .http'],
+ ['Banco de Dados','2','75 h','Relacional e não relacional, DER, normalização, DDL, DML, DCL, TCL, procedures, triggers, eventos, importação e exportação','SQL Server 2025 em contêiner com SSMS; DER do projeto; jobs do SQL Server Agent no lugar de EVENT; Cosmos DB para as leituras dos sensores'],
+ ['Programação Back-End','1 e 2','225 h (55 + 170)','POO, diagrama de classes, REST, HTTP, MVC, design patterns, persistência, arquivos, notificações, relatórios, banco em memória, versionamento do banco, publicação','POO em C# no 1º semestre; no 2º, ASP.NET Core 10 com EF Core e migrations, JWT, SignalR, Blob Storage, QuestPDF, testes com SQLite em memória, Docker e Azure'],
+ ['Programação Front-End','2 e 3','150 h','JavaScript, DOM, frameworks, responsividade, acessibilidade, PWA, UX e UI','Com os colegas (React): consomem a API do projeto pelo contrato OpenAPI'],
+ ['Linguagem de Marcação','1 e 2','75 h','HTML, CSS, formulários, leiautes','Com os colegas; o painel web do projeto é o exercício integrador'],
+ ['Programação para Dispositivos Móveis','3','120 h','Interface, eventos, hardware (GPS, câmera, Bluetooth), persistência local, REST, publicação','.NET MAUI com MVVM Toolkit; SQLite offline; foto e GPS na OS; APK assinado'],
+ ['Internet das Coisas','3','75 h','IoT e IIoT, sensores, MQTT, integração com nuvem, visualização','ESP32 publica via MQTT; Worker .NET grava no Cosmos DB; painel ao vivo com SignalR'],
+ ['Teste de Software','3','45 h','Tipos e níveis de teste, plano e casos de teste, ferramentas, gestão de defeitos, relatório','xUnit, Testcontainers com SQL Server real, Playwright para .NET, teste de estresse; defeitos em GitHub Issues'],
+ ['Projetos de Software','2 e 3','135 h (45 + 90)','Metodologias, escopo, riscos, cronograma, custos, documentação, apresentação','Sprints de 2 semanas; custo na calculadora do Azure; README e registros de decisão; Demo Day']
+];
+document.getElementById('uc').innerHTML=uc.map(([n,s,h,p,m])=>`<tr><td>${esc(n)}</td><td>${s.split(' e ').map(x=>`<span class="tag t${x}">${x}º</span>`).join(' ')} ${esc(h)}</td><td>${esc(p)}</td><td>${esc(m)}</td></tr>`).join('');
+
+const sem=[
+ ['1º semestre · 2027-1',1,[['Sistemas Operacionais',90],['Lógica de Programação',75],['Redes com IoT',75],['Levantamento de Requisitos',60],['Programação Back-End',55],['Linguagem de Marcação',45]]],
+ ['2º semestre · 2027-2',2,[['Programação Back-End',170],['Programação Front-End',80],['Banco de Dados',75],['Projetos de Software',45],['Linguagem de Marcação',30]]],
+ ['3º semestre · 2028-1',3,[['Dispositivos Móveis',120],['Projetos de Software',90],['Internet das Coisas',75],['Programação Front-End',70],['Teste de Software',45]]]
+];
+document.getElementById('hrs').innerHTML=sem.map(([t,c,r])=>`<div class="hrs"><h3><span class="dot d${c}"></span>${esc(t)}</h3>${r.map(([n,h])=>`<div class="row r${c}"><span>${esc(n)}</span><i style="width:${(h/170*100).toFixed(1)}%">${h} h</i></div>`).join('')}</div>`).join('');
+
+const mk=[
+ ['Git com pull request e revisão de código','1º semestre, 2ª semana','Critério em toda SA: nada entra na main sem revisão'],
+ ['Commits padronizados (Conventional Commits)','1º semestre','Checklist do pull request'],
+ ['Scrum e Kanban no GitHub Projects','1º semestre, em Requisitos, até o fim','Ficha de observação de autogestão e histórico do quadro'],
+ ['Docker e WSL2','1º semestre, em Sistemas Operacionais','O projeto precisa subir com um comando'],
+ ['Segurança: segredos fora do código, JWT, OWASP Top 10, LGPD','1º e 2º semestres','Critério dicotômico nas SAs de API'],
+ ['CI/CD com GitHub Actions','2º e 3º semestres','Pipeline verde é requisito de entrega'],
+ ['Nuvem Azure','2º e 3º semestres','Deploy funcionando e custo mensal estimado'],
+ ['IA como copiloto, com regra','2º semestre em diante','Uso declarado no PR; o aluno explica qualquer linha na revisão'],
+ ['Portfólio','3º semestre','README, perfil do GitHub e LinkedIn revisados; vídeo de 2 minutos do projeto'],
+ ['Certificações opcionais: AZ-900, DP-900, GitHub Foundations','3º semestre','Trilhas do Microsoft Learn e do GitHub como atividade não presencial']
+];
+document.getElementById('mk').innerHTML=mk.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+const b=document.getElementById('cp');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('code').textContent);b.textContent='Copiado'}catch(e){b.textContent='Selecione e copie'}setTimeout(()=>b.textContent='Copiar',1800)});
+}
+</script>
+</body>
+</html>

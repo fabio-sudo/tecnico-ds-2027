@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SA1 · Alertas de temperatura da prensa P-07 — Lógica de Programação</title>
+<meta name="claude:search" content="Módulo interativo da SA1 de Lógica de Programação e Algoritmos (Técnico em Desenvolvimento de Sistemas, SENAI, 2027): ficha MSEP, simulador da prensa P-07, draw.io, VS Code, .NET 10, Git e GitHub, 10 aulas com atividades e quizzes, calculadora de nota MSEP">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14171c;--muted:#59606b;--paper:#f5f3ee;--card:#fff;--line:#e2ddd3;--line2:#cfc8ba;
+  --red:#e6261f;--red-d:#b51a14;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;
+  --ok:#0b7a43;--ok-bg:#e3f5ea;--warn:#8a5200;--warn-bg:#fff1d1;--bad:#b8160f;--bad-bg:#fde4e2;
+  --code:#0f141a;--code-ink:#d7dde6;--r:14px;
+  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Figtree,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{line-height:1.2;margin:0}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;letter-spacing:-.02em}
+h3{font-size:20px;font-weight:800}
+h4{font-size:15px;font-weight:700}
+p{margin:.5em 0}
+a{color:var(--blue)}
+code,kbd,.mono{font-family:var(--mono);font-size:.92em}
+code{background:#ece8df;border-radius:5px;padding:1px 5px}
+kbd{background:#fff;border:1px solid var(--line2);border-bottom-width:2px;border-radius:5px;padding:0 5px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* sem ligaduras: o aluno precisa ver >= e => como vai digitar */
+code,kbd,pre,.mono,.code,.term,.ctl output,.chips button,.cmds button,.gf,.gc,.panel,.steps-calc,select,input,svg text{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+section[id],.tool-head,details.aula{scroll-margin-top:64px}
+
+/* topo */
+.top{background:var(--ink);color:#fff;border-top:6px solid var(--red);position:relative;overflow:hidden}
+.top::after{content:"";position:absolute;right:-120px;top:-60px;width:520px;height:520px;border-radius:50%;border:44px solid rgba(230,38,31,.16)}
+.top-in{position:relative;z-index:1;padding:40px 24px 34px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#c9ced6;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kicker .dot{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(230,38,31,.25)}
+.top h1{font-size:clamp(32px,5vw,56px);font-weight:800;letter-spacing:-.03em;margin:14px 0 10px;max-width:15em}
+.lead{font-size:18px;color:#dfe3e9;max-width:46em}
+.facts{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 12px;font-size:14px;color:#e9ecf1}
+.prog{display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap}
+.prog-bar{width:min(360px,100%);height:10px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.prog-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),#ff6a3d);border-radius:99px;transition:width .5s}
+#prog-txt{font-size:14px;color:#dfe3e9;font-weight:600}
+.link{background:none;border:0;color:#aab3c0;text-decoration:underline;font-size:13px;padding:0}
+
+/* navegação */
+.nav{position:sticky;top:0;z-index:30;background:rgba(245,243,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;gap:4px;overflow-x:auto;padding:8px 24px;scrollbar-width:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;padding:7px 12px;border-radius:999px}
+.nav a:hover{background:#e9e4da}
+.nav a.on{background:var(--ink);color:#fff}
+
+/* seções */
+.sec{padding:56px 0 24px}
+.eyebrow{color:var(--red-d);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.sub{color:var(--muted);font-size:17px;max-width:48em;margin:10px 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;font-size:15px;text-decoration:none}
+.btn:hover{background:#2a2f38}
+.btn.red{background:var(--red)}.btn.red:hover{background:var(--red-d)}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line2)}
+.btn.ghost:hover{background:#f0ece4}
+.btn.sm{padding:6px 11px;font-size:14px;border-radius:8px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.fb{font-weight:600;font-size:15px}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.chip{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;background:#ece8df;color:var(--ink)}
+.chip.red{background:var(--bad-bg);color:var(--bad)}
+.chip.cap{background:#e6edff;color:#123c9c;font-family:var(--mono);font-size:12px}
+.chip.kn{background:#efe9dc;color:#5a4a26;font-family:var(--mono);font-size:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:800}
+.tag{display:inline-block;font-size:12px;font-weight:800;border-radius:6px;padding:1px 7px}
+.s-crit{background:var(--bad-bg);color:var(--bad)}.s-aten{background:var(--warn-bg);color:var(--warn)}.s-norm{background:var(--ok-bg);color:var(--ok)}
+
+/* código e terminal */
+.code{background:var(--code);color:var(--code-ink);border-radius:12px;padding:12px 0;margin:0;font:14px/1.65 var(--mono);overflow:auto;counter-reset:ln}
+.code .ln{display:block;white-space:pre;padding:0 16px 0 0;position:relative}
+.code .ln::before{content:attr(data-n);display:inline-block;width:42px;padding-right:14px;text-align:right;color:#4d5866;user-select:none}
+.code .ln.run{background:rgba(255,255,255,.05)}
+.code .ln.hit{box-shadow:inset 4px 0 0 var(--hc,#7ee787);background:color-mix(in srgb,var(--hc,#7ee787) 18%,transparent)}
+.code .ln.cur{background:rgba(255,204,0,.2);box-shadow:inset 4px 0 0 #ffcc00}
+.kw{color:#ff7aa2}.ty{color:#5ccfe6}.st{color:#c3e88d}.nu{color:#ffcb6b}.cm{color:#6f7d8f;font-style:italic}.fn{color:#82aaff}
+.atom{border-radius:4px;padding:0 2px;transition:background .2s}
+.atom.t{background:rgba(0,200,110,.28)}.atom.f{background:rgba(255,80,70,.30)}
+.atom.s{opacity:.45;text-decoration:line-through;text-decoration-style:dotted}
+.term{background:#0b0e12;color:#cfd6df;font:13.5px/1.6 var(--mono);border-radius:12px;padding:14px 16px;white-space:pre-wrap;word-break:break-word;margin:0}
+.term .pr{color:#7ee787}.term .in{color:#ffd580}.term .err{color:#ff7b72}.term .dim{color:#6f7d8f}.term .hi{color:#fff;font-weight:600}
+.term .r-crit{color:#ff6b61;font-weight:700}.term .r-aten{color:#ffc247;font-weight:700}.term .r-norm{color:#56e39f;font-weight:700}
+.win{border-radius:12px;overflow:hidden;border:1px solid #1f2630;background:#0b0e12}
+.win-bar{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#161b22;color:#8b96a5;font:12px var(--mono)}
+.win-bar i{width:10px;height:10px;border-radius:50%;background:#3a4250;display:inline-block}
+.win-bar span{margin-left:8px}
+.win .term{border-radius:0}
+
+/* simulador */
+.sim{display:grid;grid-template-columns:minmax(300px,0.9fr) 1.25fr;gap:18px}
+@media (max-width:900px){.sim{grid-template-columns:1fr}}
+#press{width:100%;height:auto;display:block}
+.lamp{fill:#3a3f48;transition:fill .25s}
+#sim[data-s=crit] #lamp-r{fill:#ff3b30;filter:url(#glow)}
+#sim[data-s=aten] #lamp-a{fill:#ffb400;filter:url(#glow)}
+#sim[data-s=norm] #lamp-g{fill:#22d07a;filter:url(#glow)}
+#sim[data-s=crit] #merc,#sim[data-s=crit] #bulb{fill:#e6261f}
+#sim[data-s=aten] #merc,#sim[data-s=aten] #bulb{fill:#f29900}
+#sim[data-s=norm] #merc,#sim[data-s=norm] #bulb{fill:#00a05a}
+#merc,#bulb{transition:fill .25s}
+#press-body{--amp:0px;animation:shake .11s linear infinite}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(var(--amp))}75%{transform:translateX(calc(var(--amp) * -1))}}
+#ram{animation:ram 2.6s ease-in-out infinite}
+@keyframes ram{0%,100%{transform:translateY(0)}45%,55%{transform:translateY(84px)}}
+#sim[data-s=crit] #ram{animation-play-state:paused}
+#waves{transition:opacity .2s}
+#stop-tag{opacity:0;transition:opacity .2s}
+#sim[data-s=crit] #stop-tag{opacity:1}
+.status{display:flex;flex-direction:column;gap:2px;border-radius:12px;padding:12px 16px;margin:12px 0;border:2px solid}
+.status b{font-size:26px;letter-spacing:.02em}
+#sim[data-s=crit] .status{background:var(--bad-bg);border-color:#f3a29c;color:var(--bad)}
+#sim[data-s=aten] .status{background:var(--warn-bg);border-color:#f5cf7a;color:var(--warn)}
+#sim[data-s=norm] .status{background:var(--ok-bg);border-color:#9ed8b6;color:var(--ok)}
+.ctl{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;margin-bottom:10px}
+.ctl label{font-weight:700}
+.ctl output{font:700 18px var(--mono)}
+.ctl input{grid-column:1/-1;width:100%;accent-color:var(--red)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted)}
+.chips button{border:1px solid var(--line2);background:#fff;border-radius:999px;padding:3px 10px;font:600 13px var(--mono);color:var(--ink)}
+.chips button:hover{border-color:var(--ink)}
+.tabs{display:flex;gap:4px;margin-bottom:8px}
+.tabs button{border:1px solid var(--line2);background:#fff;border-radius:8px;padding:5px 12px;font-weight:700;font-size:14px;color:var(--muted)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.trace{margin:10px 0 0;padding:12px 14px 12px 34px;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:14px}
+.trace li{margin:2px 0}
+.trace code{font-size:13px}
+.v-t{color:var(--ok);font-weight:800}.v-f{color:var(--bad);font-weight:800}.v-s{color:var(--muted);font-weight:700}
+.sim-right{display:flex;flex-direction:column;gap:14px;min-width:0}
+
+/* figuras com marcadores */
+.shot{position:relative;margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 14px 40px rgba(20,23,28,.14);background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.pinbox{position:relative}
+.pinbox img{cursor:zoom-in}
+.zoom{position:fixed;inset:0;z-index:100;background:rgba(10,12,16,.92);overflow:auto;display:none;cursor:zoom-out}
+.zoom.on{display:block}
+.zoom img{display:block;margin:24px auto;max-width:none;height:auto;border-radius:8px}
+.zoom p{color:#cfd6df;text-align:center;font-size:14px;margin:16px}
+.ring{position:absolute;transform:translate(-50%,-50%);width:17%;aspect-ratio:1;border:3px solid var(--red);border-radius:10px;pointer-events:none}
+.ring::after{content:attr(data-l);position:absolute;top:-11px;right:-11px;width:20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font:800 11px Figtree,sans-serif;display:grid;place-items:center}
+.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font:800 13px Figtree,sans-serif;display:grid;place-items:center;border:0;box-shadow:0 0 0 3px #fff,0 4px 10px rgba(0,0,0,.35);padding:0;transition:transform .15s}
+.pin:hover,.pin.on{transform:translate(-50%,-50%) scale(1.2);background:var(--ink)}
+.legend{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px}
+.legend li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;padding:6px 8px;border-radius:8px;font-size:15px}
+.legend li b.n{width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:12px}
+.legend li.on{background:#fff3d6}
+figcaption{font-size:13px;color:var(--muted);padding:8px 12px;background:#faf8f4;border-top:1px solid var(--line)}
+.tool{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;align-items:start;margin-top:26px}
+@media (max-width:980px){.tool{grid-template-columns:1fr}}
+.tool-head{display:flex;align-items:center;gap:12px;margin-top:44px}
+.badge{display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 10px;border-radius:12px;font:800 15px Figtree;color:#fff}
+.steps{counter-reset:st;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:st;position:relative;padding:0 0 12px 38px;font-size:15px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+.palette{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:start}
+@media (max-width:600px){.palette{grid-template-columns:1fr}}
+.note{background:#fff8e6;border:1px solid #f1dca6;border-radius:12px;padding:12px 14px;font-size:15px}
+.note.blue{background:#eef3ff;border-color:#c9d7ff}
+
+/* ficha */
+.ficha dt{font-weight:800;margin-top:12px}
+.ficha dd{margin:4px 0 0}
+.caps td:first-child{font-family:var(--mono);font-weight:700;white-space:nowrap}
+.caps tr.sa2{color:#8a9099}
+.caps tr.sa2 .chip{opacity:.6}
+.kno{columns:2;column-gap:28px;padding-left:0;list-style:none;margin:0}
+@media (max-width:700px){.kno{columns:1}}
+.kno li{break-inside:avoid;padding:3px 0;font-size:15px}
+.kno li .mono{color:var(--muted);margin-right:6px}
+.kno li.sa2{color:#8a9099}
+
+/* metrô das aulas */
+.metro{position:relative;display:grid;grid-template-columns:repeat(10,1fr);margin:30px 0 26px}
+.metro::before{content:"";position:absolute;left:5%;right:5%;top:20px;height:6px;background:var(--red);border-radius:3px}
+.stop{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;color:var(--ink)}
+.stop .c{width:46px;height:46px;border-radius:50%;background:#fff;border:6px solid var(--red);display:grid;place-items:center;font-weight:800;font-size:15px;transition:transform .15s}
+.stop:hover .c{transform:scale(1.08)}
+.stop.half .c{background:linear-gradient(90deg,#ffd0cc 50%,#fff 50%)}
+.stop.done .c{background:var(--red);color:#fff}
+.stop small{font-size:12px;color:var(--muted);font-weight:600}
+@media (max-width:700px){.metro{grid-template-columns:repeat(5,1fr);row-gap:16px}.metro::before{display:none}}
+details.aula{background:#fff;border:1px solid var(--line);border-radius:var(--r);margin:12px 0;overflow:hidden}
+details.aula>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:16px 18px}
+details.aula>summary::-webkit-details-marker{display:none}
+details.aula>summary .n{width:48px;height:48px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px}
+details.aula[open]>summary .n{background:var(--red)}
+details.aula>summary h3{font-size:18px}
+.meta{font-size:13px;color:var(--muted);margin-top:4px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.a-state{font-size:13px;font-weight:800;color:var(--ok);white-space:nowrap}
+.a-body{padding:4px 22px 24px;border-top:1px solid var(--line)}
+.a-goal{font-size:16px;margin:16px 0}
+.act{background:#faf8f4;border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0}
+.act h4{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.act h4::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--red)}
+.donebox{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;margin-top:14px}
+.donebox input{width:20px;height:20px;accent-color:var(--green)}
+
+/* atividades */
+.sortlist{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.sortlist li{display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:10px;background:#fff;border:1px solid var(--line2);border-radius:10px;padding:8px 10px}
+.sortlist li.ok{border-color:#7fcf9f;background:var(--ok-bg)}.sortlist li.no{border-color:#f0a39d;background:var(--bad-bg)}
+.sortlist .num{font-weight:800;color:var(--muted)}
+.sortlist .mv button{border:1px solid var(--line2);background:#fff;border-radius:6px;width:32px;height:30px;margin-left:4px}
+.fx{width:100%;max-width:540px;height:auto;display:block;margin:0 auto}
+.fx .shape{fill:#fff;stroke:#5d6672;stroke-width:1.6;transition:all .2s}
+.fx .ini .shape,.fx .fim .shape{fill:#dae8fc;stroke:#6c8ebf}
+.fx .io .shape{fill:#fff2cc;stroke:#d6b656}
+.fx .dec .shape{fill:#f8cecc;stroke:#b85450}
+.fx .crit .shape{fill:#f8cecc;stroke:#b85450}.fx .aten .shape{fill:#ffe6cc;stroke:#d79b00}.fx .norm .shape{fill:#d5e8d4;stroke:#82b366}
+.fx text{font:600 13px Figtree,sans-serif;fill:#1d232b;text-anchor:middle;dominant-baseline:middle}
+.fx text.lb{font-size:12px;fill:#59606b}
+.fx .edge{fill:none;stroke:#2b3139;stroke-width:1.6;transition:all .2s}
+.fx .on .shape{stroke:var(--red);stroke-width:4}
+.fx .edge.on{stroke:var(--red);stroke-width:4}
+.inline{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.inline label{display:flex;flex-direction:column;font-size:13px;font-weight:700;color:var(--muted);gap:4px}
+.inline input,.inline select{font:600 15px var(--mono);padding:7px 9px;border:1px solid var(--line2);border-radius:8px;background:#fff;width:9em}
+.tsim{min-height:220px;max-height:340px;overflow:auto;border-radius:12px 12px 0 0}
+.tsim-form{display:flex;align-items:center;gap:8px;background:#0b0e12;border-top:1px solid #1f2630;padding:8px 14px;border-radius:0 0 12px 12px}
+.tsim-form span{font:13.5px var(--mono);color:#7ee787;white-space:nowrap}
+.tsim-form input{flex:1;min-width:0;background:transparent;border:0;color:#fff;font:13.5px var(--mono);outline:none}
+.cmds{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.cmds button{font:600 12.5px var(--mono);border:1px solid var(--line2);background:#fff;border-radius:7px;padding:4px 9px}
+.git{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+@media (max-width:800px){.git{grid-template-columns:1fr 1fr}}
+.gcol{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:10px;min-height:150px}
+.gcol h5{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.gcol h5 small{display:block;text-transform:none;letter-spacing:0;font-weight:500}
+.gf{display:flex;gap:6px;align-items:center;font:600 13px var(--mono);padding:4px 6px;border-radius:6px;background:#f4f1ea;margin-bottom:4px;animation:pop .3s}
+.gf b{font-size:11px;border-radius:4px;padding:0 5px;color:#fff}
+.gf b.U{background:#c4170f}.gf b.M{background:#c27a00}.gf b.A{background:#0b7a43}
+.gc{font:12.5px var(--mono);padding:5px 7px;border-radius:6px;background:#eef3ff;margin-bottom:4px;animation:pop .3s}
+.gc span{color:#0a5cff;font-weight:700;margin-right:6px}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
+.typegame{display:grid;gap:8px}
+.typegame .tr{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line2);border-radius:10px;padding:8px 12px}
+.typegame .tr.ok{border-color:#7fcf9f;background:var(--ok-bg)}.typegame .tr.no{border-color:#f0a39d;background:var(--bad-bg)}
+.typegame code{background:none;padding:0;font-size:14px}
+.typegame select{font:700 14px var(--mono);padding:4px 6px;border-radius:6px;border:1px solid var(--line2)}
+.typegame small{display:block;color:var(--muted)}
+.tp-out{font-size:15px;margin-top:10px;padding:10px 12px;border-radius:10px;background:#fff;border:1px solid var(--line2)}
+.steps-calc{font:14px/1.9 var(--mono);background:#fff;border:1px solid var(--line2);border-radius:10px;padding:10px 14px}
+.steps-calc .bad{color:var(--bad);font-weight:700}.steps-calc .good{color:var(--ok);font-weight:700}
+.tt td,.tt th{text-align:center;font-family:var(--mono)}
+.tt td button{min-width:74px;border:1px solid var(--line2);background:#fff;border-radius:8px;padding:4px 8px;font:700 13px var(--mono)}
+.tt td button.ok{background:var(--ok-bg);border-color:#7fcf9f}.tt td button.no{background:var(--bad-bg);border-color:#f0a39d}
+.pv td select{font:700 13px var(--mono);padding:4px;border-radius:6px;border:1px solid var(--line2)}
+.pv tr.ok td{background:var(--ok-bg)}.pv tr.no td{background:var(--bad-bg)}
+.dbg{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+@media (max-width:800px){.dbg{grid-template-columns:1fr}}
+.dbg .code .ln{cursor:pointer}
+.dbg .code .ln.bp::after{content:"";position:absolute;left:6px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#e51400}
+.dbg-side{display:flex;flex-direction:column;gap:10px}
+.panel{background:#161b22;color:#cfd6df;border-radius:10px;padding:10px 12px;font:13px/1.7 var(--mono)}
+.panel h5{margin:0 0 4px;font:700 11px Figtree;letter-spacing:.08em;text-transform:uppercase;color:#8b96a5}
+.panel .vn{color:#9cdcfe}.panel .vv{color:#ffcb6b}.panel .vs{color:#c3e88d}
+.dbg-bar{display:flex;gap:6px;flex-wrap:wrap}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.checklist label{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line2);border-radius:10px;padding:9px 12px;font-size:15px;cursor:pointer}
+.checklist input{width:18px;height:18px;margin-top:3px;accent-color:var(--green)}
+.quiz{margin-top:16px}
+.quiz h4{margin-bottom:6px}
+.qq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px}
+.qq p{font-weight:700;margin:0 0 8px}
+.qq .opts{display:grid;gap:6px}
+.qq .opts button{text-align:left;border:1px solid var(--line2);background:#fff;border-radius:9px;padding:8px 12px;font-size:15px;color:var(--ink)}
+.qq .opts button:hover{border-color:var(--ink)}
+.qq .opts button.ok{background:var(--ok-bg);border-color:#7fcf9f}
+.qq .opts button.no{background:var(--bad-bg);border-color:#f0a39d}
+.qq .why{font-size:14px;margin-top:8px;color:var(--muted)}
+
+/* avaliação */
+.calc td select{font:600 14px Figtree;padding:6px 8px;border-radius:8px;border:1px solid var(--line2);max-width:100%}
+.calc td.pts{font:700 15px var(--mono);text-align:right;white-space:nowrap}
+.score{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-top:16px}
+.score .big{font:800 54px Figtree;letter-spacing:-.03em}
+.score .bar{position:relative;height:14px;background:#ece8df;border-radius:99px;overflow:visible}
+.score .bar i{display:block;height:100%;border-radius:99px;background:var(--green);transition:width .4s,background .3s}
+.score .bar .m{position:absolute;left:50%;top:-6px;bottom:-6px;width:2px;background:var(--ink)}
+.score .bar .m::after{content:"50";position:absolute;top:-18px;left:-7px;font:700 11px var(--mono)}
+.levels{font-size:13px;color:var(--muted);margin-top:4px}
+.tl td:first-child{font:700 14px var(--mono);white-space:nowrap}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:40px}
+/* por último: o atalho font: reinicia as ligaduras, então esta regra precisa vir depois */
+code,kbd,pre,.mono,.code,.term,.ctl output,.chips button,.cmds button,.gf,.gc,.panel,.steps-calc,select,input,svg text,.tsim-form span,.tt td button{font-variant-ligatures:none!important;font-feature-settings:"liga" 0,"calt" 0!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="kicker"><span class="dot"></span> Técnico em Desenvolvimento de Sistemas · Semestre 1 · 2027 · Projeto Horizonte</div>
+    <h1>Alertas de temperatura da prensa P‑07</h1>
+    <p class="lead">Situação de Aprendizagem 1 da unidade curricular <b>Lógica de Programação e Algoritmos</b> (75 h). Você vai transformar a ficha técnica de uma máquina em fluxograma, depois em um programa C# e, por fim, em um repositório no GitHub.</p>
+    <ul class="facts">
+      <li><b>10</b> encontros de 4 h</li>
+      <li><b>01/02 a 12/04/2027</b> · segundas‑feiras</li>
+      <li>Estratégia: <b>situação‑problema</b></li>
+      <li>Produto: app console + fluxograma + repositório</li>
+    </ul>
+    <div class="prog">
+      <div class="prog-bar" role="progressbar" aria-label="Progresso na SA1" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"><i id="prog-fill"></i></div>
+      <span id="prog-txt">0 de 20 itens concluídos</span>
+      <button class="link" id="prog-reset" type="button">Zerar meu progresso</button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Seções">
+  <div class="wrap nav-in">
+    <a href="#simulador">Simulador</a><a href="#ficha">Ficha da SA (MSEP)</a><a href="#ferramentas">Ferramentas</a><a href="#aulas">Aulas 1–10</a><a href="#avaliacao">Avaliação</a><a href="#professor">Para o professor</a>
+  </div>
+</nav>
+
+<main>
+<!-- ============ SIMULADOR ============ -->
+<section id="simulador" class="sec">
+ <div class="wrap">
+  <p class="eyebrow">Experimente antes de programar</p>
+  <h2>Simulador da prensa P‑07</h2>
+  <p class="sub">Mova os controles e observe três coisas ao mesmo tempo: a máquina, o caminho que o código percorre e o que aparece no terminal. É essa regra que você vai programar.</p>
+  <div class="sim" id="sim" data-s="aten">
+    <div class="card">
+      <svg id="press" viewBox="0 0 360 300" role="img" aria-labelledby="press-t">
+        <title id="press-t">Prensa hidráulica P‑07 com sinaleiro, termômetro e indicador de vibração</title>
+        <defs>
+          <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#363d4a"/><stop offset=".5" stop-color="#5a6374"/><stop offset="1" stop-color="#2d333e"/></linearGradient>
+          <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <rect x="0" y="282" width="360" height="18" fill="#dcd6ca"/>
+        <g>
+          <rect x="27" y="128" width="6" height="154" fill="#8a919c"/>
+          <rect x="15" y="44" width="30" height="88" rx="7" fill="#262b33"/>
+          <circle id="lamp-r" class="lamp" cx="30" cy="62" r="10"/>
+          <circle id="lamp-a" class="lamp" cx="30" cy="88" r="10"/>
+          <circle id="lamp-g" class="lamp" cx="30" cy="114" r="10"/>
+        </g>
+        <g id="press-body">
+          <g id="waves" stroke="#e6261f" fill="none" stroke-width="3" stroke-linecap="round">
+            <path d="M54 232 q-10 13 0 26"/><path d="M44 226 q-15 19 0 38"/>
+            <path d="M266 232 q10 13 0 26"/><path d="M276 226 q15 19 0 38"/>
+          </g>
+          <rect x="60" y="250" width="200" height="32" rx="4" fill="url(#steel)"/>
+          <rect x="72" y="40" width="18" height="212" fill="url(#steel)"/>
+          <rect x="230" y="40" width="18" height="212" fill="url(#steel)"/>
+          <rect x="146" y="54" width="28" height="30" fill="#2a3039"/>
+          <g id="ram">
+            <rect x="154" y="70" width="12" height="34" fill="#aab2bf"/>
+            <rect x="98" y="100" width="124" height="30" rx="3" fill="#4a5262"/>
+            <rect x="128" y="130" width="64" height="10" fill="#323844"/>
+          </g>
+          <rect x="60" y="22" width="200" height="34" rx="4" fill="url(#steel)"/>
+          <text x="160" y="44" text-anchor="middle" fill="#fff" font-family="JetBrains Mono, monospace" font-weight="600" font-size="14">P‑07</text>
+          <rect x="118" y="234" width="84" height="16" fill="#323844"/>
+          <rect x="124" y="226" width="72" height="8" fill="#c9a227"/>
+          <g id="stop-tag"><rect x="106" y="160" width="108" height="26" rx="6" fill="#e6261f"/><text x="160" y="178" text-anchor="middle" fill="#fff" font-family="Figtree, sans-serif" font-weight="800" font-size="13">PRENSA PARADA</text></g>
+        </g>
+        <g>
+          <rect x="300" y="46" width="18" height="192" rx="9" fill="#fff" stroke="#c9c3b6"/>
+          <rect id="merc" x="305" y="150" width="8" height="96" rx="4"/>
+          <circle id="bulb" cx="309" cy="248" r="16"/>
+          <line x1="294" x2="324" y1="145" y2="145" stroke="#b26b00" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <text x="328" y="149" font-family="JetBrains Mono, monospace" font-size="11" fill="#8a5200">70</text>
+          <line x1="294" x2="324" y1="119.5" y2="119.5" stroke="#b8160f" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <text x="328" y="123.5" font-family="JetBrains Mono, monospace" font-size="11" fill="#b8160f">85</text>
+          <text x="309" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#59606b">°C</text>
+        </g>
+      </svg>
+      <div class="status" role="status" aria-live="polite"><b id="st-name">ATENÇÃO</b><span id="st-desc"></span></div>
+      <table>
+        <thead><tr><th>Alerta</th><th>Regra da ficha técnica</th><th>Ação</th></tr></thead>
+        <tbody>
+          <tr><td><span class="tag s-crit">CRÍTICO</span></td><td>temperatura ≥ 85 °C <b>ou</b> vibração ≥ 11 mm/s</td><td>Parar e chamar a manutenção</td></tr>
+          <tr><td><span class="tag s-aten">ATENÇÃO</span></td><td>temperatura ≥ 70 °C <b>ou</b> vibração ≥ 7 mm/s</td><td>Inspecionar no turno</td></tr>
+          <tr><td><span class="tag s-norm">NORMAL</span></td><td>abaixo desses limites</td><td>Seguir a produção</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="sim-right">
+      <div class="card">
+        <div class="ctl"><label for="r-temp">Temperatura</label><output id="o-temp" for="r-temp"></output><input type="range" id="r-temp" min="20" max="120" step="0.1" value="78.5"></div>
+        <div class="ctl"><label for="r-vib">Vibração</label><output id="o-vib" for="r-vib"></output><input type="range" id="r-vib" min="0" max="15" step="0.1" value="3.2"></div>
+        <div class="chips" id="sim-chips"><span>Casos‑limite:</span>
+          <button data-t="69.9" data-v="3">69,9 °C</button><button data-t="70" data-v="3">70 °C</button><button data-t="84.9" data-v="3">84,9 °C</button><button data-t="85" data-v="3">85 °C</button><button data-t="40" data-v="7">7 mm/s</button><button data-t="40" data-v="11">11 mm/s</button>
+        </div>
+      </div>
+      <div>
+        <div class="tabs" role="tablist" aria-label="Versão do código">
+          <button role="tab" aria-selected="true" data-view="if" type="button">if / else if / else</button>
+          <button role="tab" aria-selected="false" data-view="sw" type="button">switch expression</button>
+        </div>
+        <pre class="code" id="sim-code" aria-label="Código C# do alerta"></pre>
+        <ol class="trace" id="sim-trace" aria-live="polite"></ol>
+      </div>
+      <div class="win"><div class="win-bar"><i></i><i></i><i></i><span>Terminal — MonitorTemperatura</span></div><pre class="term" id="sim-term"></pre></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ FICHA MSEP ============ -->
+<section id="ficha" class="sec">
+ <div class="wrap">
+  <p class="eyebrow">Metodologia SENAI de Educação Profissional</p>
+  <h2>Ficha da Situação de Aprendizagem</h2>
+  <p class="sub">Estrutura da SA conforme a MSEP, com as capacidades e os conhecimentos da unidade curricular <b>Lógica de Programação e Algoritmos</b> do Plano de Curso do Técnico em Desenvolvimento de Sistemas (SENAI‑SP).</p>
+  <div class="grid2">
+    <div class="card ficha">
+      <dl style="margin:0">
+        <dt>Contextualização</dt>
+        <dd>A <b>Metalúrgica Horizonte</b> (empresa fictícia de Sertãozinho‑SP) opera a prensa hidráulica <b>P‑07</b> na linha de estampagem. Hoje o operador anota temperatura e vibração em papel a cada hora e ninguém percebe a tempo quando a leitura passa do limite. Em janeiro a prensa superaqueceu e a linha ficou seis horas parada. A manutenção pediu à equipe de TI um programa simples que classifique cada leitura segundo a ficha técnica da máquina.</dd>
+        <dt>Desafio</dt>
+        <dd>Desenvolver um <b>aplicativo de console em C#</b> que leia a temperatura e a vibração digitadas pelo operador, trate entradas inválidas e mostre o alerta <span class="tag s-norm">NORMAL</span> <span class="tag s-aten">ATENÇÃO</span> ou <span class="tag s-crit">CRÍTICO</span>, documentado por um fluxograma e versionado em um repositório no GitHub.</dd>
+        <dt>Estratégia de aprendizagem desafiadora</dt>
+        <dd>Situação‑problema.</dd>
+        <dt>Resultados esperados</dt>
+        <dd><ol style="margin:4px 0 0;padding-left:20px">
+          <li>Fluxograma do alerta no draw.io, exportado em PNG.</li>
+          <li>Projeto <code>MonitorTemperatura</code> (.NET 10) que classifica a leitura.</li>
+          <li>Teste de mesa com os seis casos‑limite.</li>
+          <li>Repositório no GitHub com README e pelo menos três commits.</li>
+        </ol></dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:8px">Critérios de avaliação</h3>
+      <table>
+        <thead><tr><th>Critério</th><th>Tipo</th><th>Peso</th></tr></thead>
+        <tbody id="crit-table"></tbody>
+      </table>
+      <p class="levels">D = dicotômico (atingiu ou não). G = gradual, com 4 níveis: o nível 1 não pontua e o nível 4 vale o peso inteiro (MSEP, p. 156–157). Nota mínima da SA: 50.</p>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:18px">
+    <div class="card">
+      <h3>Capacidades técnicas da UC</h3>
+      <p class="levels">Em preto, as desenvolvidas nesta SA, com a aula em que aparecem. Em cinza, as que ficam para a SA2 (relatório de turno a partir de CSV).</p>
+      <table class="caps"><tbody id="caps-table"></tbody></table>
+    </div>
+    <div class="card">
+      <h3>Capacidades socioemocionais</h3>
+      <table class="caps" style="margin:8px 0 18px"><tbody>
+        <tr><td>S1</td><td><b>Demonstrar autogestão</b> <span class="chip red">avaliada na SA1</span><br><span class="levels">Planejar as entregas, cumprir prazos e registrar o progresso em commits.</span></td></tr>
+        <tr><td>S2</td><td>Demonstrar pensamento analítico <span class="levels">· aulas 7 a 9</span></td></tr>
+        <tr><td>S3</td><td>Demonstrar inteligência emocional <span class="levels">· apresentação da aula 10</span></td></tr>
+        <tr><td>S4</td><td>Demonstrar autonomia <span class="levels">· avaliada na SA2</span></td></tr>
+      </tbody></table>
+      <h3>Conhecimentos</h3>
+      <ul class="kno" id="kno-list" style="margin-top:8px"></ul>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ FERRAMENTAS ============ -->
+<section id="ferramentas" class="sec">
+ <div class="wrap">
+  <p class="eyebrow">Telas reais, capturadas das ferramentas</p>
+  <h2>Ferramentas da SA1</h2>
+  <p class="sub">Todas são gratuitas e são as mesmas usadas no mercado. Passe o mouse sobre os números vermelhos para ver o que é cada parte da tela.</p>
+
+  <div class="tool-head" id="t-drawio"><span class="badge" style="background:#f08705">draw.io</span><div><h3>draw.io (diagrams.net): para fazer o fluxograma</h3><p class="levels" style="margin:2px 0 0">Funciona no navegador, sem instalar: <b>app.diagrams.net</b>. Também existe como app de desktop e como extensão do VS Code (<i>Draw.io Integration</i>).</p></div></div>
+  <div class="tool">
+    <div>
+      <figure class="shot" data-pins="drawio">
+        <div class="pinbox"><img src="img/drawio-fluxograma.png" alt="Editor do draw.io com o fluxograma da SA1 aberto: paleta Fluxograma à esquerda, o losango da primeira decisão selecionado no centro e o painel Estilo à direita" width="3200" height="2000" loading="lazy">
+        <button class="pin" type="button" style="left:9.6%;top:26.5%" data-pin="1" aria-label="Marcador 1">1</button>
+        <button class="pin" type="button" style="left:39.75%;top:27.7%" data-pin="2" aria-label="Marcador 2">2</button>
+        <button class="pin" type="button" style="left:56.2%;top:30.2%" data-pin="3" aria-label="Marcador 3">3</button>
+        <button class="pin" type="button" style="left:85.2%;top:6.6%" data-pin="4" aria-label="Marcador 4">4</button>
+        <button class="pin" type="button" style="left:2.4%;top:2.4%" data-pin="5" aria-label="Marcador 5">5</button></div>
+        <figcaption>Captura real do draw.io com o fluxograma desta SA (interface em português). Clique na imagem para ampliar.</figcaption>
+      </figure>
+      <ul class="legend" data-legend="drawio">
+        <li data-pin="1"><b class="n">1</b><span><b>Paleta Fluxograma.</b> Se ela não aparecer, clique em <i>+ Mais formas</i> e marque <i>Fluxograma</i>.</span></li>
+        <li data-pin="2"><b class="n">2</b><span><b>Losango selecionado.</b> As bolinhas azuis redimensionam a forma. Para editar o texto, dê dois cliques.</span></li>
+        <li data-pin="3"><b class="n">3</b><span><b>Conector com rótulo.</b> Toda saída de decisão precisa dizer <i>sim</i> ou <i>não</i>.</span></li>
+        <li data-pin="4"><b class="n">4</b><span><b>Painel Estilo.</b> Muda preenchimento, linha e opacidade da forma selecionada (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> mostra ou esconde).</span></li>
+        <li data-pin="5"><b class="n">5</b><span><b>Menu Arquivo.</b> Em <i>Exportar como › PNG</i> você gera a imagem que vai para o repositório.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="card">
+        <h4 style="margin-bottom:10px">Passo a passo</h4>
+        <ol class="steps">
+          <li>Abra <b>app.diagrams.net</b>, escolha <i>Criar novo diagrama › Diagrama em branco</i> e salve em <i>Dispositivo</i>.</li>
+          <li>Na paleta <b>Fluxograma</b>, arraste a elipse (início), o paralelogramo (entrada) e os losangos (decisões).</li>
+          <li>Para ligar duas formas, passe o mouse sobre uma delas e arraste a seta azul até a outra.</li>
+          <li>Dê dois cliques no conector e escreva <i>sim</i> ou <i>não</i>.</li>
+          <li>Use o painel <b>Estilo</b> para pintar cada alerta com a cor do sinaleiro.</li>
+          <li>Vá em <i>Arquivo › Exportar como › PNG</i> e salve em <code>docs/fluxograma.png</code> no seu repositório.</li>
+        </ol>
+        <div class="row">
+          <a class="btn red" href="https://app.diagrams.net/?splash=0&amp;lang=pt-br&amp;ui=kennedy&amp;dark=0&amp;libs=general;flowchart#R7Vnbcts2EP0avnpIQrzoUZblNjN2kokz0%2FYRIkERKUhwQNCS%2BvVdkIB4dZwmFh0r9YOHOLu4nbNLYUELrbNDQhmxXDvlpbTQjeW6uCiuYop3AmflVU4kQBbaWGitQXDOcUYa51tWHbhCMcAPK0c5uzaNG2uJnVPv7PCbwEV6z2PCwCU%2BNC6OY9tNp%2FjYIKEBdsKM47TAA%2F1HT%2B0Yt4rGpOw5Ss6ZpEUfjHiek0j2MCwE3%2FfdEs76sxZ4R0bAQ4TZGP2DxjLVu3CDFv%2Bd0F1qZnb8ZWPJsHHWOylTHPN9B6qJE5xLQ%2BGaMNbht%2Bl3%2B4T1tDBBcvktHWhOmy6PmFV6d%2B9ya42s1U1EuV6kPJqdQ28gGRrXEERszRkXtQHFmIRJBHgpBf%2BbdCx%2BFJJtApZ9SiV5KHCkxtpDZACWyoxBy1ED8lxqqR0P2npdREhyeHJ3vWAjPCNSHMFFd0AmrnScGdb3rWiOwdKOYJ7GsI6T3Wnklkp40GxOM8uIGDF7pzBbkqwgAstKQAb5DOa83gLu79STSsxHugWT0iCo%2F6OxDhA3hXoELjBjhNUJCd1hYApLJWJo%2B9gaQLoDMVnljKVMksSNJqWM%2Fa3v%2Ba8ipet7PSkdZ0LL5YSW%2FgtoGTsjKXsi2tbGtcKltYI12qE3VpVXT8ja6%2BkAd7cjqUXKs21VTugURmRap23oLSCGX0Unb5ByEzq5Uzl3SsQfESoSVI6kgte2kLVKqmmvPyn2w5vP79YfxmTzKo%2BJGs2eTAz4myIc%2BWiJ4q9INL8Q3mIgxGIiYYJzJYz7HxJGLeL7Eia4vHxBwZz5giXJn8uX1efN%2BzpjahFCdP6kSYj%2FkyTNwp4xaXIusufEeP%2Fh0%2F3q7twKxB4J48Xr5EPQ%2F5330IwKZKoiGipwD6DA6uBmtPj%2FLNbXyEcznsUSOk6SW4NdTKUSoBlLFTI%2B3o7pjKEC1k0uZMp3PMds06LX%2FXdQ63PHeaGJ%2B0KkPGrmcCV5n9ZGD1NQuwOiFyei1VK%2BTjOsnFciIoMaV2KxI7JXno0FEYRhSR%2F7M%2FwQu%2B5Fs3uqc7vsxs5c5KIRueXUy%2BDt8mtqzy69psyZg%2BDFiOD8qUuJC2O5KWLm4Ni7%2BCB2x%2FSa2mMOgv1fI4gnWDZFxRwsBxf9Q9eWZ11%2BTckwB7%2FhG%2BGXHKj8U3ur57%2FUZFfqpAz8iuPJpBqt7ftUaW%2F8XliVuutKCHzsOBSc5rLsjPxRAe0xPvAHl27B4PPLM%2F6%2Bbw8iollBGx%2BnrXxbyCzfWMjoMNFB45wlZNpLr58hZHzXO28ImAv4C30tt3c2XTX1LcHLv5Wh2X6dbeRov3Eb0Hw2b53qT%2B5o8y8%3D" target="_blank" rel="noopener">Abrir este fluxograma no draw.io ↗</a>
+          <button class="btn ghost" type="button" id="copy-xml">Copiar XML do diagrama</button>
+        </div>
+        <p class="levels" id="copy-xml-fb">O XML pode ser colado no draw.io em <i>Extras › Editar diagrama</i>: apague o conteúdo, cole e clique em OK.</p>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <h4 style="margin-bottom:10px">Os símbolos que você vai usar</h4>
+        <div class="palette">
+          <figure class="shot" style="box-shadow:none">
+            <div class="pinbox"><img src="img/drawio-paleta.png" alt="Recorte da paleta Fluxograma do draw.io, com destaque para a elipse, o paralelogramo, o retângulo e o losango" width="464" height="740" loading="lazy">
+            <span class="ring" style="left:81%;top:14.9%" data-l="E"></span>
+            <span class="ring" style="left:32.3%;top:25.7%" data-l="D"></span>
+            <span class="ring" style="left:15.5%;top:68.9%" data-l="P"></span>
+            <span class="ring" style="left:65%;top:68.9%" data-l="I"></span></div>
+          </figure>
+          <table>
+            <tbody>
+              <tr><td><b>I</b></td><td><b>Elipse: início e fim</b><br><span class="levels">Todo fluxograma tem um início e pelo menos um fim.</span></td></tr>
+              <tr><td><b>E</b></td><td><b>Paralelogramo: entrada e saída</b><br><span class="levels">“Ler temperatura e vibração”, “Mostrar alerta”.</span></td></tr>
+              <tr><td><b>P</b></td><td><b>Retângulo: processo</b><br><span class="levels">Uma ação ou atribuição: <code>alerta = CRÍTICO</code>.</span></td></tr>
+              <tr><td><b>D</b></td><td><b>Losango: decisão</b><br><span class="levels">Uma pergunta com resposta sim ou não. Tem sempre duas saídas.</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tool-head" id="t-vscode"><span class="badge" style="background:#0a66c2">VS Code</span><div><h3>Visual Studio Code + C# Dev Kit: para escrever e depurar</h3><p class="levels" style="margin:2px 0 0">Editor gratuito da Microsoft. A extensão <i>C# Dev Kit</i> traz cores, sugestões, testes e o depurador.</p></div></div>
+  <div class="tool">
+    <div>
+      <figure class="shot" data-pins="vscode">
+        <div class="pinbox"><img src="img/vscode-program.png" alt="VS Code com o projeto MonitorTemperatura: Explorer à esquerda, Program.cs aberto no editor, terminal integrado embaixo e a branch main na barra de status" width="2880" height="1800" loading="lazy">
+        <button class="pin" type="button" style="left:10.4%;top:5.3%" data-pin="1" aria-label="Marcador 1">1</button>
+        <button class="pin" type="button" style="left:34%;top:5.3%" data-pin="2" aria-label="Marcador 2">2</button>
+        <button class="pin" type="button" style="left:4.4%;top:15.6%" data-pin="3" aria-label="Marcador 3">3</button>
+        <button class="pin" type="button" style="left:4.4%;top:20.6%" data-pin="4" aria-label="Marcador 4">4</button>
+        <button class="pin" type="button" style="left:46.6%;top:61.8%" data-pin="5" aria-label="Marcador 5">5</button>
+        <button class="pin" type="button" style="left:14.8%;top:97%" data-pin="6" aria-label="Marcador 6">6</button></div>
+        <figcaption>Captura real do VS Code com o projeto desta SA, criado com <code>dotnet new console</code>. Clique na imagem para ampliar.</figcaption>
+      </figure>
+      <ul class="legend" data-legend="vscode">
+        <li data-pin="1"><b class="n">1</b><span><b>Explorer.</b> Pastas e arquivos do projeto: <code>Program.cs</code>, <code>MonitorTemperatura.csproj</code> e o <code>.gitignore</code>.</span></li>
+        <li data-pin="2"><b class="n">2</b><span><b>Editor.</b> O código com cores: palavras‑chave, tipos, textos e números.</span></li>
+        <li data-pin="3"><b class="n">3</b><span><b>Controle do código‑fonte</b> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>). Mostra o que mudou e faz commits sem sair do editor.</span></li>
+        <li data-pin="4"><b class="n">4</b><span><b>Executar e depurar</b> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd>). Breakpoints e execução linha a linha (aula 9).</span></li>
+        <li data-pin="5"><b class="n">5</b><span><b>Terminal integrado</b> (<kbd>Ctrl</kbd>+<kbd>'</kbd>). É aqui que você roda <code>dotnet run</code> e os comandos do Git.</span></li>
+        <li data-pin="6"><b class="n">6</b><span><b>Barra de status.</b> Mostra a branch atual (<code>main</code>) e os erros e avisos do compilador.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 style="margin-bottom:10px">Instalação no laboratório</h4>
+      <ol class="steps">
+        <li>Instale o <b>.NET 10 SDK</b> e confira no terminal: <code>dotnet --version</code>.</li>
+        <li>Instale o <b>VS Code</b> e, em <i>Extensões</i> (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>), a extensão <b>C# Dev Kit</b> da Microsoft.</li>
+        <li>Instale o <b>Git</b> e configure seu nome e e‑mail (aula 4).</li>
+        <li>Crie o projeto: <code>dotnet new console -n MonitorTemperatura</code>.</li>
+        <li>Abra a pasta: <i>Arquivo › Abrir pasta…</i> ou <code>code MonitorTemperatura</code>.</li>
+        <li>Rode com <code>dotnet run</code> no terminal ou depure com <kbd>F5</kbd>.</li>
+      </ol>
+      <div class="note blue" style="margin-top:6px">Atalhos da aula 9: <kbd>F9</kbd> cria um breakpoint, <kbd>F5</kbd> inicia ou continua, <kbd>F10</kbd> executa a próxima linha e <kbd>F11</kbd> entra no método.</div>
+    </div>
+  </div>
+
+  <div class="tool-head" id="t-dotnet"><span class="badge" style="background:#512bd4">.NET</span><div><h3>Terminal do .NET: criar, compilar e executar</h3><p class="levels" style="margin:2px 0 0">Saídas reais do .NET SDK 10.0.100 em um Windows em português. Os caminhos foram encurtados.</p></div></div>
+  <div class="tool" style="grid-template-columns:1fr">
+    <div>
+      <div class="tabs" role="tablist" aria-label="Comandos do .NET" id="dn-tabs"></div>
+      <div class="win"><div class="win-bar"><i></i><i></i><i></i><span>PowerShell</span></div><pre class="term" id="dn-term"></pre></div>
+      <p class="levels" id="dn-note"></p>
+    </div>
+  </div>
+
+  <div class="tool-head" id="t-git"><span class="badge" style="background:#24292f">Git</span><div><h3>Git e GitHub: versionar e publicar</h3><p class="levels" style="margin:2px 0 0">Saídas reais do Git 2.51 no mesmo projeto. Os comandos de publicação no GitHub (à direita) são feitos na aula 4, com a conta de cada aluno.</p></div></div>
+  <div class="tool">
+    <div class="win"><div class="win-bar"><i></i><i></i><i></i><span>PowerShell — MonitorTemperatura</span></div><pre class="term" id="git-term"></pre></div>
+    <div class="card">
+      <h4 style="margin-bottom:10px">Publicar no GitHub</h4>
+      <ol class="steps">
+        <li>No GitHub, clique em <i>New repository</i>, dê o nome <code>monitor-temperatura</code> e não marque nenhum arquivo inicial.</li>
+        <li>Ligue o repositório local ao remoto:<br><code>git remote add origin https://github.com/SEU-USUARIO/monitor-temperatura.git</code></li>
+        <li>Envie a branch: <code>git push -u origin main</code>. Depois disso, basta usar <code>git push</code>.</li>
+        <li>Escreva o <code>README.md</code> com o objetivo, como executar e o teste de mesa.</li>
+      </ol>
+      <div class="note" style="margin-top:6px"><b>Boa mensagem de commit</b> diz o que mudou: “Classifica a leitura em NORMAL, ATENÇÃO ou CRÍTICO”. Evite “ajustes”, “teste” e “final2”.</div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ AULAS ============ -->
+<section id="aulas" class="sec">
+ <div class="wrap">
+  <p class="eyebrow">Trilha da SA1 · 40 horas</p>
+  <h2>Aulas 1 a 10</h2>
+  <p class="sub">Cada estação é um encontro de 4 h. A estação fica meio preenchida quando você conclui a atividade ou o quiz, e cheia quando conclui os dois. O progresso fica salvo neste navegador.</p>
+  <div class="metro" id="metro"></div>
+  <div id="aulas-list"></div>
+ </div>
+</section>
+
+<!-- ============ AVALIAÇÃO ============ -->
+<section id="avaliacao" class="sec">
+ <div class="wrap">
+  <p class="eyebrow">Critérios, níveis e nota</p>
+  <h2>Avaliação da SA1</h2>
+  <p class="sub">Use esta calculadora na autoavaliação da aula 10. O professor usa a mesma tabela para dar a nota. O critério dicotômico vale o peso inteiro ou zero. No gradual e no socioemocional, os níveis 1, 2, 3 e 4 valem 0, ⅓, ⅔ e o peso inteiro.</p>
+  <div class="card">
+    <table class="calc">
+      <thead><tr><th>Critério</th><th>Instrumento</th><th>Desempenho</th><th style="text-align:right">Pontos</th></tr></thead>
+      <tbody id="calc-body"></tbody>
+    </table>
+    <div class="score">
+      <div class="big" id="calc-total">0</div>
+      <div>
+        <div class="bar"><i id="calc-bar"></i><span class="m"></span></div>
+        <p class="fb" id="calc-msg" style="margin-top:12px"></p>
+      </div>
+    </div>
+    <div class="row">
+      <button class="btn" type="button" id="calc-copy">Copiar resumo da autoavaliação</button>
+      <span class="levels" id="calc-copy-fb"></span>
+    </div>
+    <textarea id="calc-text" class="sr" aria-hidden="true" tabindex="-1"></textarea>
+  </div>
+  <div class="note blue" style="margin-top:14px">Se a nota da SA ficar abaixo de 50, o aluno faz a <b>recuperação paralela</b> das capacidades não atingidas e vale a maior nota. A aprovação na unidade curricular também exige frequência de pelo menos 75%.</div>
+ </div>
+</section>
+
+<!-- ============ PROFESSOR ============ -->
+<section id="professor" class="sec">
+ <div class="wrap">
+  <p class="eyebrow">Planejamento docente</p>
+  <h2>Para o professor</h2>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card">
+      <h3 style="margin-bottom:8px">Anatomia de um encontro de 4 h</h3>
+      <table class="tl"><tbody>
+        <tr><td>15 min</td><td><b>Abertura.</b> Retomada da aula anterior e da situação da P‑07.</td></tr>
+        <tr><td>35 min</td><td><b>Contextualização.</b> A pergunta‑desafio do dia, ligada à fábrica.</td></tr>
+        <tr><td>50 min</td><td><b>Demonstração.</b> Professor codifica ao vivo no VS Code, pensando em voz alta.</td></tr>
+        <tr><td>20 min</td><td><b>Intervalo.</b></td></tr>
+        <tr><td>90 min</td><td><b>Prática.</b> Atividade interativa desta página e entrega parcial no GitHub.</td></tr>
+        <tr><td>15 min</td><td><b>Quiz.</b> As duas questões da aula; anote as dúvidas mais comuns.</td></tr>
+        <tr><td>15 min</td><td><b>Fechamento.</b> O que aprendemos, autoavaliação rápida e commit final.</td></tr>
+      </tbody></table>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:8px">Preparação do laboratório</h3>
+      <ul style="margin:0;padding-left:20px">
+        <li>Laboratório de Desenvolvimento de Sistemas com um computador por aluno, de preferência em ilhas (Plano de Curso).</li>
+        <li>.NET 10 SDK, VS Code com C# Dev Kit e Draw.io Integration, Git 2.5x.</li>
+        <li>Acesso a <b>app.diagrams.net</b> e <b>github.com</b> liberado no proxy.</li>
+        <li>Contas do GitHub dos alunos criadas antes da aula 4 (o GitHub Education oferece benefícios gratuitos para estudantes).</li>
+        <li>Os resultados desta SA (nota, entregas e quiz) entram no painel <a href="https://claude.ai/artifact/VGXX4fSQTbrpfiU3adA673" target="_blank" rel="noopener">Indicadores da turma DS 2027</a>.</li>
+      </ul>
+      <h3 style="margin:18px 0 8px">Referências do Plano de Curso</h3>
+      <ul style="margin:0;padding-left:20px;font-size:14px">
+        <li>PASCHOALINI, G. R. <i>Princípios de lógica de programação</i>. São Paulo: Editora SENAI, 2017.</li>
+        <li>ALVES, W. P. <i>Lógica de programação de computadores: ensino didático</i>. São Paulo: Érica, 2010.</li>
+        <li>FEITOSA, M. P.; CUSTÓDIO, P. S. <i>Iniciação à programação de computadores</i>. Rio de Janeiro: Ciência Moderna, 2016.</li>
+        <li>Complementares: MANZANO e OLIVEIRA (2011); MEDINA e FERTIG (2006); PEREIRA (2014); SOUZA et al. (2011).</li>
+      </ul>
+    </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Imagem ampliada" tabindex="-1"><p>Clique em qualquer lugar ou tecle Esc para fechar.</p><img alt=""></div>
+
+<footer>
+  <div class="wrap">
+    Material didático do Técnico em Desenvolvimento de Sistemas, 2027. A Metalúrgica Horizonte e a prensa P‑07 são fictícias. As telas do draw.io e do VS Code e as saídas do .NET SDK 10.0.100 e do Git 2.51 foram capturadas em 14/12/2026 em um computador com Windows 11.
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fmt = (n, d = 1) => Number(n).toLocaleString('pt-BR', { minimumFractionDigits: 0, maximumFractionDigits: d });
+const lit = n => String(+(+n).toFixed(1));
+const DRAWIO_XML = "<mxGraphModel dx=\"1100\" dy=\"800\" grid=\"1\" gridSize=\"10\" guides=\"1\" tooltips=\"1\" connect=\"1\" arrows=\"1\" fold=\"1\" page=\"1\" pageScale=\"1\" pageWidth=\"827\" pageHeight=\"1169\" math=\"0\" shadow=\"0\"><root><mxCell id=\"0\"/><mxCell id=\"1\" parent=\"0\"/><mxCell id=\"ini\" value=\"Início\" style=\"ellipse;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"20\" width=\"120\" height=\"50\" as=\"geometry\"/><\/mxCell><mxCell id=\"ler\" value=\"Ler temperatura&lt;br&gt;e vibração\" style=\"shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"265\" y=\"110\" width=\"190\" height=\"60\" as=\"geometry\"/><\/mxCell><mxCell id=\"d1\" value=\"temperatura ≥ 85&lt;br&gt;ou vibração ≥ 11?\" style=\"rhombus;fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"250\" y=\"210\" width=\"220\" height=\"120\" as=\"geometry\"/><\/mxCell><mxCell id=\"crit\" value=\"alerta = CRÍTICO\" style=\"rounded=0;fillColor=#ffffff;strokeColor=#36393d;fillColor=#f8cecc;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"540\" y=\"240\" width=\"170\" height=\"60\" as=\"geometry\"/><\/mxCell><mxCell id=\"d2\" value=\"temperatura ≥ 70&lt;br&gt;ou vibração ≥ 7?\" style=\"rhombus;fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"250\" y=\"370\" width=\"220\" height=\"120\" as=\"geometry\"/><\/mxCell><mxCell id=\"aten\" value=\"alerta = ATENÇÃO\" style=\"rounded=0;fillColor=#ffffff;strokeColor=#36393d;fillColor=#ffe6cc;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"540\" y=\"400\" width=\"170\" height=\"60\" as=\"geometry\"/><\/mxCell><mxCell id=\"norm\" value=\"alerta = NORMAL\" style=\"rounded=0;fillColor=#ffffff;strokeColor=#36393d;fillColor=#d5e8d4;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"275\" y=\"530\" width=\"170\" height=\"60\" as=\"geometry\"/><\/mxCell><mxCell id=\"most\" value=\"Mostrar alerta\" style=\"shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"265\" y=\"630\" width=\"190\" height=\"60\" as=\"geometry\"/><\/mxCell><mxCell id=\"fim\" value=\"Fim\" style=\"ellipse;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=15;\" vertex=\"1\" parent=\"1\"><mxGeometry x=\"300\" y=\"730\" width=\"120\" height=\"50\" as=\"geometry\"/><\/mxCell><mxCell id=\"e1\" value=\"\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"ini\" target=\"ler\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e2\" value=\"\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"ler\" target=\"d1\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e3\" value=\"sim\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"d1\" target=\"crit\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e4\" value=\"não\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"d1\" target=\"d2\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e5\" value=\"sim\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"d2\" target=\"aten\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e6\" value=\"não\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"d2\" target=\"norm\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e7\" value=\"\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"norm\" target=\"most\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><mxCell id=\"e8\" value=\"\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;exitX=1;exitY=0.5;entryX=1;entryY=0.5;\" edge=\"1\" parent=\"1\" source=\"crit\" target=\"most\"><mxGeometry relative=\"1\" as=\"geometry\"><Array as=\"points\"><mxPoint x=\"760\" y=\"270\"/><mxPoint x=\"760\" y=\"660\"/><\/Array><\/mxGeometry><\/mxCell><mxCell id=\"e9\" value=\"\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;exitX=0.5;exitY=1;entryX=1;entryY=0.5;\" edge=\"1\" parent=\"1\" source=\"aten\" target=\"most\"><mxGeometry relative=\"1\" as=\"geometry\"><Array as=\"points\"><mxPoint x=\"625\" y=\"660\"/><\/Array><\/mxGeometry><\/mxCell><mxCell id=\"e10\" value=\"\" style=\"edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=14;\" edge=\"1\" parent=\"1\" source=\"most\" target=\"fim\"><mxGeometry relative=\"1\" as=\"geometry\"/><\/mxCell><\/root><\/mxGraphModel>";
+
+/* ---------- progresso ---------- */
+const KEY = 'horizonte-log-sa1-v1';
+let state = { done: {}, misc: {} };
+try { const raw = localStorage.getItem(KEY); if (raw) { const o = JSON.parse(raw); state.done = o.done || {}; state.misc = o.misc || {}; } } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const ITEMS = []; for (let i = 1; i <= 10; i++) ITEMS.push('a' + i, 'q' + i);
+function mark(id, val = true) { if (!!state.done[id] === val) return; state.done[id] = val; save(); renderProgress(); }
+function renderProgress() {
+  const n = ITEMS.filter(k => state.done[k]).length;
+  $('#prog-fill').style.width = (n / ITEMS.length * 100) + '%';
+  $('#prog-txt').textContent = `${n} de ${ITEMS.length} itens concluídos`;
+  $('.prog-bar').setAttribute('aria-valuenow', n);
+  for (let i = 1; i <= 10; i++) {
+    const a = !!state.done['a' + i], q = !!state.done['q' + i];
+    const stop = $(`.stop[data-a="${i}"]`);
+    if (stop) { stop.classList.toggle('done', a && q); stop.classList.toggle('half', (a || q) && !(a && q)); }
+    const st = $(`#aula${i} .a-state`);
+    if (st) st.textContent = a && q ? '✓ Concluída' : a ? 'Atividade feita' : q ? 'Quiz feito' : '';
+    const cb = $(`#done-a${i}`); if (cb) cb.checked = a;
+  }
+}
+let resetArm = 0;
+$('#prog-reset').addEventListener('click', e => {
+  if (Date.now() - resetArm < 4000) {
+    state = { done: {}, misc: {} }; save(); location.reload();
+  } else { resetArm = Date.now(); e.target.textContent = 'Clique de novo para confirmar'; setTimeout(() => { e.target.textContent = 'Zerar meu progresso'; }, 4000); }
+});
+
+/* ---------- realce de C# ---------- */
+const KW = new Set('if else switch for foreach while do return new using static out true false null const case break default is and or not in'.split(' '));
+const TY = new Set('double int string bool char decimal var void Console CultureInfo Math'.split(' '));
+function hl(src) {
+  const re = /(\/\/.*$)|(\$?"(?:[^"\\]|\\.)*")|('(?:[^'\\]|\\.)')|(\b\d+(?:\.\d+)?m?\b)|([A-Za-z_][A-Za-z0-9_]*)|([\s\S])/gm;
+  let out = '', m;
+  while ((m = re.exec(src))) {
+    const [t, cm, st, ch, nu, id] = m;
+    if (cm) out += `<span class="cm">${esc(cm)}</span>`;
+    else if (st || ch) out += `<span class="st">${esc(st || ch)}</span>`;
+    else if (nu) out += `<span class="nu">${nu}</span>`;
+    else if (id) {
+      if (TY.has(id)) out += `<span class="ty">${id}</span>`;
+      else if (KW.has(id)) out += `<span class="kw">${id}</span>`;
+      else if (src[re.lastIndex] === '(') out += `<span class="fn">${id}</span>`;
+      else out += id;
+    } else out += esc(t);
+  }
+  return out;
+}
+const lines = arr => arr.map((l, i) => `<span class="ln" data-n="${i + 1}">${l || ' '}</span>`).join('');
+function renderStatic(pre) { pre.innerHTML = lines(pre.textContent.replace(/^\n|\n\s*$/g, '').split('\n').map(hl)); }
+
+/* ---------- navegação ---------- */
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const t = document.getElementById(a.getAttribute('href').slice(1));
+  if (t) { e.preventDefault(); const d = t.closest('details'); if (d) d.open = true; t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+});
+const navLinks = $$('.nav a');
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+$$('main > section').forEach(s => io.observe(s));
+
+/* ---------- simulador ---------- */
+const classify = (t, v) => (t >= 85 || v >= 11) ? 'CRÍTICO' : (t >= 70 || v >= 7) ? 'ATENÇÃO' : 'NORMAL';
+const CLS = { 'CRÍTICO': 'crit', 'ATENÇÃO': 'aten', 'NORMAL': 'norm' };
+const HC = { crit: '#ff6b61', aten: '#ffc247', norm: '#56e39f' };
+const DESC = { 'CRÍTICO': 'Parar a prensa e chamar a manutenção.', 'ATENÇÃO': 'Inspecionar a máquina ainda neste turno.', 'NORMAL': 'Leitura dentro dos limites da ficha técnica.' };
+const T = $('#r-temp'), V = $('#r-vib');
+let simView = 'if';
+const atom = (txt, s, id) => `<span class="atom ${s}" id="${id}">${hl(txt)}</span>`;
+const vtag = b => b === 's' ? '<span class="v-s">não avaliada</span>' : b ? '<span class="v-t">true</span>' : '<span class="v-f">false</span>';
+function renderSim() {
+  const t = +(+T.value).toFixed(1), v = +(+V.value).toFixed(1);
+  $('#o-temp').textContent = fmt(t) + ' °C';
+  $('#o-vib').textContent = fmt(v) + ' mm/s';
+  const a = classify(t, v), c = CLS[a];
+  $('#sim').dataset.s = c;
+  const top = 230 - Math.max(0, Math.min(1, (t - 20) / 100)) * 170;
+  $('#merc').setAttribute('y', top.toFixed(1)); $('#merc').setAttribute('height', (248 - top).toFixed(1));
+  $('#press-body').style.setProperty('--amp', (v / 15 * 3.2).toFixed(2) + 'px');
+  $('#waves').style.opacity = Math.min(1, v / 11).toFixed(2);
+  $('#st-name').textContent = a; $('#st-desc').textContent = DESC[a];
+  const A = [t >= 85, v >= 11, t >= 70, v >= 7];
+  const code = $('#sim-code'); code.style.setProperty('--hc', HC[c]);
+  const trace = [];
+  let L;
+  if (simView === 'if') {
+    let s = ['n', 'n', 'n', 'n'], hit;
+    s[0] = A[0];
+    if (A[0]) { s[1] = 's'; hit = 4; }
+    else { s[1] = A[1]; if (A[1]) hit = 4; else { s[2] = A[2]; if (A[2]) { s[3] = 's'; hit = 6; } else { s[3] = A[3]; hit = A[3] ? 6 : 8; } } }
+    const cl = x => x === 'n' ? '' : x === 's' ? 's' : x ? 't' : 'f';
+    L = [hl(`double temperatura = ${lit(t)};   // valor digitado pelo operador`), hl(`double vibracao = ${lit(v)};`), hl('string alerta;'),
+      hl('if (') + atom('temperatura >= 85', cl(s[0]), 'a0') + hl(' || ') + atom('vibracao >= 11', cl(s[1]), 'a1') + hl(')'),
+      hl('    alerta = "CRÍTICO";'),
+      hl('else if (') + atom('temperatura >= 70', cl(s[2]), 'a2') + hl(' || ') + atom('vibracao >= 7', cl(s[3]), 'a3') + hl(')'),
+      hl('    alerta = "ATENÇÃO";'), hl('else'), hl('    alerta = "NORMAL";'), hl('Console.WriteLine($"Prensa P-07: {alerta}");')];
+    code.innerHTML = lines(L);
+    const ln = $$('.ln', code);
+    ln[3].classList.add('run'); if (s[2] !== 'n') ln[5].classList.add('run'); ln[hit].classList.add('hit'); ln[9].classList.add('run');
+    const names = ['temperatura >= 85', 'vibracao >= 11', 'temperatura >= 70', 'vibracao >= 7'];
+    s.forEach((x, i) => {
+      if (x === 'n') return;
+      if (x === 's') trace.push(`<code>${names[i]}</code> → ${vtag('s')}: o <code>||</code> já deu true com o lado esquerdo (curto‑circuito).`);
+      else trace.push(`<code>${names[i]}</code> → ${vtag(x)}`);
+    });
+  } else {
+    const arm1 = A[0] || A[1], arm2 = A[2] || A[3];
+    const hit = arm1 ? 4 : arm2 ? 5 : 6;
+    const cl2 = (armReached, b) => armReached ? (b ? 't' : 'f') : '';
+    L = [hl(`double temperatura = ${lit(t)};`), hl(`double vibracao = ${lit(v)};`), hl('string alerta = (temperatura, vibracao) switch'), hl('{'),
+      hl('    ') + atom('(>= 85, _)', cl2(true, A[0]), 'b0') + hl(' or ') + atom('(_, >= 11)', cl2(true, A[1]), 'b1') + hl(' => "CRÍTICO",'),
+      hl('    ') + atom('(>= 70, _)', cl2(!arm1, A[2]), 'b2') + hl(' or ') + atom('(_, >= 7)', cl2(!arm1, A[3]), 'b3') + hl('  => "ATENÇÃO",'),
+      hl('    _                        => "NORMAL"'), hl('};'), hl('Console.WriteLine($"Prensa P-07: {alerta}");')];
+    code.innerHTML = lines(L);
+    const ln = $$('.ln', code);
+    ln[2].classList.add('run'); ln[hit].classList.add('hit'); ln[8].classList.add('run');
+    trace.push(`Braço 1 <code>(&gt;= 85, _) or (_, &gt;= 11)</code> → ${arm1 ? '<span class="v-t">combina</span>' : '<span class="v-f">não combina</span>'}`);
+    if (!arm1) trace.push(`Braço 2 <code>(&gt;= 70, _) or (_, &gt;= 7)</code> → ${arm2 ? '<span class="v-t">combina</span>' : '<span class="v-f">não combina</span>'}`);
+    if (!arm1 && !arm2) trace.push('Braço 3 <code>_</code> (descarte) → combina com qualquer valor');
+    trace.push('O primeiro braço que combina decide o resultado; os de baixo não são testados.');
+  }
+  trace.push(`Resultado: <code>alerta = "${a}"</code> <span class="tag s-${c}">${a}</span>`);
+  $('#sim-trace').innerHTML = trace.map(x => `<li>${x}</li>`).join('');
+  $('#sim-term').innerHTML = `<span class="pr">PS C:\\horizonte\\MonitorTemperatura&gt;</span> dotnet run\nTemperatura (°C): <span class="in">${fmt(t)}</span>\nVibração (mm/s): <span class="in">${fmt(v)}</span>\nPrensa P-07: <span class="r-${c}">${a}</span>`;
+}
+T.addEventListener('input', renderSim); V.addEventListener('input', renderSim);
+$('#sim-chips').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; T.value = b.dataset.t; V.value = b.dataset.v; renderSim(); });
+$$('.tabs [data-view]').forEach(b => b.addEventListener('click', () => {
+  simView = b.dataset.view; $$('.tabs [data-view]').forEach(x => x.setAttribute('aria-selected', x === b)); renderSim();
+}));
+
+/* ---------- ficha MSEP ---------- */
+const CRIT = [
+  { t: 'O fluxograma representa entrada, decisão e saída do alerta sem ambiguidade', k: 'D', p: 20, inst: 'Lista de verificação do fluxograma' },
+  { t: 'O programa lê a leitura e trata entrada inválida sem encerrar', k: 'D', p: 20, inst: 'Execução com “abc”, vazio e “72.5”' },
+  { t: 'A classificação NORMAL / ATENÇÃO / CRÍTICO segue os limites em todos os casos de teste', k: 'D', p: 25, inst: 'Teste com os 6 casos‑limite' },
+  { t: 'Código legível: nomes significativos, indentação e comentários úteis', k: 'G', p: 25, inst: 'Rubrica de 4 níveis',
+    lv: ['Nomes genéricos (x, a1) e sem indentação', 'Indentado, mas com nomes pouco claros', 'Nomes claros e indentação; poucos comentários úteis', 'Nomes claros, indentação e comentários que explicam o porquê'] },
+  { t: 'Demonstrar autogestão', k: 'S', p: 10, inst: 'Observação e histórico de commits',
+    lv: ['Precisou de cobrança e não entregou no prazo', 'Entregou no prazo, mas sem planejar as etapas', 'Planejou as etapas e cumpriu os prazos', 'Planejou, cumpriu os prazos e registrou o progresso em commits frequentes'] }
+];
+$('#crit-table').innerHTML = CRIT.map(c => `<tr><td>${esc(c.t)}${c.k === 'S' ? ' <span class="levels">(socioemocional)</span>' : ''}</td><td><b>${c.k === 'D' ? 'D' : 'G'}</b></td><td><b>${c.p}</b></td></tr>`).join('') + '<tr><td><b>Total</b></td><td></td><td><b>100</b></td></tr>';
+const CAPS = [
+  ['C1', 'Identificar a sequência lógica de passos em um algoritmo', '1'], ['C2', 'Utilizar tomada de decisão para elaboração do algoritmo', '2, 8'],
+  ['C3', 'Criar estruturas de repetição para executar um conjunto de instruções várias vezes', ''], ['C4', 'Representar algoritmos por meio de fluxogramas, seguindo as convenções de símbolos e conexões', '2'],
+  ['C5', 'Utilizar variáveis para armazenar valores durante a execução de um programa', '5'], ['C6', 'Utilizar operadores aritméticos para realizar cálculos em expressões numéricas', '6'],
+  ['C7', 'Aplicar operadores lógicos para avaliar e combinar condições booleanas', '7'], ['C8', 'Utilizar estruturas condicionais para executar instruções com base em uma condição', '8'],
+  ['C9', 'Utilizar lógica de programação para a resolução de problemas', '1, 9'], ['C10', 'Utilizar vetores e matrizes na elaboração do programa', ''],
+  ['C11', 'Aplicar técnicas de código limpo (clean code)', ''], ['C12', 'Manipular os diferentes tipos de dados na elaboração de programas', '5'],
+  ['C13', 'Utilizar o ambiente integrado de desenvolvimento (IDE)', '3, 9'], ['C14', 'Criar repositórios Git locais e remotos para controle de versionamento', '4']
+];
+$('#caps-table').innerHTML = CAPS.map(([c, d, a]) => `<tr class="${a ? '' : 'sa2'}"><td>${c}</td><td>${esc(d)}</td><td style="white-space:nowrap">${a ? `<span class="chip">aula ${a}</span>` : '<span class="chip">SA2</span>'}</td></tr>`).join('');
+const KNO = [
+  ['1.1', 'Lógica e algoritmos: definição', 1], ['1.2', 'Estruturas: sequência, seleção e repetição', 1], ['1.3', 'Fluxogramas', 1],
+  ['2.1', 'Linguagem de programação: princípios', 1], ['2.2', 'Características', 1], ['2.3', 'Tipos: compilada e interpretada', 1],
+  ['3.1', 'Variáveis', 1], ['3.2', 'Constantes', 1], ['3.3', 'Operadores: atribuição, aritméticos e lógicos', 1], ['3.4', 'Condicionais: simples, composta e encadeada', 1],
+  ['3.5', 'Laços (for, while)', 0], ['3.6', 'Vetores', 0], ['3.7', 'Matrizes', 0], ['3.8', 'Clean code', 0],
+  ['4.1', 'IDE: instalação e configuração', 1], ['4.2', 'Dependências', 0], ['4.3', 'Recursos e interfaces da IDE', 1],
+  ['5', 'Manipulação de arquivos: escrita e leitura', 0], ['6.1', 'Git: evolução', 1], ['6.2', 'Comandos init, add, status, config, commit, log', 1],
+  ['7.1', 'Versionamento em nuvem: GitHub, BitBucket, Azure Repos', 1], ['7.2', 'Pull requests', 0], ['7.3', 'Resolução de conflitos', 0]
+];
+$('#kno-list').innerHTML = KNO.map(([n, d, s]) => `<li class="${s ? '' : 'sa2'}"><span class="mono">${n}</span>${esc(d)}${s ? '' : ' <span class="levels">(SA2)</span>'}</li>`).join('');
+
+/* ---------- marcadores das figuras ---------- */
+$$('.shot[data-pins]').forEach(fig => {
+  const leg = $(`.legend[data-legend="${fig.dataset.pins}"]`);
+  const set = (p, on) => { $$('.pin', fig).forEach(b => b.classList.toggle('on', on && b.dataset.pin === p)); $$('li', leg).forEach(li => li.classList.toggle('on', on && li.dataset.pin === p)); };
+  $$('.pin', fig).forEach(b => {
+    b.addEventListener('mouseenter', () => set(b.dataset.pin, true)); b.addEventListener('mouseleave', () => set(b.dataset.pin, false));
+    b.addEventListener('focus', () => set(b.dataset.pin, true)); b.addEventListener('blur', () => set(b.dataset.pin, false));
+    b.addEventListener('click', () => { set(b.dataset.pin, true); const li = $(`li[data-pin="${b.dataset.pin}"]`, leg); if (li) li.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); });
+  });
+  $$('li', leg).forEach(li => { li.addEventListener('mouseenter', () => set(li.dataset.pin, true)); li.addEventListener('mouseleave', () => set(li.dataset.pin, false)); });
+});
+const zoom = $('#zoom'), zimg = $('img', zoom);
+let zoomFrom = null;
+$$('.pinbox img').forEach(img => img.addEventListener('click', () => {
+  zimg.src = img.src; zimg.alt = img.alt; zimg.style.width = Math.min(img.naturalWidth || 1600, innerWidth - 48) + 'px';
+  zoomFrom = img; zoom.classList.add('on'); zoom.scrollTop = 0; zoom.focus();
+}));
+const closeZoom = () => { if (!zoom.classList.contains('on')) return; zoom.classList.remove('on'); if (zoomFrom) zoomFrom.closest('figure').scrollIntoView({ block: 'nearest' }); };
+zoom.addEventListener('click', closeZoom);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeZoom(); });
+async function copyText(text, fbEl, okMsg) {
+  try { await navigator.clipboard.writeText(text); fbEl.textContent = okMsg; }
+  catch (e) {
+    const ta = $('#calc-text'); ta.value = text; ta.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (x) {}
+    fbEl.textContent = ok ? okMsg : 'Não foi possível copiar automaticamente neste navegador.';
+  }
+}
+$('#copy-xml').addEventListener('click', () => copyText(DRAWIO_XML, $('#copy-xml-fb'), 'XML copiado. No draw.io: Extras › Editar diagrama, apague o conteúdo, cole e clique em OK.'));
+
+/* ---------- terminal .NET (saídas reais) ---------- */
+const P = '<span class="pr">PS C:\\horizonte&gt;</span> ';
+const PP = '<span class="pr">PS C:\\horizonte\\MonitorTemperatura&gt;</span> ';
+const DN = [
+  { k: 'dotnet --version', h: P + '<span class="hi">dotnet --version</span>\n10.0.100', n: 'Confere qual SDK está instalado.' },
+  { k: 'dotnet new console', h: P + '<span class="hi">dotnet new console -n MonitorTemperatura</span>\nO modelo "Aplicativo do Console" foi criado com êxito.\n\nProcessando ações pós-criação...\nRestaurando C:\\horizonte\\MonitorTemperatura\\MonitorTemperatura.csproj:\n  Determinando os projetos a serem restaurados...\n  C:\\horizonte\\MonitorTemperatura\\MonitorTemperatura.csproj restaurado (em 259 ms).\nA restauração foi bem-sucedida.', n: 'Cria a pasta do projeto com Program.cs e MonitorTemperatura.csproj, e baixa as dependências (restore).' },
+  { k: 'dotnet build', h: PP + '<span class="hi">dotnet build</span>\n  Determinando os projetos a serem restaurados...\n  Todos os projetos estão atualizados para restauração.\n  MonitorTemperatura -> MonitorTemperatura\\bin\\Debug\\net10.0\\MonitorTemperatura.dll\n\n<span class="r-norm">Compilação com êxito.</span>\n    0 Aviso(s)\n    0 Erro(s)\n\nTempo Decorrido 00:00:01.53', n: 'Compila: o C# vira uma DLL em linguagem intermediária (IL). Por isso o C# é uma linguagem compilada.' },
+  { k: 'dotnet run', h: PP + '<span class="hi">dotnet run</span>\nTemperatura (°C): <span class="in">78,5</span>\nVibração (mm/s): <span class="in">3,2</span>\nPrensa P-07: <span class="r-aten">ATENÇÃO</span>', n: 'Compila, se precisar, e executa. Em português, o separador decimal digitado é a vírgula.' },
+  { k: 'entrada inválida', h: PP + '<span class="hi">dotnet run</span>\nTemperatura (°C): <span class="in">abc</span>\n<span class="err">Unhandled exception. System.FormatException: The input string \'abc\' was not in a correct format.\n   at System.Number.ThrowFormatException[TChar](ReadOnlySpan`1 value)\n   at System.Double.Parse(String s)\n   at Program.&lt;Main&gt;$(String[] args) in MonitorTemperatura\\Program.cs:line 3</span>', n: 'Com double.Parse, um texto inválido derruba o programa. Na aula 5 você troca por double.TryParse, que é o critério 2 da avaliação.' }
+];
+$('#dn-tabs').innerHTML = DN.map((d, i) => `<button role="tab" type="button" aria-selected="${i === 0}" data-i="${i}">${esc(d.k)}</button>`).join('');
+const showDn = i => { $('#dn-term').innerHTML = DN[i].h; $('#dn-note').textContent = DN[i].n; $$('#dn-tabs button').forEach(b => b.setAttribute('aria-selected', +b.dataset.i === i)); };
+$('#dn-tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) showDn(+b.dataset.i); });
+showDn(0);
+$('#git-term').innerHTML = PP + '<span class="hi">git init -b main</span>\nInitialized empty Git repository in C:/horizonte/MonitorTemperatura/.git/\n' +
+  PP + '<span class="hi">git status</span>\nOn branch main\n\nNo commits yet\n\nUntracked files:\n  (use "git add &lt;file&gt;..." to include in what will be committed)\n\t<span class="err">.gitignore</span>\n\t<span class="err">MonitorTemperatura.csproj</span>\n\t<span class="err">Program.cs</span>\n\nnothing added to commit but untracked files present (use "git add" to track)\n' +
+  PP + '<span class="hi">git add .</span>\n' +
+  PP + '<span class="hi">git commit -m "Classifica a leitura em NORMAL, ATENÇÃO ou CRÍTICO"</span>\n[main (root-commit) 8127212] Classifica a leitura em NORMAL, ATENÇÃO ou CRÍTICO\n 3 files changed, 27 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 MonitorTemperatura.csproj\n create mode 100644 Program.cs\n' +
+  PP + '<span class="hi">git log --oneline</span>\n<span class="in">8127212</span> Classifica a leitura em NORMAL, ATENÇÃO ou CRÍTICO';
+
+/* ---------- aulas ---------- */
+const AULAS = [
+  { d: '01/02', t: 'O que é algoritmo; apresentação da SA1 e da Metalúrgica Horizonte', tp: 'Quiz diagnóstico', c: ['C1', 'C9'], k: ['1.1', '1.2.1'],
+    g: 'Reconhecer que um algoritmo é uma sequência finita e ordenada de passos e descrever o problema da prensa P‑07 com as próprias palavras.' },
+  { d: '15/02', t: 'Fluxogramas: sequência, decisão e repetição', tp: 'Prática', c: ['C4', 'C2'], k: ['1.2', '1.3'],
+    g: 'Representar o algoritmo do alerta com os símbolos padronizados e construir no draw.io o fluxograma da abertura de uma ordem de serviço.' },
+  { d: '22/02', t: 'Linguagens compiladas e interpretadas; .NET 10, VS Code e terminal', tp: 'Prática guiada', c: ['C13'], k: ['2.1', '2.2', '2.3', '4.1', '4.3'],
+    g: 'Instalar e configurar o ambiente e executar o primeiro programa com dotnet new console.' },
+  { d: '01/03', t: 'Git e GitHub: init, add, commit, log, push', tp: 'Prática guiada', c: ['C14'], k: ['6.1', '6.2', '7.1'],
+    g: 'Criar o repositório da SA, registrar commits com mensagens claras e publicar no GitHub.' },
+  { d: '08/03', t: 'Variáveis, constantes e tipos; leitura com TryParse', tp: 'Prática + quiz', c: ['C5', 'C12'], k: ['3.1', '3.2', '3.3.1'],
+    g: 'Escolher o tipo adequado para cada dado e ler a temperatura digitada sem encerrar o programa quando o valor for inválido.' },
+  { d: '15/03', t: 'Operadores aritméticos e de atribuição; conversão de unidades', tp: 'Desafio', c: ['C6'], k: ['3.3.1', '3.3.2'],
+    g: 'Montar expressões numéricas corretas, incluindo a conversão de °F para °C usada pelos sensores importados da P‑07.' },
+  { d: '22/03', t: 'Operadores relacionais e lógicos; tabela‑verdade', tp: 'Quiz', c: ['C7'], k: ['3.3.3'],
+    g: 'Combinar condições com &&, || e ! e prever o resultado com a tabela‑verdade.' },
+  { d: '29/03', t: 'Condicionais: if, else if, else e switch', tp: 'Prática', c: ['C2', 'C8'], k: ['3.4.1', '3.4.2', '3.4.3'],
+    g: 'Classificar a leitura em NORMAL, ATENÇÃO ou CRÍTICO com condicionais simples, compostas e encadeadas.' },
+  { d: '05/04', t: 'Teste de mesa e depuração com breakpoints', tp: 'Desafio', c: ['C9', 'C13'], k: ['1.2', '4.3'],
+    g: 'Encontrar e corrigir um erro de lógica usando teste de mesa e o depurador do VS Code.' },
+  { d: '12/04', t: 'Entrega e apresentação da SA1', tp: 'Avaliação', c: ['C1–C14 da SA1', 'S1'], k: [],
+    g: 'Apresentar o produto, conferir a entrega pelos critérios e fazer a autoavaliação.' }
+];
+const ACT = [];
+ACT[1] = `<div class="act"><h4>Atividade: o algoritmo da ronda do turno</h4>
+  <p>O técnico da manutenção explicou a ronda que faz na P‑07 no início de cada turno, mas os passos ficaram embaralhados. Coloque‑os na ordem certa com as setas.</p>
+  <ol class="sortlist" id="a1-list"></ol>
+  <div class="row"><button class="btn" type="button" id="a1-check">Conferir a ordem</button><span class="fb" id="a1-fb" aria-live="polite"></span></div></div>`;
+ACT[2] = `<div class="act"><h4>Atividade: percorra o fluxograma</h4>
+  <p>Digite uma leitura e veja o caminho que ela faz. Faça leituras que terminem nos três alertas.</p>
+  <div class="inline"><label>Temperatura (°C)<input id="a2-t" type="number" step="0.1" value="72"></label><label>Vibração (mm/s)<input id="a2-v" type="number" step="0.1" value="3"></label><button class="btn red" type="button" id="a2-go">Percorrer</button><span class="fb" id="a2-fb" aria-live="polite"></span></div>
+  <svg class="fx" id="fx" viewBox="0 0 540 580" role="img" aria-label="Fluxograma do alerta da prensa P-07">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2b3139"/></marker>
+    <marker id="ar-on" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e6261f"/></marker></defs>
+    <path class="edge" id="e1" d="M210 54V76"/><path class="edge" id="e2" d="M210 120V150"/><path class="edge" id="e3" d="M320 200H370"/>
+    <path class="edge" id="e4" d="M210 250V270"/><path class="edge" id="e5" d="M320 320H370"/><path class="edge" id="e6" d="M210 370V400"/>
+    <path class="edge" id="e7" d="M210 440V470"/><path class="edge" id="e8" d="M520 200H532V491H291"/><path class="edge" id="e9" d="M445 340V491H291"/><path class="edge" id="e10" d="M210 512V530"/>
+    <text class="lb" x="343" y="190">sim</text><text class="lb" x="226" y="262">não</text><text class="lb" x="343" y="310">sim</text><text class="lb" x="226" y="386">não</text>
+    <g class="node ini" id="n-ini"><ellipse class="shape" cx="210" cy="32" rx="62" ry="22"/><text x="210" y="33">Início</text></g>
+    <g class="node io" id="n-ler"><polygon class="shape" points="152,76 300,76 268,120 120,120"/><text x="210" y="91">Ler temperatura</text><text x="210" y="107">e vibração</text></g>
+    <g class="node dec" id="n-d1"><polygon class="shape" points="210,150 320,200 210,250 100,200"/><text x="210" y="192">temperatura ≥ 85</text><text x="210" y="209">ou vibração ≥ 11?</text></g>
+    <g class="node crit" id="n-crit"><rect class="shape" x="370" y="180" width="150" height="40"/><text x="445" y="201">alerta = CRÍTICO</text></g>
+    <g class="node dec" id="n-d2"><polygon class="shape" points="210,270 320,320 210,370 100,320"/><text x="210" y="312">temperatura ≥ 70</text><text x="210" y="329">ou vibração ≥ 7?</text></g>
+    <g class="node aten" id="n-aten"><rect class="shape" x="370" y="300" width="150" height="40"/><text x="445" y="321">alerta = ATENÇÃO</text></g>
+    <g class="node norm" id="n-norm"><rect class="shape" x="135" y="400" width="150" height="40"/><text x="210" y="421">alerta = NORMAL</text></g>
+    <g class="node io" id="n-most"><polygon class="shape" points="152,470 300,470 268,512 120,512"/><text x="210" y="492">Mostrar alerta</text></g>
+    <g class="node fim" id="n-fim"><ellipse class="shape" cx="210" cy="552" rx="62" ry="22"/><text x="210" y="553">Fim</text></g>
+  </svg>
+  <p>Agora faça o seu no draw.io (veja <a href="#t-drawio">Ferramentas</a>): o fluxograma da <b>abertura de uma ordem de serviço</b>. O operador informa a máquina e o defeito; se a máquina estiver parada, a prioridade é alta, senão é normal; o sistema mostra o número da OS.</p></div>`;
+ACT[3] = `<div class="act"><h4>Atividade: terminal de treino</h4>
+  <p>Siga a sequência real da aula: confira o SDK, crie o projeto, entre na pasta e rode. Depois coloque o código do monitor no <code>Program.cs</code> e rode de novo. Digite os comandos ou clique nos atalhos.</p>
+  <div class="win"><div class="win-bar"><i></i><i></i><i></i><span>PowerShell (simulado)</span></div><pre class="term tsim" id="a3-term" aria-live="polite"></pre>
+  <form class="tsim-form" id="a3-form"><span id="a3-pr">PS C:\\horizonte&gt;</span><input id="a3-in" autocomplete="off" spellcheck="false" aria-label="Digite um comando"></form></div>
+  <div class="cmds" id="a3-cmds"><button type="button">dotnet --version</button><button type="button">dotnet new console -n MonitorTemperatura</button><button type="button">cd MonitorTemperatura</button><button type="button">dir</button><button type="button">dotnet run</button><button type="button" data-act="paste" style="background:#fff3d6">✎ Colar o código do monitor no Program.cs</button><button type="button">help</button></div></div>`;
+ACT[4] = `<div class="act"><h4>Atividade: o caminho de um arquivo no Git</h4>
+  <p>Comece com <code>git init</code>. Leve os arquivos da pasta de trabalho até o GitHub e depois faça uma segunda alteração. A atividade conclui quando o GitHub tiver dois commits.</p>
+  <div class="row"><button class="btn sm" type="button" data-g="init">git init</button><button class="btn sm ghost" type="button" data-g="edit">✎ Editar Program.cs</button><button class="btn sm ghost" type="button" data-g="png">＋ Adicionar docs/fluxograma.png</button><button class="btn sm" type="button" data-g="status">git status</button><button class="btn sm" type="button" data-g="add">git add .</button></div>
+  <div class="row"><label class="sr" for="g-msg">Mensagem do commit</label><input id="g-msg" placeholder="Mensagem do commit, ex.: Lê a temperatura com TryParse" style="flex:1;min-width:220px;font:14px var(--mono);padding:8px 10px;border:1px solid var(--line2);border-radius:8px"><button class="btn sm" type="button" data-g="commit">git commit -m</button><button class="btn sm red" type="button" data-g="push">git push</button><button class="btn sm" type="button" data-g="log">git log --oneline</button></div>
+  <div class="git"><div class="gcol"><h5>Pasta de trabalho<small>arquivos novos ou alterados</small></h5><div id="g-wd"></div></div><div class="gcol"><h5>Staging<small>preparados com git add</small></h5><div id="g-st"></div></div><div class="gcol"><h5>Repositório local<small>histórico de commits</small></h5><div id="g-lo"></div></div><div class="gcol"><h5>GitHub<small>origin/main</small></h5><div id="g-re"></div></div></div>
+  <pre class="term" id="g-log" style="max-height:220px;overflow:auto" aria-live="polite"></pre><p class="fb" id="g-fb"></p></div>`;
+ACT[5] = `<div class="act"><h4>Atividade 1: escolha o tipo de cada dado</h4>
+  <div class="typegame" id="a5-game"></div>
+  <div class="row"><button class="btn" type="button" id="a5-check">Conferir os tipos</button><span class="fb" id="a5-fb" aria-live="polite"></span></div></div>
+  <div class="act"><h4>Atividade 2: laboratório do TryParse</h4>
+  <pre class="code cs">const double LimiteCritico = 85;   // constante: não muda durante a execução
+
+Console.Write("Temperatura (°C): ");
+string? texto = Console.ReadLine();
+
+if (double.TryParse(texto, out double temperatura))
+    Console.WriteLine($"Leitura: {temperatura} °C (limite crítico: {LimiteCritico} °C)");
+else
+    Console.WriteLine("Valor inválido. Digite um número, por exemplo 72,5.");</pre>
+  <div class="inline" style="margin-top:12px"><label>O operador digitou<input id="tp-in" value="72.5" style="width:12em"></label><label>Cultura do Windows<select id="tp-cult"><option value="pt">pt-BR (vírgula decimal)</option><option value="inv">Invariante (ponto decimal)</option></select></label></div>
+  <div class="chips" style="margin-top:8px" id="tp-chips"><span>Teste:</span><button type="button">72,5</button><button type="button">72.5</button><button type="button">1.000,5</button><button type="button">abc</button><button type="button" data-v="">(vazio)</button><button type="button" data-v=" 85 ">␣85␣</button></div>
+  <div class="tp-out" id="tp-out" aria-live="polite"></div></div>`;
+ACT[6] = `<div class="act"><h4>Atividade: o sensor importado mede em °F</h4>
+  <p>O sensor novo da P‑07 veio dos Estados Unidos e mostra a temperatura em Fahrenheit. Mova o controle e compare as duas linhas de código.</p>
+  <div class="ctl" style="max-width:460px"><label for="a6-f">Leitura do sensor</label><output id="a6-fo"></output><input type="range" id="a6-f" min="32" max="260" step="1" value="185"></div>
+  <pre class="code cs" id="a6-code"></pre>
+  <div class="steps-calc" id="a6-steps" style="margin-top:10px"></div>
+  <p style="margin-top:14px"><b>Desafio:</b> quais leituras em °F correspondem aos limites da ficha técnica?</p>
+  <div class="inline"><label>85 °C = ? °F<input id="a6-q1" type="number"></label><label>70 °C = ? °F<input id="a6-q2" type="number"></label><button class="btn" type="button" id="a6-check">Conferir</button><span class="fb" id="a6-fb" aria-live="polite"></span></div></div>`;
+ACT[7] = `<div class="act"><h4>Atividade: complete a tabela‑verdade</h4>
+  <p><code>A</code> = <code>temperatura &gt;= 85</code> e <code>B</code> = <code>vibracao &gt;= 11</code>. Clique nas células para alternar entre <code>true</code> e <code>false</code>.</p>
+  <table class="tt" style="max-width:560px"><thead><tr><th>A</th><th>B</th><th>A || B</th><th>A &amp;&amp; B</th><th>!A</th></tr></thead><tbody id="a7-body"></tbody></table>
+  <div class="row"><button class="btn" type="button" id="a7-check">Conferir a tabela</button><span class="fb" id="a7-fb" aria-live="polite"></span></div>
+  <p class="levels">Qual coluna é a regra do alerta CRÍTICO? A do <code>||</code>: basta uma das condições ser verdadeira.</p></div>`;
+ACT[8] = `<div class="act"><h4>Atividade: preveja a saída</h4>
+  <pre class="code cs">if (temperatura &gt;= 85 || vibracao &gt;= 11)
+    alerta = "CRÍTICO";
+else if (temperatura &gt;= 70 || vibracao &gt;= 7)
+    alerta = "ATENÇÃO";
+else
+    alerta = "NORMAL";</pre>
+  <table class="pv" style="margin-top:12px"><thead><tr><th>Temperatura</th><th>Vibração</th><th>O programa mostra</th></tr></thead><tbody id="a8-body"></tbody></table>
+  <div class="row"><button class="btn" type="button" id="a8-check">Conferir</button><span class="fb" id="a8-fb" aria-live="polite"></span></div>
+  <p class="levels">No <a href="#simulador">simulador</a>, a aba <i>switch expression</i> mostra a mesma regra escrita com padrões relacionais (C# 9 em diante).</p></div>`;
+ACT[9] = `<div class="act"><h4>Atividade: caça ao bug com o depurador</h4>
+  <p>O colega testou com 85 °C e o programa respondeu ATENÇÃO. A ficha técnica diz que 85 °C já é CRÍTICO. Clique nos números das linhas para criar breakpoints, use <b>Iniciar</b> e <b>Próxima linha</b> e observe as variáveis.</p>
+  <div class="dbg"><pre class="code" id="a9-code"></pre>
+  <div class="dbg-side"><div class="dbg-bar"><button class="btn sm red" type="button" id="a9-start">▶ Iniciar (F5)</button><button class="btn sm" type="button" id="a9-step">⤼ Próxima linha (F10)</button><button class="btn sm ghost" type="button" id="a9-stop">■ Parar</button></div>
+  <div class="panel"><h5>Variáveis</h5><div id="a9-vars">—</div></div>
+  <div class="panel"><h5>Inspeção</h5><div id="a9-eval">—</div></div>
+  <div class="panel"><h5>Console</h5><div id="a9-out">—</div></div></div></div>
+  <div class="inline" style="margin-top:12px"><label>Em qual linha está o erro?<select id="a9-line"></select></label><button class="btn" type="button" id="a9-check">Confirmar</button><button class="btn red" type="button" id="a9-fix" hidden>Aplicar correção</button><span class="fb" id="a9-fb" aria-live="polite"></span></div>
+  <h4 style="margin-top:16px">Teste de mesa</h4>
+  <table id="a9-mesa" style="max-width:640px"></table></div>`;
+ACT[10] = `<div class="act"><h4>Checklist da entrega</h4>
+  <ul class="checklist" id="a10-list"></ul>
+  <p style="margin-top:12px">Depois do checklist, faça a autoavaliação na <a href="#avaliacao">calculadora de nota</a> e copie o resumo para o README.</p></div>`;
+
+const QUIZ = [
+  [{ q: 'O que é um algoritmo?', o: ['Uma sequência finita e ordenada de passos para resolver um problema', 'Um programa escrito obrigatoriamente em C#', 'Um desenho feito no draw.io', 'Uma lista de comandos do Git'], a: 0, w: 'Algoritmo é a ideia; C#, fluxograma e pseudocódigo são formas de escrevê‑la.' },
+   { q: 'Na ronda do turno, por que “Decidir o alerta” precisa vir depois de “Ler a vibração”?', o: ['Porque a decisão usa as duas leituras', 'Porque é mais rápido', 'Tanto faz a ordem', 'Porque a vibração é menos importante'], a: 0, w: 'Um passo só pode usar dados que já foram obtidos. Isso é a estrutura de sequência.' }],
+  [{ q: 'Qual símbolo representa uma decisão no fluxograma?', o: ['Losango', 'Retângulo', 'Paralelogramo', 'Elipse'], a: 0, w: 'O losango tem uma pergunta e duas saídas: sim e não.' },
+   { q: 'Por que a pergunta do CRÍTICO vem antes da pergunta da ATENÇÃO?', o: ['Porque 90 °C também é ≥ 70: se a ATENÇÃO fosse testada primeiro, uma leitura crítica sairia como atenção', 'Porque o draw.io exige essa ordem', 'Porque CRÍTICO é escrito com mais letras', 'A ordem não muda o resultado'], a: 0, w: 'Em condições encadeadas, teste da faixa mais restrita para a mais ampla.' }],
+  [{ q: 'O C# é uma linguagem…', o: ['Compilada: o código vira IL antes de executar', 'Interpretada linha a linha, como um script de terminal', 'Que só roda no Windows', 'Que dispensa o SDK'], a: 0, w: 'O dotnet build gera a DLL em IL, e o runtime do .NET a executa em Windows, Linux ou macOS.' },
+   { q: 'Qual comando cria um projeto de console chamado MonitorTemperatura?', o: ['dotnet new console -n MonitorTemperatura', 'dotnet run console MonitorTemperatura', 'git init MonitorTemperatura', 'dotnet build new'], a: 0, w: 'O -n define o nome da pasta e do projeto.' }],
+  [{ q: 'Depois de editar Program.cs, qual sequência grava a alteração no histórico local?', o: ['git add Program.cs e depois git commit -m "mensagem"', 'git commit e depois git add', 'git push', 'git log'], a: 0, w: 'O add prepara o arquivo (staging) e o commit grava o que foi preparado.' },
+   { q: 'Para que serve o git push?', o: ['Enviar os commits locais para o repositório remoto no GitHub', 'Criar um repositório novo', 'Desfazer o último commit', 'Mostrar os arquivos alterados'], a: 0, w: 'Sem o push, os commits ficam só no seu computador.' }],
+  [{ q: 'Qual tipo guarda a temperatura 78,5?', o: ['double', 'int', 'bool', 'char'], a: 0, w: 'int só guarda números inteiros. Para valores com casas decimais use double (ou decimal, para dinheiro).' },
+   { q: 'O que double.TryParse("abc", out double t) faz?', o: ['Retorna false, t fica 0 e o programa continua', 'Lança uma exceção e encerra o programa', 'Retorna true com t = 0', 'Não compila'], a: 0, w: 'Quem lança exceção é o double.Parse. O TryParse devolve true ou false.' }],
+  [{ q: 'Quanto vale 5 / 9 em C#?', o: ['0, porque a divisão entre dois int é inteira', '0,555…', '1', 'Dá erro de compilação'], a: 0, w: 'Use 5.0 / 9, ou escreva (f - 32) * 5 / 9, em que a conta já começa com um double.' },
+   { q: 'Qual linha é equivalente a soma = soma + leitura;?', o: ['soma += leitura;', 'soma =+ leitura;', 'soma == leitura;', 'soma++ leitura;'], a: 0, w: '+= é o operador de atribuição composta. Vamos usá‑lo para somar as leituras na SA2.' }],
+  [{ q: 'Com temperatura = 90 e vibracao = 2, quanto vale temperatura >= 85 || vibracao >= 11?', o: ['true', 'false', 'Depende da ordem', 'Erro'], a: 0, w: 'No ||, basta um lado ser verdadeiro.' },
+   { q: 'Em A || B, quando A é true, o C#…', o: ['nem avalia B (curto‑circuito)', 'avalia B e depois decide', 'lança uma exceção', 'inverte o resultado'], a: 0, w: 'O resultado já é true. O && faz o mesmo quando A é false.' }],
+  [{ q: 'Leitura de 70 °C e 0 mm/s. O que o programa mostra?', o: ['ATENÇÃO', 'NORMAL', 'CRÍTICO', 'Nada'], a: 0, w: 'O limite usa ≥: exatamente 70 °C já é ATENÇÃO.' },
+   { q: 'Quando usar else if em vez de vários if separados?', o: ['Quando as faixas são excludentes e só uma deve executar', 'Sempre, porque é mais rápido', 'Nunca, porque switch é melhor', 'Só com números inteiros'], a: 0, w: 'Com if separados, uma leitura de 90 °C poderia acabar como ATENÇÃO, porque o segundo if a sobrescreve.' }],
+  [{ q: 'O que é teste de mesa?', o: ['Executar o algoritmo à mão, anotando o valor das variáveis a cada passo', 'Testar o programa no computador do professor', 'Rodar o programa várias vezes', 'Um teste automatizado do GitHub'], a: 0, w: 'É a forma de “ser o computador” e achar erros de lógica.' },
+   { q: 'No VS Code, qual tecla executa a próxima linha sem entrar nos métodos?', o: ['F10 (Step Over)', 'F5 (Continuar)', 'F9 (Breakpoint)', 'F11 (Step Into)'], a: 0, w: 'O F11 entra no método chamado na linha.' }],
+  [{ q: 'Na MSEP, um critério dicotômico é…', o: ['avaliado como atingido ou não atingido', 'avaliado em 4 níveis', 'só usado nas capacidades socioemocionais', 'opcional'], a: 0, w: 'Os critérios graduais usam níveis. Na SA1 são o de código legível e o de autogestão.' },
+   { q: 'Se a nota da SA ficar abaixo de 50…', o: ['o aluno faz recuperação paralela e vale a maior nota', 'o aluno é reprovado na UC na hora', 'a nota é descartada', 'nada acontece'], a: 0, w: 'A recuperação retoma as capacidades não atingidas.' }]
+];
+
+/* monta metrô e cards */
+$('#metro').innerHTML = AULAS.map((a, i) => `<button class="stop" type="button" data-a="${i + 1}" aria-label="Aula ${i + 1}, ${a.d}"><span class="c">${i + 1}</span><small>${a.d}</small></button>`).join('');
+$('#aulas-list').innerHTML = AULAS.map((a, i) => {
+  const n = i + 1;
+  const quiz = QUIZ[i].map((q, j) => {
+    const sh = (n * 3 + j * 2 + 1) % 4, order = [0, 1, 2, 3].map(x => (x + sh) % 4);
+    return `<div class="qq" data-q="${n}-${j}"><p>${j + 1}. ${esc(q.q)}</p><div class="opts">${order.map(k => `<button type="button" data-k="${k}">${esc(q.o[k])}</button>`).join('')}</div><div class="why" hidden></div></div>`;
+  }).join('');
+  return `<details class="aula" id="aula${n}"${n === 1 ? ' open' : ''}>
+    <summary><span class="n">${n}</span><div><h3>${esc(a.t)}</h3><div class="meta"><span>${a.d}/2027 · 4 h</span><span class="chip">${esc(a.tp)}</span>${a.c.map(c => `<span class="chip cap">${c}</span>`).join('')}${a.k.map(k => `<span class="chip kn">${k}</span>`).join('')}</div></div><span class="a-state"></span></summary>
+    <div class="a-body"><p class="a-goal"><b>Objetivo:</b> ${esc(a.g)}</p>${ACT[n]}
+    <label class="donebox"><input type="checkbox" id="done-a${n}"> Concluí a atividade da aula ${n}</label>
+    <div class="quiz"><h4>Quiz da aula ${n}</h4>${quiz}</div></div></details>`;
+}).join('');
+$$('#metro .stop').forEach(s => s.addEventListener('click', () => { const d = $('#aula' + s.dataset.a); d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+for (let n = 1; n <= 10; n++) $('#done-a' + n).addEventListener('change', e => mark('a' + n, e.target.checked));
+$$('pre.cs').forEach(renderStatic);
+
+/* quizzes */
+state.misc.qz = state.misc.qz || {};
+function quizDone(n) { return [0, 1].every(j => state.misc.qz[`${n}-${j}`] === QUIZ[n - 1][j].a); }
+$$('.qq').forEach(box => {
+  const id = box.dataset.q, [n, j] = id.split('-').map(Number), Q = QUIZ[n - 1][j];
+  const show = k => {
+    $$('button', box).forEach(b => { b.classList.remove('ok', 'no'); if (+b.dataset.k === Q.a) { if (k === Q.a) b.classList.add('ok'); } if (+b.dataset.k === k && k !== Q.a) b.classList.add('no'); });
+    const w = $('.why', box); w.hidden = false; w.innerHTML = (k === Q.a ? '<b style="color:var(--ok)">Correto.</b> ' : '<b style="color:var(--bad)">Ainda não.</b> Tente outra alternativa. ') + (k === Q.a ? esc(Q.w) : '');
+  };
+  $('.opts', box).addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const k = +b.dataset.k; state.misc.qz[id] = k; save(); show(k);
+    mark('q' + n, quizDone(n));
+  });
+  if (state.misc.qz[id] !== undefined) show(state.misc.qz[id]);
+});
+
+/* A1 — ordenar */
+const A1 = ['Ir até a prensa P‑07 com a prancheta do turno', 'Ler a temperatura no termômetro', 'Ler a vibração no medidor', 'Comparar as duas leituras com a ficha técnica', 'Decidir o alerta: NORMAL, ATENÇÃO ou CRÍTICO', 'Registrar o alerta no quadro do turno'];
+let a1 = [3, 1, 5, 0, 4, 2];
+const a1ok = (i, k) => k === i || (i === 1 && k === 2) || (i === 2 && k === 1);
+function renderA1(chk) {
+  $('#a1-list').innerHTML = a1.map((k, i) => `<li class="${chk ? (a1ok(i, k) ? 'ok' : 'no') : ''}"><span class="num">${i + 1}</span><span>${A1[k]}</span><span class="mv"><button type="button" data-i="${i}" data-d="-1" aria-label="Subir: ${A1[k]}" ${i === 0 ? 'disabled' : ''}>↑</button><button type="button" data-i="${i}" data-d="1" aria-label="Descer: ${A1[k]}" ${i === a1.length - 1 ? 'disabled' : ''}>↓</button></span></li>`).join('');
+}
+$('#a1-list').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const i = +b.dataset.i, j = i + +b.dataset.d; [a1[i], a1[j]] = [a1[j], a1[i]]; renderA1(false); $('#a1-fb').textContent = '';
+  const nb = $(`#a1-list button[data-i="${j}"][data-d="${b.dataset.d}"]`) || $(`#a1-list button[data-i="${j}"]`); if (nb) nb.focus();
+});
+$('#a1-check').addEventListener('click', () => {
+  const ok = a1.every((k, i) => a1ok(i, k)); renderA1(true);
+  $('#a1-fb').className = 'fb ' + (ok ? 'ok' : 'no');
+  $('#a1-fb').textContent = ok ? 'Isso! Ler a temperatura e a vibração pode ser em qualquer ordem, mas as duas vêm antes da decisão.' : 'Os passos em vermelho estão fora do lugar.';
+  if (ok) mark('a1');
+});
+renderA1(false);
+
+/* A2 — fluxograma */
+const PATHS = {
+  'CRÍTICO': ['n-ini', 'e1', 'n-ler', 'e2', 'n-d1', 'e3', 'n-crit', 'e8', 'n-most', 'e10', 'n-fim'],
+  'ATENÇÃO': ['n-ini', 'e1', 'n-ler', 'e2', 'n-d1', 'e4', 'n-d2', 'e5', 'n-aten', 'e9', 'n-most', 'e10', 'n-fim'],
+  'NORMAL': ['n-ini', 'e1', 'n-ler', 'e2', 'n-d1', 'e4', 'n-d2', 'e6', 'n-norm', 'e7', 'n-most', 'e10', 'n-fim']
+};
+$$('#fx .edge').forEach(p => p.setAttribute('marker-end', 'url(#ar)'));
+state.misc.a2 = state.misc.a2 || [];
+let a2timer = [];
+$('#a2-go').addEventListener('click', () => {
+  const t = parseFloat($('#a2-t').value), v = parseFloat($('#a2-v').value);
+  if (isNaN(t) || isNaN(v)) { $('#a2-fb').className = 'fb no'; $('#a2-fb').textContent = 'Digite dois números.'; return; }
+  const a = classify(t, v);
+  a2timer.forEach(clearTimeout); a2timer = [];
+  $$('#fx .on').forEach(x => x.classList.remove('on')); $$('#fx .edge').forEach(p => p.setAttribute('marker-end', 'url(#ar)'));
+  const fast = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  PATHS[a].forEach((id, i) => a2timer.push(setTimeout(() => { const el = document.getElementById(id); el.classList.add('on'); if (el.classList.contains('edge')) el.setAttribute('marker-end', 'url(#ar-on)'); }, fast ? 0 : i * 260)));
+  if (!state.misc.a2.includes(a)) state.misc.a2.push(a); save();
+  const falta = ['NORMAL', 'ATENÇÃO', 'CRÍTICO'].filter(x => !state.misc.a2.includes(x));
+  $('#a2-fb').className = 'fb ' + (falta.length ? '' : 'ok');
+  $('#a2-fb').textContent = `Resultado: ${a}. ` + (falta.length ? `Falta chegar em: ${falta.join(', ')}.` : 'Você percorreu os três caminhos.');
+  if (!falta.length) mark('a2');
+});
+
+/* A3 — terminal simulado */
+const tryParse = (s, dec, grp) => {
+  s = (s || '').trim(); if (!s) return null;
+  let m = s.match(/^([+-]?)(.*?)([eE][+-]?\d+)?$/); if (!m) return null;
+  const sign = m[1], exp = m[3] || '', body = m[2];
+  const parts = body.split(dec); if (parts.length > 2) return null;
+  const ip = parts[0], fp = parts.length === 2 ? parts[1] : '';
+  const gre = new RegExp('^(\\d[\\d' + (grp === '.' ? '\\.' : grp) + ']*)?$');
+  if (!gre.test(ip) || !/^\d*$/.test(fp)) return null;
+  if (!ip && !fp) return null;
+  const n = parseFloat(sign + (ip.split(grp).join('') || '0') + '.' + (fp || '0') + exp);
+  return isNaN(n) ? null : n;
+};
+const a3 = { cwd: 'C:\\horizonte', made: false, monitor: false, mode: null, t: null };
+const a3t = $('#a3-term');
+const a3p = () => `PS ${a3.cwd}>`;
+const a3w = h => { a3t.innerHTML += h; a3t.scrollTop = a3t.scrollHeight; };
+const inProj = () => a3.cwd.endsWith('MonitorTemperatura');
+a3t.innerHTML = '<span class="dim">Terminal de treino. Digite help para ver os comandos.</span>\n';
+function a3run(cmd) {
+  const raw = cmd; cmd = cmd.trim();
+  if (a3.mode) {
+    a3w(`<span class="in">${esc(raw)}</span>\n`);
+    const n = tryParse(raw, ',', '.');
+    const line = a3.mode === 't' ? 3 : 5;
+    if (n === null) {
+      a3w(`<span class="err">Unhandled exception. System.FormatException: The input string '${esc(raw)}' was not in a correct format.\n   at System.Number.ThrowFormatException[TChar](ReadOnlySpan\`1 value)\n   at System.Double.Parse(String s)\n   at Program.&lt;Main&gt;$(String[] args) in MonitorTemperatura\\Program.cs:line ${line}</span>\n<span class="dim">(O double.Parse não aceita esse texto. Na aula 5 você resolve isso com TryParse.)</span>\n`);
+      a3.mode = null;
+    } else if (a3.mode === 't') { a3.t = n; a3.mode = 'v'; a3w('Vibração (mm/s): '); return; }
+    else { const a = classify(a3.t, n); a3w(`Prensa P-07: <span class="r-${CLS[a]}">${a}</span>\n`); a3.mode = null; mark('a3'); }
+    a3w(`<span class="pr">${esc(a3p())}</span> `); $('#a3-pr').textContent = a3p(); $('#a3-in').placeholder = ''; return;
+  }
+  a3w(`<span class="hi">${esc(cmd)}</span>\n`);
+  const lc = cmd.toLowerCase().replace(/\s+/g, ' ');
+  if (!lc) {}
+  else if (lc === 'help') a3w('<span class="dim">Comandos: dotnet --version · dotnet new console -n MonitorTemperatura · cd MonitorTemperatura · cd .. · dir · dotnet build · dotnet run · cls</span>\n');
+  else if (lc === 'dotnet --version') a3w('10.0.100\n');
+  else if (/^dotnet new console( -n| --name| -o| --output) monitortemperatura$/.test(lc)) {
+    if (inProj()) a3w('<span class="dim">(Volte para C:\\horizonte com cd .. antes de criar outro projeto.)</span>\n');
+    else if (a3.made) a3w('<span class="err">Falha ao criar o modelo: o diretório já contém arquivos.</span>\n<span class="dim">(O projeto já existe. Entre nele com cd MonitorTemperatura.)</span>\n');
+    else { a3.made = true; a3w('O modelo "Aplicativo do Console" foi criado com êxito.\n\nProcessando ações pós-criação...\nRestaurando C:\\horizonte\\MonitorTemperatura\\MonitorTemperatura.csproj:\n  Determinando os projetos a serem restaurados...\n  C:\\horizonte\\MonitorTemperatura\\MonitorTemperatura.csproj restaurado (em 259 ms).\nA restauração foi bem-sucedida.\n'); }
+  }
+  else if (lc === 'cd monitortemperatura' || lc === 'cd .\\monitortemperatura' || lc === 'cd ./monitortemperatura') {
+    if (inProj()) a3w('<span class="dim">(Você já está na pasta do projeto.)</span>\n');
+    else if (!a3.made) a3w('<span class="err">Set-Location : Não é possível localizar o caminho \'C:\\horizonte\\MonitorTemperatura\' porque ele não existe.</span>\n<span class="dim">(Crie o projeto antes com dotnet new console.)</span>\n');
+    else a3.cwd += '\\MonitorTemperatura';
+  }
+  else if (lc === 'cd ..') { if (inProj()) a3.cwd = 'C:\\horizonte'; }
+  else if (lc === 'dir' || lc === 'ls') {
+    a3w(inProj() ? '\n    Diretório: ' + a3.cwd + '\n\nMode   Name\n----   ----\nd----  bin\nd----  obj\n-a---  MonitorTemperatura.csproj\n-a---  Program.cs\n\n' : (a3.made ? '\n    Diretório: C:\\horizonte\n\nMode   Name\n----   ----\nd----  MonitorTemperatura\n\n' : '<span class="dim">(Pasta vazia.)</span>\n'));
+  }
+  else if (lc === 'cls' || lc === 'clear') { a3t.innerHTML = ''; }
+  else if (lc === 'code .') a3w('<span class="dim">(Abriria o VS Code nesta pasta.)</span>\n');
+  else if (lc === 'dotnet build' || lc === 'dotnet run') {
+    if (!inProj()) a3w('<span class="err">Não foi possível encontrar um projeto para executar.</span>\n<span class="dim">(Entre na pasta com cd MonitorTemperatura.)</span>\n');
+    else if (lc === 'dotnet build') a3w('  Determinando os projetos a serem restaurados...\n  Todos os projetos estão atualizados para restauração.\n  MonitorTemperatura -> MonitorTemperatura\\bin\\Debug\\net10.0\\MonitorTemperatura.dll\n\n<span class="r-norm">Compilação com êxito.</span>\n    0 Aviso(s)\n    0 Erro(s)\n\n');
+    else if (!a3.monitor) a3w('Hello, World!\n<span class="dim">(Este é o código que o modelo cria. Clique em “Colar o código do monitor no Program.cs” e rode de novo.)</span>\n');
+    else { a3.mode = 't'; a3w('Temperatura (°C): '); $('#a3-pr').textContent = '›'; $('#a3-in').placeholder = 'digite a temperatura, ex.: 78,5'; return; }
+  }
+  else a3w(`<span class="dim">(Comando não reconhecido neste treino. Digite help.)</span>\n`);
+  a3w(`<span class="pr">${esc(a3p())}</span> `); $('#a3-pr').textContent = a3p(); $('#a3-in').placeholder = '';
+}
+a3w(`<span class="pr">${esc(a3p())}</span> `);
+$('#a3-form').addEventListener('submit', e => { e.preventDefault(); const v = $('#a3-in').value; $('#a3-in').value = ''; a3run(v); });
+$('#a3-cmds').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.act === 'paste') {
+    if (!a3.made) { a3w('\n<span class="dim">(Crie o projeto primeiro.)</span>\n'); }
+    else { a3.monitor = true; a3w('\n<span class="dim">(Program.cs atualizado no VS Code com o código do monitor: lê temperatura e vibração com double.Parse e mostra o alerta.)</span>\n'); }
+    a3w(`<span class="pr">${esc(a3.mode ? '' : a3p())}</span> `); return;
+  }
+  if (a3.mode) { $('#a3-in').focus(); return; }
+  a3run(b.textContent);
+});
+
+/* A4 — Git */
+const g = { init: false, files: {}, local: [], remote: [], edits: 0 };
+const gl = $('#g-log');
+const gw = h => { gl.innerHTML += h + '\n'; gl.scrollTop = gl.scrollHeight; };
+const hash = () => Array.from({ length: 7 }, () => '0123456789abcdef'[Math.floor(Math.random() * 16)]).join('');
+function gRender() {
+  const f = g.files, names = Object.keys(f);
+  $('#g-wd').innerHTML = names.filter(n => f[n] === 'U' || f[n] === 'M').map(n => `<div class="gf"><b class="${f[n]}">${f[n]}</b>${esc(n)}</div>`).join('');
+  $('#g-st').innerHTML = names.filter(n => f[n] === 'A' || f[n] === 'SM').map(n => `<div class="gf"><b class="A">${f[n] === 'A' ? 'A' : 'M'}</b>${esc(n)}</div>`).join('');
+  $('#g-lo').innerHTML = g.local.slice().reverse().map(c => `<div class="gc"><span>${c.h}</span>${esc(c.m)}</div>`).join('');
+  $('#g-re').innerHTML = g.remote.slice().reverse().map(c => `<div class="gc"><span>${c.h}</span>${esc(c.m)}</div>`).join('');
+}
+gl.innerHTML = '<span class="dim">Projeto MonitorTemperatura criado com dotnet new console. O remoto origin já aponta para github.com/aluno/monitor-temperatura.</span>\n';
+$$('[data-g]').forEach(b => b.addEventListener('click', () => {
+  const c = b.dataset.g, f = g.files, P2 = '<span class="pr">PS MonitorTemperatura&gt;</span> ';
+  $('#g-fb').textContent = '';
+  if (c === 'edit') { gw('<span class="dim">(Program.cs alterado no VS Code.)</span>'); if (g.init && f['Program.cs'] === 'C') f['Program.cs'] = 'M'; g.edits++; gRender(); return; }
+  if (c === 'png') { if (!g.init) { gw('<span class="dim">(docs/fluxograma.png salvo na pasta.)</span>'); g.png = true; return; } if (!f['docs/fluxograma.png']) { f['docs/fluxograma.png'] = 'U'; gw('<span class="dim">(docs/fluxograma.png exportado do draw.io.)</span>'); gRender(); } return; }
+  const cmdTxt = { init: 'git init -b main', status: 'git status', add: 'git add .', commit: `git commit -m "${$('#g-msg').value.trim()}"`, push: 'git push', log: 'git log --oneline' }[c];
+  gw(P2 + `<span class="hi">${esc(cmdTxt)}</span>`);
+  if (c === 'init') {
+    if (g.init) { gw('Reinitialized existing Git repository in C:/horizonte/MonitorTemperatura/.git/'); return; }
+    g.init = true; ['.gitignore', 'MonitorTemperatura.csproj', 'Program.cs'].forEach(n => f[n] = 'U'); if (g.png) f['docs/fluxograma.png'] = 'U';
+    gw('Initialized empty Git repository in C:/horizonte/MonitorTemperatura/.git/'); gRender(); return;
+  }
+  if (!g.init) { gw('<span class="err">fatal: not a git repository (or any of the parent directories): .git</span>'); $('#g-fb').className = 'fb no'; $('#g-fb').textContent = 'Comece pelo git init.'; return; }
+  const names = Object.keys(f);
+  if (c === 'status') {
+    const st = names.filter(n => f[n] === 'A' || f[n] === 'SM'), md = names.filter(n => f[n] === 'M'), un = names.filter(n => f[n] === 'U');
+    let o = 'On branch main\n';
+    if (!g.local.length) o += '\nNo commits yet\n';
+    if (st.length) o += '\nChanges to be committed:\n' + st.map(n => `\t<span class="r-norm">${f[n] === 'A' ? 'new file' : 'modified'}:   ${esc(n)}</span>`).join('\n') + '\n';
+    if (md.length) o += '\nChanges not staged for commit:\n' + md.map(n => `\t<span class="err">modified:   ${esc(n)}</span>`).join('\n') + '\n';
+    if (un.length) o += '\nUntracked files:\n' + un.map(n => `\t<span class="err">${esc(n)}</span>`).join('\n') + '\n';
+    if (!st.length && !md.length && !un.length) o += 'nothing to commit, working tree clean';
+    gw(o.replace(/\n$/, '')); return;
+  }
+  if (c === 'add') { names.forEach(n => { if (f[n] === 'U') f[n] = 'A'; else if (f[n] === 'M') f[n] = 'SM'; }); gRender(); return; }
+  if (c === 'commit') {
+    const msg = $('#g-msg').value.trim();
+    const staged = names.filter(n => f[n] === 'A' || f[n] === 'SM');
+    if (!msg) { gw('<span class="dim">(Escreva a mensagem do commit no campo ao lado.)</span>'); return; }
+    if (!staged.length) {
+      gw(names.some(n => f[n] === 'M' || f[n] === 'U') ? 'no changes added to commit (use "git add" and/or "git commit -a")' : 'On branch main\nnothing to commit, working tree clean');
+      $('#g-fb').className = 'fb no'; $('#g-fb').textContent = 'Nada no staging. Use git add antes do commit.'; return;
+    }
+    const h = hash(); g.local.push({ h, m: msg }); staged.forEach(n => f[n] = 'C');
+    gw(`[main${g.local.length === 1 ? ' (root-commit)' : ''} ${h}] ${esc(msg)}\n ${staged.length} file${staged.length > 1 ? 's' : ''} changed`);
+    $('#g-msg').value = '';
+    if (msg.length < 12 || /^(ajuste|ajustes|teste|update|final|commit|mudan)/i.test(msg)) { $('#g-fb').className = 'fb no'; $('#g-fb').textContent = 'Commit feito, mas a mensagem diz pouco. Diga o que mudou, por exemplo: “Lê a temperatura com TryParse”.'; }
+    gRender(); return;
+  }
+  if (c === 'push') {
+    const novos = g.local.slice(g.remote.length);
+    if (!g.local.length) { gw('<span class="err">error: src refspec main does not match any</span>\n<span class="err">error: failed to push some refs to \'https://github.com/aluno/monitor-temperatura.git\'</span>'); $('#g-fb').className = 'fb no'; $('#g-fb').textContent = 'Ainda não existe commit para enviar.'; return; }
+    if (!novos.length) { gw('Everything up-to-date'); return; }
+    const old = g.remote.length ? g.remote[g.remote.length - 1].h : null;
+    g.remote = g.local.slice();
+    gw('To https://github.com/aluno/monitor-temperatura.git\n' + (old ? `   ${old}..${g.remote[g.remote.length - 1].h}  main -> main` : ' * [new branch]      main -> main'));
+    gRender();
+    if (g.remote.length >= 2) { mark('a4'); $('#g-fb').className = 'fb ok'; $('#g-fb').textContent = 'Pronto! Dois commits publicados no GitHub.'; }
+    else { $('#g-fb').className = 'fb'; $('#g-fb').textContent = 'Primeiro push feito. Agora edite o Program.cs e repita add, commit e push.'; }
+    return;
+  }
+  if (c === 'log') { gw(g.local.length ? g.local.slice().reverse().map(x => `<span class="in">${x.h}</span> ${esc(x.m)}`).join('\n') : '<span class="err">fatal: your current branch \'main\' does not have any commits yet</span>'); }
+}));
+gRender();
+
+/* A5 — tipos e TryParse */
+const TYPES = ['int', 'double', 'decimal', 'string', 'bool', 'char'];
+const A5 = [['temperatura', '78.5', 'Temperatura lida (°C)', 'double'], ['prensasNaLinha', '7', 'Quantidade de prensas na linha', 'int'], ['codigoMaquina', '"P-07"', 'Código da máquina', 'string'],
+  ['ligada', 'true', 'A prensa está ligada?', 'bool'], ['turno', "'B'", 'Turno (A, B ou C)', 'char'], ['custoManutencao', '1250.75m', 'Custo da manutenção em reais', 'decimal']];
+$('#a5-game').innerHTML = A5.map(([n, v, d], i) => `<div class="tr" data-i="${i}"><div><code><select aria-label="Tipo de ${n}"><option value="">tipo?</option>${TYPES.map(t => `<option>${t}</option>`).join('')}</select> ${hl(`${n} = ${v};`)}</code><small>${esc(d)}</small></div><span class="fb"></span></div>`).join('');
+$('#a5-check').addEventListener('click', () => {
+  let ok = 0;
+  $$('#a5-game .tr').forEach(r => {
+    const i = +r.dataset.i, val = $('select', r).value, good = val === A5[i][3];
+    r.className = 'tr ' + (good ? 'ok' : 'no'); $('.fb', r).textContent = good ? '✓' : (val ? '✗' : '?'); if (good) ok++;
+  });
+  $('#a5-fb').className = 'fb ' + (ok === A5.length ? 'ok' : 'no');
+  $('#a5-fb').textContent = ok === A5.length ? 'Todos certos! O sufixo m indica um literal decimal, o tipo usado para dinheiro.' : `${ok} de ${A5.length} certos.`;
+  if (ok === A5.length) mark('a5');
+});
+function renderTP() {
+  const s = $('#tp-in').value, pt = $('#tp-cult').value === 'pt';
+  const n = pt ? tryParse(s, ',', '.') : tryParse(s, '.', ',');
+  const shown = `double.TryParse(${JSON.stringify(s)}, out double temperatura)`;
+  let h = `<code>${esc(shown)}</code> → `;
+  if (n === null) h += '<b class="v-f">false</b>. A variável fica <code>0</code> e o programa mostra “Valor inválido…”, sem encerrar.';
+  else {
+    h += `<b class="v-t">true</b>, <code>temperatura = ${fmt(n, 4)}</code>.`;
+    const outro = pt ? tryParse(s, '.', ',') : tryParse(s, ',', '.');
+    if (outro !== null && outro !== n) h += ` <span class="chip red">Cuidado</span> Na outra cultura o mesmo texto vira <code>${fmt(outro, 4)}</code>. ${pt ? 'Em pt‑BR o ponto é separador de milhar e é ignorado.' : 'Na cultura invariante a vírgula é separador de milhar e é ignorada.'} Por isso o programa deve dizer ao operador qual separador usar.`;
+  }
+  $('#tp-out').innerHTML = h;
+}
+$('#tp-in').addEventListener('input', renderTP); $('#tp-cult').addEventListener('change', renderTP);
+$('#tp-chips').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('#tp-in').value = b.dataset.v !== undefined ? b.dataset.v : b.textContent; renderTP(); });
+renderTP();
+
+/* A6 — conversão */
+function renderA6() {
+  const f = +$('#a6-f').value, c = (f - 32) * 5 / 9;
+  $('#a6-fo').textContent = f + ' °F';
+  $('#a6-code').innerHTML = lines([hl(`double fahrenheit = ${f};`), hl(`double celsius = (fahrenheit - 32) * 5 / 9;    // ${fmt(c, 2)}`), hl('double errado  = (fahrenheit - 32) * (5 / 9);  // 0')]);
+  $('#a6-steps').innerHTML = `celsius: (${f} − 32) = ${f - 32} → ${f - 32} × 5 = ${(f - 32) * 5} → ${(f - 32) * 5} / 9 = <span class="good">${fmt(c, 2)} °C</span> <span class="tag s-${CLS[classify(c, 0)]}">${classify(c, 0)}</span><br>errado: (5 / 9) = <span class="bad">0</span> (int ÷ int descarta a parte decimal) → ${f - 32} × 0 = <span class="bad">0 °C</span>`;
+}
+$('#a6-f').addEventListener('input', renderA6); renderA6();
+$('#a6-check').addEventListener('click', () => {
+  const q1 = +$('#a6-q1').value, q2 = +$('#a6-q2').value, ok = q1 === 185 && q2 === 158;
+  $('#a6-fb').className = 'fb ' + (ok ? 'ok' : 'no');
+  $('#a6-fb').textContent = ok ? 'Isso! °F = °C × 9 / 5 + 32. O alerta pode usar esses limites ou converter antes de comparar.' : 'Ainda não. Dica: °F = °C × 9 / 5 + 32.';
+  if (ok) mark('a6');
+});
+
+/* A7 — tabela‑verdade */
+const ROWS = [[true, true], [true, false], [false, true], [false, false]];
+const tt = {};
+$('#a7-body').innerHTML = ROWS.map(([A, B], r) => `<tr><td>${A}</td><td>${B}</td>${['or', 'and', 'not'].map(c => `<td><button type="button" data-c="${r}-${c}">?</button></td>`).join('')}</tr>`).join('');
+$('#a7-body').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const k = b.dataset.c; tt[k] = tt[k] === undefined ? true : tt[k] === true ? false : true; b.textContent = String(tt[k]); b.className = '';
+});
+$('#a7-check').addEventListener('click', () => {
+  let ok = 0;
+  $$('#a7-body button').forEach(b => {
+    const [r, c] = b.dataset.c.split('-'), [A, B] = ROWS[+r], exp = c === 'or' ? A || B : c === 'and' ? A && B : !A;
+    const good = tt[b.dataset.c] === exp; b.className = good ? 'ok' : 'no'; if (good) ok++;
+  });
+  $('#a7-fb').className = 'fb ' + (ok === 12 ? 'ok' : 'no');
+  $('#a7-fb').textContent = ok === 12 ? 'Tabela completa! O || só é false quando os dois lados são false.' : `${ok} de 12 células certas.`;
+  if (ok === 12) mark('a7');
+});
+
+/* A8 — preveja a saída */
+const A8 = [[69.9, 6.9], [70, 0], [84.9, 10.9], [60, 11], [85, 0], [50, 7]];
+$('#a8-body').innerHTML = A8.map(([t, v], i) => `<tr data-i="${i}"><td class="mono">${fmt(t)} °C</td><td class="mono">${fmt(v)} mm/s</td><td><select aria-label="Saída para ${fmt(t)} graus e ${fmt(v)} milímetros por segundo"><option value="">escolha…</option><option>NORMAL</option><option>ATENÇÃO</option><option>CRÍTICO</option></select> <span class="fb"></span></td></tr>`).join('');
+$('#a8-check').addEventListener('click', () => {
+  let ok = 0;
+  $$('#a8-body tr').forEach(r => {
+    const [t, v] = A8[+r.dataset.i], exp = classify(t, v), val = $('select', r).value, good = val === exp;
+    r.className = good ? 'ok' : 'no'; $('.fb', r).textContent = good ? '✓' : val ? `✗ (é ${exp})` : ''; if (good) ok++;
+  });
+  $('#a8-fb').className = 'fb ' + (ok === A8.length ? 'ok' : 'no');
+  $('#a8-fb').textContent = ok === A8.length ? 'Perfeito: são exatamente os casos‑limite do teste de mesa.' : `${ok} de ${A8.length}. Atenção aos valores exatamente no limite.`;
+  if (ok === A8.length) mark('a8');
+});
+
+/* A9 — depurador */
+const dbg = { fixed: false, bp: new Set([3]), pc: -1, vars: {}, out: '', running: false, found: false };
+const SRC9 = () => ['double temperatura = 85;', 'double vibracao = 4;', 'string alerta = "";',
+  `if (temperatura ${dbg.fixed ? '>=' : '>'} 85 || vibracao >= 11)`, '    alerta = "CRÍTICO";', 'else if (temperatura >= 70 || vibracao >= 7)', '    alerta = "ATENÇÃO";', 'else', '    alerta = "NORMAL";', 'Console.WriteLine(alerta);'];
+$('#a9-line').innerHTML = '<option value="">linha…</option>' + SRC9().map((_, i) => `<option>${i + 1}</option>`).join('');
+const c1 = (t, v) => (dbg.fixed ? t >= 85 : t > 85) || v >= 11;
+function renderA9() {
+  const code = $('#a9-code');
+  code.innerHTML = lines(SRC9().map(hl));
+  $$('.ln', code).forEach((l, i) => { if (dbg.bp.has(i)) l.classList.add('bp'); if (i === dbg.pc) l.classList.add('cur'); });
+  const V9 = dbg.vars;
+  $('#a9-vars').innerHTML = Object.keys(V9).length ? Object.entries(V9).map(([k, v]) => `<span class="vn">${k}</span> = ${typeof v === 'string' ? `<span class="vs">"${esc(v)}"</span>` : `<span class="vv">${v}</span>`}`).join('<br>') : '—';
+  let ev = '—';
+  if (dbg.pc === 3) { const t = V9.temperatura, v = V9.vibracao; const l = dbg.fixed ? t >= 85 : t > 85; ev = `temperatura ${dbg.fixed ? '>=' : '>'} 85 → <b>${l}</b>${!dbg.fixed && t === 85 ? ' (85 > 85 é falso!)' : ''}<br>vibracao >= 11 → <b>${l ? 'não avaliada' : v >= 11}</b>`; }
+  if (dbg.pc === 5) { const t = V9.temperatura, v = V9.vibracao; ev = `temperatura >= 70 → <b>${t >= 70}</b><br>vibracao >= 7 → <b>${t >= 70 ? 'não avaliada' : v >= 7}</b>`; }
+  $('#a9-eval').innerHTML = ev;
+  $('#a9-out').textContent = dbg.out || '—';
+  const mesa = [[85, 4], [84.9, 4], [90, 2], [60, 11]];
+  const run = (t, v) => c1(t, v) ? 'CRÍTICO' : (t >= 70 || v >= 7) ? 'ATENÇÃO' : 'NORMAL';
+  $('#a9-mesa').innerHTML = '<thead><tr><th>temperatura</th><th>vibracao</th><th>esperado</th><th>obtido</th></tr></thead><tbody>' +
+    mesa.map(([t, v]) => { const e = classify(t, v), o = run(t, v); return `<tr><td class="mono">${fmt(t)}</td><td class="mono">${fmt(v)}</td><td><span class="tag s-${CLS[e]}">${e}</span></td><td><span class="tag s-${CLS[o]}">${o}</span> ${e === o ? '✓' : '<b style="color:var(--bad)">✗</b>'}</td></tr>`; }).join('') + '</tbody>';
+}
+function exec9() {
+  const i = dbg.pc, V9 = dbg.vars;
+  let next = i + 1;
+  if (i === 0) V9.temperatura = 85; else if (i === 1) V9.vibracao = 4; else if (i === 2) V9.alerta = '';
+  else if (i === 3) next = c1(V9.temperatura, V9.vibracao) ? 4 : 5;
+  else if (i === 4) { V9.alerta = 'CRÍTICO'; next = 9; }
+  else if (i === 5) next = (V9.temperatura >= 70 || V9.vibracao >= 7) ? 6 : 8;
+  else if (i === 6) { V9.alerta = 'ATENÇÃO'; next = 9; }
+  else if (i === 8) { V9.alerta = 'NORMAL'; next = 9; }
+  else if (i === 9) { dbg.out = V9.alerta; next = -1; }
+  dbg.pc = next;
+  if (next === -1) {
+    dbg.running = false;
+    $('#a9-fb').className = 'fb ' + (dbg.out === 'CRÍTICO' ? 'ok' : 'no');
+    $('#a9-fb').textContent = dbg.out === 'CRÍTICO' ? 'Saída CRÍTICO, como manda a ficha técnica. Bug corrigido!' : `O programa terminou e mostrou ${dbg.out}, mas o esperado era CRÍTICO.`;
+    if (dbg.fixed && dbg.out === 'CRÍTICO') mark('a9');
+  }
+}
+$('#a9-code').addEventListener('click', e => { const l = e.target.closest('.ln'); if (!l) return; const i = +l.dataset.n - 1; dbg.bp.has(i) ? dbg.bp.delete(i) : dbg.bp.add(i); renderA9(); });
+$('#a9-start').addEventListener('click', () => {
+  if (!dbg.running) { dbg.running = true; dbg.pc = 0; dbg.vars = {}; dbg.out = ''; $('#a9-fb').textContent = ''; if (dbg.bp.has(0)) { renderA9(); return; } }
+  do { exec9(); } while (dbg.running && dbg.pc >= 0 && !dbg.bp.has(dbg.pc));
+  renderA9();
+});
+$('#a9-step').addEventListener('click', () => {
+  if (!dbg.running) { dbg.running = true; dbg.pc = 0; dbg.vars = {}; dbg.out = ''; $('#a9-fb').textContent = ''; }
+  else exec9();
+  renderA9();
+});
+$('#a9-stop').addEventListener('click', () => { dbg.running = false; dbg.pc = -1; renderA9(); });
+$('#a9-check').addEventListener('click', () => {
+  const v = $('#a9-line').value;
+  if (v === '4') { dbg.found = true; $('#a9-fb').className = 'fb ok'; $('#a9-fb').textContent = 'Achou! Com > 85, a leitura de exatamente 85 °C não entra no CRÍTICO. O certo é >=.'; $('#a9-fix').hidden = false; }
+  else { $('#a9-fb').className = 'fb no'; $('#a9-fb').textContent = v ? 'Não é essa. Pare na linha 4 e olhe o painel Inspeção.' : 'Escolha uma linha.'; }
+});
+$('#a9-fix').addEventListener('click', () => { dbg.fixed = true; dbg.running = false; dbg.pc = -1; $('#a9-fix').hidden = true; $('#a9-fb').className = 'fb'; $('#a9-fb').textContent = 'Correção aplicada: agora é >= 85. Rode de novo para confirmar.'; renderA9(); });
+renderA9();
+
+/* A10 — checklist */
+const CHK = ['Fluxograma exportado em docs/fluxograma.png e o arquivo .drawio no repositório', 'Program.cs lê temperatura e vibração com TryParse e não encerra com entrada inválida',
+  'Teste de mesa com os 6 casos‑limite (69,9 · 70 · 84,9 · 85 °C · 7 · 11 mm/s) no README', 'Pelo menos 3 commits com mensagens que dizem o que mudou',
+  'README com objetivo, como executar (dotnet run) e uma imagem do terminal', 'Link do repositório entregue ao professor no início da aula de 12/04/2027'];
+state.misc.chk = state.misc.chk || [];
+$('#a10-list').innerHTML = CHK.map((c, i) => `<li><label><input type="checkbox" data-i="${i}" ${state.misc.chk[i] ? 'checked' : ''}> <span>${esc(c)}</span></label></li>`).join('');
+$('#a10-list').addEventListener('change', e => {
+  const i = +e.target.dataset.i; state.misc.chk[i] = e.target.checked; save();
+  mark('a10', CHK.every((_, k) => state.misc.chk[k]));
+});
+
+/* ---------- calculadora MSEP ---------- */
+state.misc.calc = state.misc.calc || CRIT.map(c => c.k === 'D' ? '1' : '3');
+$('#calc-body').innerHTML = CRIT.map((c, i) => {
+  const opts = c.k === 'D' ? [['1', 'Atingido'], ['0', 'Não atingido']] : c.lv.map((d, j) => [String(j + 1), `Nível ${j + 1}: ${d}`]);
+  return `<tr><td>${esc(c.t)}<div class="levels">${c.k === 'D' ? 'Dicotômico' : c.k === 'G' ? 'Gradual' : 'Socioemocional'} · peso ${c.p}</div></td><td class="levels">${esc(c.inst)}</td><td><select data-i="${i}" aria-label="Desempenho no critério ${i + 1}">${opts.map(([v, l]) => `<option value="${v}" ${state.misc.calc[i] === v ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></td><td class="pts" id="pts-${i}"></td></tr>`;
+}).join('');
+const ptsOf = (c, v) => c.k === 'D' ? (v === '1' ? c.p : 0) : c.p * (+v - 1) / 3;
+function renderCalc() {
+  let tot = 0;
+  CRIT.forEach((c, i) => { const p = ptsOf(c, state.misc.calc[i]); tot += p; $('#pts-' + i).textContent = fmt(p, 1); });
+  tot = Math.round(tot * 10) / 10;
+  $('#calc-total').textContent = fmt(tot, 1);
+  $('#calc-bar').style.width = tot + '%';
+  $('#calc-bar').style.background = tot >= 50 ? 'var(--green)' : 'var(--red)';
+  $('#calc-msg').className = 'fb ' + (tot >= 50 ? 'ok' : 'no');
+  $('#calc-msg').textContent = tot >= 50 ? 'Atende a SA1. Para aprovar na UC também é preciso ter pelo menos 75% de frequência.' : 'Abaixo de 50: recuperação paralela das capacidades não atingidas. Vale a maior nota.';
+  return tot;
+}
+$('#calc-body').addEventListener('change', e => { const i = +e.target.dataset.i; state.misc.calc[i] = e.target.value; save(); renderCalc(); });
+renderCalc();
+$('#calc-copy').addEventListener('click', () => {
+  const tot = renderCalc();
+  const txt = ['Autoavaliação · SA1 · Alertas de temperatura da prensa P-07', ...CRIT.map((c, i) => {
+    const v = state.misc.calc[i];
+    return `- ${c.t}: ${c.k === 'D' ? (v === '1' ? 'atingido' : 'não atingido') : 'nível ' + v} (${fmt(ptsOf(c, v), 1)} de ${c.p})`;
+  }), `Nota estimada: ${fmt(tot, 1)} de 100`].join('\n');
+  copyText(txt, $('#calc-copy-fb'), 'Resumo copiado.');
+});
+
+renderSim();
+renderProgress();
+})();
+</script>
+</body>
+</html>
