@@ -1,0 +1,638 @@
+# -*- coding: utf-8 -*-
+"""Proposta do plano de ensino de Lógica de Programação e Algoritmos (LOG, 75 h).
+
+STATUS: PROPOSTA — aguardando validação da coordenação (MSEP 3.2.1.5, Etapa 3, p. 144).
+Tudo o que está aqui é proposta pedagógica do projeto. As capacidades e os conhecimentos são citados pelos
+identificadores oficiais da ementa (PC p. 29-31) e não são alterados.
+
+Hipótese de operacionalização: 3 semestres, encontros de 3 h 45 min (225 min letivos), 20 encontros para a UC.
+As horas de cada SA são múltiplas de 15 h para que a mesma estrutura possa ser convertida em encontros de
+3 h (operacionalização em 4 semestres) sem mudar a distribuição: 15 h = 4 encontros de 225 min = 5 de 180 min.
+
+Empresa e dados das situações são fictícios, criados para fins didáticos.
+"""
+
+UC = 'LOG'
+DURACAO_MIN = 225            # hipótese — pendente do calendário oficial
+
+EMPRESA = ('Metalúrgica Horizonte (empresa fictícia): fabricante de peças estampadas para a indústria de '
+           'máquinas agrícolas, com linha de prensas, três turnos e equipe própria de TI industrial.')
+
+# Critério: (tipo D=dicotômico/G=gradual, capacidades avaliadas, texto). MSEP 3.2.1.4 p. 129-133 e 3.2.1.5 f) p. 141.
+SAS = [
+    {
+        'id': 'LOG-SA1', 'titulo': 'Fechamento do turno na linha de estampagem', 'estrategia': 'Situação-problema',
+        'horas': 15, 'aulas': (1, 4),
+        'capacidades': ['LOG-CB01', 'LOG-CB04', 'LOG-CB05', 'LOG-CB06', 'LOG-CB09', 'LOG-CB12', 'LOG-CB13'],
+        'socio': ['LOG-CS01'],
+        'conhecimentos': ['1', '1.1', '1.2', '1.2.1', '1.3', '2', '2.1', '2.2', '2.3', '2.3.1', '2.3.2',
+                          '3', '3.1', '3.2', '3.3', '3.3.1', '3.3.2', '4', '4.1', '4.3'],
+        'contextualizacao': (
+            'Na Metalúrgica Horizonte, a linha de estampagem trabalha em três turnos. Ao final de cada turno, o '
+            'líder anota em papel as peças produzidas, as peças refugadas, os minutos de parada e a meta por hora. '
+            'Os indicadores do turno (produção líquida, percentual de refugo, produção por hora efetiva e '
+            'atingimento da meta) são calculados à mão e chegam com erros à reunião diária de produção. O '
+            'supervisor pediu à equipe de TI industrial uma ferramenta simples, que rode em qualquer computador '
+            'da fábrica.'),
+        'desafio': (
+            'Como desenvolvedor(a) júnior da equipe de TI industrial, descreva o algoritmo do fechamento do turno '
+            'em passos e em fluxograma e implemente um programa console em C# que leia os dados do turno e exiba '
+            'os quatro indicadores. O programa deve ser testado com os três casos reais que o líder separou '
+            '(fornecidos pelo docente) antes da entrega.'),
+        'resultados': ['Algoritmo em passos (pseudocódigo) e fluxograma do fechamento do turno',
+                       'Programa console em C# que calcula os quatro indicadores',
+                       'Tabela de casos de teste com valores esperados e obtidos'],
+        'recursos': ['Computador por aluno com .NET SDK e Visual Studio (PC p. 30: laboratório com um '
+                     'computador/notebook por aluno)', 'draw.io (diagrams.net) para o fluxograma',
+                     'Ficha do turno e casos de teste fornecidos pelo docente', 'Projetor e quadro'],
+        'etapas': ['Compreender o problema: identificar entradas, processamento e saídas',
+                   'Escrever o algoritmo em passos na ordem correta',
+                   'Representar o algoritmo em fluxograma',
+                   'Criar o projeto console e declarar as variáveis e constantes',
+                   'Implementar os cálculos e a exibição formatada dos indicadores',
+                   'Testar com os três casos e corrigir divergências',
+                   'Entregar e apresentar o resultado ao docente'],
+        'criterios': [
+            ('D', ['LOG-CB01'], 'Os passos do algoritmo estão na ordem que produz o resultado: todas as entradas '
+                                'antes dos cálculos e os cálculos antes da exibição.'),
+            ('D', ['LOG-CB04'], 'O fluxograma usa os símbolos convencionais de início/fim, entrada/saída e processo, '
+                                'com conexões que levam do início ao fim sem passos desconectados.'),
+            ('D', ['LOG-CB05', 'LOG-CB12'], 'Cada dado do turno está em variável de tipo adequado (inteiro para '
+                                            'contagens; real para percentuais e tempos) e a meta por hora está '
+                                            'declarada como constante.'),
+            ('D', ['LOG-CB06', 'LOG-CB09'], 'Os quatro indicadores coincidem com os valores esperados nos três '
+                                            'casos de teste fornecidos.'),
+            ('D', ['LOG-CB13'], 'O projeto é criado, compilado e executado na IDE sem erros de compilação.'),
+            ('G', ['LOG-CS01'], 'Autogestão: organiza as etapas da SA e cumpre o prazo de entrega '
+                                '(rubrica de 4 níveis).'),
+        ],
+        'instrumentos': ['Prova prática: execução do programa com os casos de teste e lista de verificação '
+                         '(MSEP p. 128)', 'Lista de verificação do fluxograma',
+                         'Ficha de observação da autogestão (MSEP p. 127)', 'Autoavaliação (MSEP p. 129)'],
+        'evidencias': ['Arquivo .drawio e imagem do fluxograma', 'Projeto C# (Program.cs) executando',
+                       'Tabela de testes preenchida', 'Ficha de observação registrada pelo docente'],
+        'orientacoes': [
+            'Começar pelo problema do líder do turno e só depois apresentar termos técnicos.',
+            'Na aula 1, usar o resultado da avaliação diagnóstica para formar duplas de apoio.',
+            'Antes de corrigir, pedir ao aluno que explique o próprio fluxograma (mediação, MSEP p. 152).',
+            'Preparar casos de teste com divisão por zero evitada (turno sem parada e turno com parada total) para '
+            'discutir validação de dados.',
+            'Verificar com a área de SO a instalação do .NET SDK e do Visual Studio no laboratório antes da aula 3.'],
+        'recuperacao': (
+            'Contínua: durante as aulas 2 a 4, revisão imediata dos passos e do fluxograma em pequenos grupos a '
+            'partir dos erros observados. Paralela: novo caso com os mesmos critérios (fechamento do turno do setor '
+            'de embalagem), com roteiro de estudo e atendimento individual, conforme o Regimento da unidade '
+            '(MSEP p. 157-158).'),
+    },
+    {
+        'id': 'LOG-SA2', 'titulo': 'Alerta de condição da prensa P-07', 'estrategia': 'Situação-problema',
+        'horas': 15, 'aulas': (5, 8),
+        'capacidades': ['LOG-CB02', 'LOG-CB04', 'LOG-CB07', 'LOG-CB08', 'LOG-CB09', 'LOG-CB13', 'LOG-CB14'],
+        'socio': ['LOG-CS02'],
+        'conhecimentos': ['1.2.2', '1.3', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '4.3',
+                          '6', '6.1', '6.2', '6.2.1', '6.2.2', '6.2.3', '6.2.4', '6.2.5', '6.2.6'],
+        'contextualizacao': (
+            'A prensa hidráulica P-07 tem sensores de temperatura do óleo e de vibração. A manutenção definiu, '
+            'para esta situação didática, três faixas: CRÍTICO quando a temperatura é maior ou igual a 85 °C ou a '
+            'vibração é maior ou igual a 11 mm/s; ATENÇÃO quando a temperatura é maior ou igual a 70 °C ou a '
+            'vibração é maior ou igual a 7 mm/s; NORMAL nos demais casos. Os operadores consultam uma tabela '
+            'impressa e já interpretaram leituras de forma errada, o que causou uma parada não programada.'),
+        'desafio': (
+            'Elabore o algoritmo e o fluxograma da classificação e implemente um programa que leia as duas '
+            'leituras, recuse valores inválidos e informe a faixa. A equipe recebeu também uma versão antiga do '
+            'programa que classifica errado alguns valores: encontre o defeito com o depurador. Todo o trabalho '
+            'deve ficar versionado em um repositório Git local, com um commit por etapa.'),
+        'resultados': ['Fluxograma com decisões coerente com o código', 'Programa classificador em C#',
+                       'Teste de mesa com os valores-limite (70; 85; 7; 11)', 'Relato do defeito encontrado',
+                       'Repositório Git local com histórico de commits'],
+        'recursos': ['Visual Studio com depurador', 'Git instalado no laboratório', 'draw.io',
+                     'Bateria de casos de teste e versão defeituosa fornecidas pelo docente'],
+        'etapas': ['Colocar a solução da SA1 sob controle de versão (git init, add, commit)',
+                   'Decompor a regra em condições e montar a tabela-verdade',
+                   'Desenhar o fluxograma com decisões',
+                   'Implementar a classificação com if/else e operadores lógicos',
+                   'Fazer o teste de mesa com os valores-limite',
+                   'Depurar a versão defeituosa e registrar a causa',
+                   'Entregar com o histórico de commits'],
+        'criterios': [
+            ('D', ['LOG-CB02', 'LOG-CB08'], 'Classifica corretamente todos os casos da bateria, inclusive os '
+                                            'valores-limite 70 °C, 85 °C, 7 mm/s e 11 mm/s.'),
+            ('D', ['LOG-CB07'], 'Combina as condições de temperatura e vibração com o operador lógico adequado '
+                                '(qualquer um dos sensores aciona a faixa).'),
+            ('D', ['LOG-CB04'], 'O fluxograma usa o símbolo de decisão com saídas rotuladas e corresponde à ordem '
+                                'dos testes no código.'),
+            ('D', ['LOG-CB13'], 'Usa ponto de interrupção e inspeção de variáveis para localizar o defeito da '
+                                'versão fornecida e registra a linha e a causa.'),
+            ('D', ['LOG-CB14'], 'O repositório local tem pelo menos quatro commits cujas mensagens descrevem a '
+                                'mudança feita.'),
+            ('G', ['LOG-CS02'], 'Pensamento analítico: decompõe a regra em condições e justifica a ordem dos '
+                                'testes (rubrica de 4 níveis).'),
+        ],
+        'instrumentos': ['Prova prática com bateria de casos de teste', 'Lista de verificação do repositório '
+                         '(saída do git log)', 'Ficha de observação do pensamento analítico',
+                         'Autoavaliação'],
+        'evidencias': ['Fluxograma', 'Código-fonte e saída dos casos de teste', 'Tabela do teste de mesa',
+                       'Registro do defeito (linha, causa, correção)', 'Histórico do git log'],
+        'orientacoes': [
+            'Os limites 70/85 °C e 7/11 mm/s são didáticos: deixar claro aos alunos que não são norma técnica.',
+            'Explorar a ordem das condições: testar ATENÇÃO antes de CRÍTICO é o erro mais comum.',
+            'O defeito da versão antiga deve ser de comparação (> em vez de >=) para exigir o uso do depurador.',
+            'Operadores relacionais não aparecem nominalmente no item 3.3 da ementa; tratá-los como conhecimento '
+            'instrumental para 3.4 (condicionais).'],
+        'recuperacao': (
+            'Contínua: correção comentada do teste de mesa em duplas. Paralela: nova regra (compressor de ar com '
+            'pressão e temperatura) com os mesmos critérios, conforme o Regimento da unidade.'),
+    },
+    {
+        'id': 'LOG-SA3', 'titulo': 'Monitor de turno: histórico de leituras das prensas', 'estrategia': 'Projeto',
+        'horas': 30, 'aulas': (9, 16),
+        'capacidades': ['LOG-CB03', 'LOG-CB06', 'LOG-CB09', 'LOG-CB10', 'LOG-CB11', 'LOG-CB12', 'LOG-CB13',
+                        'LOG-CB14'],
+        'socio': ['LOG-CS04'],
+        'conhecimentos': ['1.2.3', '3.5', '3.5.1', '3.5.2', '3.6', '3.7', '3.8', '4.2', '5', '5.1', '5.2',
+                          '7', '7.1', '7.1.1'],
+        'contextualizacao': (
+            'A manutenção quer entender o comportamento das prensas durante o turno. Um coletor grava, a cada hora, '
+            'as leituras de temperatura e vibração de cada máquina em um arquivo CSV, mas ninguém consegue '
+            'analisar os dados. O supervisor pediu uma ferramenta que mostre estatísticas por máquina e por hora, '
+            'destaque os alertas e gere um relatório do turno.'),
+        'desafio': (
+            'Desenvolva, em quatro etapas com entregas parciais, o Monitor de Turno: (1) menu e entrada validada '
+            'com laços; (2) estatísticas com vetores e a tabela máquina × hora em matriz; (3) leitura do CSV do '
+            'coletor e gravação do relatório; (4) código limpo, README e publicação no GitHub, seguida de '
+            'apresentação do produto.'),
+        'resultados': ['Aplicação console Monitor de Turno', 'Arquivo relatorio_turno.txt gerado pelo programa',
+                       'Repositório remoto no GitHub com README', 'Apresentação de 5 minutos'],
+        'recursos': ['Visual Studio', 'Git e conta no GitHub (criada pelo próprio aluno)',
+                     'Arquivo leituras_turno.csv fornecido pelo docente', 'Quadro Kanban simples da turma'],
+        'etapas': ['Etapa 1 (aula 10): menu e validação de entrada com while e for',
+                   'Etapa 2 (aula 12): vetores de leituras e matriz máquina × hora com totais',
+                   'Etapa 3 (aula 14): leitura do CSV, tratamento de erros e gravação do relatório',
+                   'Etapa 4 (aulas 15 e 16): refatoração com código limpo, README, publicação e apresentação'],
+        'criterios': [
+            ('D', ['LOG-CB03'], 'Usa laço de repetição para validar a entrada e para percorrer as leituras, sem '
+                                'repetir blocos de código.'),
+            ('D', ['LOG-CB10', 'LOG-CB06'], 'Armazena as leituras em vetor e a tabela máquina × hora em matriz e '
+                                            'calcula média, máxima, mínima e totais corretamente nos dados de '
+                                            'teste.'),
+            ('D', ['LOG-CB12', 'LOG-CB09'], 'Lê o CSV fornecido e grava o relatório; trata arquivo ausente e linha '
+                                            'inválida sem encerrar o programa de forma abrupta.'),
+            ('G', ['LOG-CB11'], 'Código limpo: nomes significativos, métodos curtos com uma responsabilidade e sem '
+                                'números mágicos (rubrica de 4 níveis).'),
+            ('D', ['LOG-CB14'], 'O repositório remoto no GitHub tem README e commits correspondentes às quatro '
+                                'etapas.'),
+            ('G', ['LOG-CS04'], 'Autonomia: consulta a documentação e registra as decisões antes de pedir ajuda '
+                                '(rubrica de 4 níveis).'),
+        ],
+        'instrumentos': ['Portfólio das entregas por etapa (MSEP p. 128)',
+                         'Prova prática: execução e apresentação do produto', 'Rubrica de código limpo',
+                         'Ficha de observação da autonomia', 'Autoavaliação'],
+        'evidencias': ['Commits de cada etapa', 'Saída do programa com os dados de teste',
+                       'relatorio_turno.txt', 'README publicado', 'Registro da apresentação'],
+        'orientacoes': [
+            'Projeto (MSEP p. 118): manter entregas e prazos espaçados e acompanhar cada etapa no quadro Kanban.',
+            'Métodos (funções) não constam nominalmente da ementa de LOG: tratá-los como meio para o código limpo '
+            '(conhecimento 3.8) sem aprofundar parâmetros por referência.',
+            'Usar cultura invariante ao converter números do CSV (ponto decimal) e discutir o problema com a '
+            'cultura pt-BR.',
+            'Em 4.2 (gerenciamento de dependências), demonstrar o NuGet com um pacote simples, sem torná-lo '
+            'obrigatório no projeto.'],
+        'recuperacao': (
+            'Contínua: revisão da etapa entregue antes da etapa seguinte, com devolutiva por critério. Paralela: '
+            'plano de estudos com novo conjunto de dados e entregas por etapa, negociado com o aluno '
+            '(MSEP p. 158).'),
+    },
+    {
+        'id': 'LOG-SA4', 'titulo': 'A semana perdida da equipe de manutenção', 'estrategia': 'Estudo de caso',
+        'horas': 15, 'aulas': (17, 20),
+        'capacidades': ['LOG-CB09', 'LOG-CB11', 'LOG-CB13', 'LOG-CB14'],
+        'socio': ['LOG-CS03'],
+        'conhecimentos': ['3.8', '6.1', '7', '7.1', '7.1.1', '7.1.2', '7.1.3', '7.2', '7.3'],
+        'contextualizacao': (
+            'Três técnicos mantinham o programa de monitoramento trocando arquivos por e-mail e pendrive. Em uma '
+            'sexta-feira, uma versão antiga sobrescreveu as correções da semana e a linha ficou cinco dias sem '
+            'alertas confiáveis. Houve discussão e acusações na equipe. A empresa adotou um serviço de '
+            'versionamento em nuvem, um fluxo com branches e pull requests e uma regra de revisão de código. O caso '
+            'é narrado com a solução adotada e os resultados dos três meses seguintes.'),
+        'desafio': (
+            'Em equipes, analisem o caso: causas técnicas e comportamentais, a solução adotada e alternativas. '
+            'Comparem GitHub, Bitbucket e Azure Repos para o contexto da empresa. Reproduzam o fluxo com o Monitor '
+            'de Turno da SA3: cada integrante abre um pull request com uma melhoria, revisa o de um colega e '
+            'resolve um conflito provocado. Concluam com um parecer técnico e um acordo de trabalho da equipe.'),
+        'resultados': ['Parecer técnico (1 a 2 páginas) sobre o caso', 'Pull requests revisados e mesclados',
+                       'Conflito resolvido e documentado', 'Acordo de trabalho da equipe'],
+        'recursos': ['Narrativa do caso (texto do docente)', 'Repositórios no GitHub da SA3',
+                     'Documentação oficial dos três serviços', 'Lista de verificação de revisão de código'],
+        'etapas': ['Leitura e análise do caso em equipe',
+                   'Pesquisa comparativa orientada dos três serviços',
+                   'Branches e pull requests com revisão',
+                   'Conflito provocado e resolução',
+                   'Redação do parecer técnico e do acordo de trabalho'],
+        'criterios': [
+            ('D', ['LOG-CB14'], 'Abre pull request com título e descrição da mudança e responde aos comentários da '
+                                'revisão.'),
+            ('D', ['LOG-CB14', 'LOG-CB13'], 'Resolve o conflito de mesclagem preservando as duas alterações '
+                                            'corretas e o programa volta a compilar e passar nos casos de teste.'),
+            ('D', ['LOG-CB09'], 'O parecer compara os três serviços em pelo menos três critérios e cita as fontes '
+                                'consultadas.'),
+            ('G', ['LOG-CB11'], 'A revisão de código aponta problemas de código limpo com sugestões concretas '
+                                '(rubrica de 4 níveis).'),
+            ('G', ['LOG-CS03'], 'Inteligência emocional: dá e recebe feedback de revisão com respeito e trata o '
+                                'conflito sem atribuir culpa (rubrica de 4 níveis).'),
+        ],
+        'instrumentos': ['Relatório: parecer técnico (MSEP p. 127-128)', 'Lista de verificação do pull request '
+                         'e da mesclagem', 'Ficha de observação da inteligência emocional',
+                         'Autoavaliação e avaliação por pares'],
+        'evidencias': ['Links dos pull requests', 'Commit de mesclagem com o conflito resolvido',
+                       'Parecer técnico', 'Acordo de trabalho assinado pela equipe'],
+        'orientacoes': [
+            'Estudo de caso (MSEP p. 116-117): apresentar a solução adotada e pedir que os alunos concordem, '
+            'discordem ou proponham outra com argumentos técnicos.',
+            'Branch, push, pull e clone não constam nominalmente da ementa; são conhecimentos instrumentais para '
+            '7.2 (pull requests) e 7.3 (conflitos).',
+            'Preparar o conflito com antecedência (duas alterações na mesma linha do método de classificação).',
+            'Fechar a UC com a ponte para Programação Back-End e Projetos de Software.'],
+        'recuperacao': (
+            'Contínua: acompanhamento do fluxo de PR em cada equipe. Paralela: na aula 20, plantão de recuperação '
+            'dos critérios ainda não atingidos nas SAs 1 a 4, enquanto os demais alunos realizam o desafio '
+            'complementar; casos que persistirem seguem para o plano de estudos previsto no Regimento.'),
+    },
+]
+
+# Aulas: (número, SA, tema, capacidades, conhecimentos, estratégias de ensino, atividade principal,
+#         entregável, avaliação, complexidade)
+AULAS = [
+    (1, 'LOG-SA1', 'Acolhimento, diagnóstico e algoritmos na indústria',
+     ['LOG-CB01', 'LOG-CB09'], ['1', '1.1', '1.2', '1.2.1'],
+     'Exposição dialogada; dinâmica de grupo; atividade prática',
+     'Ordenar os passos do setup de uma prensa e escrever o algoritmo do fechamento do turno',
+     'Questionário diagnóstico e algoritmo em passos (versão 1)', 'Diagnóstica', 'Baixa'),
+    (2, 'LOG-SA1', 'Pseudocódigo e fluxograma do fechamento do turno',
+     ['LOG-CB01', 'LOG-CB04'], ['1.2.1', '1.3'],
+     'Exposição dialogada; atividade prática',
+     'Desenhar no draw.io o fluxograma do fechamento do turno',
+     'Fluxograma (versão 1)', 'Formativa (lista de verificação do fluxograma)', 'Baixa'),
+    (3, 'LOG-SA1', 'Do algoritmo ao programa: linguagens, .NET e Visual Studio',
+     ['LOG-CB13', 'LOG-CB09'], ['2', '2.1', '2.2', '2.3', '2.3.1', '2.3.2', '4', '4.1', '4.3'],
+     'Exposição dialogada; demonstração; atividade prática guiada',
+     'Criar, compilar e executar o primeiro projeto console (Visual Studio e .NET CLI)',
+     'Programa de boas-vindas do turno executando', 'Formativa (observação)', 'Média'),
+    (4, 'LOG-SA1', 'Variáveis, tipos e cálculos do turno — entrega da SA1',
+     ['LOG-CB05', 'LOG-CB06', 'LOG-CB12', 'LOG-CB09', 'LOG-CB13', 'LOG-CS01'],
+     ['3', '3.1', '3.2', '3.3', '3.3.1', '3.3.2'],
+     'Exposição dialogada; atividade prática; avaliação prática',
+     'Implementar e testar os quatro indicadores do turno',
+     'Programa da SA1 e tabela de casos de teste', 'Somativa da SA1 (prova prática) e autoavaliação', 'Média'),
+    (5, 'LOG-SA2', 'Git local: versionando o trabalho; apresentação da SA2',
+     ['LOG-CB14', 'LOG-CB02', 'LOG-CB12'],
+     ['6', '6.1', '6.2', '6.2.1', '6.2.2', '6.2.3', '6.2.4', '6.2.5', '6.2.6'],
+     'Exposição dialogada; atividade prática guiada',
+     'Versionar a solução da SA1 e registrar os primeiros commits; ler o contexto da P-07',
+     'Repositório local com commits', 'Formativa (git log)', 'Média'),
+    (6, 'LOG-SA2', 'Decisões: if/else, operadores lógicos e tabela-verdade',
+     ['LOG-CB02', 'LOG-CB07', 'LOG-CB08', 'LOG-CB04'], ['1.2.2', '1.3', '3.3.3', '3.4', '3.4.1', '3.4.2'],
+     'Exposição dialogada; gameficação (tabela-verdade); atividade prática',
+     'Montar a tabela-verdade e o fluxograma com decisões da regra da P-07',
+     'Fluxograma com decisões', 'Formativa', 'Média'),
+    (7, 'LOG-SA2', 'Decisões encadeadas, teste de mesa e depuração',
+     ['LOG-CB08', 'LOG-CB09', 'LOG-CB13'], ['3.4.3', '4.3'],
+     'Demonstração; atividade prática; desafio',
+     'Implementar o classificador e depurar a versão defeituosa',
+     'Teste de mesa e relato do defeito', 'Formativa', 'Média'),
+    (8, 'LOG-SA2', 'Entrega da SA2: classificador da P-07',
+     ['LOG-CB02', 'LOG-CB07', 'LOG-CB08', 'LOG-CB09', 'LOG-CB14', 'LOG-CS02'], ['3.4', '6.2'],
+     'Atividade prática; avaliação prática; feedback',
+     'Finalizar, testar com a bateria e entregar com o histórico de commits',
+     'Programa da SA2 e git log', 'Somativa da SA2 (prova prática) e autoavaliação', 'Média'),
+    (9, 'LOG-SA3', 'Projeto Monitor de Turno: planejamento e laço while',
+     ['LOG-CB03', 'LOG-CB09'], ['1.2.3', '3.5', '3.5.2'],
+     'Exposição dialogada; trabalho em grupo (planejamento); atividade prática',
+     'Planejar as etapas no Kanban e criar o menu com validação de entrada',
+     'Quadro de etapas e menu funcionando', 'Formativa', 'Média'),
+    (10, 'LOG-SA3', 'Laço for, contadores e acumuladores — Etapa 1',
+     ['LOG-CB03', 'LOG-CB06'], ['3.5', '3.5.1'],
+     'Atividade prática; desafio',
+     'Calcular média, máxima e mínima de leituras digitadas',
+     'Etapa 1 do projeto', 'Formativa (portfólio, etapa 1)', 'Média'),
+    (11, 'LOG-SA3', 'Vetores: as leituras do turno',
+     ['LOG-CB10', 'LOG-CB03'], ['3.6'],
+     'Exposição dialogada; atividade prática',
+     'Armazenar as leituras em vetor, buscar extremos e contar alertas',
+     'Funções de estatística com vetores', 'Formativa', 'Média'),
+    (12, 'LOG-SA3', 'Matrizes: máquinas × horas — Etapa 2',
+     ['LOG-CB10', 'LOG-CB12'], ['3.7'],
+     'Atividade prática; desafio',
+     'Montar a tabela máquina × hora com totais por linha e coluna',
+     'Etapa 2 do projeto', 'Formativa (portfólio, etapa 2)', 'Alta'),
+    (13, 'LOG-SA3', 'Lendo o arquivo do coletor (CSV) e gerenciando dependências',
+     ['LOG-CB12', 'LOG-CB09', 'LOG-CB13'], ['4.2', '5', '5.2'],
+     'Demonstração; atividade prática guiada',
+     'Ler leituras_turno.csv, converter valores e tratar arquivo ausente',
+     'Leitura do CSV funcionando', 'Formativa', 'Alta'),
+    (14, 'LOG-SA3', 'Gerando o relatório e limpando o código — Etapa 3',
+     ['LOG-CB11', 'LOG-CB09'], ['3.8', '5.1'],
+     'Exposição dialogada; atividade prática; revisão em pares',
+     'Gravar relatorio_turno.txt e refatorar em métodos com nomes claros',
+     'Etapa 3 do projeto', 'Formativa (portfólio, etapa 3)', 'Alta'),
+    (15, 'LOG-SA3', 'Versionamento em nuvem: publicando no GitHub',
+     ['LOG-CB14', 'LOG-CB11'], ['7', '7.1', '7.1.1'],
+     'Demonstração; atividade prática guiada',
+     'Criar o repositório remoto, enviar o histórico e escrever o README',
+     'Repositório publicado', 'Formativa', 'Média'),
+    (16, 'LOG-SA3', 'Entrega e apresentação do Monitor de Turno — Etapa 4',
+     ['LOG-CB03', 'LOG-CB10', 'LOG-CB11', 'LOG-CB14', 'LOG-CB09', 'LOG-CS04'], ['3.5', '3.6', '3.7', '3.8', '5'],
+     'Seminário (apresentações); avaliação prática',
+     'Apresentar o produto e executar com os dados de teste',
+     'Produto final e apresentação', 'Somativa da SA3 (portfólio e prova prática) e autoavaliação', 'Alta'),
+    (17, 'LOG-SA4', 'Estudo de caso: a semana perdida',
+     ['LOG-CB14', 'LOG-CB09', 'LOG-CS03'], ['6.1', '7', '7.1', '7.1.1', '7.1.2', '7.1.3'],
+     'Estudo de caso; trabalho em grupo; pesquisa orientada',
+     'Analisar causas e comparar GitHub, Bitbucket e Azure Repos',
+     'Quadro de análise do caso', 'Formativa', 'Média'),
+    (18, 'LOG-SA4', 'Branches e pull requests com revisão de código',
+     ['LOG-CB14', 'LOG-CB11'], ['7.2', '3.8'],
+     'Demonstração; trabalho em grupo; revisão em pares',
+     'Abrir, revisar e mesclar pull requests no repositório da equipe',
+     'Pull requests revisados', 'Formativa', 'Média'),
+    (19, 'LOG-SA4', 'Conflitos: provocar, entender e resolver',
+     ['LOG-CB14', 'LOG-CB13'], ['7.3'],
+     'Demonstração; atividade prática; trabalho em grupo',
+     'Resolver o conflito provocado e iniciar o parecer técnico',
+     'Commit de mesclagem e rascunho do parecer', 'Formativa', 'Média'),
+    (20, 'LOG-SA4', 'Parecer técnico, recuperação e fechamento da UC',
+     ['LOG-CB14', 'LOG-CB09', 'LOG-CS03'], ['7.2', '7.3'],
+     'Painel temático; atividade prática; recuperação',
+     'Entregar o parecer e o acordo de equipe; plantão de recuperação e desafio complementar',
+     'Parecer técnico e acordo de trabalho', 'Somativa da SA4; recuperação paralela; autoavaliação da UC', 'Média'),
+]
+
+# Composição proposta da menção da UC, proporcional às horas de cada SA. A conversão em nota ou conceito e o
+# critério de aprovação dependem do Regimento Comum do SENAI-SP (PC p. 69), ainda não disponibilizado.
+PESOS_SA = {'LOG-SA1': 20, 'LOG-SA2': 20, 'LOG-SA3': 40, 'LOG-SA4': 20}
+
+# Aprovação do docente responsável (Etapa 4 do briefing). Registro de 15/12/2026, resposta "Sim aprovo" ao plano v0.2
+# apresentado com as quatro decisões abaixo. A ciência das coordenações técnica e pedagógica segue pendente (PEN-13).
+APROVACAO_PLANO = {
+    'data': (2026, 12, 15), 'responsavel': 'Docente responsável', 'versao_plano': 'v0.2', 'versao_sas': 'v0.1',
+    'parecer': ('Aprovado sem ajustes: 4 SAs e estratégias; Visual Studio 2026 Community como IDE principal '
+                '(VS Code como alternativa); pesos 20/20/40/20; mesma empresa fictícia em todas as SAs. '
+                'Ciência das coordenações pendente (PEN-13).'),
+}
+
+
+# Produção das aulas (Etapa 5 do briefing). Uma entrada por aula produzida; as demais seguem "Não iniciado".
+# Status de produção conforme o briefing; nenhuma aula recebe "Aprovado" sem o registro da validação do responsável.
+# 'atividades': (nº, tipo da seção F do briefing, descrição, capacidades). 'materiais': observação por tipo de material
+# (DimTipoMaterial); 'nao_aplicavel': tipos que não se aplicam à aula, com o motivo.
+PRODUCAO_AULAS = {
+    1: {
+        'status': 'Aprovado', 'versao': 'v0.3', 'data': (2026, 12, 17), 'responsavel': 'Equipe (Claude)',
+        # Histórico de validação da aula, em ordem: (versão, data, status, responsável, parecer).
+        'validacoes': [
+            ('v0.1', (2026, 12, 15), 'Aguardando validação', None, None),
+            ('v0.1', (2026, 12, 15), 'Necessita ajustes', 'Docente responsável',
+             '"Achei muito complexo para primeira aula, tem que ser algo mais simples para os alunos." Pontos marcados: '
+             'contas do desafio, muitos conceitos, etapas e atividades, diagnóstica longa. Caminho escolhido: cotidiano e '
+             'fábrica. Pedido adicional: "Quero ferramentas para desenvolver e o que for proposto já desenvolvido para ter '
+             'material de embasamento."'),
+            ('v0.2', (2026, 12, 17), 'Aguardando validação', None, None),
+            ('v0.2', (2026, 12, 17), 'Necessita ajustes', 'Docente responsável',
+             'Exemplos aprovados. Pedidos: "Quero mais exemplos do cotidiano dos alunos relacionado praticar um esporte, '
+             'jogar videogame"; nos slides, uma sequência didática com cada atividade mostrando o que vai ser ensinado, a '
+             'ferramenta a ser utilizada e o que esperar do aluno; tutorial para o docente aplicar e conduzir a aula.'),
+            ('v0.3', (2026, 12, 17), 'Aguardando validação', None, None),
+            ('v0.3', (2026, 12, 17), 'Aprovado', 'Docente responsável', 'Aprovado sem ajustes ("Aprovo a v0.3").'),
+        ],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Preciso ou ambíguo?', ['LOG-CB01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica "Só faço o que está escrito"', ['LOG-CB01']),
+            (3, 'Atividade prática guiada', 'AT03 — No draw.io: o café da equipe', ['LOG-CB01']),
+            (4, 'Atividade individual', 'AT04 — Setup da prensa: pôr os passos em ordem', ['LOG-CB01']),
+            (5, 'Desafio profissional', 'AT05 — O diagrama das peças boas (draw.io)', ['LOG-CB01', 'LOG-CB09']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O percentual de refugo', ['LOG-CB09']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Peças boas com as caixas prontas',
+             ['LOG-CB01', 'LOG-CB09']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf. Guia do draw.io com 12 telas reais em '
+                      '../Ferramentas/Guia_drawio (md e pdf)',
+            'MAT-03': '40 slides em sequência didática (abertura de cada atividade: o que vai ser ensinado, ferramenta, o que '
+                      'esperar do aluno), com notas; Apresentacao.pdf (sem notas) para os alunos; gerado por '
+                      '_fontes/slides_log_a001.js',
+            'MAT-04': 'AT01 a AT07, ficha do turno e folha do setup, em .md e .pdf; 7 arquivos .drawio prontos '
+                      '(4 exemplos resolvidos, entre eles esporte e videogame, e 3 arquivos iniciais)',
+            'MAT-06': 'Avaliação diagnóstica de 20 min (.md e .pdf) e critérios e instrumentos da aula',
+            'MAT-07': 'Gabarito com as soluções prontas no draw.io (AT03, AT05/AT07, AT06) e as imagens',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com telas do draw.io; figuras da AT02, registro da diagnóstica (.xlsx, fórmulas testadas) e '
+                      'demonstração em C# testada',
+        },
+        'nao_aplicavel': {
+            'MAT-05': 'Sem código-fonte para o aluno nesta aula (C# começa na Aula 3); o algoritmo é desenhado no '
+                      'draw.io (Atividades/drawio). Ver Codigo_Fonte/LEIA-ME.md.',
+        },
+    },
+    2: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 18), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 18), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 18), 'Aprovado', 'Docente responsável', 'Aprovado sem ajustes ("Aprovo a v0.1").')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Qual é o símbolo?', ['LOG-CB04']),
+            (2, 'Atividade prática guiada', 'AT02 — Transformar em fluxograma (draw.io)', ['LOG-CB04']),
+            (3, 'Atividade individual', 'AT03 — Pseudocódigo da pontuação no videogame (Bloco de Notas)', ['LOG-CB01']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Caça aos erros: inspeção da primeira peça',
+             ['LOG-CB01', 'LOG-CB04']),
+            (5, 'Desafio profissional', 'AT05 — Fluxograma e pseudocódigo do fechamento do turno (versão 1)',
+             ['LOG-CB01', 'LOG-CB04']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — As quatro contas do turno', ['LOG-CB01', 'LOG-CB04']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Fechamento do turno com os símbolos prontos',
+             ['LOG-CB01', 'LOG-CB04']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf. Guia do draw.io com a nova seção 11 (símbolos)',
+            'MAT-03': '31 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para '
+                      'os alunos; gerado por _fontes/slides_log_a002.js',
+            'MAT-04': 'AT01 a AT07 e ficha do turno, em .md e .pdf; 7 arquivos .drawio (legenda, 2 exemplos, 4 '
+                      'iniciais) e 3 pseudocódigos .txt (2 exemplos, 1 com lacunas)',
+            'MAT-06': 'Critérios e instrumentos da aula (lista de verificação C1 a C4)',
+            'MAT-07': 'Gabarito com as soluções prontas no draw.io e em .txt (AT02 a AT07) e as imagens',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com telas do draw.io',
+        },
+        'nao_aplicavel': {
+            'MAT-05': 'Sem código-fonte para o aluno (C# começa na Aula 3); fluxograma no draw.io e pseudocódigo no '
+                      'Bloco de Notas. Ver Codigo_Fonte/LEIA-ME.md.',
+        },
+    },
+    3: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 18), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 18), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 18), 'Aprovado', 'Docente responsável', 'Aprovado sem ajustes ("Aprovo a v0.1").')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Compilada ou interpretada?', ['LOG-CB09']),
+            (2, 'Atividade prática guiada', 'AT02 — Meu primeiro projeto no Visual Studio', ['LOG-CB13']),
+            (3, 'Atividade individual', 'AT03 — O placar do jogo (Visual Studio)', ['LOG-CB09', 'LOG-CB13']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Caça aos erros: o aviso da linha de estampagem', ['LOG-CB13']),
+            (5, 'Desafio profissional', 'AT05 — A tela de boas-vindas do fechamento do turno (Visual Studio)',
+             ['LOG-CB13', 'LOG-CB09']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O placar pelo terminal (dotnet new e dotnet run)',
+             ['LOG-CB13']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Boas-vindas com lacunas',
+             ['LOG-CB13', 'LOG-CB09']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf. Novo Guia do Visual Studio com 11 telas reais em '
+                      '../Ferramentas/Guia_Visual_Studio (md e pdf)',
+            'MAT-03': '37 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para '
+                      'os alunos; gerado por _fontes/slides_log_a003.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com as telas esperadas (capturas reais do console)',
+            'MAT-05': '4 projetos C# (.NET 10) para o aluno: 2 exemplos resolvidos (videogame e esporte) e 2 iniciais '
+                      '(AT04 com erros, AT07 com lacunas); compilados em 18/12/2026; gerados por _fontes/codigo_a003.py',
+            'MAT-06': 'Critérios e instrumentos da aula (lista de verificação C1 a C4 e registro rápido da turma)',
+            'MAT-07': 'Gabarito com 4 projetos de solução (AT03, AT04, AT05, AT07) compilados e executados, e as telas '
+                      'reais',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com as telas do Visual Studio e do '
+                      'Terminal; projeto da demonstração',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, a pasta '
+                         '`Codigo_Fonte` (projetos C#), `Apresentacao.pdf` (só os slides), `Referencias.md` e o Guia do '
+                         'Visual Studio (`../Ferramentas/Guia_Visual_Studio.pdf`). São do docente: `Plano_de_Aula.md`, '
+                         '`Apresentacao.pptx` (as anotações do apresentador trazem respostas), `Avaliacao/` (lista de '
+                         'verificação e registro da turma) e `Material_do_Docente/`; os gabaritos '
+                         '(`Material_do_Docente/Gabaritos/`) e o projeto da demonstração não acompanham o material do '
+                         'aluno.'),
+    },
+    4: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da prova (valores esperados na tabela, '
+                        'consulta ao material, interpretação do CR03, AT07 com os mesmos critérios).')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Que tipo de variável?', ['LOG-CB05', 'LOG-CB12']),
+            (2, 'Atividade prática guiada', 'AT02 — O aproveitamento no futsal (Visual Studio)', ['LOG-CB06', 'LOG-CB12']),
+            (3, 'Atividade individual', 'AT03 — A pontuação na corrida do videogame (Visual Studio)',
+             ['LOG-CB05', 'LOG-CB06', 'LOG-CB12']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Caça aos erros de cálculo: a campanha do time',
+             ['LOG-CB06', 'LOG-CB09']),
+            (5, 'Desafio profissional', 'AT05 — Prova prática da SA1: o fechamento do turno (Visual Studio)',
+             ['LOG-CB05', 'LOG-CB06', 'LOG-CB09', 'LOG-CB12', 'LOG-CB13', 'LOG-CS01']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — E se a linha ficou parada o turno todo?',
+             ['LOG-CB09']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da entrega passo a passo',
+             ['LOG-CB05', 'LOG-CB06', 'LOG-CB09', 'LOG-CB12', 'LOG-CB13', 'LOG-CS01']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com 3 exemplos resolvidos (videogame e esporte) e '
+                      'telas reais do Visual Studio. Guia do Visual Studio da Aula 3, sem alteração',
+            'MAT-03': '42 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para '
+                      'os alunos; sem o código da solução da prova; gerado por _fontes/slides_log_a004.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = prova prática da SA1, com a tabela de casos de teste) e a '
+                      'folha de autoavaliação da SA1',
+            'MAT-05': '4 projetos C# (.NET 10) para o aluno: 3 exemplos resolvidos (personagem, basquete, corrida) e o '
+                      'inicial da AT04 (compila, com 2 erros de cálculo), mais SA1_ponto_de_partida.txt; compilados em '
+                      '18/12/2026 e 22/12/2026; gerados por _fontes/codigo_a004.py',
+            'MAT-06': 'Critérios e instrumentos da SA1 (lista de verificação da prova, lista do fluxograma, rubrica do '
+                      'CR06, registro vazio) e o caso da recuperação paralela (setor de embalagem), em .md e .pdf',
+            'MAT-07': 'Gabarito com 5 projetos de solução (AT02, AT03, AT04, SA1, recuperação) compilados e executados, '
+                      'saídas reais e tabela de erros típicos conferida',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com as telas do Visual Studio e a '
+                      'condução da prova',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/` (caderno de '
+                         'atividades e folha de autoavaliação), a pasta `Codigo_Fonte` (projetos C#), '
+                         '`Apresentacao.pdf` (só os slides), `Referencias.md` e o Guia do Visual Studio '
+                         '(`../Ferramentas/Guia_Visual_Studio.pdf`). São do docente: `Plano_de_Aula.md`, '
+                         '`Apresentacao.pptx` (as anotações do apresentador trazem respostas), `Avaliacao/` (listas, '
+                         'rubrica e registro da SA1) e `Material_do_Docente/`; os gabaritos '
+                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno. O caso da recuperação '
+                         '(`Avaliacao/Recuperacao_SA1_Embalagem.pdf`) é entregue só aos alunos que precisam dela.'),
+    },
+    5: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (git config sem '
+                        '--global, LOG-CS02 sem nível na Aula 5, casos de dúvida de R1 a R6, commits no Terminal, '
+                        'AT05 no papel).')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Cópias, servidor ou Git?', ['LOG-CB14']),
+            (2, 'Atividade prática guiada', 'AT02 — O treino de Git com a ficha do jogador (Terminal)', ['LOG-CB14']),
+            (3, 'Atividade individual', 'AT03 — A SA1 sob controle de versão (Terminal e Visual Studio)', ['LOG-CB14']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O repositório do colega (Terminal)', ['LOG-CB14']),
+            (5, 'Desafio profissional', 'AT05 — Desafio da SA2: a tabela das faixas da P-07 (papel)',
+             ['LOG-CB02', 'LOG-CB12', 'LOG-CS02']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O que mudou? (git diff)', ['LOG-CB14']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT03 com as telas esperadas',
+             ['LOG-CB14']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o exemplo resolvido do placar do futsal e o '
+                      'histórico real. Novo Guia do Git com 12 telas reais do Terminal e 2 do Visual Studio em '
+                      '../Ferramentas/Guia_Git (md e pdf)',
+            'MAT-03': '43 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para '
+                      'os alunos; tabela de correção da AT05 vazia (preenchida ao vivo); gerado por '
+                      '_fontes/slides_log_a005.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2 no papel), com o semáforo de autoavaliação',
+            'MAT-05': '3 projetos para o aluno: TreinoGit_FichaJogador (sem repositório), Exemplo_PlacarFutsal '
+                      '(repositório com 3 commits) e AT04_RepositorioDoColega (4 commits e trabalho pendente); 6 '
+                      'roteiros testados com o Git 2.51.2 e o .NET 10 em 22/12/2026; gerados por _fontes/codigo_a005.py',
+            'MAT-06': 'Critérios e instrumentos da aula (lista de verificação R1 a R6 do repositório, conferência da '
+                      'AT05, observação do pensamento analítico sem nível, semáforo, devolutiva da SA1, registro vazio)',
+            'MAT-07': 'Gabarito com as saídas reais do Git de todas as atividades, as correções testadas (bin e obj no '
+                      'commit, git init na pasta errada) e o repositório do treino concluído',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com as telas reais do Terminal e do Visual '
+                      'Studio, a demonstração com as saídas do Git e a conferência do laboratório; projeto da '
+                      'demonstração',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, a pasta '
+                         '`Codigo_Fonte` em `.zip` (os repositórios prontos levam a pasta escondida `.git`), '
+                         '`Apresentacao.pdf` (só os slides), `Referencias.md` e o Guia do Git '
+                         '(`../Ferramentas/Guia_Git.pdf`). São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as '
+                         'anotações do apresentador trazem respostas), `Avaliacao/` (lista R1 a R6, observação e '
+                         'registro) e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                         'acompanham o material do aluno. A recuperação da SA1 '
+                         '(`../Aula_004/Avaliacao/Recuperacao_SA1_Embalagem.pdf`) é entregue só aos alunos que precisam '
+                         'dela.'),
+    },
+}
+
+
+def conferir(ementa_log):
+    """Confere horas, cobertura de capacidades e de conhecimentos da proposta contra a ementa oficial."""
+    from plano_oficial import id_capacidade
+    erros = []
+    if sum(s['horas'] for s in SAS) != 75:
+        erros.append('Soma das SAs diferente de 75 h')
+    if len(AULAS) * DURACAO_MIN != 75 * 60:
+        erros.append(f'{len(AULAS)} aulas × {DURACAO_MIN} min ≠ 75 h')
+    for s in SAS:
+        n = s['aulas'][1] - s['aulas'][0] + 1
+        if n * DURACAO_MIN != s['horas'] * 60:
+            erros.append(f"{s['id']}: {n} aulas não somam {s['horas']} h")
+    oficiais_cap = {id_capacidade('LOG', c) for c in ementa_log['capacidades']}
+    oficiais_con = {c['codigo'] for c in ementa_log['conhecimentos']}
+    usadas_cap = {c for a in AULAS for c in a[3]} | {c for s in SAS for c in s['capacidades'] + s['socio']}
+    usadas_con = {c for a in AULAS for c in a[4]} | {c for s in SAS for c in s['conhecimentos']}
+    for c in sorted(usadas_cap - oficiais_cap):
+        erros.append(f'Capacidade inexistente na ementa: {c}')
+    for c in sorted(usadas_con - oficiais_con):
+        erros.append(f'Conhecimento inexistente na ementa: {c}')
+    for c in sorted(oficiais_cap - usadas_cap):
+        erros.append(f'Capacidade sem cobertura: {c}')
+    for c in sorted(oficiais_con - usadas_con):
+        erros.append(f'Conhecimento sem cobertura: {c}')
+    for a in AULAS:
+        sa = next(s for s in SAS if s['id'] == a[1])
+        if not sa['aulas'][0] <= a[0] <= sa['aulas'][1]:
+            erros.append(f'Aula {a[0]} fora do intervalo de {a[1]}')
+    if sum(PESOS_SA.values()) != 100:
+        erros.append('Pesos das SAs não somam 100')
+    return erros
+
+
+if __name__ == '__main__':
+    import plano_oficial
+    e = conferir(plano_oficial.carregar_ementas()['LOG'])
+    print('Proposta de LOG conferida: horas, capacidades e conhecimentos cobertos.' if not e else '\n'.join(e))

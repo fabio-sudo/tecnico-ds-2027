@@ -1,0 +1,296 @@
+# Guia do Git — passo a passo com telas reais
+
+**Lógica de Programação e Algoritmos (LOG) · Técnico em Desenvolvimento de Sistemas · SENAI**
+Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2.6 (Plano de Curso, p. 30).
+
+> **Sobre as telas.** Todas as telas deste guia são **reais**: comandos executados em 22/12/2026 no PowerShell, dentro do Terminal do Windows, com o Git 2.51.2 para Windows e o .NET 10. Para fazer as telas, a pasta `LOG` foi colocada na unidade `L:`; no laboratório, o caminho começa onde você criou a sua pasta `LOG`. A aluna das telas, Ana Souza, é **fictícia**, e o e-mail usa o domínio `example.com`, reservado para exemplos. Duas partes foram cobertas com uma faixa cinza: o caminho da pasta de rascunho e o nome do computador.
+>
+> **O código de cada commit vai ser diferente no seu computador** (por exemplo, `3e07225`). Ele depende do autor, da data e da hora.
+
+## Sumário
+
+1. Abrir o Terminal na pasta do projeto
+2. Conferir se o Git está instalado
+3. Criar o repositório: `git init`
+4. Ver o estado: `git status`
+5. Preparar os arquivos: `git add`
+6. Dizer quem é você: `git config`
+7. Gravar a versão: `git commit`
+8. Ver o histórico: `git log`
+9. O segundo commit: o ciclo do dia a dia
+10. Ignorar as pastas `bin` e `obj`: o arquivo `.gitignore`
+11. Ver o que mudou: `git diff`
+12. Versionar uma solução do Visual Studio (a SA1)
+13. O Git dentro do Visual Studio
+14. As mensagens do Git, traduzidas
+15. Problemas comuns e como resolver
+16. Cartão de comandos
+
+---
+
+## 1. Abrir o Terminal na pasta do projeto
+
+O Git é usado por **comandos** digitados no Terminal. Cada comando age na **pasta onde o Terminal está**. Por isso, o primeiro passo é sempre ir para a pasta do projeto.
+
+**Jeito 1 — pelo Explorador de Arquivos (Windows 11).** Abra a pasta do projeto, clique com o botão direito numa área vazia e escolha **Abrir no Terminal**. *(Confira no laboratório: o item depende da versão do Windows e do Terminal instalados, pendência PEN-05.)*
+
+**Jeito 2 — com o comando `cd`.** Abra o Terminal e digite `cd` seguido do caminho da pasta. Exemplo:
+
+```powershell
+cd C:\Users\aluno\Documents\LOG\Aula05\TreinoGit_FichaJogador
+```
+
+Confira o caminho no começo da linha (o *prompt*). Nas telas deste guia ele aparece assim:
+
+```text
+PS L:\LOG\Aula05\TreinoGit_FichaJogador>
+```
+
+**Dica:** digite as primeiras letras do nome de uma pasta e aperte **Tab**. O Terminal completa o nome.
+
+## 2. Conferir se o Git está instalado
+
+```powershell
+git --version
+```
+
+O Terminal responde com a versão, por exemplo `git version 2.51.2.windows.1`. Se aparecer que o comando `git` não foi reconhecido, o Git não está instalado: avise o docente.
+
+## 3. Criar o repositório: `git init`
+
+```powershell
+git init
+```
+
+O `git init` cria a pasta escondida `.git` dentro da pasta do projeto. É nela que o Git guarda o histórico. **Faça o `git init` uma vez só por projeto**, na pasta do projeto.
+
+![git --version, git init e git status no projeto do treino](img/git_01_init_status.png)
+
+A resposta `Initialized empty Git repository in ...` quer dizer "repositório Git vazio criado em ...".
+
+> Não apague a pasta `.git`. Sem ela, o projeto continua, mas o histórico some.
+
+## 4. Ver o estado: `git status`
+
+```powershell
+git status
+```
+
+O `git status` não muda nada: ele só **mostra** como estão os arquivos. Use sempre que tiver dúvida. Na tela da seção 3:
+
+- `On branch master`: você está no ramo principal, chamado `master` (em alguns computadores aparece `main`; para esta UC tanto faz);
+- `No commits yet`: ainda não há nenhuma versão gravada;
+- `Untracked files`, em **vermelho**: arquivos que o Git ainda não acompanha.
+
+## 5. Preparar os arquivos: `git add`
+
+```powershell
+git add .
+```
+
+O `git add` coloca os arquivos na **área de preparação**: é como separar o que vai entrar na próxima foto do projeto. O ponto (`.`) quer dizer "todos os arquivos desta pasta". Para um arquivo só, escreva o nome: `git add Program.cs`.
+
+O `git add` não mostra nenhuma mensagem quando dá certo.
+
+## 6. Dizer quem é você: `git config`
+
+Todo commit guarda o **nome e o e-mail de quem fez**. Se o Git ainda não sabe quem é você, o primeiro commit **não é gravado**:
+
+![O commit sem identidade: Author identity unknown](img/git_02_commit_sem_identidade.png)
+
+A mensagem `Author identity unknown` quer dizer "identidade do autor desconhecida". Resolva com dois comandos, **dentro da pasta do projeto**, com o seu nome e o seu e-mail:
+
+```powershell
+git config user.name "Ana Souza"
+git config user.email "ana.souza@example.com"
+```
+
+**Por que sem `--global`?** O Git sugere `--global`, que vale para todos os projetos daquele usuário do Windows. No laboratório, o computador é usado por várias turmas: com `--global`, o próximo aluno faria commits com o **seu** nome. Sem `--global`, a configuração vale **só para este repositório**. Por isso, faça o `git config` em **cada projeto novo** (é a última linha da mensagem: *Omit --global to set the identity only in this repository*).
+
+No seu computador de casa, se só você usa, pode usar `--global` uma vez.
+
+## 7. Gravar a versão: `git commit`
+
+```powershell
+git commit -m "Primeira versão da ficha do jogador"
+```
+
+O **commit** grava uma versão do projeto com uma **mensagem** que diz o que foi feito. O `-m` vem de *message*. A mensagem vai entre aspas.
+
+![git config, git status, o primeiro commit e o git log](img/git_03_config_primeiro_commit.png)
+
+Repare na tela:
+
+- depois do `git add`, o `git status` mostra `Changes to be committed` e os arquivos em **verde** (`new file`): estão preparados;
+- o commit responde com o ramo, o **código do commit** (`3e07225`), a mensagem e quantos arquivos e linhas entraram: `2 files changed, 18 insertions(+)`.
+
+**Uma boa mensagem** diz **o que mudou**, começa com um verbo e cabe em uma linha: "Mostra a fase atual", "Corrige a conta dos pontos". Mensagens como "asdf", "mudanças" ou "arrumei" não ajudam ninguém a achar uma versão depois.
+
+## 8. Ver o histórico: `git log`
+
+```powershell
+git log
+```
+
+Mostra os commits do **mais novo** para o mais antigo: o código completo do commit, o autor (`Author`), a data (`Date`) e a mensagem. Está na parte de baixo da tela da seção 7.
+
+Para ver um commit por linha:
+
+```powershell
+git log --oneline
+```
+
+> Se o histórico for grande, o `git log` mostra uma página por vez, com `:` no pé da tela. Use as setas para rolar e aperte **q** para sair.
+
+## 9. O segundo commit: o ciclo do dia a dia
+
+Depois do primeiro commit, o trabalho segue sempre o mesmo ciclo:
+
+1. **mude** o código (no Bloco de Notas ou no Visual Studio) e **salve** o arquivo;
+2. `git status`: o arquivo aparece como `modified` (modificado), em vermelho;
+3. `git add Program.cs`;
+4. `git commit -m "mensagem que diz o que mudou"`;
+5. `git log --oneline`: confira a nova linha no topo.
+
+![O segundo commit: modified, add, commit e git log --oneline](img/git_04_segundo_commit.png)
+
+A palavra `HEAD -> master` marca a versão em que você está agora.
+
+## 10. Ignorar as pastas `bin` e `obj`: o arquivo `.gitignore`
+
+Quando você executa o programa (`dotnet run` ou **F5** no Visual Studio), o .NET cria as pastas `bin` e `obj` com os arquivos compilados. Elas mudam a cada execução e **não devem** entrar no repositório: qualquer um pode criá-las de novo compilando o código.
+
+O arquivo `.gitignore` diz ao Git o que ele deve ignorar. O .NET já tem um pronto para projetos C#:
+
+```powershell
+dotnet new gitignore
+```
+
+![bin e obj aparecem no status; depois do dotnet new gitignore, só o .gitignore](img/git_05_bin_obj_gitignore.png)
+
+Antes do `.gitignore`, o `git status` mostrava `bin/` e `obj/`. Depois, mostra só o `.gitignore`. Grave o `.gitignore` em um commit:
+
+![O commit do .gitignore](img/git_06_terceiro_commit.png)
+
+> **Faça o `.gitignore` antes do primeiro `git add .`** sempre que puder. Se `bin` e `obj` já entraram num commit, veja a seção 15.
+
+## 11. Ver o que mudou: `git diff`
+
+Antes do `git add`, o `git diff` mostra **o que mudou** desde o último commit:
+
+```powershell
+git diff
+```
+
+![git diff: a linha das moedas antes (vermelho) e depois (verde)](img/git_07_diff.png)
+
+- a linha com `-`, em **vermelho**, é como estava;
+- a linha com `+`, em **verde**, é como ficou;
+- as linhas sem sinal são o entorno, sem mudança.
+
+## 12. Versionar uma solução do Visual Studio (a SA1)
+
+Quando o Visual Studio cria um projeto, ele faz duas pastas com o mesmo nome:
+
+```text
+LOG\Aula04\SA1_FechamentoTurno\                  <- pasta da SOLUÇÃO: o repositório fica aqui
+    SA1_FechamentoTurno.slnx                     <- arquivo da solução
+    SA1_FechamentoTurno\                         <- pasta do PROJETO
+        Program.cs
+        SA1_FechamentoTurno.csproj
+```
+
+**Faça o `git init` na pasta de fora (a da solução)**, a que tem o arquivo `.slnx`. Assim, a solução e o projeto entram juntos.
+
+**Passo 1 — `git init` e `git status`.** Aparece também a pasta `.vs/`: o Visual Studio a cria para guardar as suas preferências (janelas abertas, posição do cursor). Ela não deve ir para o repositório.
+
+![git init e git status na pasta da solução: aparece .vs/](img/git_08_sa1_init_status.png)
+
+**Passo 2 — `.gitignore`.** O mesmo `dotnet new gitignore`, **na pasta da solução**. O `.vs/` some da lista.
+
+![Depois do .gitignore, o .vs/ some](img/git_09_sa1_gitignore.png)
+
+**Passo 3 — `git config`, `git add .`, `git status` e o primeiro commit.** Confira que entram 4 arquivos: `.gitignore`, a solução (`.slnx`), o `Program.cs` e o `.csproj`. Nada de `bin`, `obj` ou `.vs`.
+
+![O primeiro commit da SA1: 4 arquivos](img/git_10_sa1_primeiro_commit.png)
+
+**Passo 4 — mudanças no Visual Studio e novos commits.** Mude o código no Visual Studio, **salve** (Ctrl+S) e volte ao Terminal. O caminho mostrado pelo `git status` inclui a pasta do projeto: `SA1_FechamentoTurno/Program.cs`.
+
+![O segundo commit da SA1](img/git_11_sa1_segundo_commit.png)
+
+![O terceiro commit e o histórico da SA1](img/git_12_sa1_historico.png)
+
+## 13. O Git dentro do Visual Studio
+
+Quando a pasta da solução é um repositório, o Visual Studio mostra isso na **barra de status** (embaixo, à direita):
+
+- o número ao lado do ícone de commit (`3`) é a quantidade de commits do ramo;
+- o lápis com `0` é o número de arquivos modificados ainda sem commit;
+- `master` é o ramo atual.
+
+Clique no **lápis** para abrir a janela **Alterações do Git**. Ela mostra o ramo, o número de commits e o link **Exibir todas as confirmações** ("confirmação" é a tradução de *commit* usada no Visual Studio).
+
+![A janela Alterações do Git e a barra de status do Visual Studio 2026](img/vs_git_01_alteracoes_do_git.png)
+
+Clicando no **número de commits** da barra de status, abre um menu com **Exibir Todas As Confirmações**, que abre o histórico dentro do Visual Studio.
+
+![O menu do número de commits na barra de status](img/vs_git_02_menu_commits.png)
+
+> Telas do Visual Studio 2026 Enterprise em português, com a solução da SA1 depois dos três commits da seção 12. O laboratório usa a edição Community (PEN-05); a barra de status e a janela Alterações do Git são as mesmas. **A janela do histórico não foi capturada** para este guia: confira no laboratório.
+>
+> Nesta UC, os commits são feitos **pelo Terminal**. A janela do Visual Studio serve para **ver** o estado e o histórico.
+
+## 14. As mensagens do Git, traduzidas
+
+O Git das telas responde em inglês, como é comum no Git para Windows (confira no laboratório). As mensagens mais comuns:
+
+| Mensagem | Quer dizer |
+|---|---|
+| `Initialized empty Git repository in ...` | Repositório Git vazio criado em ... |
+| `On branch master` | No ramo `master` |
+| `No commits yet` | Ainda não há commits |
+| `Untracked files` | Arquivos não rastreados (o Git ainda não acompanha) |
+| `Changes to be committed` / `new file` | Mudanças preparadas para o commit / arquivo novo |
+| `Changes not staged for commit` / `modified` | Mudanças ainda não preparadas / arquivo modificado |
+| `nothing to commit, working tree clean` | Nada para gravar: tudo já está no último commit |
+| `nothing added to commit but untracked files present` | Nada preparado, mas há arquivos não rastreados |
+| `no changes added to commit` | Nenhuma mudança preparada (faltou o `git add`) |
+| `Author identity unknown` / `Please tell me who you are` | Autor desconhecido / diga quem você é (faça o `git config`) |
+| `1 file changed, 2 insertions(+), 1 deletion(-)` | 1 arquivo mudou, 2 linhas entraram e 1 saiu |
+| `fatal: not a git repository` | Esta pasta não é um repositório Git |
+
+## 15. Problemas comuns e como resolver
+
+| O que aparece | O que aconteceu | Como resolver |
+|---|---|---|
+| `fatal: not a git repository (or any of the parent directories): .git` | O Terminal não está na pasta do projeto, ou faltou o `git init` | Confira o caminho no *prompt*; use `cd` até a pasta certa. Se for um projeto novo, faça o `git init` |
+| `Author identity unknown` | Faltou o `git config` neste repositório | Faça os dois `git config` (seção 6) e repita o commit |
+| `no changes added to commit` | Faltou o `git add` | `git add .` e repita o commit |
+| `nothing to commit, working tree clean` | O arquivo não foi salvo, ou já está tudo gravado | Salve no editor (Ctrl+S) e rode `git status` de novo |
+| O commit abre uma tela de texto dentro do Terminal, com linhas começando por `~` ou `#` | Faltou o `-m "mensagem"`: o Git abriu um editor de texto para você escrever a mensagem (no Git para Windows, o padrão da instalação é o Vim; confira no laboratório, PEN-05) | No Vim: aperte **Esc**, digite `:q!` e aperte **Enter**. O commit é cancelado. Repita com `-m "mensagem"` |
+| O `git log` termina com `:` e não volta ao *prompt* | O histórico é maior que a tela | Aperte **q** |
+| `bin/`, `obj/` ou `.vs/` aparecem no `git status` | Falta o `.gitignore` | `dotnet new gitignore` na pasta do repositório |
+| `bin` e `obj` já entraram num commit | O `.gitignore` foi criado depois do `git add .` | Com o `.gitignore` já criado: `git rm -r --cached .`, depois `git add .` e `git commit -m "Tira as pastas bin e obj do repositório"` |
+| Fez `git init` na pasta errada (por exemplo, em `LOG` inteira) | Uma pasta `.git` foi criada no lugar errado | Chame o docente antes de apagar qualquer coisa |
+
+## 16. Cartão de comandos
+
+| Comando | Para quê | Quando |
+|---|---|---|
+| `git --version` | Conferir se o Git está instalado | Uma vez |
+| `git init` | Criar o repositório na pasta | Uma vez por projeto |
+| `git config user.name "Seu Nome"` | Dizer o seu nome | Uma vez por projeto (no laboratório) |
+| `git config user.email "seu@email"` | Dizer o seu e-mail | Uma vez por projeto (no laboratório) |
+| `dotnet new gitignore` | Criar o `.gitignore` de projetos C# | Uma vez por projeto, antes do primeiro `git add` |
+| `git status` | Ver o estado dos arquivos | Sempre que tiver dúvida |
+| `git add .` | Preparar todos os arquivos mudados | Antes de cada commit |
+| `git commit -m "mensagem"` | Gravar uma versão | A cada mudança que funciona |
+| `git log` / `git log --oneline` | Ver o histórico | Para conferir |
+| `git diff` | Ver o que mudou antes do `git add` | Antes do commit, para revisar |
+
+## Referências
+
+- CHACON, Scott; STRAUB, Ben. *Pro Git*. 2. ed. Apress, 2014. Versão em português, capítulos 1 e 2. Disponível em: <https://git-scm.com/book/pt-br/v2>. Acesso em: 22 dez. 2026.
+- GIT. *Reference* (documentação dos comandos `git init`, `git add`, `git status`, `git config`, `git commit`, `git log`, `git diff` e do arquivo `gitignore`). Disponível em: <https://git-scm.com/docs>. Acesso em: 22 dez. 2026.
+- MICROSOFT LEARN. *Sobre o Git no Visual Studio*. Disponível em: <https://learn.microsoft.com/pt-br/visualstudio/version-control/git-with-visual-studio>. Acesso em: 22 dez. 2026.
+- MICROSOFT LEARN. *Modelos padrão do .NET para 'dotnet new'* (modelo `gitignore`). Disponível em: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-new-sdk-templates>. Acesso em: 22 dez. 2026.
