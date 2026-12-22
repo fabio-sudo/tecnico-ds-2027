@@ -412,6 +412,37 @@ HISTORICO = [
     ['ALT-0027', date(2026, 12, 22), 'Aula 5 de LOG (LOG-A005) v0.1', 'Status de produção: Aprovado',
      'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
      'seção G do plano de aula', 'Docente responsável', 'v1.9'],
+    ['ALT-0028', date(2026, 12, 22), 'Repositório Git local do planejamento',
+     'Repositório Git local, sem servidor remoto: um commit por aula aprovada, etiquetas entrega-1, plano-LOG e '
+     'LOG-A001 a LOG-A005, e um ramo por aula em produção (aula-006). O que fica fora está no .gitignore e no LEIA-ME '
+     'da raiz', 'Pedido do docente em 22/12/2026, para seguir a sequência das aulas pelo Git', 'Equipe (Claude)',
+     'v2.0'],
+    ['ALT-0029', date(2026, 12, 22), '_fontes/telas_a005.py (captura das telas da Aula 5)',
+     'A identificação usada para mascarar as telas passou a vir de variáveis de ambiente; o nome do computador saiu '
+     'do script e do histórico do repositório', 'Privacidade. As telas e os arquivos da Aula 5 aprovada não mudaram',
+     'Equipe (Claude)', 'v2.0'],
+    ['ALT-0030', date(2026, 12, 22), 'Aula 6 de LOG (LOG-A006) v0.1',
+     'Produção da aula completa: plano, material teórico, 54 slides, caderno AT01 a AT07 com os cartões da AT01, '
+     'critérios e instrumentos, gabarito, guia do docente, 5 projetos e o ponto de partida da SA2 (15 programas '
+     'testados com o .NET 10 em 22/12/2026). Status de produção: Aguardando validação',
+     'Etapa 5 do briefing, após a aprovação da Aula 5. Recorte definido pelo docente em 22/12/2026: só CRÍTICO ou não; '
+     'cartões V/F por equipe; a recusa de leituras inválidas fica para a Aula 7', 'Equipe (Claude)', 'v2.0'],
+    ['ALT-0031', date(2026, 12, 22), 'Guias do draw.io, do Visual Studio e do Git (Ferramentas)',
+     'Seções novas, sem mudar as existentes: draw.io 12 (o losango e as saídas Sim e Não), Visual Studio 13 (o '
+     'projeto de inicialização) e Git 17 (um projeto novo na mesma solução), com telas reais de 22/12/2026; PDFs '
+     'regenerados. As telas novas do draw.io mostram mudanças da interface (seção Recentes, botão Mais formas); as '
+     'telas usadas nas Aulas 1 e 2 não foram trocadas',
+     'Necessário para a Aula 6 (conhecimentos 1.3 e 3.4.2, PC p. 29; código da SA2 no repositório da SA1). Os guias '
+     'também servem a aulas aprovadas: só houve acréscimos', 'Equipe (Claude)', 'v2.0'],
+    ['ALT-0032', date(2026, 12, 22), 'Referência do tutorial de fluxograma do draw.io',
+     'O endereço citado nas Aulas 1 e 2 agora redireciona para https://www.drawio.com/docs/getting-started/'
+     'basic-flowchart/ (conferido em 22/12/2026). A Aula 6 cita o endereço novo; as Aulas 1 e 2 aprovadas não foram '
+     'alteradas', 'Referência conferida na produção da Aula 6; o endereço antigo continua funcionando',
+     'Equipe (Claude)', 'v2.0'],
+    ['ALT-0033', date(2026, 12, 22), '_fontes/gerar_pdfs_aula.py',
+     'O conversor tira a barra invertida do | escapado nas tabelas (ex.: o operador ||) e imprime os cartões da '
+     'AT01 da Aula 6 em página quase inteira', 'Os .md das Aulas 1 a 5 e dos guias não têm | escapado: os PDFs deles '
+     'não mudam', 'Equipe (Claude)', 'v2.0'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

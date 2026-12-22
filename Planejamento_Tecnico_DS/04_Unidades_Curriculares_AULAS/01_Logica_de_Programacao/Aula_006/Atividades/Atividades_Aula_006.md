@@ -159,7 +159,7 @@ Execute os 5 casos e preencha a tabela.
 - **Tempo estimado:** 18 min (13 em dupla e 5 de correção).
 - **Recursos:** computador; Visual Studio; projeto `AT04_FimDePartida`; Material Teórico, seções 2 a 4 e 13.
 - **Conhecimentos envolvidos:** 3.3.3 Lógicos; 3.4.2 Composta (PC p. 29).
-- **Capacidades desenvolvidas:** LOG-CB07 — Aplicar operadores lógicos para avaliar e combinar condições booleanas (PC p. 29); LOG-CB08 — Utilizar estruturas condicionais para executar instruções com base em uma condição (PC p. 29).
+- **Capacidades desenvolvidas:** LOG-CB07 — Aplicar operadores lógicos para avaliar e combinar condições booleanas (PC p. 29); LOG-CB08 — Utilizar estruturas condicionais para executar instruções com base em uma condição (PC p. 29). Capacidade socioemocional observada, sem nível nesta aula: LOG-CS02 — Demonstrar pensamento analítico (PC p. 30).
 - **Requisitos:** a AT02 terminada.
 - **Entregáveis:** o projeto corrigido; a tabela preenchida; as respostas das perguntas.
 - **Critérios de avaliação:** formativa, sem nota. A dupla encontra os 2 erros, corrige e mostra os 5 casos certos.
@@ -193,7 +193,7 @@ Execute os 5 casos e preencha a tabela.
 - **Tempo estimado:** 53 min (Parte A 10, Parte B 15, Parte C 20 e 8 de correção na E6).
 - **Recursos:** este caderno; o draw.io e o arquivo `AT05_P07_inicio.drawio`; o Terminal; o Visual Studio; o arquivo `SA2_ponto_de_partida.txt`; o repositório `LOG\Aula04\SA1_FechamentoTurno`; Material Teórico, seções 10 a 12; Guias do draw.io (seção 12), do Visual Studio (seção 13) e do Git (seção 17).
 - **Conhecimentos envolvidos:** 1.2.2 Seleção; 1.3 Fluxogramas; 3.3.3 Lógicos; 3.4 Condicionais; 3.4.2 Composta (PC p. 29). Também os comandos `status`, `add`, `commit` e `log` (6.2.2, 6.2.3, 6.2.5 e 6.2.6, PC p. 30), vistos na Aula 5.
-- **Capacidades desenvolvidas:** LOG-CB02 — Utilizar tomada de decisão para elaboração do algoritmo; LOG-CB07 — Aplicar operadores lógicos para avaliar e combinar condições booleanas; LOG-CB08 — Utilizar estruturas condicionais para executar instruções com base em uma condição; LOG-CB04 — Representar algoritmos por meio de fluxogramas, seguindo as convenções de símbolos e conexões (PC p. 29).
+- **Capacidades desenvolvidas:** LOG-CB02 — Utilizar tomada de decisão para elaboração do algoritmo; LOG-CB07 — Aplicar operadores lógicos para avaliar e combinar condições booleanas; LOG-CB08 — Utilizar estruturas condicionais para executar instruções com base em uma condição; LOG-CB04 — Representar algoritmos por meio de fluxogramas, seguindo as convenções de símbolos e conexões (PC p. 29). Capacidade socioemocional observada, sem nível nesta aula: LOG-CS02 — Demonstrar pensamento analítico (PC p. 30).
 - **Requisitos:** o repositório da SA1 com os 3 commits da Aula 5 (lista R1 a R6 atendida); as AT02 e AT03 terminadas.
 - **Entregáveis:**
     - Parte A no caderno;
