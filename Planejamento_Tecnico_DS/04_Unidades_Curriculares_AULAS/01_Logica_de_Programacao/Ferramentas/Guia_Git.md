@@ -26,6 +26,7 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 15. Problemas comuns e como resolver
 16. Cartão de comandos
 17. Um projeto novo na mesma solução (a partir da Aula 6)
+18. Os commits da Aula 7: três faixas, recusa e fluxograma
 
 ---
 
@@ -361,6 +362,67 @@ O `git status` mostra 3 arquivos em `Changes to be committed`: o `.slnx` modific
 | O `git status` não mostra o `.drawio` | O arquivo foi salvo em outra pasta. Mova-o para a pasta da solução. |
 
 Para saber mais: Microsoft Learn. *Comando dotnet sln*: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-sln>. Acesso em: 22 dez. 2026.
+
+---
+
+## 18. Os commits da Aula 7: três faixas, recusa e fluxograma
+
+Na Aula 7, o programa e o fluxograma da SA2 **já estão** no repositório. Eles mudam, e cada mudança vira um commit. As telas são da AT05 da Aula 7, capturadas em 22/12/2026.
+
+### Antes: 5 commits e o repositório limpo
+
+Na pasta da solução (`LOG\Aula04\SA1_FechamentoTurno`):
+
+```powershell
+git log --oneline
+git status
+```
+
+![git log e git status antes da Aula 7](img/git_17_sa2_antes_da_aula7.png)
+
+### Um arquivo que já existe: `modified`
+
+Depois de mudar e salvar o `Program.cs` do `SA2_AlertaP07`, o `git status` mostra o arquivo em `Changes not staged for commit`, como `modified`. É diferente do `Untracked files` da Aula 6: o Git já conhece o arquivo e viu que ele mudou. O ciclo é o mesmo:
+
+```powershell
+git status
+git add .
+git commit -m "Classifica a leitura em CRÍTICO, ATENÇÃO ou NORMAL"
+```
+
+![O commit das três faixas](img/git_18_commit_tres_faixas.png)
+
+O commit responde `1 file changed, 8 insertions(+), 3 deletions(-)`: no arquivo, 8 linhas entraram e 3 saíram (seção 14).
+
+### O segundo commit: a recusa
+
+```powershell
+git add .
+git commit -m "Recusa leituras fora da faixa do sensor"
+```
+
+![O commit da recusa](img/git_19_commit_recusa.png)
+
+### O terceiro commit: o fluxograma
+
+Depois de salvar o `SA2_Fluxograma_P07.drawio` com o mesmo nome (Guia do draw.io, seção 13), ele também aparece como `modified`:
+
+```powershell
+git status
+git add SA2_Fluxograma_P07.drawio
+git commit -m "Fluxograma com as três faixas e a recusa"
+git log --oneline
+```
+
+O histórico fica com **8 commits**: os 3 da Aula 5, os 2 da Aula 6 e os 3 de hoje.
+
+![O commit do fluxograma e o histórico com 8 commits](img/git_20_commit_fluxograma_e_historico.png)
+
+| Problema | O que fazer |
+|---|---|
+| O `git status` mostra a pasta `SA2_VersaoAntiga_P07/` em `Untracked files` | A versão antiga foi copiada para dentro do repositório. **Antes** do `git add`, mova a pasta para `LOG\Aula07` pelo Explorador de Arquivos. |
+| O `git status` não mostra o `.drawio` como `modified` | O arquivo foi salvo com outro nome ou em outra pasta. Salve de novo, com o mesmo nome, na pasta da solução. |
+| O `git commit` responde `nothing to commit` | O arquivo não foi salvo. Salve (**Ctrl + S**) e repita o `git add`. |
 
 ## Referências
 

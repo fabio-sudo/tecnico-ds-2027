@@ -652,6 +652,63 @@ PRODUCAO_AULAS = {
                          'e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
                          'material do aluno.'),
     },
+    7: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (respostas só nas '
+                        'anotações, telas do depurador na versão antiga só no gabarito, três commits, relato do defeito no '
+                        'papel e recolhido, bateria do docente na Aula 8, letras ainda param o programa, LOG-CS02 sem '
+                        'nível, casos de dúvida de C1 a C7, placar da AT01 sem nota).')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Jogo: qual caminho? (1, 2 ou 3 dedos, por equipe)', ['LOG-CB08']),
+            (2, 'Atividade prática guiada', 'AT02 — O nível do jogador (else if no Visual Studio)',
+             ['LOG-CB08', 'LOG-CB09']),
+            (3, 'Atividade individual', 'AT03 — Teste de mesa: as estrelas da fase (papel)', ['LOG-CB09']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O depurador nas estrelas da fase (Visual Studio)',
+             ['LOG-CB13', 'LOG-CB09']),
+            (5, 'Desafio profissional', 'AT05 — Desafio da SA2: três faixas, recusa, teste de mesa e o defeito da '
+             'versão antiga (etapas 4 a 6, com 3 commits)',
+             ['LOG-CB08', 'LOG-CB09', 'LOG-CB13', 'LOG-CB04', 'LOG-CB07', 'LOG-CS02']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O nível do jogador com recusa', ['LOG-CB08']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB08', 'LOG-CB09', 'LOG-CB13']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com os exemplos resolvidos da barra de energia '
+                      'completa e do resultado da partida, um teste de mesa resolvido e a ficha didática do sensor '
+                      '(fictícia). Seções novas nos guias de ferramentas: draw.io 13 (losangos em cascata), Visual '
+                      'Studio 14 (depurador) e Git 18 (commits da Aula 7), com telas reais (md e pdf)',
+            'MAT-03': '50 slides em sequência didática (abertura de cada atividade), com notas; as respostas das 10 '
+                      'rodadas da AT01, do teste de mesa e do defeito da versão antiga ficam só nas anotações; '
+                      'Apresentacao.pdf para os alunos; gerado por _fontes/slides_log_a007.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2, etapas 4 a 6), com as tabelas do teste de '
+                      'mesa, o relato do defeito e o semáforo de autoavaliação; fluxogramas dos exemplos em '
+                      'Atividades/drawio',
+            'MAT-05': '5 projetos para o aluno (Exemplo_BarraCompleta, Exemplo_ResultadoDaPartida, '
+                      'AT02_NivelDoJogador, Treino_EstrelasDaFase, SA2_VersaoAntiga_P07); 25 programas testados com o '
+                      '.NET 10 em 22/12/2026: 24 compilaram sem avisos e 1 não compila de propósito (CS8641); gerados '
+                      'por _fontes/codigo_a007.py',
+            'MAT-06': 'Critérios e instrumentos da aula (LOG-SA2-CR01 a CR06 hoje e na avaliação, lista C1 a C7 com '
+                      'casos de dúvida, gameficação da AT01 sem nota, terceira observação do pensamento analítico sem '
+                      'nível, semáforo, devolutiva da Aula 6, registro vazio)',
+            'MAT-07': 'Gabarito com as respostas das rodadas da AT01, os testes de mesa, a sequência do depurador, as '
+                      'saídas reais, as soluções da AT02 e da AT05 no draw.io, o histórico real do Git da SA2 e as '
+                      'versões com erro testadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com as telas reais do draw.io, do Terminal '
+                      'e do depurador do Visual Studio, a demonstração da barra completa (projeto em '
+                      'Material_do_Docente) e as saídas reais; tabela de problemas comuns',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, as pastas '
+                         '`Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), '
+                         '`Referencias.md` e os guias das ferramentas (`../Ferramentas/Guia_drawio.pdf`, seção 13; '
+                         '`../Ferramentas/Guia_Visual_Studio.pdf`, seção 14; `../Ferramentas/Guia_Git.pdf`, seção 18). '
+                         'São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem '
+                         'as respostas das rodadas, do teste de mesa e do defeito), `Avaliacao/` (lista C1 a C7, '
+                         'observação e registro) e `Material_do_Docente/`; os gabaritos '
+                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
+    },
 }
 
 

@@ -7,6 +7,7 @@ Os caminhos dos .md são relativos à pasta da aula. O PDF é gravado ao lado do
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import markdown
@@ -70,8 +71,16 @@ def main():
         html = BUILD / (md.stem + '.html')
         html.write_text(para_html(md), encoding='utf-8')
         pdf = md.with_suffix('.pdf')
+        antes = pdf.stat().st_mtime_ns if pdf.exists() else 0
         subprocess.run([EDGE, '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
                         f'--print-to-pdf={pdf}', html.as_uri()], check=True, capture_output=True, timeout=120)
+        # O Edge pode devolver o controle antes de gravar o arquivo: espera o PDF novo ficar completo.
+        for _ in range(120):
+            if pdf.exists() and pdf.stat().st_mtime_ns != antes and pdf.read_bytes().rstrip().endswith(b'%%EOF'):
+                break
+            time.sleep(0.25)
+        else:
+            raise SystemExit(f'O Edge não gravou {pdf.name}')
         print('PDF:', pdf.relative_to(pasta), f'{pdf.stat().st_size // 1024} KB')
 
 
