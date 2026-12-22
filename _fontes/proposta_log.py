@@ -653,8 +653,13 @@ PRODUCAO_AULAS = {
                          'material do aluno.'),
     },
     7: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (respostas só nas '
+                        'anotações, telas do depurador na versão antiga só no gabarito, três commits, relato do defeito no '
+                        'papel e recolhido, bateria do docente na Aula 8, letras ainda param o programa, LOG-CS02 sem '
+                        'nível, casos de dúvida de C1 a C7, placar da AT01 sem nota).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Jogo: qual caminho? (1, 2 ou 3 dedos, por equipe)', ['LOG-CB08']),
             (2, 'Atividade prática guiada', 'AT02 — O nível do jogador (else if no Visual Studio)',

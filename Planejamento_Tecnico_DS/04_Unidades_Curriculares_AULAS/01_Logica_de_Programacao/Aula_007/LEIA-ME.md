@@ -3,7 +3,7 @@
 - **SA:** LOG-SA2
 - **Capacidades:** LOG-CB08, LOG-CB09, LOG-CB13
 - **Conhecimentos:** 3.4.3, 4.3
-- **Status de produção:** Aguardando validação (v0.1, 22/12/2026)
+- **Status de produção:** Aprovado (v0.1, 22/12/2026)
 
 Comece por `Plano_de_Aula.md` (roteiro com tempos) e `Material_do_Docente/Guia_do_Docente.md`.
 

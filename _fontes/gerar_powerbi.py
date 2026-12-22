@@ -465,6 +465,10 @@ HISTORICO = [
      'o texto extraído deles (_fontes/extracao) está no repositório',
      'Autorização do docente em 22/12/2026 ("Pode criar e enviar"), para pegar os arquivos das aulas em qualquer '
      'computador', 'Equipe (Claude)', 'v2.2'],
+    ['ALT-0038', date(2026, 12, 22), 'Aula 7 de LOG (LOG-A007) v0.1', 'Status de produção: Aprovado',
+     'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
+     'seção G do plano de aula. O ramo aula-007 foi juntado ao main, com a tag LOG-A007, e enviado ao GitHub',
+     'Docente responsável', 'v2.3'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

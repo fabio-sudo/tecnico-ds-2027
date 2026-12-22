@@ -1,6 +1,6 @@
 # Aula 7 — Critérios e instrumentos de avaliação
 
-**LOG-A007 · LOG-SA2 (etapas 4 a 6) · Status de produção: Aguardando validação (v0.1, 22/12/2026)**
+**LOG-A007 · LOG-SA2 (etapas 4 a 6) · Status de produção: Aprovado (v0.1, 22/12/2026)**
 
 Fundamentos:
 

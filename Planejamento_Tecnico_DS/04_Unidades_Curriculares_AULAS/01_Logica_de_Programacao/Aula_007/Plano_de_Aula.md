@@ -1,6 +1,6 @@
 # LOG-A007 — Decisões encadeadas, teste de mesa e depuração
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** pendente. Uma aula só recebe o status Aprovado depois da validação do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** aprovada pelo docente responsável em 22/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -424,7 +424,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: um `else if` por vez na AT02; o teste de mesa antes do depurador, com o mesmo programa; o depurador feito junto antes de ser usado sozinho; apoio com roteiro (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a barra de energia das Aulas 5 e 6 ganha o FIM DE JOGO; o losango da Aula 6 vira cascata; o `>=` no limite da Aula 6 é o defeito da versão antiga; o programa e o fluxograma da SA2 da Aula 6 são atualizados no mesmo repositório. |
 | Está registrada no cronograma? | Sim, LOG-A007 no cronograma mestre (ENC-0034, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
@@ -432,3 +432,4 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 |---|---|---|
 | — | 22/12/2026 | Recorte definido pelo docente: faixa fictícia do sensor para a recusa; o depurador treinado com um jogo e depois na P-07; o teste de mesa no papel, com tabela pronta. |
 | v0.1 | 22/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 22/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
