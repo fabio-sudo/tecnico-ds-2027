@@ -204,6 +204,49 @@ Para saber mais: tutorial oficial *Basic flowchart* (em inglês), com o losango 
 
 ---
 
+## 13. Losangos em cascata: a decisão encadeada (a partir da Aula 7)
+
+Quando a regra tem **três situações ou mais**, o fluxograma usa um losango para cada pergunta, um embaixo do outro: é a **cascata**. A seta **Não** de um losango leva ao losango seguinte. A seta **Sim** leva ao passo daquela situação. O último **Não** leva ao passo do `else`.
+
+> **Sobre as telas desta seção:** capturadas em 22/12/2026, no mesmo draw.io da seção 12. O exemplo é a barra de energia: na Aula 6 ela tinha um losango; na Aula 7 ganha o FIM DE JOGO.
+
+### O ponto de partida: um losango
+
+A barra da Aula 6 pergunta só "energia ≤ 25?". A pergunta nova, "energia ≤ 0?", é a **mais grave**: ela entra **antes**, entre a leitura e o losango que já existe (1).
+
+![A barra de energia com um losango; o lugar da pergunta nova](img/drawio_19_um_losango.png)
+
+### Colocar o losango novo na frente
+
+1. **Abra espaço.** Selecione tudo o que fica abaixo da leitura: clique numa área vazia e arraste um retângulo em volta dos símbolos. Depois, arraste a seleção para baixo (seção 6).
+2. **Insira o losango** (copie um com **Ctrl + C** e **Ctrl + V**, ou use o painel **Formas**, seção 12) e escreva a pergunta nova, com **F2**.
+3. **Religue a entrada.** Clique na seta que sai da leitura e arraste a ponta dela do losango antigo para o losango novo (seção 5).
+4. **Ligue a seta Não** do losango novo ao losango antigo e escreva **Não** nela (seção 12).
+5. **Ligue a seta Sim** do losango novo ao paralelogramo da situação nova e escreva **Sim**. Ligue esse paralelogramo ao **Fim**.
+
+O resultado tem o losango novo (1), o passo da situação nova (2) e todos os caminhos chegando ao Fim (3):
+
+![A barra de energia completa: dois losangos em cascata](img/drawio_20_losangos_em_cascata.png)
+
+### Na SA2: a prensa P-07
+
+O fluxograma da Aula 6 tem um losango (CRÍTICO) e duas mensagens. Na Aula 7 ele fica com **três** losangos, na ordem do código:
+
+1. o losango da **recusa** entra na frente, como na barra de energia, com a seta Sim para `Leitura inválida: confira o sensor.`;
+2. o losango do **CRÍTICO**, que já existe, fica na seta Não da recusa;
+3. a mensagem NÃO CRÍTICO dá lugar ao losango da **ATENÇÃO**, na seta Não do CRÍTICO. Ele tem a seta Sim para `Faixa: ATENÇÃO` e a seta Não para `Faixa: NORMAL`.
+
+Salve com o **mesmo nome**, na **mesma pasta** (seção 7): o Git mostra o arquivo como `modified` (Guia do Git, seção 18).
+
+Confira sempre:
+
+- os losangos estão **na mesma ordem** das perguntas do código;
+- cada losango, a partir do segundo, fica na seta **Não** do anterior;
+- todas as setas que saem dos losangos têm rótulo **Sim** ou **Não**;
+- todos os caminhos chegam ao **Fim**.
+
+---
+
 ## Para saber mais
 
 - Documentação oficial do draw.io (em inglês): <https://www.drawio.com/doc/>. Acesso em: 17 dez. 2026.

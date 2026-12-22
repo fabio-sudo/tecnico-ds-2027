@@ -228,6 +228,81 @@ Para saber mais: Microsoft Learn. *Definir vários projetos de inicialização* 
 
 ---
 
+## 14. O depurador: o programa linha por linha (a partir da Aula 7)
+
+O **depurador** para o programa numa linha escolhida, mostra o valor das variáveis e deixa avançar **uma linha por vez**. Ele serve para descobrir **por que** um resultado sai errado, olhando o caminho que o programa faz.
+
+> **Sobre as telas desta seção:** capturadas em 22/12/2026, no mesmo Visual Studio 2026 Enterprise das seções anteriores, com o projeto `Treino_EstrelasDaFase` da Aula 7 e o valor 950 digitado. Os destaques em vermelho foram colocados por nós.
+
+### Marcar o ponto de interrupção
+
+Clique na **margem cinza**, à esquerda do número da linha. Aparece uma **bolinha vermelha** (1): é o **ponto de interrupção**. O programa vai parar **antes** de executar essa linha.
+
+![O ponto de interrupção na linha 9](img/vs_13_ponto_de_interrupcao.png)
+
+Outras formas de marcar: ponha o cursor na linha e aperte **F9**, ou use o menu **Depurar** > **Alternar Ponto de Interrupção**. Para tirar, clique na bolinha de novo. Para tirar todos: **Depurar** > **Excluir Todos os Pontos de Interrupção** (**Ctrl + Shift + F9**).
+
+### Iniciar com o depurador
+
+Clique no botão verde (**Iniciar Depuração**, **F5**). O console abre: digite os valores **no console** e aperte Enter. Quando o programa chega ao ponto de interrupção, o Visual Studio volta para a frente, e o título da janela mostra **(Depurando)**.
+
+> **Iniciar Sem Depurar** (**Ctrl + F5**, no menu Depurar) executa o programa **sem** o depurador: ele não para no ponto de interrupção.
+
+### O programa parado
+
+A **seta amarela** (1) mostra a linha onde o programa está. Ela ainda **não** foi executada. Ao lado de um `if`, o Visual Studio mostra o resultado da condição (`→ true` ou `→ false`).
+
+Embaixo, a janela **Locais** (2) mostra cada variável e o valor de agora. A variável `args` aparece sempre: ela não é usada nos nossos programas.
+
+![O programa parado na linha 9, com a janela Locais](img/vs_15_parado_no_ponto.png)
+
+Se a janela Locais não aparecer, clique na aba **Locais**, ao lado de **Automáticos** e **Inspeção 1**.
+
+### Os botões do depurador
+
+Com o programa parado, a barra de ferramentas mostra os botões do depurador:
+
+![Os botões Continuar, Parar Depuração e Pular método](img/vs_14_barra_de_depuracao.png)
+
+| Botão | Tecla | O que faz |
+|---|---|---|
+| (1) **Continuar** | **F5** | Segue até o próximo ponto de interrupção ou até o fim |
+| (2) **Parar Depuração** | **Shift + F5** | Encerra o programa |
+| (3) **Pular método** | **F10** | Executa a linha da seta amarela e para na próxima |
+
+### Uma linha por vez
+
+Clique em **Pular método** (1). A seta amarela (2) desce para a próxima linha que vai ser executada. O depurador também para nas chaves `{` e `}`.
+
+![Pular método: a seta amarela na linha 11](img/vs_16_pular_metodo.png)
+
+Continue apertando **Pular método** e olhe a janela **Locais** a cada vez. Quando a seta pula um bloco, aquele caminho não foi executado. Na imagem, a seta chegou à linha 22 (1) sem passar pelos dois `else if`, e `estrelas` vale 1 (2).
+
+![Depois da decisão: a seta na linha 22 e estrelas valendo 1](img/vs_17_depois_da_decisao.png)
+
+### Parar, corrigir e testar
+
+1. Clique em **Parar Depuração** (**Shift + F5**).
+2. Corrija o código e salve (**Ctrl + S**).
+3. Execute de novo, com ou sem o depurador.
+
+> Não feche o console com o programa parado: isso encerra o programa. Teste real: a janela **Saída** mostrou que o programa `foi fechado com o código 3221225786 (0xc000013a)`.
+
+| Problema | O que fazer |
+|---|---|
+| O programa não para no ponto de interrupção | Use o botão verde (**F5**), não o **Ctrl + F5**. Confira se a bolinha vermelha está na linha certa. |
+| Nada acontece depois do F5 | O programa espera a digitação: procure a janela do console na barra de tarefas e digite os valores. |
+| A janela Locais sumiu | Com o programa parado, clique na aba **Locais**. Se a aba não existir, use o menu **Depurar** > **Janelas**. |
+| Mudei o código e o programa não mudou | Pare com **Parar Depuração**, salve e inicie de novo. |
+
+Para saber mais:
+
+- Microsoft Learn. *Tutorial: Saiba como depurar código C# usando o Visual Studio*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-debugger>. Acesso em: 22 dez. 2026.
+- Microsoft Learn. *Usar o tipo certo de ponto de interrupção*: <https://learn.microsoft.com/pt-br/visualstudio/debugger/using-breakpoints>. Acesso em: 22 dez. 2026.
+- Microsoft Learn. *Inspecionar variáveis e retornar valores no depurador do Visual Studio* (as janelas Automáticos e Locais): <https://learn.microsoft.com/pt-br/visualstudio/debugger/autos-and-locals-windows>. Acesso em: 22 dez. 2026.
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.
