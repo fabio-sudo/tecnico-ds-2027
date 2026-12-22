@@ -1,0 +1,21 @@
+﻿// AT01 - A parada nos boxes (prática guiada)
+// Regra do jogo de corrida (fictícia), do mais grave para o mais leve:
+//   desgaste ou combustível fora de 0 a 100   = leitura inválida
+//   desgaste >= 90 ou combustível <= 5        = BOX AGORA
+//   desgaste >= 70 ou combustível <= 20       = PREPARE A PARADA
+//   nos outros casos                          = SIGA NA PISTA
+
+Console.Write("Desgaste dos pneus (%): ");
+int desgaste = Convert.ToInt32(Console.ReadLine());
+Console.Write("Combustível no tanque (%): ");
+int combustivel = Convert.ToInt32(Console.ReadLine());
+
+if (desgaste < 0 || desgaste > 100 || combustivel < 0 || combustivel > 100)
+{
+    Console.WriteLine("Leitura inválida: confira o painel.");
+}
+// Escreva aqui os dois else if: BOX AGORA e PREPARE A PARADA.
+else
+{
+    Console.WriteLine("SIGA NA PISTA");
+}
