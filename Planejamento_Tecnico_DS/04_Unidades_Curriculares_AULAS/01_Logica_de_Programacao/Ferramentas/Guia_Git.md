@@ -25,6 +25,7 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 14. As mensagens do Git, traduzidas
 15. Problemas comuns e como resolver
 16. Cartão de comandos
+17. Um projeto novo na mesma solução (a partir da Aula 6)
 
 ---
 
@@ -287,6 +288,79 @@ O Git das telas responde em inglês, como é comum no Git para Windows (confira 
 | `git commit -m "mensagem"` | Gravar uma versão | A cada mudança que funciona |
 | `git log` / `git log --oneline` | Ver o histórico | Para conferir |
 | `git diff` | Ver o que mudou antes do `git add` | Antes do commit, para revisar |
+
+## 17. Um projeto novo na mesma solução (a partir da Aula 6)
+
+Na SA2, o programa novo fica no **mesmo repositório** da SA1, a pasta da solução `LOG\Aula04\SA1_FechamentoTurno`. Assim, o histórico mostra as duas SAs, e cada etapa vira um commit. As telas são da AT05 da Aula 6, capturadas em 22/12/2026.
+
+### Antes: o repositório está limpo
+
+Na pasta da solução, confira os 3 commits da Aula 5 e o `working tree clean`:
+
+```powershell
+git log --oneline
+git status
+```
+
+![git log e git status antes da SA2](img/git_13_sa1_antes_da_sa2.png)
+
+### Um arquivo novo: o fluxograma
+
+Salve o `SA2_Fluxograma_P07.drawio` **na pasta da solução** (a do `.slnx`). O `git status` mostra o arquivo em `Untracked files`. Depois, prepare e grave:
+
+```powershell
+git status
+git add SA2_Fluxograma_P07.drawio
+git commit -m "Fluxograma da faixa CRÍTICO da P-07"
+```
+
+![O fluxograma entra no repositório com um commit](img/git_14_commit_do_fluxograma.png)
+
+### Criar o projeto e colocá-lo na solução
+
+**Feche o Visual Studio** antes. Na pasta da solução:
+
+```powershell
+dotnet new console -n SA2_AlertaP07
+dotnet sln add SA2_AlertaP07
+git status
+```
+
+- `dotnet new console -n SA2_AlertaP07` cria a pasta `SA2_AlertaP07` com um projeto de console novo;
+- `dotnet sln add SA2_AlertaP07` escreve o projeto no arquivo da solução e responde `O projeto ‘SA2_AlertaP07\SA2_AlertaP07.csproj’ foi adicionado à solução.`;
+- por isso o `git status` mostra o `SA1_FechamentoTurno.slnx` como `modified` e a pasta `SA2_AlertaP07/` em `Untracked files`.
+
+![O projeto SA2_AlertaP07 criado e colocado na solução](img/git_15_projeto_novo_na_solucao.png)
+
+As pastas `bin` e `obj` do projeto novo não aparecem: o `.gitignore` da seção 10 vale para todas as pastas do repositório.
+
+### O commit do código
+
+Abra a solução no Visual Studio, escreva o código do `SA2_AlertaP07` e salve (Guia do Visual Studio, seção 13). Depois, no Terminal:
+
+```powershell
+git add .
+git status
+git commit -m "Classifica a leitura da P-07 em CRÍTICO ou não"
+git log --oneline
+```
+
+O `git status` mostra 3 arquivos em `Changes to be committed`: o `.slnx` modificado e os 2 arquivos novos do projeto. O histórico fica com 5 commits:
+
+![O commit do código e o histórico com 5 commits](img/git_16_commit_do_codigo_sa2.png)
+
+| Comando novo | Para quê | Quando |
+|---|---|---|
+| `dotnet new console -n Nome` | Criar um projeto de console numa pasta nova | Uma vez por projeto |
+| `dotnet sln add Nome` | Colocar o projeto na solução da pasta | Logo depois de criar o projeto |
+| `dotnet run --project Nome` | Executar um projeto da solução pelo Terminal | Para testar sem o Visual Studio |
+
+| Problema | O que fazer |
+|---|---|
+| `O arquivo de solução (…) especificado não existe ou não há um arquivo de solução no diretório.` | O Terminal está fora da pasta da solução. Vá para a pasta do `.slnx` (seção 1) e repita. |
+| O `git status` não mostra o `.drawio` | O arquivo foi salvo em outra pasta. Mova-o para a pasta da solução. |
+
+Para saber mais: Microsoft Learn. *Comando dotnet sln*: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-sln>. Acesso em: 22 dez. 2026.
 
 ## Referências
 

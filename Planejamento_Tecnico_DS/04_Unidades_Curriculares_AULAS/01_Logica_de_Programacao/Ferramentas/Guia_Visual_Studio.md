@@ -197,6 +197,35 @@ Para mudar o programa, abra o arquivo no Bloco de Notas com `notepad Program.cs`
 | As letras com acento aparecem estranhas | Salve o arquivo pelo Visual Studio (**Ctrl + S**). No Bloco de Notas, salve com a codificação **UTF-8**. |
 | A tela está diferente das imagens | Procure os mesmos nomes: **Criar um projeto**, **Aplicativo do Console**, **Gerenciador de Soluções**, **Lista de Erros**. |
 
+## 13. Mais de um projeto na mesma solução: o projeto de inicialização (a partir da Aula 6)
+
+Uma **solução** (o arquivo `.slnx`) pode ter vários projetos. Na SA2, o projeto `SA2_AlertaP07` entra na solução da SA1, que já tem o `SA1_FechamentoTurno`. O projeto novo é criado no Terminal, com o Visual Studio fechado (Guia do Git, seção 17). Depois, abra a solução de novo: o **Gerenciador de Soluções** mostra os dois projetos.
+
+Com mais de um projeto, o botão **Executar** (seta verde, ou **F5**) roda só **um**: o **projeto de inicialização**. O nome dele aparece na barra de ferramentas, e ele fica em **negrito** no Gerenciador de Soluções.
+
+> **Sobre as telas desta seção:** capturadas em 22/12/2026, no mesmo Visual Studio 2026 Enterprise das seções anteriores. Os destaques em vermelho foram colocados por nós.
+
+### Escolher o projeto que vai rodar
+
+Na barra de ferramentas, à esquerda do botão verde, fica a lista do projeto de inicialização, com uma engrenagem e o nome do projeto. Clique na setinha e escolha `SA2_AlertaP07`:
+
+![A lista do projeto de inicialização, com SA2_AlertaP07 destacado](img/vs_11_lista_projeto_de_inicializacao.png)
+
+Pronto: o nome aparece na lista e no botão verde, e `SA2_AlertaP07` fica em negrito no Gerenciador de Soluções:
+
+![SA2_AlertaP07 escolhido como projeto de inicialização](img/vs_12_projeto_de_inicializacao.png)
+
+Para rodar a SA1 de novo, escolha `SA1_FechamentoTurno` na mesma lista. O último item da lista, **Configurar Projetos de Inicialização...**, serve para rodar vários projetos ao mesmo tempo: não é usado nesta UC.
+
+**Pelo Terminal:** na pasta da solução, `dotnet run --project SA2_AlertaP07` roda o projeto escolhido, sem mudar o projeto de inicialização.
+
+| Problema | O que fazer |
+|---|---|
+| O Gerenciador de Soluções mostra só o projeto da SA1 | A solução estava aberta durante o `dotnet sln add`, ou o comando não foi feito. Feche a solução, confira no Terminal (Guia do Git, seção 17) e abra de novo. |
+| O botão verde roda a SA1 | Escolha `SA2_AlertaP07` na lista da barra de ferramentas. |
+
+Para saber mais: Microsoft Learn. *Definir vários projetos de inicialização* (onde a solução guarda o projeto de inicialização): <https://learn.microsoft.com/pt-br/visualstudio/ide/how-to-set-multiple-startup-projects>. Acesso em: 22 dez. 2026.
+
 ---
 
 ## Para saber mais
