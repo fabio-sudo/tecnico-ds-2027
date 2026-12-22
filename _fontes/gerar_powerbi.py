@@ -459,6 +459,12 @@ HISTORICO = [
      '(os commits da Aula 7), com telas reais de 22/12/2026; PDFs regenerados',
      'Necessário para a Aula 7 (conhecimentos 3.4.3, PC p. 29, e 4.3, PC p. 30). Os guias também servem a aulas '
      'aprovadas: só houve acréscimos', 'Equipe (Claude)', 'v2.2'],
+    ['ALT-0037', date(2026, 12, 22), 'Repositório do planejamento no GitHub',
+     'Cópia do repositório Git no GitHub, em repositório privado (fabio-sudo/tecnico-ds-2027), com o main, os ramos das '
+     'aulas e as tags. LEIA-ME da raiz com as instruções para baixar e enviar. Os PDFs oficiais do SENAI continuam fora; '
+     'o texto extraído deles (_fontes/extracao) está no repositório',
+     'Autorização do docente em 22/12/2026 ("Pode criar e enviar"), para pegar os arquivos das aulas em qualquer '
+     'computador', 'Equipe (Claude)', 'v2.2'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
