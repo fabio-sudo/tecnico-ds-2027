@@ -1,0 +1,118 @@
+/// Um resultado de um aluno em um critério (estrutura vazia)
+table FatoAvaliacoes
+	lineageTag: 4af63526-50bb-5a4c-a26e-37b9a0a2987b
+
+	column IdRegistro
+		dataType: string
+		lineageTag: 15638d84-834d-5fcf-a95e-56a26abfd1a0
+		summarizeBy: none
+		sourceColumn: IdRegistro
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodigoAluno
+		dataType: string
+		lineageTag: 67068a84-20de-5354-b853-cb5d78bdf401
+		summarizeBy: none
+		sourceColumn: CodigoAluno
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSA
+		dataType: string
+		lineageTag: 14e93a19-d351-50b5-b017-a1b0cee8429d
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdCriterio
+		dataType: string
+		lineageTag: f940e81e-4ed6-5b9f-9541-d151600d0f82
+		summarizeBy: none
+		sourceColumn: IdCriterio
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdCapacidade
+		dataType: string
+		lineageTag: 8e44740a-dde4-57d0-bcfa-a4a8660c0686
+		summarizeBy: none
+		sourceColumn: IdCapacidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoAvaliacao
+		dataType: string
+		lineageTag: 05a1fa73-131e-519d-b009-a3bb45e35234
+		summarizeBy: none
+		sourceColumn: TipoAvaliacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Instrumento
+		dataType: string
+		lineageTag: eac1976c-e73a-52e4-99d7-3e5833abee55
+		summarizeBy: none
+		sourceColumn: Instrumento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 27a60207-e0c6-5b8e-aa83-2e338d23bc54
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Resultado
+		dataType: string
+		lineageTag: c7834622-851f-5352-a79d-9fb35df9b092
+		summarizeBy: none
+		sourceColumn: Resultado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nivel
+		dataType: int64
+		formatString: 0
+		lineageTag: cbc0ad8b-c1c8-5a24-a4a4-0888b5c753c2
+		summarizeBy: none
+		sourceColumn: Nivel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Recuperacao
+		dataType: string
+		lineageTag: 6660bd91-cf5b-5bdc-bd55-d102c91d744b
+		summarizeBy: none
+		sourceColumn: Recuperacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Observacao
+		dataType: string
+		lineageTag: 1a0a6604-9f98-5ef3-b966-a05262497791
+		summarizeBy: none
+		sourceColumn: Observacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FatoAvaliacoes = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = fnTabelaBase("tbFatoAvaliacoes"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdRegistro", type text}, {"CodigoAluno", type text}, {"IdSA", type text}, {"IdCriterio", type text}, {"IdCapacidade", type text}, {"TipoAvaliacao", type text}, {"Instrumento", type text}, {"Data", type date}, {"Resultado", type text}, {"Nivel", Int64.Type}, {"Recuperacao", type text}, {"Observacao", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdRegistro] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

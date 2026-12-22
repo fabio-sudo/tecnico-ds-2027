@@ -1,0 +1,200 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "c468072e8d38ece90540",
+  "position": {
+    "x": 196,
+    "y": 182,
+    "z": 9000,
+    "height": 112,
+    "width": 1068,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas Planejadas"
+                }
+              },
+              "queryRef": "_Medidas.Aulas Planejadas",
+              "nativeQueryRef": "Aulas Planejadas",
+              "displayName": "Aulas planejadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas Realizadas"
+                }
+              },
+              "queryRef": "_Medidas.Aulas Realizadas",
+              "nativeQueryRef": "Aulas Realizadas",
+              "displayName": "Aulas realizadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas Pendentes"
+                }
+              },
+              "queryRef": "_Medidas.Aulas Pendentes",
+              "nativeQueryRef": "Aulas Pendentes",
+              "displayName": "Aulas pendentes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas Atrasadas"
+                }
+              },
+              "queryRef": "_Medidas.Aulas Atrasadas",
+              "nativeQueryRef": "Aulas Atrasadas",
+              "displayName": "Aulas atrasadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "UCs Concluídas"
+                }
+              },
+              "queryRef": "_Medidas.UCs Concluídas",
+              "nativeQueryRef": "UCs Concluídas",
+              "displayName": "UCs concluídas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "UCs em Andamento"
+                }
+              },
+              "queryRef": "_Medidas.UCs em Andamento",
+              "nativeQueryRef": "UCs em Andamento",
+              "displayName": "UCs em curso"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Materiais Produzidos"
+                }
+              },
+              "queryRef": "_Medidas.Materiais Produzidos",
+              "nativeQueryRef": "Materiais Produzidos",
+              "displayName": "Mat. produzidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Materiais Aprovados"
+                }
+              },
+              "queryRef": "_Medidas.Materiais Aprovados",
+              "nativeQueryRef": "Materiais Aprovados",
+              "displayName": "Mat. aprovados"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

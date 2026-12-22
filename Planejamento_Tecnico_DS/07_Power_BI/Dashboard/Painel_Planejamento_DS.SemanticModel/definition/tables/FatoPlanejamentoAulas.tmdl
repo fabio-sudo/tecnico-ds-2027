@@ -1,0 +1,212 @@
+table FatoPlanejamentoAulas
+	lineageTag: e5b68570-daf8-5194-81c9-9b29106effb9
+
+	column CodigoEncontro
+		dataType: string
+		lineageTag: dd32c2f5-85ae-5c9d-af72-4f6aed395e8d
+		summarizeBy: none
+		sourceColumn: CodigoEncontro
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodigoAula
+		dataType: string
+		lineageTag: b704acaf-22a5-5e1e-b900-eecf2f3319c7
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column SequenciaUC
+		dataType: int64
+		formatString: 0
+		lineageTag: c603a135-2dc3-59aa-b430-4405971c1da5
+		summarizeBy: none
+		sourceColumn: SequenciaUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column NumeroAula
+		dataType: int64
+		formatString: 0
+		lineageTag: aa7d7ae6-8a3a-54d6-92c0-e9b86f20babe
+		summarizeBy: none
+		sourceColumn: NumeroAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column Variante
+		dataType: string
+		lineageTag: 32f298f7-2077-556c-b7e8-f1585239337b
+		summarizeBy: none
+		sourceColumn: Variante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semestre
+		dataType: int64
+		formatString: 0
+		lineageTag: 13889afc-ba52-5d7a-89ce-90b7fafb670e
+		summarizeBy: none
+		sourceColumn: Semestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column SemanaLetiva
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f1ead75-653c-56b8-9b11-ec86cd085b70
+		summarizeBy: none
+		sourceColumn: SemanaLetiva
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaSemana
+		dataType: string
+		lineageTag: 677cd59b-c531-5462-a5d7-5ffc60caeefe
+		summarizeBy: none
+		sourceColumn: DiaSemana
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataPrevista
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 6cd41240-1c00-5930-b989-bd250e97fe89
+		summarizeBy: none
+		sourceColumn: DataPrevista
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DataSimulada
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: b5a20af3-80d7-5d59-9aa3-208ea4c5bdf7
+		summarizeBy: none
+		sourceColumn: DataSimulada
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column SituacaoData
+		dataType: string
+		lineageTag: b9b279e2-1c8b-5fa9-938f-4e40a34e7f45
+		summarizeBy: none
+		sourceColumn: SituacaoData
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 9040290e-0aab-5cfe-8c3e-1e9bf5da6465
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Modalidade
+		dataType: string
+		lineageTag: 18495809-5173-5d7a-9df2-c647d70b4bf0
+		summarizeBy: none
+		sourceColumn: Modalidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tema
+		dataType: string
+		lineageTag: f7271934-7c17-5347-933c-9f5a41894c4e
+		summarizeBy: none
+		sourceColumn: Tema
+
+		annotation SummarizationSetBy = Automatic
+
+	column HorasPrevistas
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 4f8339ca-44bf-578d-a19e-73fcd134a212
+		summarizeBy: sum
+		sourceColumn: HorasPrevistas
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSA
+		dataType: string
+		lineageTag: e1379a6c-26f1-536b-b883-1fe9075229f4
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column AtividadePrincipal
+		dataType: string
+		lineageTag: c82f0654-9c49-55e4-bdac-086d99477930
+		summarizeBy: none
+		sourceColumn: AtividadePrincipal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Entregavel
+		dataType: string
+		lineageTag: 1f000c5f-b4ff-5797-b00c-40916043ece6
+		summarizeBy: none
+		sourceColumn: Entregavel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Alocacao
+		dataType: string
+		lineageTag: 7496d770-f565-5c97-b895-1792f9c7be46
+		summarizeBy: none
+		sourceColumn: Alocacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column CaminhoMaterial
+		dataType: string
+		lineageTag: 175a4672-931d-50f3-91e1-2d276261ea6d
+		summarizeBy: none
+		sourceColumn: CaminhoMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataReferencia
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: faef573e-3bca-5209-8294-9bebd9582e91
+		summarizeBy: none
+		sourceColumn: DataReferencia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition FatoPlanejamentoAulas = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				// Linha de base do planejamento: uma linha por encontro presencial ou bloco não presencial (UC x semestre).
+				let
+				    Fonte = fnTabelaCronograma("tbCronogramaOriginal"),
+				    Linhas = Table.SelectRows(Fonte, each [CodigoAula] <> null),
+				    Tipos = Table.TransformColumnTypes(Linhas, {
+				        {"CodigoEncontro", type text}, {"CodigoAula", type text}, {"SequenciaUC", Int64.Type},
+				        {"NumeroAula", Int64.Type}, {"Variante", type text}, {"Semestre", Int64.Type}, {"SemanaLetiva", Int64.Type},
+				        {"DiaSemana", type text}, {"DataPrevista", type date}, {"DataSimulada", type date},
+				        {"SituacaoData", type text}, {"SiglaUC", type text}, {"Modalidade", type text}, {"Tema", type text},
+				        {"HorasPrevistas", type number}, {"IdSA", type text}, {"AtividadePrincipal", type text},
+				        {"Entregavel", type text}, {"Alocacao", type text}, {"CaminhoMaterial", type text}}),
+				    // Data usada nos visuais: a oficial quando existir; senão, a simulada.
+				    DataReferencia = Table.AddColumn(Tipos, "DataReferencia",
+				        each if [DataPrevista] <> null then [DataPrevista] else [DataSimulada], type date),
+				    Renomeia = Table.RenameColumns(DataReferencia, {{"SiglaUC", "IdUC"}}),
+				    // As colunas de horas acumuladas são calculadas por medida (evita dupla contagem).
+				    Remove = Table.RemoveColumns(Renomeia, {"HorasAcumuladasUC", "HorasAcumuladasCurso", "UnidadeCurricular",
+				        "Modulo", "StatusExecucao", "Observacoes", "Avaliacao"}, MissingField.Ignore)
+				in
+				    Remove
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,419 @@
+table _Medidas
+	lineageTag: 6968bbcb-2974-5cd4-a247-721db4ffaff8
+
+	/// Variante lida do cronograma (3S adotada em 15/12/2026).
+	measure 'Variante do Cronograma' = CALCULATE ( MAX ( FatoPlanejamentoAulas[Variante] ), REMOVEFILTERS () )
+		displayFolder: Apoio
+		lineageTag: ed85f3e6-5df6-5e6d-811d-c46af666f057
+
+	/// Hoje, limitado ao último dia do calendário. Não muda com o filtro de data. Usada em atrasos, próximas aulas e desvio.
+	measure 'Data de Referência' = MIN ( TODAY (), CALCULATE ( MAX ( DimCalendario[Data] ), REMOVEFILTERS ( DimCalendario ) ) )
+		formatString: dd/MM/yyyy
+		displayFolder: Apoio
+		lineageTag: e0a8dda1-ddd2-54d9-8b3b-0fb46cee9697
+
+	/// Rótulo da faixa lateral.
+	measure 'Texto de Atualização' = "Ref. " & FORMAT ( [Data de Referência], "dd/MM/yy" ) & " · " & [Variante do Cronograma]
+		displayFolder: Apoio
+		lineageTag: 2a32a7a2-6be6-5229-a455-c2d6a8a10795
+
+	/// Fonte única: RefCargaHorariaPlano (PC p. 23 para 3S; p. 24 para 4S). Respeita o filtro de semestre.
+	measure 'Horas Oficiais' = VAR v = [Variante do Cronograma] RETURN CALCULATE ( SUM ( RefCargaHorariaPlano[HorasPresenciais] ) + SUM ( RefCargaHorariaPlano[HorasNaoPresenciais] ), RefCargaHorariaPlano[Variante] = v, TREATAS ( VALUES ( DimAula[Semestre] ), RefCargaHorariaPlano[Semestre] ) )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 25db3c32-1f16-5813-9251-16c1d4604ab0
+
+	/// Linha de base (cronograma original), presencial + não presencial.
+	measure 'Horas Planejadas' = SUM ( FatoPlanejamentoAulas[HorasPrevistas] )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 2d6d0535-3b93-5c33-953e-2037029bfd5b
+
+	/// Plano vigente após reprogramações.
+	measure 'Horas Planejadas Atualizadas' = SUM ( FatoExecucaoAulas[HorasPrevistasAtual] )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 0584f7c3-e11f-5f7b-b49f-3905bb12447e
+
+	/// Só conta horas registradas pelo docente; aulas futuras não entram. Zero enquanto não houver registro.
+	measure 'Horas Ministradas' = COALESCE ( CALCULATE ( SUM ( FatoExecucaoAulas[HorasRealizadas] ), FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" } ), 0 )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 283a7dc9-6b40-570f-89aa-1ef0ec207c2d
+
+	/// Liga o calendário à data de realização por TREATAS (sem relacionamento, para não criar membro em branco).
+	measure 'Horas Ministradas por Data' = CALCULATE ( SUM ( FatoExecucaoAulas[HorasRealizadas] ), FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" }, TREATAS ( VALUES ( DimCalendario[Data] ), FatoExecucaoAulas[DataRealizada] ) )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: a4d4de10-71cf-593b-96d1-a026dad7b5d9
+
+	/// Horas que faltam ministrar.
+	measure 'Saldo de Horas' = [Horas Oficiais] - [Horas Ministradas]
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: bc2131d6-0a88-551a-9efd-bb488127ef65
+
+	/// Quanto deveria ter sido ministrado até hoje.
+	measure 'Horas Previstas até a Data' = VAR d = [Data de Referência] RETURN COALESCE ( CALCULATE ( [Horas Planejadas], FatoPlanejamentoAulas[DataReferencia] <= d ), 0 )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 8faa35e1-5a45-58c0-a3a4-c1399c69add0
+
+	/// Negativo = atraso em horas; positivo = adiantamento.
+	measure 'Desvio do Cronograma (h)' = [Horas Ministradas] - [Horas Previstas até a Data]
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: c6c17b9b-1127-539b-90fb-45bba2d4bc2b
+
+	/// Curva da linha de base.
+	measure 'Horas Planejadas Acumuladas' = VAR f = MAX ( DimCalendario[Data] ) RETURN CALCULATE ( [Horas Planejadas], REMOVEFILTERS ( DimCalendario ), DimCalendario[Data] <= f )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 792e9e81-50a3-5c3a-8fb6-b39a2a257ea1
+
+	/// Só aparece até a Data de Referência.
+	measure 'Horas Ministradas Acumuladas' = VAR f = MAX ( DimCalendario[Data] ) RETURN IF ( MIN ( DimCalendario[Data] ) <= [Data de Referência], CALCULATE ( [Horas Ministradas por Data], REMOVEFILTERS ( DimCalendario ), DimCalendario[Data] <= f ) )
+		formatString: #,##0.0
+		displayFolder: Horas
+		lineageTag: 3ade602a-8620-56b6-a603-aeecec5e990d
+
+	/// Execução sobre o total planejado no filtro.
+	measure '% Execução' = DIVIDE ( [Horas Ministradas], [Horas Planejadas] )
+		formatString: 0.0%
+		displayFolder: Execução
+		lineageTag: 434b4170-0e36-5172-bd14-0405b05cf0c0
+
+	/// Execução sobre o que já deveria ter ocorrido.
+	measure '% Execução até a Data' = DIVIDE ( [Horas Ministradas], [Horas Previstas até a Data] )
+		formatString: 0.0%
+		displayFolder: Execução
+		lineageTag: 5f73dc67-c3f5-531b-9f1e-6a182769a893
+
+	/// Encontros presenciais da linha de base.
+	measure 'Aulas Planejadas' = CALCULATE ( COUNTROWS ( FatoPlanejamentoAulas ), FatoPlanejamentoAulas[Modalidade] = "Presencial" )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 2ff56d42-c828-558a-9263-370292565847
+
+	/// Aulas presenciais com status Realizada ou Realizada parcialmente
+	measure 'Aulas Realizadas' = COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" } ), 0 )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 5106429a-b679-58ce-ac1e-90fa8c65a21b
+
+	/// Usada no Gantt realizado (calendário ligado à data de realização por TREATAS).
+	measure 'Aulas Realizadas por Data' = CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" }, TREATAS ( VALUES ( DimCalendario[Data] ), FatoExecucaoAulas[DataRealizada] ) )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 4335d5f3-e896-5f6d-a21b-7149d7571173
+
+	/// [Aulas Planejadas] − [Aulas Realizadas]
+	measure 'Aulas Pendentes' = [Aulas Planejadas] - [Aulas Realizadas]
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: ca214380-2be4-51b1-800e-c973c3950639
+
+	/// Aula que já passou da data e não foi registrada como realizada ou não realizada.
+	measure 'Aulas Atrasadas' = VAR d = [Data de Referência] RETURN COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[DataPrevistaAtual] < d, FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" } ), 0 )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 8dbe1326-b23e-5e2b-a797-426db467ef57
+
+	/// Aulas com status Reprogramada
+	measure 'Aulas Reprogramadas' = COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[StatusExecucao] = "Reprogramada" ), 0 )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 2d5cd9f7-5f2e-5534-8b03-bc09901a550d
+
+	/// UCs com Horas Ministradas ≥ carga oficial
+	measure 'UCs Concluídas' = COALESCE ( COUNTROWS ( FILTER ( DimUnidadeCurricular, [Horas Ministradas] >= DimUnidadeCurricular[CargaHoraria] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 6a187588-7d49-59e8-a4c5-b6f3d6970112
+
+	/// UCs com 0 < Horas Ministradas < carga oficial
+	measure 'UCs em Andamento' = COALESCE ( COUNTROWS ( FILTER ( DimUnidadeCurricular, [Horas Ministradas] > 0 && [Horas Ministradas] < DimUnidadeCurricular[CargaHoraria] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Execução
+		lineageTag: 3c6d61e8-d1f5-51dc-a44d-ae932b395ac2
+
+	/// Cor das células do Gantt planejado.
+	measure 'Cor Gantt Planejado' = IF ( [Aulas Planejadas] > 0, "#0B4F9C" )
+		displayFolder: Cronograma
+		lineageTag: 2f9d2266-1a23-59ed-bddb-abf24137829a
+
+	/// Cor das células do Gantt realizado.
+	measure 'Cor Gantt Realizado' = IF ( [Aulas Realizadas por Data] > 0, "#1B998B" )
+		displayFolder: Cronograma
+		lineageTag: 2896e662-7550-56c2-941e-9df92a3375c0
+
+	/// Siglas das UCs com encontro presencial no dia
+	measure 'UCs do Dia' = CONCATENATEX ( CALCULATETABLE ( VALUES ( FatoPlanejamentoAulas[IdUC] ), FatoPlanejamentoAulas[Modalidade] = "Presencial" ), FatoPlanejamentoAulas[IdUC], ", " )
+		displayFolder: Cronograma
+		lineageTag: 0f774fb9-df25-5a87-9a5d-f92c00583957
+
+	/// Calendário mensal: só dias úteis e só quando um único dia está no contexto.
+	measure 'Dia no Calendário' = IF ( HASONEVALUE ( DimCalendario[Data] ) && SELECTEDVALUE ( DimCalendario[EhDiaUtil] ), VAR uc = [UCs do Dia] VAR nl = SELECTEDVALUE ( DimCalendario[DescricaoNaoLetivo] ) VAR pos = SEARCH ( " (", nl, 1, 0 ) VAR nlCurto = LEFT ( IF ( pos > 0, LEFT ( nl, pos - 1 ), nl ), 16 ) RETURN FORMAT ( SELECTEDVALUE ( DimCalendario[Data] ), "dd" ) & IF ( NOT ISBLANK ( uc ), "  " & uc, IF ( NOT ISBLANK ( nl ), "  " & nlCurto ) ) )
+		displayFolder: Cronograma
+		lineageTag: 53059599-60cf-540a-9fbf-9c36b8154693
+
+	/// Cinza para dia não letivo; azul-claro para dia com aula.
+	measure 'Cor do Calendário' = IF ( SELECTEDVALUE ( DimCalendario[EhNaoLetivo] ), "#E4E7EB", IF ( NOT ISBLANK ( [UCs do Dia] ), "#DCE9F7" ) )
+		displayFolder: Cronograma
+		lineageTag: 9d975448-138f-525f-99ef-268fc0815718
+
+	/// Usada no detalhe da aula; em branco quando há mais de uma aula no contexto.
+	measure 'Data Prevista' = IF ( HASONEVALUE ( DimAula[CodigoAula] ), MAX ( FatoExecucaoAulas[DataPrevistaAtual] ) )
+		formatString: dd/MM/yyyy
+		displayFolder: Cronograma
+		lineageTag: 48918820-4aec-5e82-95e2-53a2e6c28a17
+
+	/// Lido do Cronograma_Atualizado; em branco quando há mais de uma aula no contexto.
+	measure 'Situação da Execução' = IF ( HASONEVALUE ( DimAula[CodigoAula] ), SELECTEDVALUE ( FatoExecucaoAulas[StatusExecucao] ) )
+		displayFolder: Execução
+		lineageTag: 075d6de8-e582-5550-ba85-e592212fc984
+
+	/// Em branco para as demais aulas (a tabela mostra só as 10 próximas).
+	measure 'Próxima Aula' = VAR d = [Data de Referência] VAR dt = CALCULATE ( MIN ( FatoExecucaoAulas[DataPrevistaAtual] ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" } ) VAR antes = CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), ALLSELECTED ( DimAula ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" }, FatoExecucaoAulas[DataPrevistaAtual] >= d, FatoExecucaoAulas[DataPrevistaAtual] < dt ) RETURN IF ( NOT ISBLANK ( dt ) && dt >= d && COALESCE ( antes, 0 ) < 10, dt )
+		formatString: dd/MM/yyyy
+		displayFolder: Cronograma
+		lineageTag: ca02073c-b06d-54be-993a-0dec1e32f8cc
+
+	/// Dias entre a data prevista atual e a Data de Referência, para aulas pendentes
+	measure 'Atraso (dias)' = VAR d = [Data de Referência] VAR dt = CALCULATE ( MIN ( FatoExecucaoAulas[DataPrevistaAtual] ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" } ) RETURN IF ( NOT ISBLANK ( dt ) && dt < d, INT ( d - dt ) )
+		formatString: 0
+		displayFolder: Cronograma
+		lineageTag: 51367dcc-57ff-5929-89ad-a76395f46a1f
+
+	/// Nova data das aulas reprogramadas
+	measure 'Reprogramada para' = CALCULATE ( MAX ( FatoExecucaoAulas[DataPrevistaAtual] ), FatoExecucaoAulas[StatusExecucao] = "Reprogramada" )
+		formatString: dd/MM/yyyy
+		displayFolder: Cronograma
+		lineageTag: cba33828-3dc3-54e4-a701-0f493b1743fc
+
+	/// Motivo registrado no cronograma atualizado
+	measure 'Motivo da Alteração' = CALCULATE ( MAX ( FatoExecucaoAulas[MotivoAlteracao] ), FatoExecucaoAulas[StatusExecucao] = "Reprogramada" )
+		displayFolder: Cronograma
+		lineageTag: 467b2e73-d203-5001-a145-103d7fe11e5e
+
+	/// Capacidades oficiais das UCs no filtro.
+	measure 'Capacidades Previstas' = COUNTROWS ( DimCapacidade )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 00165065-4d94-53ef-bcbf-1982ea0afa79
+
+	/// Planejamento (não indica que a aula ocorreu).
+	measure 'Capacidades Contempladas' = COALESCE ( CALCULATE ( DISTINCTCOUNT ( AulaCapacidade[IdCapacidade] ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), AulaCapacidade[IdCapacidade] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 7732745a-9fb2-524e-9e42-ae8da80a4a98
+
+	/// Capacidades de UCs cujo plano de ensino ainda não foi elaborado.
+	measure 'Capacidades sem Cobertura' = [Capacidades Previstas] - [Capacidades Contempladas]
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 5a9a88e6-28b5-50a5-9423-0ca36e5957cf
+
+	/// Cobertura do planejamento sobre as capacidades oficiais.
+	measure '% Cobertura Curricular' = DIVIDE ( [Capacidades Contempladas], [Capacidades Previstas] )
+		formatString: 0.0%
+		displayFolder: Cobertura
+		lineageTag: 4e0b78b4-e680-52d5-a552-4427be5e87a8
+
+	/// Execução (aula ocorreu).
+	measure 'Capacidades Trabalhadas' = COALESCE ( CALCULATE ( DISTINCTCOUNT ( AulaCapacidade[IdCapacidade] ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), AulaCapacidade[IdCapacidade] ), FILTER ( VALUES ( DimAula[CodigoAula] ), CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" } ) > 0 ) ), 0 )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: b3b4ddce-008a-5742-a805-67fdca207bbd
+
+	/// Planejamento da avaliação.
+	measure 'Capacidades Avaliadas' = COALESCE ( CALCULATE ( DISTINCTCOUNT ( CriterioCapacidade[IdCapacidade] ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), CriterioCapacidade[IdCapacidade] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 99251665-e2ca-5854-a85e-e14605f8c6e9
+
+	/// Linhas de DimConhecimento
+	measure 'Conhecimentos Previstos' = COUNTROWS ( DimConhecimento )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: a6b39a2c-eb7c-5b1d-876b-987f3066546b
+
+	/// Conhecimentos distintos com aula em AulaConhecimento
+	measure 'Conhecimentos Contemplados' = COALESCE ( CALCULATE ( DISTINCTCOUNT ( AulaConhecimento[IdConhecimento] ), TREATAS ( VALUES ( DimConhecimento[IdConhecimento] ), AulaConhecimento[IdConhecimento] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 2b53ddd8-5641-5f3b-a444-111c34d2cb7a
+
+	/// Numerador: [Conhecimentos Contemplados]. Denominador: [Conhecimentos Previstos].
+	measure '% Cobertura de Conhecimentos' = DIVIDE ( [Conhecimentos Contemplados], [Conhecimentos Previstos] )
+		formatString: 0.0%
+		displayFolder: Cobertura
+		lineageTag: 58184ef4-15dd-5796-9b4c-7060fc156a81
+
+	/// SAs elaboradas (qualquer status de produção).
+	measure 'SAs Propostas' = COALESCE ( COUNTROWS ( DimSituacaoAprendizagem ), 0 )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 5f16fa02-11d4-55c9-80b8-369d92223833
+
+	/// Linhas de FatoAtividades
+	measure 'Atividades Planejadas' = COALESCE ( COUNTROWS ( FatoAtividades ), 0 )
+		formatString: #,##0
+		displayFolder: Cobertura
+		lineageTag: 322fba3a-965c-50ba-a6b2-adf506e23a65
+
+	/// Matriz de rastreabilidade e detalhe da aula.
+	measure 'Vínculo Capacidade' = IF ( CALCULATE ( COUNTROWS ( AulaCapacidade ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), AulaCapacidade[IdCapacidade] ) ) > 0, "✓" )
+		displayFolder: Cobertura
+		lineageTag: 57b18fc8-efd3-56ea-91e9-9cd3d1563934
+
+	/// Marca ✓ quando o conhecimento está associado à aula no contexto
+	measure 'Vínculo Conhecimento' = IF ( CALCULATE ( COUNTROWS ( AulaConhecimento ), TREATAS ( VALUES ( DimConhecimento[IdConhecimento] ), AulaConhecimento[IdConhecimento] ) ) > 0, "✓" )
+		displayFolder: Cobertura
+		lineageTag: b3336869-faab-5e70-854e-c5fdc755100e
+
+	/// Linhas de FatoMateriais com Aplicavel = "Sim"
+	measure 'Materiais Previstos' = CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[Aplicavel] = "Sim" )
+		formatString: #,##0
+		displayFolder: Materiais
+		lineageTag: e821b9fd-f89d-5e83-b78a-b8b282908405
+
+	/// Materiais aplicáveis com status diferente de Não iniciado e Em elaboração
+	measure 'Materiais Produzidos' = COALESCE ( CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[Aplicavel] = "Sim", NOT FatoMateriais[StatusProducao] IN { "Não iniciado", "Em elaboração" } ), 0 )
+		formatString: #,##0
+		displayFolder: Materiais
+		lineageTag: 87cecf24-18dd-52d5-9b08-f6fc27798b1e
+
+	/// Materiais aplicáveis com status Aprovado
+	measure 'Materiais Aprovados' = COALESCE ( CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[Aplicavel] = "Sim", FatoMateriais[StatusProducao] = "Aprovado" ), 0 )
+		formatString: #,##0
+		displayFolder: Materiais
+		lineageTag: 7b6243aa-d974-5cbb-89eb-6462ee8541fc
+
+	/// Completo = aprovado pelo responsável.
+	measure '% Materiais Completos' = DIVIDE ( [Materiais Aprovados], [Materiais Previstos] )
+		formatString: 0.0%
+		displayFolder: Materiais
+		lineageTag: 9995d917-79f4-5f88-bd65-018d35676720
+
+	/// Aulas cujos materiais aplicáveis estão todos aprovados
+	measure 'Aulas com Material Completo' = COALESCE ( COUNTROWS ( FILTER ( VALUES ( DimAula[CodigoAula] ), [Materiais Previstos] > 0 && [Materiais Aprovados] = [Materiais Previstos] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Materiais
+		lineageTag: ced50c4b-0ead-5d5b-9bde-1c2b7bc4cfce
+
+	/// Aulas com materiais previstos e nenhum produzido
+	measure 'Aulas sem Material' = COALESCE ( COUNTROWS ( FILTER ( VALUES ( DimAula[CodigoAula] ), [Materiais Previstos] > 0 && [Materiais Produzidos] = 0 ) ), 0 )
+		formatString: #,##0
+		displayFolder: Materiais
+		lineageTag: 2eda8f33-c78b-52aa-a50e-1a17d995fbdf
+
+	/// Em branco quando não há nenhum (a tabela só lista os pendentes).
+	measure 'Materiais Pendentes de Revisão' = CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[StatusProducao] IN { "Em revisão", "Aguardando validação", "Necessita ajustes" } )
+		formatString: #,##0
+		displayFolder: Materiais
+		lineageTag: a44b58d0-7ef8-5870-a2e3-cb770ccf8d73
+
+	/// Deve ser zero por UC e por semestre; diferente de zero indica divergência de carga (regra R01).
+	measure 'Diferença CH Planejada x Oficial' = [Horas Planejadas] - [Horas Oficiais]
+		formatString: #,##0.0
+		displayFolder: Validação
+		lineageTag: d5a84c25-45a2-5a1a-8b98-d7ffa7cc9633
+
+	/// Deve ser zero.
+	measure 'UCs com Divergência de CH' = COALESCE ( COUNTROWS ( FILTER ( VALUES ( DimUnidadeCurricular[IdUC] ), [Diferença CH Planejada x Oficial] <> 0 ) ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: 903746bf-a130-54a6-8add-cd6d591fa4f3
+
+	/// Só o responsável aprova (briefing, seção 15). Filtrada pelas aulas do contexto via TREATAS.
+	measure 'Aulas Validadas' = COALESCE ( CALCULATE ( DISTINCTCOUNT ( FatoValidacao[CodigoAula] ), FatoValidacao[TipoItem] = "Aula", FatoValidacao[Vigente] = TRUE (), FatoValidacao[Status] = "Aprovado", TREATAS ( VALUES ( DimAula[CodigoAula] ), FatoValidacao[CodigoAula] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: e86eee5f-4f10-5016-bc6f-d8e2c59ee876
+
+	/// Numerador: [Aulas Validadas]. Denominador: [Aulas Planejadas].
+	measure '% Aulas Validadas' = DIVIDE ( [Aulas Validadas], [Aulas Planejadas] )
+		formatString: 0.0%
+		displayFolder: Validação
+		lineageTag: ae2488a4-6759-5f35-be64-fa582f9e037f
+
+	/// Registros vigentes com status Aguardando validação
+	measure 'Itens Aguardando Validação' = COALESCE ( CALCULATE ( COUNTROWS ( FatoValidacao ), FatoValidacao[Vigente] = TRUE (), FatoValidacao[Status] = "Aguardando validação" ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: 789972b3-100d-570e-9cf5-915d929ad0ca
+
+	/// Registros vigentes com status Necessita ajustes
+	measure 'Itens com Ajustes' = COALESCE ( CALCULATE ( COUNTROWS ( FatoValidacao ), FatoValidacao[Vigente] = TRUE (), FatoValidacao[Status] = "Necessita ajustes" ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: dec118b3-0bae-54d5-8db6-e5c23b712d68
+
+	/// "Nenhuma" enquanto não houver parecer registrado.
+	measure 'Última Revisão' = VAR u = MAX ( FatoValidacao[DataValidacao] ) RETURN IF ( ISBLANK ( u ), "Nenhuma", FORMAT ( u, "dd/MM/yyyy" ) )
+		displayFolder: Validação
+		lineageTag: 0b5219a8-e9e4-5372-b422-3268e809fa9a
+
+	/// A tabela de validação mostra só os registros vigentes.
+	measure 'Status Vigente' = IF ( SELECTEDVALUE ( FatoValidacao[Vigente] ) = TRUE (), SELECTEDVALUE ( FatoValidacao[Status] ) )
+		displayFolder: Validação
+		lineageTag: 9decc054-7e0c-5011-aace-645e84b54d0c
+
+	/// Regra R08: deve ser zero. Aprovado só com responsável e data.
+	measure 'Aprovações sem Responsável' = COALESCE ( CALCULATE ( COUNTROWS ( FatoValidacao ), FatoValidacao[Status] = "Aprovado", ISBLANK ( FatoValidacao[Responsavel] ) || ISBLANK ( FatoValidacao[DataValidacao] ) ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: 886931d8-07c0-51ff-8f29-a7e76499cf8d
+
+	/// Regra R09: deve ser zero.
+	measure 'Execuções com Data Futura' = VAR d = [Data de Referência] RETURN COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[DataRealizada] > d ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: ffac3d25-ba2d-50c0-bb45-2867858e2230
+
+	/// UCs com StatusPlanoEnsino = "Aprovado"
+	measure 'UCs com Plano Aprovado' = COALESCE ( CALCULATE ( COUNTROWS ( DimUnidadeCurricular ), DimUnidadeCurricular[StatusPlanoEnsino] = "Aprovado" ), 0 )
+		formatString: #,##0
+		displayFolder: Validação
+		lineageTag: 79923c1a-03de-520b-9898-b5f9dc31fac1
+
+	/// Desenvolvimento das capacidades pelos alunos. Zero até haver registros reais.
+	measure 'Registros de Avaliação' = COALESCE ( COUNTROWS ( FatoAvaliacoes ), 0 )
+		formatString: #,##0
+		displayFolder: Aprendizagem
+		lineageTag: 031d1f52-5d2e-5696-a681-9c86a52e7dd0
+
+	/// Numerador: Registros com Resultado "Atingiu". Denominador: Registros de avaliação.
+	measure '% Critérios Atingidos' = DIVIDE ( CALCULATE ( COUNTROWS ( FatoAvaliacoes ), FatoAvaliacoes[Resultado] = "Atingiu" ), COUNTROWS ( FatoAvaliacoes ) )
+		formatString: 0.0%
+		displayFolder: Aprendizagem
+		lineageTag: 94cc4dbd-141e-5a36-9477-6ed5d1f99f2a
+
+	/// Registros com Recuperacao = "Sim"
+	measure Recuperações = COALESCE ( CALCULATE ( COUNTROWS ( FatoAvaliacoes ), FatoAvaliacoes[Recuperacao] = "Sim" ), 0 )
+		formatString: #,##0
+		displayFolder: Aprendizagem
+		lineageTag: ffd3af8e-4ae8-5cec-b6bd-b3d1bb48911f
+
+	column Coluna
+		dataType: string
+		isHidden
+		lineageTag: 6ca8ec6f-a136-560a-bb7f-f8d6d083293a
+		summarizeBy: none
+		sourceColumn: Coluna
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Medidas = m
+		mode: import
+		queryGroup: Medidas
+		source =
+				let
+				    // Tabela só para guardar as medidas (sem dados).
+				    Tabela = #table(type table [Coluna = text], {})
+				in
+				    Tabela
+
+	annotation PBI_ResultType = Table
+

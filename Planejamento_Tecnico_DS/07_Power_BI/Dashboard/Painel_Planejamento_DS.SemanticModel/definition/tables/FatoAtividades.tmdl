@@ -1,0 +1,82 @@
+/// Uma atividade de uma aula
+table FatoAtividades
+	lineageTag: 55dfd0c1-8de3-5710-973b-72b984ff207c
+
+	column IdAtividade
+		dataType: string
+		lineageTag: aa7632e9-1390-58f5-9d9c-34985c925654
+		summarizeBy: none
+		sourceColumn: IdAtividade
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodigoAula
+		dataType: string
+		lineageTag: 0f15ae86-3540-50ca-9c82-3c83ae873f73
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 9b4b4229-a649-5ab7-a711-4611b76dd83e
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSA
+		dataType: string
+		lineageTag: 4951946a-3868-511c-a10b-0ccbfa647e74
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoAtividade
+		dataType: string
+		lineageTag: efef653a-a4e4-550c-ac68-d41471a28ef9
+		summarizeBy: none
+		sourceColumn: TipoAtividade
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descricao
+		dataType: string
+		lineageTag: c42990ae-3922-50e6-a8c6-afee99001af6
+		summarizeBy: none
+		sourceColumn: Descricao
+
+		annotation SummarizationSetBy = Automatic
+
+	column StatusProducao
+		dataType: string
+		lineageTag: a155c6a2-63ec-5e18-ba36-16695e561574
+		summarizeBy: none
+		sourceColumn: StatusProducao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Caminho
+		dataType: string
+		lineageTag: 61ecfe89-68f9-5205-987e-860a551b592e
+		summarizeBy: none
+		sourceColumn: Caminho
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FatoAtividades = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = fnTabelaBase("tbFatoAtividades"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdAtividade", type text}, {"CodigoAula", type text}, {"IdUC", type text}, {"IdSA", type text}, {"TipoAtividade", type text}, {"Descricao", type text}, {"StatusProducao", type text}, {"Caminho", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdAtividade] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

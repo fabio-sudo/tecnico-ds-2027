@@ -1,0 +1,34 @@
+/// Um conhecimento tratado em uma aula
+table AulaConhecimento
+	lineageTag: dc6163f1-8489-533d-a362-2093e66064e0
+
+	column CodigoAula
+		dataType: string
+		lineageTag: dc82a17b-2dc3-5256-9179-ffe28379c1dd
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdConhecimento
+		dataType: string
+		lineageTag: 813db776-b009-5d74-bc93-ae84b3da164e
+		summarizeBy: none
+		sourceColumn: IdConhecimento
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AulaConhecimento = m
+		mode: import
+		queryGroup: Associacoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbAulaConhecimento"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"CodigoAula", type text}, {"IdConhecimento", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [CodigoAula] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

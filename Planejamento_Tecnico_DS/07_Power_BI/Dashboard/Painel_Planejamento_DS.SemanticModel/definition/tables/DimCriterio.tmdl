@@ -1,0 +1,66 @@
+/// Um critério de avaliação de uma SA
+table DimCriterio
+	lineageTag: 188a4a9c-7c5c-50b3-9722-3e423937275e
+
+	column IdCriterio
+		dataType: string
+		lineageTag: b94212ce-48c6-5602-85ca-62f9adb8181b
+		summarizeBy: none
+		sourceColumn: IdCriterio
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSA
+		dataType: string
+		lineageTag: 8441949e-6e82-58e4-9fd3-bb592828584f
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 11fb6760-7e48-585b-9685-76254cc001d3
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoCriterio
+		dataType: string
+		lineageTag: 64f8327d-c19c-595d-8213-30afcaf3cb98
+		summarizeBy: none
+		sourceColumn: TipoCriterio
+
+		annotation SummarizationSetBy = Automatic
+
+	column Criterio
+		dataType: string
+		lineageTag: e8ea2bae-d5c8-54d7-a027-85135f9a3611
+		summarizeBy: none
+		sourceColumn: Criterio
+
+		annotation SummarizationSetBy = Automatic
+
+	column Instrumentos
+		dataType: string
+		lineageTag: 4e371d11-4fdd-5d96-ad28-ee2311b1abb7
+		summarizeBy: none
+		sourceColumn: Instrumentos
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCriterio = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimCriterio"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdCriterio", type text}, {"IdSA", type text}, {"IdUC", type text}, {"TipoCriterio", type text}, {"Criterio", type text}, {"Instrumentos", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdCriterio] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

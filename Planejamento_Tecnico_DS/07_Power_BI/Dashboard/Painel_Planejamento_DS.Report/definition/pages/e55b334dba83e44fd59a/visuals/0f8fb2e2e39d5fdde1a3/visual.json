@@ -1,0 +1,170 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "0f8fb2e2e39d5fdde1a3",
+  "position": {
+    "x": 196,
+    "y": 62,
+    "z": 8000,
+    "height": 112,
+    "width": 1068,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Horas Oficiais"
+                }
+              },
+              "queryRef": "_Medidas.Horas Oficiais",
+              "nativeQueryRef": "Horas Oficiais",
+              "displayName": "Horas oficiais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Horas Planejadas"
+                }
+              },
+              "queryRef": "_Medidas.Horas Planejadas",
+              "nativeQueryRef": "Horas Planejadas",
+              "displayName": "Horas planejadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Horas Ministradas"
+                }
+              },
+              "queryRef": "_Medidas.Horas Ministradas",
+              "nativeQueryRef": "Horas Ministradas",
+              "displayName": "Horas ministradas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Saldo de Horas"
+                }
+              },
+              "queryRef": "_Medidas.Saldo de Horas",
+              "nativeQueryRef": "Saldo de Horas",
+              "displayName": "Saldo de horas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Execução"
+                }
+              },
+              "queryRef": "_Medidas.% Execução",
+              "nativeQueryRef": "% Execução",
+              "displayName": "% execução"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Desvio do Cronograma (h)"
+                }
+              },
+              "queryRef": "_Medidas.Desvio do Cronograma (h)",
+              "nativeQueryRef": "Desvio do Cronograma (h)",
+              "displayName": "Desvio (h)"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

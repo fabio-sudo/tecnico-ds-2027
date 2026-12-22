@@ -1,0 +1,59 @@
+/// Um tipo de material da aula
+table DimTipoMaterial
+	lineageTag: 05102f48-3c00-5003-87ab-190a0fc27251
+
+	column IdTipoMaterial
+		dataType: string
+		lineageTag: e6634665-b026-59a3-b06d-cf1dadab48a8
+		summarizeBy: none
+		sourceColumn: IdTipoMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoMaterial
+		dataType: string
+		lineageTag: 2605386a-cbf8-5f2a-803a-014e0e3cb997
+		summarizeBy: none
+		sourceColumn: TipoMaterial
+		sortByColumn: IdTipoMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column ArquivoOuPasta
+		dataType: string
+		lineageTag: 15a35336-ecf9-5628-9d6d-3c8a12b9a184
+		summarizeBy: none
+		sourceColumn: ArquivoOuPasta
+
+		annotation SummarizationSetBy = Automatic
+
+	column Publico
+		dataType: string
+		lineageTag: 7962d8b1-c424-5be7-ac7f-b42f4ff2f91f
+		summarizeBy: none
+		sourceColumn: Publico
+
+		annotation SummarizationSetBy = Automatic
+
+	column Obrigatorio
+		dataType: string
+		lineageTag: 44e35bfc-460c-58ef-b716-29374da9d8de
+		summarizeBy: none
+		sourceColumn: Obrigatorio
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimTipoMaterial = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimTipoMaterial"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdTipoMaterial", type text}, {"TipoMaterial", type text}, {"ArquivoOuPasta", type text}, {"Publico", type text}, {"Obrigatorio", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdTipoMaterial] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

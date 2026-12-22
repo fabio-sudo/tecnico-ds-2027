@@ -1,0 +1,77 @@
+/// Uma alteração relevante
+table HistoricoAlteracoes
+	lineageTag: a0f3ba24-018e-562f-a766-5a5313ccddd7
+
+	column IdAlteracao
+		dataType: string
+		lineageTag: d0760c99-0e17-5cc6-a7a5-01101a726449
+		summarizeBy: none
+		sourceColumn: IdAlteracao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 9343c4d4-f4ce-57e7-b0bf-2ace9b02da43
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Item
+		dataType: string
+		lineageTag: 581c1abd-e8c4-5e46-be43-9fed5cfafac6
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column Alteracao
+		dataType: string
+		lineageTag: 8541e09e-1ac9-583b-93ca-71c7ea68ea1f
+		summarizeBy: none
+		sourceColumn: Alteracao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Motivo
+		dataType: string
+		lineageTag: 75487f35-8982-50c7-8c72-a43728957230
+		summarizeBy: none
+		sourceColumn: Motivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Responsavel
+		dataType: string
+		lineageTag: 184780c0-7b0d-5aab-b177-c0fcf806bce2
+		summarizeBy: none
+		sourceColumn: Responsavel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Versao
+		dataType: string
+		lineageTag: 66676ee7-c14d-53b7-8311-fc873f8121ba
+		summarizeBy: none
+		sourceColumn: Versao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition HistoricoAlteracoes = m
+		mode: import
+		queryGroup: Referencia
+		source =
+				let
+				    Fonte = fnTabelaBase("tbHistoricoAlteracoes"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdAlteracao", type text}, {"Data", type date}, {"Item", type text}, {"Alteracao", type text}, {"Motivo", type text}, {"Responsavel", type text}, {"Versao", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdAlteracao] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

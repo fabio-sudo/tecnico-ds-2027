@@ -1,0 +1,75 @@
+/// Uma capacidade de uma UC
+table DimCapacidade
+	lineageTag: 4186583e-8489-5c3b-96b7-07c84774b0c0
+
+	column IdCapacidade
+		dataType: string
+		lineageTag: 26bd1e15-8bc0-5854-9a0a-b6782cf83aff
+		summarizeBy: none
+		sourceColumn: IdCapacidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 430d74c3-5006-5b3d-9cad-5e38b26fde72
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: 7fa7b0a7-f273-53a2-9d2d-c435682ab153
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Numero
+		dataType: int64
+		formatString: 0
+		lineageTag: e18b179c-dc26-5115-910b-6aa13eb9fb62
+		summarizeBy: none
+		sourceColumn: Numero
+
+		annotation SummarizationSetBy = Automatic
+
+	column Capacidade
+		dataType: string
+		lineageTag: 36ac5308-b59c-5ff2-a8ba-1a3e637cd9a7
+		summarizeBy: none
+		sourceColumn: Capacidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pagina
+		dataType: int64
+		formatString: 0
+		lineageTag: fd3cfa40-aedf-5c55-80a9-4cbffa4706f4
+		summarizeBy: none
+		sourceColumn: Pagina
+
+		annotation SummarizationSetBy = Automatic
+
+	column SituacaoCobertura = VAR vCapacidade = DimCapacidade[IdCapacidade] RETURN IF ( COUNTROWS ( FILTER ( AulaCapacidade, AulaCapacidade[IdCapacidade] = vCapacidade ) ) > 0, "Contemplada no planejamento", "Sem cobertura (UC sem plano)" )
+		dataType: string
+		lineageTag: 699bf2d1-a37b-5226-9674-75347a33408c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCapacidade = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimCapacidade"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdCapacidade", type text}, {"IdUC", type text}, {"Tipo", type text}, {"Numero", Int64.Type}, {"Capacidade", type text}, {"Pagina", Int64.Type}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdCapacidade] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

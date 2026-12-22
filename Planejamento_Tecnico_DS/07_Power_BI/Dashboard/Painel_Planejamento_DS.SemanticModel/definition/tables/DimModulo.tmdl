@@ -1,0 +1,61 @@
+/// Um módulo
+table DimModulo
+	lineageTag: 0d35788c-630d-526b-9dd4-514c2f30a527
+
+	column IdModulo
+		dataType: string
+		lineageTag: 57e89451-241e-5dc9-b4db-f5ae46f674c0
+		summarizeBy: none
+		sourceColumn: IdModulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Modulo
+		dataType: string
+		lineageTag: 1bbdd299-6b16-5cab-89ec-9e6d3a504f6b
+		summarizeBy: none
+		sourceColumn: Modulo
+		sortByColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: 737767c1-1c7e-5fbf-b6d6-911c76cf023c
+		summarizeBy: none
+		sourceColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column CargaHoraria
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: df0f36b4-75e5-5030-af0e-338958d85ff4
+		summarizeBy: sum
+		sourceColumn: CargaHoraria
+
+		annotation SummarizationSetBy = Automatic
+
+	column Origem
+		dataType: string
+		lineageTag: 85525cbb-a244-5ec0-851d-072a3fabc0ab
+		summarizeBy: none
+		sourceColumn: Origem
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimModulo = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimModulo"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdModulo", type text}, {"Modulo", type text}, {"Ordem", Int64.Type}, {"CargaHoraria", type number}, {"Origem", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdModulo] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

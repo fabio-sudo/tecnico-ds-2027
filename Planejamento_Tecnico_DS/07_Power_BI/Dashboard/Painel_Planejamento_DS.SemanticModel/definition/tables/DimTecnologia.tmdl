@@ -1,0 +1,109 @@
+/// Uma tecnologia
+table DimTecnologia
+	lineageTag: ac7e27a1-265e-5c00-bebd-8726b446087c
+
+	column IdTecnologia
+		dataType: string
+		lineageTag: 74388f16-133f-56e9-b004-59289e7b0e33
+		summarizeBy: none
+		sourceColumn: IdTecnologia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tecnologia
+		dataType: string
+		lineageTag: ed7a7bd5-d7a6-594f-a7e5-d8b8d3e9ed7f
+		summarizeBy: none
+		sourceColumn: Tecnologia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Categoria
+		dataType: string
+		lineageTag: 2d01063a-a9d5-5b97-a9bf-f36e56e149f2
+		summarizeBy: none
+		sourceColumn: Categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column Classificacao
+		dataType: string
+		lineageTag: 5fb3b342-2619-5684-8fe4-7a6f563b8666
+		summarizeBy: none
+		sourceColumn: Classificacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column UCs
+		dataType: string
+		lineageTag: 3b05521f-fb82-5b99-a044-cf26cd668521
+		summarizeBy: none
+		sourceColumn: UCs
+
+		annotation SummarizationSetBy = Automatic
+
+	column RelacaoPlano
+		dataType: string
+		lineageTag: 5b43d272-cdad-55bd-a4fb-495c5d4cd805
+		summarizeBy: none
+		sourceColumn: RelacaoPlano
+
+		annotation SummarizationSetBy = Automatic
+
+	column Versao
+		dataType: string
+		lineageTag: d4ce8d6b-7012-5953-b65e-3a07892ff792
+		summarizeBy: none
+		sourceColumn: Versao
+
+		annotation SummarizationSetBy = Automatic
+
+	column LicencaSuporte
+		dataType: string
+		lineageTag: 1bf63732-dd78-52d1-9880-1cfb4a58c55a
+		summarizeBy: none
+		sourceColumn: LicencaSuporte
+
+		annotation SummarizationSetBy = Automatic
+
+	column URL
+		dataType: string
+		lineageTag: 53d0c26f-738b-50c3-a9aa-26fc15b07851
+		summarizeBy: none
+		sourceColumn: URL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Verificacao
+		dataType: string
+		lineageTag: 2515b2eb-7d11-5958-8d72-d4b2c047dc1c
+		summarizeBy: none
+		sourceColumn: Verificacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataVerificacao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: b5c1ff3b-f97b-55f6-9783-7b7bc4385062
+		summarizeBy: none
+		sourceColumn: DataVerificacao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition DimTecnologia = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimTecnologia"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdTecnologia", type text}, {"Tecnologia", type text}, {"Categoria", type text}, {"Classificacao", type text}, {"UCs", type text}, {"RelacaoPlano", type text}, {"Versao", type text}, {"LicencaSuporte", type text}, {"URL", type text}, {"Verificacao", type text}, {"DataVerificacao", type date}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdTecnologia] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

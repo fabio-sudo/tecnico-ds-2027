@@ -1,0 +1,93 @@
+/// Uma SA
+table DimSituacaoAprendizagem
+	lineageTag: e8584001-1932-5917-b32a-b829d88693b2
+
+	column IdSA
+		dataType: string
+		lineageTag: d3c737b7-23b3-5e5e-8fbf-5ddc620c7eac
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 4ffcec0b-be61-5e67-887e-db8d4d6065ce
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Titulo
+		dataType: string
+		lineageTag: 072c9ff8-82fe-5c74-b193-da24b864c282
+		summarizeBy: none
+		sourceColumn: Titulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estrategia
+		dataType: string
+		lineageTag: c4f4f070-5e1b-5f96-8a29-75129422c6ab
+		summarizeBy: none
+		sourceColumn: Estrategia
+
+		annotation SummarizationSetBy = Automatic
+
+	column CargaHoraria
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 7957edbe-1068-5b17-9c3c-c79383617baa
+		summarizeBy: sum
+		sourceColumn: CargaHoraria
+
+		annotation SummarizationSetBy = Automatic
+
+	column AulaInicial
+		dataType: int64
+		formatString: 0
+		lineageTag: aec7e1c9-3cbe-59f4-8ef6-2b0b69a2a476
+		summarizeBy: none
+		sourceColumn: AulaInicial
+
+		annotation SummarizationSetBy = Automatic
+
+	column AulaFinal
+		dataType: int64
+		formatString: 0
+		lineageTag: c7e43d52-5c4b-5a23-b55b-90707bc48fe2
+		summarizeBy: none
+		sourceColumn: AulaFinal
+
+		annotation SummarizationSetBy = Automatic
+
+	column StatusProducao
+		dataType: string
+		lineageTag: c26eb6ed-6326-50bf-9702-ae963fb3ea96
+		summarizeBy: none
+		sourceColumn: StatusProducao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Desafio
+		dataType: string
+		lineageTag: ea6ffccf-c9ea-58d4-88f2-9601a613c3cf
+		summarizeBy: none
+		sourceColumn: Desafio
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimSituacaoAprendizagem = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimSituacaoAprendizagem"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdSA", type text}, {"IdUC", type text}, {"Titulo", type text}, {"Estrategia", type text}, {"CargaHoraria", type number}, {"AulaInicial", Int64.Type}, {"AulaFinal", Int64.Type}, {"StatusProducao", type text}, {"Desafio", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdSA] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Painel_Planejamento_DS"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1d3ec07c-9c8a-5863-99ee-eda4aa3b9fd7"
+  }
+}

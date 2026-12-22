@@ -1,0 +1,21 @@
+# Sistemas Operacionais (SO)
+
+| Campo | Valor |
+|---|---|
+| Módulo | Módulo Básico (PC p. 22) |
+| Carga horária | 90 h |
+| Ementa | PC p. 38-40 |
+| Capacidades | 10 básicas/técnicas + 4 socioemocionais |
+| Conhecimentos | 68 itens |
+| Distribuição 3 semestres (PC p. 23) | S1: 75 h + 15 h NP |
+| Distribuição 4 semestres (PC p. 24) | S1: 90 h |
+| Status de produção | **Não iniciado** |
+
+## Estrutura
+
+- `Plano_de_Ensino/` — plano de ensino da UC (MSEP 3.2.1.5).
+- `Situacoes_de_Aprendizagem/` — uma SA por arquivo, com os 18 campos.
+- `Aula_nnn/` — criada quando a aula for detalhada: Plano_de_Aula.md, Material_Teorico.md, Apresentacao.pptx, Atividades/, Codigo_Fonte/, Avaliacao/, Material_do_Docente/ (gabaritos fora do material do aluno), Referencias.md.
+- `Cronograma.xlsx` — extrato do cronograma mestre (não editar aqui).
+
+Ordem de produção (briefing, seção 16): plano de ensino aprovado → aulas uma a uma, cada uma aprovada antes da próxima.

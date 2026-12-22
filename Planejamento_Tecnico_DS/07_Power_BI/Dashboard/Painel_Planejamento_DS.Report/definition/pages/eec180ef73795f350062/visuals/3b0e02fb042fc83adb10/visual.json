@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "3b0e02fb042fc83adb10",
+  "position": {
+    "x": 732,
+    "y": 234,
+    "z": 10000,
+    "height": 230,
+    "width": 532,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "IdSA"
+                }
+              },
+              "queryRef": "DimCriterio.IdSA",
+              "nativeQueryRef": "IdSA",
+              "displayName": "SA",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "IdCriterio"
+                }
+              },
+              "queryRef": "DimCriterio.IdCriterio",
+              "nativeQueryRef": "IdCriterio",
+              "displayName": "Critério",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Critérios Atingidos"
+                }
+              },
+              "queryRef": "_Medidas.% Critérios Atingidos",
+              "nativeQueryRef": "% Critérios Atingidos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Resultados por SA e critério'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "2c7108c4b72cdf21bcd8",
+  "position": {
+    "x": 948,
+    "y": 470,
+    "z": 12000,
+    "height": 300,
+    "width": 316,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAula"
+                    }
+                  },
+                  "Property": "CodigoAula"
+                }
+              },
+              "queryRef": "DimAula.CodigoAula",
+              "nativeQueryRef": "CodigoAula",
+              "displayName": "Aula"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Reprogramada para"
+                }
+              },
+              "queryRef": "_Medidas.Reprogramada para",
+              "nativeQueryRef": "Reprogramada para",
+              "displayName": "Nova data"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Motivo da Alteração"
+                }
+              },
+              "queryRef": "_Medidas.Motivo da Alteração",
+              "nativeQueryRef": "Motivo da Alteração",
+              "displayName": "Motivo"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Aulas reprogramadas'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

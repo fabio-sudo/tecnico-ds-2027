@@ -1,0 +1,77 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+queryGroup Parametros
+
+	annotation PBI_QueryGroupOrder = 0
+
+queryGroup Funcoes
+
+	annotation PBI_QueryGroupOrder = 1
+
+queryGroup Dimensoes
+
+	annotation PBI_QueryGroupOrder = 2
+
+queryGroup Fatos
+
+	annotation PBI_QueryGroupOrder = 3
+
+queryGroup Associacoes
+
+	annotation PBI_QueryGroupOrder = 4
+
+queryGroup Referencia
+
+	annotation PBI_QueryGroupOrder = 5
+
+queryGroup Medidas
+
+	annotation PBI_QueryGroupOrder = 6
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["CaminhoBase", "CaminhoCronograma", "Variante", "fnTabelaBase", "fnTabelaCronograma", "DimStatus", "DimCurso", "DimModulo", "DimUnidadeCurricular", "DimCapacidade", "DimConhecimento", "DimSituacaoAprendizagem", "DimCriterio", "DimTecnologia", "DimTipoMaterial", "FatoAtividades", "FatoMateriais", "FatoValidacao", "FatoAvaliacoes", "AulaCapacidade", "AulaConhecimento", "AulaSituacaoAprendizagem", "AtividadeCapacidade", "CriterioCapacidade", "RefCargaHorariaPlano", "RefPerfilProfissional", "UCSubfuncao", "Divergencias", "Pendencias", "HistoricoAlteracoes", "FatoPlanejamentoAulas", "FatoExecucaoAulas", "DimAula", "DimCalendario", "DimStatusProducao", "DimStatusExecucao", "_Medidas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DimCurso
+ref table DimModulo
+ref table DimUnidadeCurricular
+ref table DimCapacidade
+ref table DimConhecimento
+ref table DimSituacaoAprendizagem
+ref table DimCriterio
+ref table DimTecnologia
+ref table DimTipoMaterial
+ref table FatoAtividades
+ref table FatoMateriais
+ref table FatoValidacao
+ref table FatoAvaliacoes
+ref table AulaCapacidade
+ref table AulaConhecimento
+ref table AulaSituacaoAprendizagem
+ref table AtividadeCapacidade
+ref table CriterioCapacidade
+ref table RefCargaHorariaPlano
+ref table RefPerfilProfissional
+ref table UCSubfuncao
+ref table Divergencias
+ref table Pendencias
+ref table HistoricoAlteracoes
+ref table FatoPlanejamentoAulas
+ref table FatoExecucaoAulas
+ref table DimAula
+ref table DimCalendario
+ref table DimStatusProducao
+ref table DimStatusExecucao
+ref table _Medidas
+
+ref cultureInfo pt-BR
+

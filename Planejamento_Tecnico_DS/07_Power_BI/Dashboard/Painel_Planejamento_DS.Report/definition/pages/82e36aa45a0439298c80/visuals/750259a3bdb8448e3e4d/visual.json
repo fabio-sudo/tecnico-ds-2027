@@ -1,0 +1,168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "750259a3bdb8448e3e4d",
+  "position": {
+    "x": 196,
+    "y": 926,
+    "z": 10000,
+    "height": 176,
+    "width": 1068,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HistoricoAlteracoes"
+                    }
+                  },
+                  "Property": "IdAlteracao"
+                }
+              },
+              "queryRef": "HistoricoAlteracoes.IdAlteracao",
+              "nativeQueryRef": "IdAlteracao",
+              "displayName": "Id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HistoricoAlteracoes"
+                    }
+                  },
+                  "Property": "Data"
+                }
+              },
+              "queryRef": "HistoricoAlteracoes.Data",
+              "nativeQueryRef": "Data",
+              "displayName": "Data"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HistoricoAlteracoes"
+                    }
+                  },
+                  "Property": "Item"
+                }
+              },
+              "queryRef": "HistoricoAlteracoes.Item",
+              "nativeQueryRef": "Item",
+              "displayName": "Item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HistoricoAlteracoes"
+                    }
+                  },
+                  "Property": "Alteracao"
+                }
+              },
+              "queryRef": "HistoricoAlteracoes.Alteracao",
+              "nativeQueryRef": "Alteracao",
+              "displayName": "Alteração"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HistoricoAlteracoes"
+                    }
+                  },
+                  "Property": "Responsavel"
+                }
+              },
+              "queryRef": "HistoricoAlteracoes.Responsavel",
+              "nativeQueryRef": "Responsavel",
+              "displayName": "Responsável"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "HistoricoAlteracoes"
+                    }
+                  },
+                  "Property": "Versao"
+                }
+              },
+              "queryRef": "HistoricoAlteracoes.Versao",
+              "nativeQueryRef": "Versao",
+              "displayName": "Versão"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "HistoricoAlteracoes"
+                  }
+                },
+                "Property": "IdAlteracao"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Histórico de alterações (mais recente primeiro)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

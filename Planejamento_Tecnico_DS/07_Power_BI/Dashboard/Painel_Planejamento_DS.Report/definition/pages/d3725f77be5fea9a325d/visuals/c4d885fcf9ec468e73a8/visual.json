@@ -1,0 +1,258 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c4d885fcf9ec468e73a8",
+  "position": {
+    "x": 196,
+    "y": 62,
+    "z": 7000,
+    "height": 420,
+    "width": 1068,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimUnidadeCurricular"
+                    }
+                  },
+                  "Property": "IdUC"
+                }
+              },
+              "queryRef": "DimUnidadeCurricular.IdUC",
+              "nativeQueryRef": "IdUC",
+              "displayName": "UC"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimUnidadeCurricular"
+                    }
+                  },
+                  "Property": "UnidadeCurricular"
+                }
+              },
+              "queryRef": "DimUnidadeCurricular.UnidadeCurricular",
+              "nativeQueryRef": "UnidadeCurricular",
+              "displayName": "Unidade curricular"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimUnidadeCurricular"
+                    }
+                  },
+                  "Property": "StatusPlanoEnsino"
+                }
+              },
+              "queryRef": "DimUnidadeCurricular.StatusPlanoEnsino",
+              "nativeQueryRef": "StatusPlanoEnsino",
+              "displayName": "Plano de ensino"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Horas Oficiais"
+                }
+              },
+              "queryRef": "_Medidas.Horas Oficiais",
+              "nativeQueryRef": "Horas Oficiais",
+              "displayName": "H oficiais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Horas Planejadas"
+                }
+              },
+              "queryRef": "_Medidas.Horas Planejadas",
+              "nativeQueryRef": "Horas Planejadas",
+              "displayName": "H planejadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Diferença CH Planejada x Oficial"
+                }
+              },
+              "queryRef": "_Medidas.Diferença CH Planejada x Oficial",
+              "nativeQueryRef": "Diferença CH Planejada x Oficial",
+              "displayName": "Diferença"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Horas Ministradas"
+                }
+              },
+              "queryRef": "_Medidas.Horas Ministradas",
+              "nativeQueryRef": "Horas Ministradas",
+              "displayName": "H ministradas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Saldo de Horas"
+                }
+              },
+              "queryRef": "_Medidas.Saldo de Horas",
+              "nativeQueryRef": "Saldo de Horas",
+              "displayName": "Saldo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Execução"
+                }
+              },
+              "queryRef": "_Medidas.% Execução",
+              "nativeQueryRef": "% Execução",
+              "displayName": "% execução"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas Planejadas"
+                }
+              },
+              "queryRef": "_Medidas.Aulas Planejadas",
+              "nativeQueryRef": "Aulas Planejadas",
+              "displayName": "Aulas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Atividades Planejadas"
+                }
+              },
+              "queryRef": "_Medidas.Atividades Planejadas",
+              "nativeQueryRef": "Atividades Planejadas",
+              "displayName": "Atividades"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "SAs Propostas"
+                }
+              },
+              "queryRef": "_Medidas.SAs Propostas",
+              "nativeQueryRef": "SAs Propostas",
+              "displayName": "SAs"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "DimUnidadeCurricular"
+                  }
+                },
+                "Property": "IdUC"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Situação por unidade curricular'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

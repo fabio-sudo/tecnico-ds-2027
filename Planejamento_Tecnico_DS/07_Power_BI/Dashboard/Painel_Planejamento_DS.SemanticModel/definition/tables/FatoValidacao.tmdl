@@ -1,0 +1,136 @@
+/// Um registro de validação (histórico; o mais recente por item é o vigente)
+table FatoValidacao
+	lineageTag: d60ad397-d114-527f-bf7f-119fe3ae363a
+
+	column IdValidacao
+		dataType: string
+		lineageTag: 84ef9949-d161-5638-9daf-6762ea751541
+		summarizeBy: none
+		sourceColumn: IdValidacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoItem
+		dataType: string
+		lineageTag: 655fe765-6755-5c6b-9350-255f527b338c
+		summarizeBy: none
+		sourceColumn: TipoItem
+
+		annotation SummarizationSetBy = Automatic
+
+	column Referencia
+		dataType: string
+		lineageTag: a1fc50e7-ee43-5931-ae30-13e7e610ffd7
+		summarizeBy: none
+		sourceColumn: Referencia
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodigoAula
+		dataType: string
+		lineageTag: c48d385a-31e1-5fec-a295-33284cb9fe62
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 22b53c71-05a6-59a0-8b3b-3e1651d09a63
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descricao
+		dataType: string
+		lineageTag: 8037910b-5c95-5767-86e3-125a14b47c22
+		summarizeBy: none
+		sourceColumn: Descricao
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataSubmissao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 8509e347-5699-5c35-8459-6a3ee04a733e
+		summarizeBy: none
+		sourceColumn: DataSubmissao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Responsavel
+		dataType: string
+		lineageTag: 65ac7e9c-79dd-5e39-a24a-0a43a4438c6b
+		summarizeBy: none
+		sourceColumn: Responsavel
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataValidacao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 5098d05d-96fd-5558-a99b-bd4212d3d9d3
+		summarizeBy: none
+		sourceColumn: DataValidacao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Status
+		dataType: string
+		lineageTag: 8ee1a308-fff1-5efc-a54d-e42d27e1cc97
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Parecer
+		dataType: string
+		lineageTag: 32f3f707-46ff-5565-9569-777c4f1a88c7
+		summarizeBy: none
+		sourceColumn: Parecer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Versao
+		dataType: string
+		lineageTag: a3e400f1-13d4-53fb-a1e8-538bb115efc1
+		summarizeBy: none
+		sourceColumn: Versao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vigente
+		dataType: boolean
+		lineageTag: d2d0f7ba-5e81-5461-959a-05d1dae08008
+		summarizeBy: none
+		sourceColumn: Vigente
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FatoValidacao = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				// Histórico de validação; marca o registro vigente (o de maior IdValidacao) de cada item.
+				let
+				    Fonte = fnTabelaBase("tbFatoValidacao"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdValidacao", type text}, {"TipoItem", type text},
+				        {"Referencia", type text}, {"CodigoAula", type text}, {"IdUC", type text}, {"Descricao", type text},
+				        {"DataSubmissao", type date}, {"Responsavel", type text}, {"DataValidacao", type date}, {"Status", type text},
+				        {"Parecer", type text}, {"Versao", type text}}),
+				    Linhas = Table.SelectRows(Tipos, each [IdValidacao] <> null),
+				    Ultimos = Table.Group(Linhas, {"Referencia"}, {{"UltimoId", each List.Max([IdValidacao]), type text}}),
+				    Junta = Table.NestedJoin(Linhas, {"Referencia"}, Ultimos, {"Referencia"}, "U", JoinKind.LeftOuter),
+				    Expande = Table.ExpandTableColumn(Junta, "U", {"UltimoId"}),
+				    Vigente = Table.AddColumn(Expande, "Vigente", each [IdValidacao] = [UltimoId], type logical),
+				    Remove = Table.RemoveColumns(Vigente, {"UltimoId"})
+				in
+				    Remove
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,3803 @@
+
+===== PDF 1 =====
+Serviço Nacional de Aprendizagem Industrial 
+Departamento Regional de São Paulo 
+ 
+ 
+PLANO DE CURSO 
+(De acordo com a Resolução CNE/CEB nº 4/12 
+e a Resolução CNE/CP nº 1/21) 
+ 
+ 
+ 
+ 
+Eixo Tecnológico 
+Informação e Comunicação 
+ 
+ 
+ 
+ 
+Habilitação 
+TÉCNICO EM DESENVOLVIMENTO 
+DE SISTEMAS 
+ 
+ 
+ 
+
+===== PDF 2 | impresso: Página 2 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 2 de 76 
+SENAI-SP, 2023 
+Diretoria Regional 
+CONSELHO REGIONAL1 
+Presidente 
+Josué Christiano Gomes da Silva 
+ 
+Representantes das Atividades Industriais 
+Titulares 
+José Romeu Ferraz Neto 
+Pedro Guimarães Fernandes  
+Saulo Pucci Bueno  
+Wayner Machado da Silva 
+ 
+Suplentes 
+Antonio Carlos Fiola Silva  
+Antonio Carlos Teixeira Álvares  
+Heitor Alves Filho  
+Paulo Vieira 
+ 
+Representantes das Categorias Econômicas dos Transportes, 
+das Comunicações e da Pesca 
+Titular 
+Irineu Govêa 
+ 
+Suplente 
+Aluizio Bretas Byrro 
+ 
+Diretor Regional 
+Ricardo Figueiredo Terra 
+ 
+Representantes do Ministério do Trabalho e Previdência 
+Titular 
+Marco Antonio Melchior 
+ 
+Suplente 
+Alice Grant Marzano 
+ 
+Representantes do Ministério da Educação 
+Titular 
+Wagner Alves Carvalho 
+ 
+Suplente 
+Garabed Kenchian 
+ 
+Representante dos Trabalhadores da Indústria 
+Titular 
+Antonio de Sousa Ramalho Junior 
+ 
+Suplente 
+Eleuza de Cássia Bufelli Macari 
+ 
+1 Conforme estrutura consultada em 01 de janeiro de 2022. 
+
+===== PDF 3 | impresso: Página 3 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 3 de 76 
+SUMÁRIO 
+I. 
+JUSTIFICATIVA E OBJETIVO .............................................................................. 4 
+a) Justificativa ........................................................................................................ 4 
+b) Objetivos .......................................................................................................... 12 
+II. 
+REQUISITOS DE ACESSO ................................................................................. 12 
+III. PERFIL PROFISSIONAL DE CONCLUSÃO ....................................................... 13 
+a) Competências Profissionais ............................................................................. 13 
+b) Contexto de Trabalho da Habilitação Profissional ............................................ 17 
+IV. ORGANIZAÇÃO CURRICULAR ......................................................................... 22 
+a) Itinerário do Curso Técnico em Desenvolvimento de Sistemas ........................ 22 
+b) Quadros de Organização Curricular ................................................................. 23 
+c) Desenvolvimento Metodológico do Curso ........................................................ 25 
+d) Ementa de Conteúdos Formativos ................................................................... 29 
+e) Organização de Turmas ................................................................................... 64 
+f) Estágio Supervisionado .................................................................................... 65 
+g) Prática Profissional na Empresa ...................................................................... 65 
+V. 
+CRITÉRIOS DE APROVEITAMENTO DE CONHECIMENTOS E EXPERIÊNCIAS 
+ANTERIORES ............................................................................................................ 69 
+VI. CRITÉRIOS DE AVALIAÇÃO ............................................................................. 69 
+VII. INSTALAÇÕES E EQUIPAMENTOS .................................................................. 70 
+VIII. PESSOAL DOCENTE E TÉCNICO ..................................................................... 70 
+IX. CERTIFICADOS E DIPLOMAS ........................................................................... 71 
+CONTROLE DE REVISÕES ....................................................................................... 75 
+ 
+ 
+ 
+ 
+
+===== PDF 4 | impresso: Página 4 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 4 de 76 
+I. 
+JUSTIFICATIVA E OBJETIVO 
+a) Justificativa 
+O Técnico em Desenvolvimento de Sistemas é um profissional habilitado a 
+desempenhar um papel crucial na área de tecnologia da informação. Suas 
+responsabilidades englobam o desenvolvimento, análise de requisitos, testes e 
+manutenção de sistemas computacionais e aplicativos. Além disso, ele modela 
+aplicações, codifica soluções, realiza alterações e presta suporte técnico, 
+contribuindo para a documentação de sistemas. Para ter sucesso nessa 
+ocupação são necessários conhecimentos em planejamento de projetos, normas 
+técnicas e habilidades de liderança e comunicação para fornecer análises 
+precisas. Este técnico desempenha um papel fundamental na criação e 
+manutenção de softwares de alta qualidade, beneficiando projetos tecnológicos 
+e operações organizacionais. 
+O Catálogo Nacional de Cursos Técnicos - CNCT regula o curso de Técnico em 
+Desenvolvimento de Sistemas, estabelecendo uma carga horária de 1.200 
+horas, com duração de um ano e meio. Na modalidade presencial, pode incluir 
+até 20% da carga horária em atividades EAD. Quando oferecido na modalidade 
+EAD, deve contar com um mínimo de 20% de atividades presenciais, sendo que 
+a carga horária de estágio deve obrigatoriamente ser cumprida de forma 
+presencial. 
+O Curso Técnico em Desenvolvimento de Sistemas está listado no Catálogo 
+Nacional de Cursos Técnicos (CNCT), que aponta uma ocupação que 
+corresponde à Classificação Brasileira de Ocupações (CBO) 317110 - 
+Desenvolvedor de Sistemas de Tecnologia da Informação, pertencente à família 
+3171 – Técnicos de Desenvolvimento de Sistemas e Aplicações. A organização 
+da ocupação referente ao curso é detalhadamente delineada na figura a seguir. 
+
+===== PDF 5 | impresso: Página 5 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 5 de 76 
+ 
+ Figura 1: Estrutura da ocupação do Curso Técnico em Desenvolvimento de Sistemas. 
+Fonte: Elaborada pela Supervisão de Inteligência de Mercado com base na Classificação 
+Brasileira de Ocupações (CBO).  
+ 
+Na Classificação Brasileira de Ocupações - CBO, foram identificadas as 
+seguintes atividades: 
+Desenvolver 
+sistemas 
+e 
+aplicações. 
+Escrever 
+códigos, 
+programar 
+funcionalidades e garantir que o software atenda aos requisitos especificados. O 
+desenvolvedor utiliza linguagens de programação e ferramentas adequadas para 
+transformar conceitos em produtos funcionais e eficientes. 
+Projetar sistemas e aplicações. Definição da estrutura do sistema, a divisão de 
+tarefas em módulos, a criação de diagramas e fluxos de trabalho, além de 
+determinar como as diferentes partes do software vão interagir entre si para 
+atender aos objetivos do projeto. 
+Implantar sistemas e aplicações. Distribuição e instalação do software em 
+ambientes reais. Isso inclui configurar servidores, garantir a compatibilidade com 
+o hardware e o software existente, realizar testes finais e, finalmente, 
+disponibilizar a aplicação para os usuários finais. Uma implantação bem-
+sucedida assegura que o software funcione adequadamente no ambiente de 
+produção. 
+Realizar manutenção de sistemas e aplicações. Manutenção de sistemas e 
+aplicações envolve a correção de erros (bugs), atualizações de segurança, 
+melhorias de desempenho e a adição de novas funcionalidades conforme 
+
+===== PDF 6 | impresso: Página 6 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 6 de 76 
+necessário ao longo do tempo. Isso garante que o software permaneça funcional 
+e relevante, atendendo às demandas em constante evolução dos usuários e do 
+mercado. 
+Selecionar recursos de desenvolvimento de sistemas e aplicações. Seleção 
+de recursos refere-se à escolha das linguagens de programação, frameworks, 
+bibliotecas e ferramentas mais apropriadas para o desenvolvimento do software. 
+Essa decisão é baseada nos requisitos do projeto, nas necessidades específicas 
+e nas melhores práticas da indústria, visando criar um produto eficiente e de alta 
+qualidade. 
+Com base na quantidade de microatividades, é possível identificar as áreas de 
+atuação profissional que concentram um maior conjunto de tarefas. Ao comparar 
+essa quantidade de microatividades com a mediana de atividades de outras 
+áreas, emergem duas possibilidades. A primeira é a obtenção de uma 
+aproximação do escopo de atuação. A segunda é a identificação dos conteúdos 
+mais relevantes para o exercício da ocupação, os quais podem ser abordados 
+durante a realização do curso. Nesse sentido, quanto maior for a distância entre 
+a linha vermelha no gráfico e a mediana, representada por uma linha tracejada, 
+maior será o número de atividades correspondentes à área em análise, quando 
+comparadas com as demais. 
+ 
+ 
+Gráfico 1. Agrupamento de atividades e o respectivo número de ações previstas para a atuação 
+da ocupação Desenvolvedor de Sistemas de Tecnologia da Informação. 
+Fonte: Elaborado pela Supervisão de Inteligência de Mercado com base na Classificação 
+Brasileira de Ocupações (CBO). 
+ 
+0
+2
+4
+6
+8
+10
+12
+Desenvolver sistemas e
+aplicações
+Projetar sistemas e
+aplicações
+Implantar sistemas e
+aplicações
+Realizar manutenção de
+sistemas e aplicações
+Selecionar recursos de
+desenvolvimento de
+sistemas e aplicações
+Planejar etapas e ações
+de trabalho
+Nº de atividades
+Mediana
+
+===== PDF 7 | impresso: Página 7 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 7 de 76 
+ 
+A análise do Quadro Brasileiro de Qualificações (QBQ) aponta que as ocupações 
+em questão estão presentes no grupo 1 (ocupações de níveis 1 a 5 – demandam 
+programas de educação profissional e tecnológica). Conforme pode ser 
+observado nas figuras abaixo: 
+ 
+Figura 2 – Classificação da ocupação no QBQ. Para a ocupação Desenvolvedor de Sistemas de 
+Tecnologia da Informação. 
+Fonte: Elaborado pela Supervisão de Inteligência de Mercado com base no Quadro Brasileiro de 
+Qualificações (QBQ). 
+ 
+A partir dos registros da RAIS, e considerando o mercado de trabalho do estado 
+de São Paulo, é possível verificar que, em 2021, havia um total de 31.333 
+profissionais atuantes, dos quais 6.915 foram contratados para desempenhar 
+funções nos setores industriais, que representam aproximadamente 22% de 
+participação. O intervalo compreendido entre 2006 e 2021 indica um crescimento 
+de 6% ao ano tanto no agregado, como nos setores industriais.  
+No que concerne à série histórica de empregabilidade, a análise comparativa 
+desses resultados é apresentada no gráfico a seguir, considerando o histórico 
+da ocupação nos setores industriais, comparados com os dos setores não 
+industriais. 
+
+===== PDF 8 | impresso: Página 8 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 8 de 76 
+ 
+Gráfico 2: Série histórica da empregabilidade da ocupação Desenvolvedor de Sistemas de 
+Tecnologia da Informação, no estado de São Paulo, comparando vínculos nos setores 
+industriais, com os vínculos nos setores não industriais. 
+Fonte: RAIS, extraídos do Data Lake do SENAI-SP.  Elaborado pela Supervisão de Inteligência 
+de Mercado. 
+ 
+O segmento profissional nesta ocupação no estado de São Paulo, 
+especificamente nos setores industriais, apresenta uma predominância na faixa 
+etária de 26 a 35 anos. Quanto à formação, os trabalhadores possuem uma 
+distribuição equitativa entre níveis superior (50,66%) e médio (47,8%). A média 
+de renda atinge R$ 5.417,64 no panorama geral, enquanto nos setores 
+industriais específicos, é de aproximadamente R$ 4.650,05. No que diz respeito 
+à composição de gênero, os homens representam 84,57% desse grupo 
+profissional. 
+0
+50
+100
+150
+200
+250
+300
+2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021
+Vínculos Industriais
+Vínculos Não Industriais
+
+===== PDF 9 | impresso: Página 9 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 9 de 76 
+ 
+Gráfico 3 – Perfil etário da ocupação Desenvolvedor de Sistemas de Tecnologia da Informação, 
+no recorte do estado de São Paulo em 2021. 
+Fonte: Relação Anual de Informações Sociais - RAIS, extraídos do Data Lake do SENAI-
+SP.  Elaborado pela Supervisão de Inteligência de Mercado. 
+ 
+  
+Figura 3 – Perfil Educacional da ocupação Desenvolvedor de Sistemas de Tecnologia da 
+Informação, no recorte do estado de São Paulo como um todo, em 2021. 
+Fonte: Relação Anual de Informações Sociais - RAIS, extraídos do Data Lake do SENAI-
+SP.  Elaborado pela Supervisão de Inteligência de Mercado. 
+ 
+0,32%
+31,06%
+24,79%
+16,25%
+12,51%
+6,85%
+3,82%
+2,50%
+1,43%
+0,36%
+0,10%
+0%
+5%
+10%
+15%
+20%
+25%
+30%
+35%
+Entre 15 e 17 anos
+Entre 18 e 25 anos
+Entre 26 e 30 anos
+Entre 31 e 35 anos
+Entre 36 e 40 anos
+Entre 41 e 45 anos
+Entre 46 e 50 anos
+Entre 51 e 55 anos
+Entre 56 e 60 anos
+Entre 61 e 65 anos
+Acima de 65 anos
+
+===== PDF 10 | impresso: Página 10 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 10 de 76 
+A distribuição dos vínculos quanto a formação aponta para uma necessidade de 
+pensar a oferta, no contexto da questão de aproveitamento de créditos de cursos 
+técnicos para cursos de superiores, pois o perfil do trabalhador aponta para 
+indivíduos com tendencia de “investir” numa formação superior. 
+Outro indicador que auxilia na análise do comportamento da empregabilidade de 
+perfis profissionais no curto prazo é a média mensal de criação de novas vagas, 
+calculada com base na média móvel de postos de trabalho criados (ou 
+destruídos) nos últimos 12 meses, a partir de dados oriundos do novo cadastro 
+geral de empregados e desempregados – Novo CAGED. Essa informação é 
+apresentada no gráfico a seguir: 
+ 
+Gráfico 3: Média móvel dos últimos 12 meses da criação de novas vagas para a ocupação 
+Desenvolvedor de Sistemas de Tecnologia da Informação – outubro de 2022 a setembro de 
+2023, no estado de São Paulo. 
+Fonte: Novo cadastro geral de empregados e desempregados – Novo CAGED, extraídos do Data 
+Lake do SENAI-SP.  Elaborado pela Supervisão de Inteligência de Mercado. 
+ 
+Um segundo índice informativo sobre tendências mais recentes é a pressão 
+salarial, dada como a razão da média móvel do salário de admissão e o salário 
+de demissão. Também extraído dos dados do Novo Cadastro Geral de 
+Empregados e Desempregados – Novo CAGED, o índice infere que a oferta de 
+mão-de-obra é menor do que a demanda por trabalhadores, caso a pressão 
+salarial seja igual ou maior do que “1”, o que pode provocar um aumento nos 
+salários. Por outro lado, se o índice apontar uma pressão salarial abaixo de “1”, 
+sugere-se a vigência de um cenário em que a oferta de trabalhadores é maior do 
+909
+843
+804
+615
+489
+436
+408
+354
+306
+270
+215
+190
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1000
+out/22 nov/22 dez/22
+jan/23
+fev/23 mar/23 abr/23 mai/23 jun/23
+jul/23
+ago/23 set/23
+
+===== PDF 11 | impresso: Página 11 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 11 de 76 
+que a demanda por vagas, o que pode provocar uma queda nos salários. O 
+índice para esse estudo pode ser observado no gráfico abaixo: 
+ 
+Gráfico 4: Pressão salarial para a ocupação Desenvolvedor de Sistemas de Tecnologia da 
+Informação - agosto de 2022 a julho de 2023, na área de abrangência e no estado de São Paulo.  
+Fonte: Novo Cadastro Geral de Empregados e Desempregados – Novo CAGED, extraídos do 
+Data Lake do SENAI-SP.  Elaborado pela Supervisão de Inteligência de Mercado. 
+ 
+Mesmo tendo uma oscilação decrescente nos últimos 12 meses, a criação de 
+novas vagas sempre foi positiva, e com um volume considerável, e o índice de 
+pressão salarial, sempre esteve próximo do índice “1”. 
+O índice de pressão salarial no estado sempre esteve próximo do índice "1". Na 
+área de abrangência da unidade, a oscilação foi mais marcante. Entre agosto de 
+2022 e janeiro de 2023, o índice esteve acima de "1", com uma queda mais 
+acentuada a partir de abril de 2023. 
+A ocupação associada ao Curso Técnico em Desenvolvimento de Sistemas, ou 
+seja, Desenvolvedor de Sistemas de Tecnologia da Informação, Além de 
+apresentar ótimos resultados na empregabilidade, tanto no longo como no curto 
+prazo, está experimentando uma tendência de crescimento e expansão tanto no 
+estado de São Paulo, quanto no mercado norte-americano. 
+Isso também é evidenciado pelo desempenho do termo nos mecanismos de 
+busca, revelando uma forte correlação entre as buscas pelo curso e o SENAI. 
+0
+0,2
+0,4
+0,6
+0,8
+1
+1,2
+out/22 nov/22 dez/22
+jan/23
+fev/23 mar/23 abr/23 mai/23 jun/23
+jul/23
+ago/23
+set/23
+
+===== PDF 12 | impresso: Página 12 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 12 de 76 
+Assim, ao considerar o desempenho da empregabilidade no estado de São 
+Paulo, tanto no curto quanto no longo prazo, e as projeções de crescimento 
+também no mercado norte-americano, o sólido desempenho do tema nas buscas 
+online, a afinidade da marca SENAI com o curso e os indicadores de demanda, 
+justifica-se a oferta planejada do curso. 
+ 
+b) Objetivos 
+ 
+O Curso Técnico em Desenvolvimento de Sistemas tem por objetivo habilitar 
+profissionais para desenvolver, testar e implantar sistemas computacionais, atendendo 
+normas e padrão de qualidade, usabilidade, integridade e segurança da informação. 
+ 
+II. 
+REQUISITOS DE ACESSO 
+A inscrição e a matrícula no Curso Técnico em Desenvolvimento de Sistemas estão 
+abertas a candidatos que comprovem estar cursando o ensino médio a partir da 2ª série 
+ou ter concluído o ensino médio.  
+ 
+ 
+
+===== PDF 13 | impresso: Página 13 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 13 de 76 
+III. 
+PERFIL PROFISSIONAL DE CONCLUSÃO 
+Perfil Profissional do Técnico em Desenvolvimento de Sistemas 2 
+Eixo Tecnológico: Informação e Comunicação 
+Área: Tecnologia da Informação 
+Segmento de Área: Desenvolvimento de Softwares 
+Habilitação Profissional: Técnico em Desenvolvimento de Sistemas 
+Nível de Educação Profissional: Técnico de nível médio  
+Nível de Qualificação3: 3 
+ 
+ 
+ 
+CBO: 3171 
+a) Competências Profissionais 
+Competência Geral: Desenvolver, testar e implantar sistemas computacionais, 
+atendendo normas e padrão de qualidade, usabilidade, integridade e segurança da 
+informação. 
+Relação das Funções 
+Função 1: Desenvolver sistemas computacionais, atendendo normas e padrão de 
+qualidade, usabilidade, robustez, integridade e segurança. 
+Função 2: Testar sistemas computacionais, atendendo normas e padrão de qualidade, 
+usabilidade, robustez, integridade e segurança. 
+Função 3: Implantar sistemas computacionais, atendendo normas e padrão de 
+qualidade, usabilidade, robustez, integridade e segurança. 
+ 
+ 
+ 
+ 
+2 Perfil profissional do Técnico em Desenvolvimento de Sistemas, estabelecido no âmbito do Comitê Técnico Setorial da Área de 
+Informação e Comunicação, no dia 19 de outubro de 2023, no CFP 1.34 – Escola SENAI Paulo Antonio Skaf, com a utilização da 
+Metodologia SENAI de Educação Profissional. 
+3 O campo de trabalho requer, geralmente, a aplicação de técnicas que exigem grau médio-alto de especialização e cujo conteúdo exige 
+atividade intelectual compatível. O trabalhador realiza funções e tarefas com considerável grau de autonomia e iniciativa, que podem 
+abranger responsabilidades de controle de qualidade de seu trabalho ou de outros trabalhadores e ou coordenação de equipes de trabalho. 
+Requer capacidades profissionais tanto específicas quanto transversais 
+
+===== PDF 14 | impresso: Página 14 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 14 de 76 
+FUNÇÃO 1 
+Desenvolver sistemas computacionais, atendendo normas e padrão de qualidade, 
+usabilidade, robustez, integridade e segurança. 
+Subfunções 
+Padrões de Desempenho 
+1.1. Realizar interação com 
+banco de dados 
+1.1.1. Utilizando linguagem de definição e 
+manipulação de dados de acordo com as 
+especificações técnicas  
+1.1.2. Seguindo procedimentos de preparação de 
+ambiente (SGBD)  
+1.1.3. Seguindo procedimento de modelagem de 
+dados de acordo com a necessidade do 
+negócio 
+1.1.4. Seguindo procedimentos de normalização e 
+padronização de dados  
+1.1.5. Considerando características e 
+funcionalidades do banco de dados 
+1.2. Codificar programas 
+1.2.1. Utilizando linguagens de programação  
+1.2.2. Aplicando testes unitários de acordo com as 
+especificações técnicas  
+1.2.3. Adotando 
+técnicas 
+e 
+métodos 
+de 
+programação (boas práticas, padrões de 
+desenvolvimento, depuração, documentação 
+de sistemas, versionamento, repositório, 
+rastreabilidade)  
+1.2.4. Seguindo procedimentos de preparação de 
+ambiente (IDE), em conformidade com as 
+especificações técnicas 
+1.2.5. Considerando arquitetura de sistemas em 
+conformidade com requisitos de qualidade, 
+integridade, usabilidade e segurança da 
+informação  
+1.2.6. Considerando as especificidades do 
+ambiente 
+
+===== PDF 15 | impresso: Página 15 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 15 de 76 
+FUNÇÃO 1 
+Desenvolver sistemas computacionais, atendendo normas e padrão de qualidade, 
+usabilidade, robustez, integridade e segurança. 
+Subfunções 
+Padrões de Desempenho 
+1.3. Programar sistemas 
+computacionais com 
+tecnologia IOT 
+1.3.1. Considerando especificações técnicas da 
+tecnologia IOT para coleta de dados em 
+plantas industriais  
+1.3.2. Considerando especificações técnicas da 
+tecnologia IOT para sensoriamento e 
+parametrização de robôs  
+1.3.3. Considerando especificações técnicas da 
+tecnologia IOT para integração de 
+dispositivos de comunicação de dados 
+1.4. Modelar sistemas 
+1.4.1. Considerando especificações técnicas da 
+linguagem de modelagem unificada na 
+modelagem de sistemas  
+1.4.2. Considerando requisitos funcionais e não 
+funcionais na modelagem de sistemas  
+1.4.3. Considerando necessidades de 
+conectividade e interoperabilidade na 
+modelagem de sistemas 
+1.4.4. Considerando a necessidade do cliente 
+mediante ao preenchimento do brifieng 
+1.5. Manter sistemas 
+computacionais 
+1.5.1. Adotando métodos e processos de 
+manutenção e atualização do sistema de 
+acordo com as falhas documentadas  
+1.5.2. Considerando as demandas de manutenção 
+(tipo, procedimento, registro)  
+1.5.3. Seguindo procedimentos de prestação de 
+suporte técnico de acordo com as 
+especificações técnicas (documentação e 
+classificação de falhas) 
+ 
+ 
+ 
+
+===== PDF 16 | impresso: Página 16 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 16 de 76 
+FUNÇÃO 2 
+Testar sistemas computacionais, atendendo normas e padrão de qualidade, 
+usabilidade, robustez, integridade e segurança. 
+Subfunções 
+Padrões de Desempenho 
+2.1. 
+Elaborar cenários de testes 
+2.1.1. Considerando métodos, normas e 
+procedimentos 
+2.1.2. Criando plano de execução de teste 
+(roteiro, modelo/tipo e 
+funcionalidade, ferramenta)  
+2.1.3. Considerando planejamento de 
+testes automatizados 
+2.2. 
+Executar plano de testes 
+2.2.1. Considerando métodos, normas e 
+procedimentos de teste para 
+correção e implementação  
+2.2.2. Considerando plano de execução 
+de teste (roteiro, modelo/tipo e 
+funcionalidade, ferramenta)  
+2.2.3. Documentando testes em 
+conformidade com as 
+especificações técnicas 
+2.2.4. Preparando o ambiente de teste 
+para a execução. 
+ 
+FUNÇÃO 3 
+Implantar sistemas computacionais, atendendo normas e padrão de qualidade,  
+usabilidade, robustez, integridade e segurança. 
+Subfunções 
+Padrões de Desempenho 
+3.1. 
+Validar a implantação de 
+sistemas computacionais 
+3.1.1. Considerando as especificações do 
+sistema (ambiente de produção)  
+3.1.2. Estabelecendo configuração e 
+parametrização e monitoramento do 
+sistema de acordo com as 
+especificações do sistema  
+3.1.3. Seguindo procedimentos de 
+implantação (compatibilidade, 
+instalação, migração de dados)  
+
+===== PDF 17 | impresso: Página 17 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 17 de 76 
+FUNÇÃO 3 
+Implantar sistemas computacionais, atendendo normas e padrão de qualidade,  
+usabilidade, robustez, integridade e segurança. 
+Subfunções 
+Padrões de Desempenho 
+3.1.4. Documentando procedimento 
+técnico de implantação  
+3.1.5. Seguindo procedimentos de 
+treinamento ao cliente/usuário  
+3.1.6. Considerando plano de implantação 
+do sistema (cronograma de 
+instalação e operação) 
+3.1.7. Utilizando ferramentas de CI/CD 
+ 
+3.2. 
+Treinar usuários no sistema 
+3.2.1. Considerando características do 
+público-alvo 
+3.2.2. Observando as especificidades do 
+UI e UX 
+3.2.3. Produzindo a documentação do 
+treinamento (manual, cronograma) 
+3.2.4. Monitorando uso do sistema por 
+parte do usuário 
+ 
+ 
+b) Contexto de Trabalho da Habilitação Profissional 
+MEIOS  
+• 
+Computadores de alto desempenho gráfico 
+• 
+Engines 
+• 
+Dispositivos móveis 
+• 
+Gadgets (kinect, óculos de realidade virtual, joysticks, wearable etc.) 
+• 
+Programas para criação e edição de áudio e vídeo 
+• 
+Programas para criação e edição de imagens 2D 
+• 
+Programas para criação e edição de imagens 3D 
+• 
+Programas para animação 
+• 
+Conexão de internet de alta velocidade 
+
+===== PDF 18 | impresso: Página 18 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 18 de 76 
+• 
+Ambientes Integrados de Desenvolvimento (IDE) 
+• 
+Programa de controle de versões 
+• 
+Serviços em nuvem 
+• 
+Notebook 
+• 
+Conexão de rede de alta velocidade 
+• 
+Acesso a sistemas remotos 
+• 
+Ambientes Integrados de Desenvolvimento (IDE) 
+• 
+Ferramentas de desenvolvimento 
+• 
+SGBD- Banco de dados 
+• 
+Sistemas operacionais 
+• 
+Ferramentas de workflow 
+• 
+Ambiente colaborativo 
+• 
+Dispositivos móveis 
+• 
+Dispositivos biométricos 
+• 
+Coletor de dados 
+• 
+Periféricos de saída 
+• 
+Software de controle de versões 
+• 
+Servidor Cloud 
+• 
+Ferramentas de teste 
+• 
+Dispositivos programáveis 
+• 
+Ferramentas de análise 
+• 
+Dispositivos de entrada 
+CONDIÇÕES DE TRABALHO 
+Ambientes de trabalho (tipos e características) 
+• 
+Ambientes de coworking; 
+• 
+Trabalho em casa, escritórios e/ou estações móveis; 
+• 
+Trabalho colaborativo em equipe presencial ou à distância; 
+• 
+Riscos ergonômicos e de Lesões por Esforço Repetitivo (LER); 
+• 
+Trabalho com informações confidenciais; 
+• 
+Trabalho em turnos e horários flexíveis; 
+• 
+Adaptação a normas, regras e procedimentos do ambiente de trabalho; 
+• 
+Contato com clientes internos e externos. 
+Riscos profissionais 
+
+===== PDF 19 | impresso: Página 19 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 19 de 76 
+• 
+Podem enfrentar problemas de visão, circulação, postura e sofrer Lesões de 
+Esforço Repetitivo (LER) e distúrbios osteomusculares relacionados ao 
+trabalho (DORT). 
+Áreas de atuação (setor, atividade econômica, tipo de empresa) 
+• 
+Empresas multinacionais e nacionais de desenvolvimento de jogos e 
+simuladores; 
+• 
+Empresas multinacionais e nacionais de desenvolvimento de softwares 
+customizáveis e não customizáveis; 
+• 
+Empresas multinacionais e nacionais de prestação de serviços de tecnologia 
+da informação (TI); 
+• 
+Setor de Tecnologia da Informação (TI) de empresas de diversos ramos de 
+atividade; 
+• 
+Setor de tecnologia em indústrias de diversas áreas; 
+• 
+Instituições de ensino; 
+• 
+Institutos de pesquisa; 
+• 
+Organizações não-governamentais (ONGs); 
+• 
+Organizações governamentais; 
+• 
+Trabalhador Autônomo (Pessoa Jurídica); 
+• 
+Prestador de serviços terceirizado; 
+• 
+Trabalhador cooperado. 
+EVOLUÇÃO DA QUALIFICAÇÃO 
+Tendências de mudanças nos fatores tecnológicos, organizacionais e econômicos 
+• 
+Gêmeos digitais; 
+• 
+Inteligência artificial; 
+• 
+Metaverso; 
+• 
+Computação quântica; 
+• 
+Redes neurais artificiais; 
+• 
+Computação paralela; 
+• 
+Computação verde (Green IT). 
+• 
+Product Owner (P.O) 
+Mudança na atividade profissional e mudanças na educação profissional 
+• 
+Uso de blockchain para registro e validação de transações comerciais; 
+• 
+Integração do desenvolvedor com outros profissionais para atuar em smart cities; 
+
+===== PDF 20 | impresso: Página 20 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 20 de 76 
+• 
+Automação de tarefas com uso da inteligência artificial. 
+FORMAÇÃO PROFISSIONAL RELACIONADA À QUALIFICAÇÃO 
+Ofertas formativas para dar continuidade à aquisição de competências: 
+• 
+Técnico em Computação Gráfica; 
+• 
+Técnico em Informática para Internet; 
+• 
+Técnico em Multimídia; 
+• 
+Tecnólogo em Análise e Desenvolvimento de Sistemas; 
+• 
+Tecnólogo em Banco de Dados; 
+• 
+Tecnólogo em Ciência de Dados; 
+• 
+Tecnólogo em Design de Animação; 
+• 
+Tecnólogo em Jogos Digitais; 
+• 
+Tecnólogo em Produção de Audiovisual; 
+• 
+Tecnólogo em Produção de Multimídia; 
+• 
+Tecnólogo em Sistemas para Internet; 
+• 
+Bacharelado em Ciência da Computação; 
+• 
+Bacharelado em Ciência de Dados; 
+• 
+Bacharelado em Sistemas da Informação; 
+• 
+Bacharelado em Análise de Sistemas; 
+• 
+Bacharelado em Administração com ênfase em Computação; 
+• 
+Engenharia da Computação; 
+• 
+Licenciatura em Computação; 
+• 
+MBA em Arquitetura de Software; 
+• 
+MBA em Gestão de Projetos; 
+• 
+Certificações em Processos de Desenvolvimento de Software; 
+• 
+Certificações na Àrea de Programação. 
+POSSÍVEIS SAÍDAS PARA O MERCADO DE TRABALHO 
+• 
+Desenvolvedor de sistemas de tecnologia da informação – F1 – CBO 3171-10 
+• 
+Desenvolvedor Web – F2 – CBO 3171-05 
+• 
+Analista de Qualidade de Software (QA) – F2 – CBO 2124-30 
+• 
+Analista de Service Desk – F1 – CBO 3172-10 
+ 
+
+===== PDF 21 | impresso: Página 21 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 21 de 76 
+COMPETÊNCIAS SOCIOEMOCIONAIS 
+• 
+DEMONSTRAR AUTOGESTÃO - é a capacidade de gerenciar compromissos, 
+tarefas e objetivos de forma autônoma. Permite ao aluno visualizar as etapas 
+necessárias para a conclusão de uma atividade e planejar a sua execução, 
+considerando o tempo e os recursos necessários. A autogestão abrange 
+também a organização em diferentes contextos e a responsabilidade ao cumprir 
+o planejado. 
+• 
+DEMONSTRAR PENSAMENTO ANALÍTICO - é a capacidade que permite ao 
+aluno subdividir o conteúdo global em partes menores, identificando a relação 
+entre elas. Para isso, é necessário saber organizar, de forma lógica, informações 
+de diferentes origens e natureza. 
+• 
+DEMONSTRAR INTELIGÊNCIA EMOCIONAL - é capacidade de reconhecer os 
+próprios sentimentos e os sentimentos dos outros, de se automotivar e 
+administrar bem as próprias emoções e os relacionamentos. Assim, dotadas 
+dessa capacidade, as pessoas são mais flexíveis e mais preparadas para 
+enfrentar os desafios do mundo moderno. 
+• 
+DEMONSTRAR AUTONOMIA - é a capacidade de, racionalmente, fazer suas 
+escolhas e tomar decisões por conta própria, levando o indivíduo a se tornar um 
+sujeito ativo na busca pelo conhecimento, estimulando a sua capacidade de 
+organização e de busca por respostas às suas perguntas. 
+• 
+DEMONSTRAR RESILIÊNCIA EMOCIONAL - é a capacidade de o indivíduo 
+lidar com problemas, adaptar-se a mudanças, superar obstáculos e resistir à 
+pressão em situações adversas sem desistir ou perder o entusiasmo, 
+encontrando soluções estratégicas para enfrentar e superar as adversidades. 
+• 
+TRABALHAR EM EQUIPE -   é a capacidade de colaborar, contribuir, agir em 
+conjunto para alcançar um objetivo comum, sobrepondo interesses pessoais. 
+Envolve expressar assertivamente opiniões e sentimentos, colocando-se no 
+lugar de outra pessoa com o intuito de compreender suas ações. 
+• 
+DEMONSTRAR CRIATIVIDADE E INOVAÇÃO - é a capacidade em sugerir 
+soluções novas para problemas apresentados ou que não foram pensadas 
+anteriormente. Implica também em se arriscar, buscar melhorar, aprimorar e 
+desenvolver novas técnicas. Criatividade e inovação são termos que estão 
+relacionados pois, enquanto criatividade refere-se à capacidade de criar, 
+produzir ou inventar coisas novas, inovar implica em promover mudanças, 
+reinventar ou tornar ainda melhor o que já existe. 
+ 
+ 
+
+===== PDF 22 | impresso: Página 22 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 22 de 76 
+IV. 
+ORGANIZAÇÃO CURRICULAR 
+a) Itinerário do Curso Técnico em Desenvolvimento de Sistemas 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MÓDULO ESPECÍFICO II – 180horas 
+• 
+Teste de Software – 45h 
+• 
+Projetos de Software – 135h 
+MÓDULO ESPECÍFICO I – 720 horas 
+FI e F3 
+• 
+Banco de Dados - 75h 
+• 
+Linguagem de Marcação – 75h 
+• 
+Programação Back-End – 225h 
+• 
+Programação Front-End – 150h 
+• 
+Programação para Dispositivos Móveis – 120h 
+• 
+Internet das Coisas (IoT) – 75h 
+MÓDULO BÁSICO – 300 horas 
+• 
+Lógica de Programação e Algoritmos – 75h 
+• 
+Sistemas Operacionais – 90h 
+• 
+Arquitetura de Redes com IoT– 75h 
+• 
+Levantamento de Requisitos – 60h 
+TÉCNICO EM DESENVOLVIMENTO DE 
+SISTEMAS (1.200 HORAS) 
+
+===== PDF 23 =====
+b) Quadros de Organização Curricular 
+Operacionalização em 3 semestres 
+ 
+ 
+LEGISLAÇÃO 
+UNIDADE CURRICULAR4* 
+Carga horária - Horas 
+1º 
+2º 
+3º 
+Total 
+Presencial 
+Atividade 
+não 
+presencial 
+Presencial 
+Atividade 
+não 
+presencial 
+Presencial 
+Atividade 
+não 
+presencial 
+Lei Federal no 9394/96 - Decreto Federal no 5154/04 
+Resolução CNE/CP nº 1/2021 
+Módulo Básico 
+Lógica de Programação e 
+Algoritmos 
+75 
+ 
+ 
+ 
+ 
+ 
+75 
+Sistemas Operacionais 
+75 
+15 
+ 
+ 
+ 
+ 
+90 
+Arquitetura de redes com IoT 
+75 
+ 
+ 
+ 
+ 
+ 
+75 
+Levantamento de Requisitos 
+60 
+ 
+ 
+ 
+ 
+ 
+60 
+Módulo específico I 
+Linguagem de Marcação 
+45 
+ 
+30 
+ 
+ 
+ 
+75 
+Banco de Dados 
+ 
+ 
+75 
+ 
+ 
+ 
+75 
+Programação Back-End 
+45 
+10 
+150 
+20 
+ 
+ 
+225 
+Programação Front-End 
+ 
+ 
+75 
+5 
+60 
+10 
+150 
+Programação para Dispositivos 
+Móveis 
+ 
+ 
+ 
+ 
+120 
+ 
+120 
+Internet das coisas (IoT) 
+ 
+ 
+ 
+ 
+75 
+ 
+75 
+Módulo  
+específico II 
+Teste de Software 
+ 
+ 
+ 
+ 
+45 
+ 
+45 
+Projetos de Software 
+ 
+ 
+45 
+ 
+75 
+15 
+135 
+Carga horária 
+375 
+25 
+375 
+25 
+375 
+25 
+1200 
+Carga Horária Total 
+400 
+400 
+400 
+1200 
+ 
+ 
+ 
+ 
+4 Unidade curricular é a unidade pedagógica que compõe o currículo, constituída, numa visão interdisciplinar, por conjuntos coerentes e 
+significativos de capacidades básicas ou capacidades técnicas, capacidades socioemocionais e conhecimentos, independente em termos 
+formativos e de avaliação durante o processo de aprendizagem. 
+* Nas unidades curriculares xxx, xxxx e xx, uma parte da carga horária será desenvolvida por meio de atividades não presenciais. Assim, 
+deve-se considerar 375 horas presenciais e 25 horas de atividades não presenciais, conforme orientações descritas na ementa de 
+conteúdos formativos. 
+
+===== PDF 24 | impresso: Página 24 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 24 de 76 
+Operacionalização em 4 semestre 
+ 
+ 
+ 
+ 
+LEGISLAÇÃO 
+UNIDADE CURRICULAR 
+Carga horária - Horas 
+1º 
+2º 
+3º 
+4º 
+Total 
+Lei Federal no 9394/96 - Decreto Federal no 5154/04 
+Resolução CNE/CP nº 1/2021 
+Módulo Básico 
+Lógica de Programação e Algoritmos 
+75 
+ 
+ 
+ 
+75 
+Sistemas Operacionais 
+90 
+ 
+ 
+ 
+90 
+Levantamento de Requisitos 
+60 
+ 
+ 
+ 
+60 
+Arquitetura de redes com IoT 
+75 
+ 
+ 
+ 
+75 
+Módulo Específico I 
+Banco de Dados  
+ 
+75 
+ 
+ 
+75 
+Linguagem de Marcação 
+ 
+75 
+ 
+ 
+75 
+Programação Back-End 
+ 
+105 
+120 
+ 
+225 
+Programação Front-End  
+ 
+ 
+75 
+75 
+150 
+Programação para Dispositivos Móveis  
+ 
+ 
+60 
+60 
+120 
+Internet das Coisas (IoT) 
+ 
+ 
+ 
+75 
+75 
+Módulo Específico II 
+Testes de Software 
+ 
+ 
+ 
+45 
+45 
+Projetos de Software 
+ 
+45 
+45 
+45 
+135 
+Carga Horária Total 
+300 
+300 
+300 
+300 
+1200 
+
+===== PDF 25 | impresso: Página 25 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 25 de 76 
+c) Desenvolvimento Metodológico do Curso 
+A implementação deste curso deverá propiciar o desenvolvimento das competências 
+constitutivas do perfil profissional estabelecido pelo Comitê Técnico Setorial de 
+Informação e Comunicação, para a habilitação – Técnico em Desenvolvimento de 
+Sistemas, considerando as informações do Catálogo Nacional de Cursos Técnicos de 
+Nível Médio5. 
+O norteador de toda ação pedagógica são as informações trazidas pelo mundo do 
+trabalho, numa visão atual e prospectiva, bem como o contexto de trabalho em que o 
+profissional se insere, situando seu âmbito de atuação, tal como apontado pelo Comitê 
+Técnico Setorial. Vale ressaltar que, na definição do perfil profissional, o Comitê teve 
+como referência o disposto no Eixo Tecnológico Informação e Comunicação e na 
+proposta para o Técnico em Desenvolvimento de Sistemas, de acordo com a legislação 
+vigente. 
+A organização curricular para o desenvolvimento deste curso é composta pela 
+sequência de três módulos, sendo um pré-requisito do outro: 
+• 
+Módulo I - Básico – 300 horas 
+• 
+Módulo II – Específico I – 720 horas 
+• 
+Módulo III – Específico II – 180 horas 
+O Módulo Básico é composto pelas unidades curriculares Lógica de Programação e 
+Algoritmos, Arquitetura de Redes com IoT, Sistemas Operacionais e Levantamento de 
+Requisitos e caracteriza-se por ser um módulo comum a outros cursos da área de 
+informação e comunicação. Por essa razão, deve ser desenvolvido enfatizando os 
+contextos profissionais da ocupação em referência. 
+O Módulo Específico I é composto pelas unidades curriculares Banco de Dados, 
+Linguagem de Marcação, Programação Back-End, Programação Front-End e 
+Programação para Dispositivos Móveis, oriundas da análise das funções 1 e 3 do perfil 
+profissional. É esse módulo que possibilita ao profissional desenvolver aplicações web 
+do início ao fim, desde a parte do usuário (front-end) até a parte do servidor (back-end). 
+Ele é responsável por todo o ciclo de desenvolvimento, desde a concepção da ideia até 
+a implantação e manutenção da aplicação. 
+ 
+ 
+ 
+5 Parecer CNE/CP nº 11 de 17/2020 e a Resolução CNE/CP nº 1/2021. 
+
+===== PDF 26 | impresso: Página 26 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 26 de 76 
+O Módulo Específico II é composto pelas unidades curriculares Teste de Software, 
+Internet das Coisas (IoT) e Projetos de Software, destacadas na análise da função 2 do 
+perfil profissional. A unidade curricular Teste de Software permite que o profissional crie 
+e realize testes no desenvolvimento de softwares de forma a garantir a sua qualidade, 
+identificando erros e problemas. Ele trabalha em conjunto com a equipe de 
+desenvolvimento para garantir que o software atenda aos requisitos do cliente e seja 
+livre de erros. A unidade curricular Internet das Coisas (Iot), propiciará a oportunidade 
+de desenvolvimento de softwares para automação de processos, por meio da leitura e 
+escrita de dados oriundos de sistemas eletroeletrônicos. Em Projetos de Software, o 
+aluno terá a oportunidade de mobilizar as capacidades e conhecimentos adquiridos ao 
+longo das demais unidades curriculares para elaborar um software. Por essa razão, a 
+carga horária da unidade curricular foi distribuída em três semestres para que o aluno 
+possa ir desenvolvendo, gradativamente, cada etapa do produto. 
+Embora o curso seja modularizado, deve ser visto como um todo pelos docentes, 
+especialmente no momento da realização do planejamento de ensino, de modo que as 
+finalidades dos módulos básico e específico sejam observadas, bem como das suas 
+unidades curriculares sem, no entanto, acarretar uma fragmentação do currículo. Para 
+tanto, a interdisciplinaridade deve-se fazer presente no desenvolvimento do curso, por 
+meio de formas integradoras de tratamento de estudos e atividades, orientados para o 
+desenvolvimento das competências objetivadas.  
+Além disso, é necessário que o docente: 
+• 
+tenha um claro entendimento da expressão competência profissional, aqui 
+definida nos mesmos termos estabelecidos tanto pela legislação educacional 
+vigente, quanto pela metodologia adotada, ou seja, capacidade pessoal de 
+mobilizar, articular e colocar em ação conhecimentos, habilidades, atitudes e 
+valores necessários para o desempenho, eficiente e eficaz, de atividades 
+requeridas pela natureza do trabalho e pelo desenvolvimento tecnológico; 
+• 
+analise o perfil profissional de conclusão, constituído pela competência geral da 
+qualificação, suas funções e correspondentes subfunções, bem como os 
+padrões de desempenho a eles relacionados e o contexto de trabalho da 
+qualificação; 
+• 
+reconheça a pertinência da unidade curricular que irá ministrar no Curso Técnico 
+em Desenvolvimento de Sistemas, principalmente em relação ao seu objetivo e 
+ao perfil profissional de conclusão, contidos neste Plano de Curso; 
+• 
+considere as competências básicas, específicas e socioemocionais implícitas no 
+perfil profissional, em especial aquelas relacionadas à unidade curricular que irá 
+
+===== PDF 27 | impresso: Página 27 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 27 de 76 
+ministrar, discriminadas neste Plano de Curso, na ementa de conteúdos, como 
+capacidades básicas, capacidades técnicas e capacidades socioemocionais, 
+respectivamente; 
+• 
+planeje o ensino, a aprendizagem e a avaliação, estabelecendo as relações 
+entre as capacidades básicas, capacidades técnicas e capacidades 
+socioemocionais, contempladas na ementa de conteúdo de cada unidade 
+curricular, fruto da análise do perfil profissional estabelecido, e os conhecimentos 
+selecionados para embasar o desenvolvimento das competências; 
+• 
+domine os pressupostos teóricos gerais para o desenvolvimento curricular - 
+formação e avaliação baseados em competências. 
+A Metodologia SENAI de Educação Profissional prevê o desenvolvimento das 
+capacidades descritas no Itinerário Nacional de Educação Profissional por meio de 
+situações de aprendizagem desafiadoras propostas aos alunos. Elas são o fio condutor 
+do curso e oportunizam o "aprender fazendo" e podem ser: estudo de caso, projeto, 
+situação-problema ou pesquisa, realizadas individualmente, em pequenos grupos ou 
+com toda a turma, sempre com a orientação de um docente. 
+A avaliação da aprendizagem é considerada meio de coleta de informações para a 
+melhoria do ensino e da aprendizagem, tendo as funções de orientação, apoio, 
+assessoria e não de punição ou simples decisão final a respeito do desempenho do 
+aluno. Dessa forma, o processo de avaliação deverá, necessariamente, especificar 
+claramente o que será avaliado, utilizar as estratégias e instrumentos mais adequados, 
+possibilitar a autoavaliação por parte do aluno, estimulá-lo a progredir e a buscar sempre 
+a melhoria de seu desempenho, em consonância com as competências explicitadas no 
+perfil profissional de conclusão do curso. 
+No decorrer do processo formativo, os seguintes critérios serão observados: 
+• 
+a avaliação não tem um fim em si mesma, mas insere-se como estratégia 
+fundamental para o desenvolvimento de competências; 
+• 
+a avaliação não enfocará aspectos isolados da teoria desvinculada da prática, 
+sem estabelecer relações entre elas. Fomentará a resolução de problemas em 
+que seja necessário mobilizar conhecimentos, habilidades e atitudes. Dessa 
+forma, deverá enfatizar a proposição de situações, hipotéticas ou não, numa 
+dimensão teórico-prática, que envolvam elementos relevantes na caracterização 
+de desempenho profissional do Técnico em Desenvolvimento de Sistemas; 
+• 
+os resultados das avaliações deverão ser sempre discutidos com os alunos, para 
+que haja clareza sobre o pretendido e o alcançado. 
+
+===== PDF 28 | impresso: Página 28 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 28 de 76 
+De acordo com a portaria do Ministério do Trabalho e Emprego Nº 723/2012, os 
+conteúdos formativos das Unidades Curriculares previstas para o módulo de Educação 
+para o Trabalho (Leitura e Comunicação, Relações Socioprofissionais, Cidadania e 
+Ética, Saúde e Segurança do Trabalho, Planejamento e Organização do Trabalho, 
+Raciocínio Lógico e Análise de Dados) são desenvolvidos por meio de estratégias 
+diversas ao longo do curso, como: palestras, visitas técnicas, resolução de desafios, 
+campanhas extracurriculares, programas institucionais, entre outras. 
+Serão asseguradas as condições de acessibilidade, reconhecendo a especificidade e a 
+peculiaridade do aluno com deficiência, levando-se em conta a(s) Norma(s) 
+Regulamentadora(s) da ocupação, a Lei nº 13.146/2015, o Decreto nº 3298/2009, a LDB 
+nº 9.394/1996 e a legislação específica em vigência da deficiência em questão, quando 
+for o caso. Portanto, no planejamento e na prática docente, deverão ser indicadas as 
+condições e os pré-requisitos para o desenvolvimento das capacidades que envolvam 
+risco, asseguradas as adequações de grande e pequeno porte. 
+ 
+ 
+
+===== PDF 29 | impresso: Página 29 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 29 de 76 
+d) Ementa de Conteúdos Formativos 
+Considerando a metodologia de formação para o desenvolvimento de competências, a 
+ementa de conteúdos formativos apresenta, para o desenvolvimento de cada unidade 
+curricular, as capacidades básicas ou as capacidades técnicas, as capacidades 
+socioemocionais e os conhecimentos a estes relacionados. 
+ 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: LÓGICA DE PROGRAMAÇÃO E ALGORITMOS — 75h 
+Objetivo: proporcionar capacidades básicas e socioemocionais que permitem desenvolver 
+algoritmos, por meio de lógica de programação e versionamento, para resolução de problemas. 
+Competências Específicas e Socioemocionais 
+Capacidades Básicas 
+1. Identificar a sequência lógica de passos 
+em um algoritmo 
+2. Utilizar tomada de decisão para 
+elaboração do algoritmo 
+3. Criar estruturas de repetição para 
+executar um conjunto de instruções várias 
+vezes 
+4. Representar algoritmos por meio de 
+fluxogramas, seguindo as convenções de 
+símbolos e conexões 
+5. Utilizar variáveis para armazenar valores 
+durante a execução de um programa 
+6. Utilizar operadores aritméticos para 
+realizar cálculos em expressões 
+numéricas 
+7. Aplicar operadores lógicos para avaliar e 
+combinar condições booleanas 
+8. Utilizar estruturas condicionais para 
+executar instruções com base em uma 
+condição 
+9. Utilizar lógica de programação para a 
+resolução de problemas 
+Conhecimentos 
+1. Lógica e algoritmos 
+1.1. Definição 
+1.2. Estruturas 
+1.2.1. Sequência 
+1.2.2. Seleção 
+1.2.3. Repetição 
+1.3. Fluxogramas 
+2. Linguagem de programação 
+2.1. Princípios 
+2.2. Caraterísticas 
+2.3. Tipos  
+2.3.1. Compilada 
+2.3.2. Interpretada 
+3. Lógica de programação 
+3.1. Variáveis 
+3.2. Constantes 
+3.3. Operadores 
+3.3.1. Atribuição 
+3.3.2. Aritméticos 
+3.3.3. Lógicos 
+3.4. Condicionais 
+3.4.1. Simples 
+3.4.2. Composta 
+3.4.3. Encadeada 
+3.5. Laços de repetição 
+
+===== PDF 30 | impresso: Página 30 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 30 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: LÓGICA DE PROGRAMAÇÃO E ALGORITMOS — 75h 
+10. Utilizar vetores e matrizes na elaboração 
+do programa 
+11. Aplicar técnicas de código limpo (clean 
+code) 
+12. Manipular os diferentes tipos de dados na 
+elaboração de programas 
+13. Utilizar o ambiente integrado de 
+desenvolvimento (IDE) 
+14. Criar repositórios Git locais e remotos 
+para controle de versionamento 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+3.5.1. Contador (for) 
+3.5.2. Condicional (while) 
+3.6. Vetores 
+3.7. Matrizes 
+3.8. Técnicas de código limpo (clean 
+code) 
+4. Ambiente de desenvolvimento 
+4.1. Instalação e configuração 
+4.2. Gerenciamento de dependências 
+4.3. Recursos e interfaces 
+5. Manipulação de arquivos 
+5.1. Escrita 
+5.2. Leitura 
+6. Git - Sistema de controle de versões 
+distribuído 
+6.1. Evolução 
+6.2. Comandos iniciais 
+6.2.1. Init 
+6.2.2. Add 
+6.2.3. Status 
+6.2.4. Config 
+6.2.5. Commit 
+6.2.6. Log 
+7. Versionamento em nuvem 
+7.1. Serviços 
+7.1.1. Github 
+7.1.2. BitBucket 
+7.1.3. Azure Repository 
+7.2. Pull Requests 
+7.3. Resolução de conflitos 
+ 
+ 
+Recomendações Metodológicas: 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Ambiente colaborativo – Coworking 
+
+===== PDF 31 | impresso: Página 31 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 31 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: LÓGICA DE PROGRAMAÇÃO E ALGORITMOS — 75h 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+PASCHOALINI, Glauber R. Princípios de lógica de programação. São Paulo: Editora SENAI, 
+2017. 
+• 
+ALVES, W. P. Lógica de programação de computadores: Ensino didático. São Paulo: Érica, 
+2010. 
+• 
+FEITOSA, M. P.; Custódio, P. S. Iniciação à programação de computadores: Uma 
+abordagem baseada em exemplos. Rio de Janeiro: Ciência Moderna, 2016. 
+ 
+Referências Complementares: 
+• 
+MANZANO, J. A. N. G.; OLIVEIRA, J. F. Algoritmos: Lógica para desenvolvimento de 
+programação de computadores. São Paulo: Érica, 2011. 
+• 
+MEDINA, M.; FERTIG, Cristina. Algoritmos e programação: Teoria e prática. São Paulo: 
+Novatec Editora, 2006. 
+• 
+PEREIRA, S. L. Algoritmos e lógica de programação em C: Uma abordagem didática. São 
+Paulo: Érica, 2014. 
+• 
+SOUZA, M. A. F.; GOMES, M. M.; Soares, V. M.; Concilio, R. Algoritmos e Lógica de 
+Programação: Um Texto Introdutório para Engenharia. São Paulo: Cengage Learning, 2011. 
+ 
+ 
+ 
+
+===== PDF 32 | impresso: Página 32 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 32 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: Levantamento de Requisitos— 60 horas 
+Objetivo: Desenvolver capacidades básicas e socioemocionais relativas ao levantamento, análise e 
+proposição de soluções para atender as necessidades do cliente considerando as metodologias 
+ágeis. 
+Competências Específicas e Socioemocionais 
+Capacidades Básicas 
+1. Aplicar 
+técnicas 
+para 
+levantamento 
+de 
+necessidades do cliente considerando regras 
+de negócios.  
+2. Registrar 
+requisitos 
+funcionais 
+e 
+não 
+funcionais, de acordo com as informações 
+coletadas com o cliente.  
+3. Identificar práticas ágeis de acordo com as 
+características e requisitos do projeto 
+4. Aplicar processos Design Thinking para 
+abordar processos complexos e desenvolver 
+soluções inovadoras 
+5. Aplicar ferramentas de metodologias ágeis na 
+gestão de projetos e desenvolvimento de 
+produtos 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. Requisitos 
+1.1. Definição 
+1.2. Modelos de documentação 
+1.3. Regras de Negócio 
+1.4. Restrições 
+1.5. Tipos de Requisitos 
+1.5.1. Funcionais 
+1.5.2. Não funcionais 
+2. Levantamento de Requisitos 
+2.1. Definição 
+2.2. Técnicas 
+2.2.1. Briefing 
+2.2.2. Levantamento orientado a pontos 
+de vista 
+2.2.3. Etnografia (observação) 
+2.2.4. Entrevistas 
+2.2.5. Brainstorming 
+2.3. Fases 
+2.3.1. Coleta 
+2.3.2. Análise 
+2.3.3. Registros 
+3. Gerenciamento de Requisitos 
+3.1. Definição 
+3.2. Gestão de mudanças  
+3.3. Validação de requisitos 
+4. Documentação de Requisitos 
+4.1. Normas técnicas 
+4.2. Estrutura 
+padrão 
+(modelos 
+de 
+documentação) 
+4.3. Controle de Versões 
+5. Metodologia Scrum 
+
+===== PDF 33 | impresso: Página 33 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 33 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: Levantamento de Requisitos— 60 horas 
+5.1. Definição 
+5.2. Papéis e responsabilidades 
+5.3. Aplicação a Gestão de Projetos 
+6. Metodologia Kanban 
+6.1. Definição 
+6.2. Criação do Quadro Base 
+6.2.1. Identificação do trabalho 
+6.2.2. Prioridades do trabalho 
+6.2.3. Mapeamento do fluxo de 
+trabalho 
+6.3. Gerenciamento do progresso e 
+desempenho 
+7. Design Thinking 
+7.1. Definição 
+7.2. Etapas 
+7.2.1. Empatia 
+7.2.2. Ideação 
+7.2.3. Prototipação 
+7.2.4. Teste 
+7.2.5. Implementação 
+Recomendações Metodológicas: 
+Para o levantamento de requisitos recomenda-se ao docente preparar uma situação desafiadora no 
+qual deve aplicar uma metodologia ágil e conduzir o aluno em um ambiente de entrevista/conversa 
+com o cliente para interpretação do briefing e definição dos requisitos funcionais e não funcionais do 
+projeto. 
+O docente pode utilizar em metodologias ágeis ferramentas e recursos tais como: Scrum, Miro, 
+Kanban, Trello, dentre outros. 
+ 
+Ambiente Pedagógico: 
+
+===== PDF 34 | impresso: Página 34 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 34 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: Levantamento de Requisitos— 60 horas 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador por aluno) 
+preferencialmente distribuído em ilhas 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Espaço Maker 
+• 
+Biblioteca  
+Referências Básicas: 
+• 
+SOMERVILLE, Ian. Engenharia de software. São Paulo: Pearson Prentice Hall, 2011.  
+• 
+FOWLER, M. UML Essencial: Um breve guia para a linguagem-padrão de modelagem de 
+objetos. Porto Alegre: Bookman, 2005.  
+• 
+TONSIG, S. L. Engenharia de software: Análise e projeto de sistemas. Rio de Janeiro: Ciência 
+Moderna, 2013 
+Referências Complementares: 
+• 
+GANE, C.; Sarson, T. Análise estruturada de sistemas. Rio de Janeiro: Livros Técnicos e 
+Científicos. Editora S.A., 1983.  
+• 
+VAZQUEZ, C. E.; Simões, G. S.; Albert, R.M. Análise de pontos de função: medição, 
+estimativas e gerenciamento de projetos de software. São Paulo: Érica, 2013. 
+ 
+ 
+
+===== PDF 35 | impresso: Página 35 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 35 de 76 
+ 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: ARQUITETURA DE REDES COM IOT — 75 horas 
+Objetivo: desenvolver capacidades básicas e socioemocionais necessárias para utilizar serviços 
+de redes locais e industriais, para aplicações em nuvens públicas e privadas 
+Competências Específicas e Socioemocionais 
+Capacidades Básicas 
+1. Identificar as topologias empregadas nas 
+redes de computadores 
+2. Identificar modelos e protocolo TCP/IP de 
+rede e suas aplicações na comunicação 
+entre sistemas computacionais 
+3. Utilizar ativos e passivos que compõem uma 
+rede de computadores 
+4. Aplicar arquitetura de hardware em IoT 
+5. Configurar os tipos de serviços 
+fundamentais de redes 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. Arquitetura de Redes 
+1.1. Definição 
+1.2. Tipos 
+1.2.1. Rede Cliente-Servidor 
+1.2.2. Rede Peer-to-Peer (P2P) 
+1.2.3. Rede em Camadas 
+1.2.4. Rede em Árvore (Hierárquica) 
+1.2.5. Rede em Anel (Ring) 
+1.2.6. Rede em Malha (Mesh) 
+1.3. Meios de transmissão de dados 
+1.3.1. Cabeado 
+1.3.2. Sem fio 
+2. Modelos e protocolo de redes 
+2.1. Definição 
+2.2. Protocolo TCP/IP 
+2.2.1. Definição 
+2.2.2. Endereçamento de IPv4 
+2.2.3. Endereçamento de IPv6 
+2.2.4. Portas 
+2.3. Protocolo MQTT (Message Queuing 
+Telemetry Transport) 
+2.3.1. Definição 
+2.3.2. Aplicação 
+ 
+
+===== PDF 36 | impresso: Página 36 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 36 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: ARQUITETURA DE REDES COM IOT — 75 horas 
+3. Equipamentos de rede 
+3.1. Roteador 
+3.2. Switch 
+3.3. Access Point 
+3.4. Gateway 
+3.5. Firewall 
+4. Arquitetura de hardware IoT 
+4.1. Unidades de medidas computacionais 
+4.2. I/O (Inputs e Outputs) 
+4.3. Processadores 
+4.4. Sensores 
+4.5. Memórias 
+4.6. Armazenamento 
+5. Serviços de Redes  
+5.1. Definição 
+5.2. Tipos 
+5.2.1. FTP (File Transfer Protocol) 
+5.2.2. HTTP/HTTPS (Hypertext 
+Transfer Protocol/Seguro) 
+5.2.3. RDP (Remote Desktop Protocol) 
+Recomendações Metodológicas: 
+• Para a trilha de Jogos e Dev: 
+Em Arquitetura de Redes com IoT, recomenda-se ao docente utilizar como estratégia a construção 
+de uma situação de aprendizagem que aborde implementar um novo protocolo de rede, resolver 
+um problema de segurança na rede, otimizar o desempenho da rede e conectar duas redes 
+diferentes.  
+Propor situações desafiadoras de modo gradativo, de modo que o aluno possa aplicar o 
+conhecimento adquirido de forma autônoma.  
+ 
+ 
+
+===== PDF 37 | impresso: Página 37 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 37 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: ARQUITETURA DE REDES COM IOT — 75 horas 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Arquitetura de Redes de 
+Computadores - Serie Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2017. 
+• 
+SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Servidores de Redes - Serie 
+Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2019. 
+• 
+SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Serviços de Rede Local - Serie 
+Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2019. 
+• 
+SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Infraestrutura de Rede LAN E 
+WLAN - Serie Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2019. 
+• 
+KUROSE, James; ROSS, Keith. Redes de computadores e a Internet, 8ª, Bookman Editora, 
+2020. 
+Referências Complementares: 
+• 
+SILVA, Cassian Fagundes. Arquitetura e práticas TCP/IP I e II. 1ª, Contentus, 2021. 
+• 
+FERNANDES, Alexandre. Redes de Computadores: Fundamentos, 8ª, Bookman Editora, 
+2020. 
+• 
+BASSO, Dougla Eduardo. Administração de Redes de Computadores. 1ª, Contentus, 2020. 
+• 
+COMER, Douglas E. Redes de Computadores e Internet. 1ª, Bookman Editora, 2016. 
+• 
+ENGST, Adam; FLEISHMAN, Glenn. Kit do iniciante em redes sem fio: o guia prático sobre 
+redes Wi-Fi para Windowns e Macintosh. 2ª, Editora Pearson, 2005. 
+ 
+ 
+ 
+
+===== PDF 38 | impresso: Página 38 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 38 de 76 
+ 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: SISTEMAS OPERACIONAIS — 90 horas 
+Objetivo: desenvolver capacidades básicas e socioemocionais necessárias à compreensão da 
+estrutura, funcionamento, instalação, configuração e operação de sistemas operacionais de código 
+aberto e fechado considerando segurança da informação. 
+Competências Específicas e Socioemocionais 
+Capacidades Básicas 
+1. Identificar as características técnicas dos 
+sistemas de arquivo, tendo em vista a 
+utilização de sistemas operacionais 
+2. Instalar sistemas operacionais em 
+máquinas virtuais 
+3. Operar sistemas operacionais por meio de 
+linha de comando e interface gráfica 
+4. Configurar sistemas operacionais 
+considerando variáveis de ambiente, 
+memória, disco, serviço, usuários e 
+permissões 
+5. Compartilhar unidades e pastas em rede 
+6. Mapear unidades e pastas compartilhadas 
+em rede 
+7. Utilizar VPN (Virtual Private Network) para 
+comunicação entre serviços de rede 
+8. Identificar medidas de proteção e 
+prevenção de ataques cibernéticos 
+9. Configurar firewall 
+10. Seguir políticas, procedimentos e 
+legislação de segurança da informação  
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. Sistema operacional de código fechado 
+1.1. Definição 
+1.2. Instalação 
+1.3. Modo texto 
+1.3.1. Navegação entre diretórios 
+1.3.2. Criação de diretórios e arquivos 
+1.3.3. Exclusão de diretórios e arquivos 
+1.3.4. Renomeação de diretórios e 
+arquivos 
+1.3.5. Movimentação de diretórios e 
+arquivos 
+1.3.6. Cópia de diretórios e arquivos 
+1.3.7. Edição de arquivos 
+1.4. Modo gráfico (interface gráfica) 
+1.4.1. Área de trabalho 
+1.4.2. Trabalho com janelas 
+1.4.3. Configuração do sistema 
+1.4.4. Ferramentas do sistema 
+1.4.5. Acessórios 
+1.4.6. Menu de ajuda 
+1.4.7. Gerenciamento de arquivos 
+1.4.8. Gerenciamento de usuários e 
+permissões 
+1.5. Níveis de inicialização e finalização 
+2. Sistema operacional de código aberto 
+2.1. Definição 
+2.2. Instalação 
+2.3. Modo texto (linha de comando) 
+2.3.1. Navegação entre diretórios 
+2.3.2. Criação de diretórios e arquivos 
+2.3.3. Exclusão de diretórios e arquivos 
+2.3.4. Renomeação de diretórios e 
+
+===== PDF 39 | impresso: Página 39 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 39 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: SISTEMAS OPERACIONAIS — 90 horas 
+arquivos 
+2.3.5. Movimentação de diretórios e 
+arquivos 
+2.3.6. Cópia de diretórios e arquivos 
+2.3.7. Edição de arquivos 
+2.4. Modo gráfico (interface gráfica) 
+2.4.1. Área de trabalho 
+2.4.2. Trabalho com janelas 
+2.4.3. Configuração do sistema 
+2.4.4. Ferramentas do sistema 
+2.4.5. Acessórios 
+2.4.6. Menu de ajuda 
+2.4.7. Gerenciamento de arquivos 
+2.4.8. Gerenciamento de usuários e 
+permissões 
+2.5. Níveis de inicialização e finalização 
+3. Unidades e pastas em rede 
+3.1. Compartilhamento 
+3.2. Acesso 
+3.3. Mapeamento 
+4. Firewall nativo de sistema operacional 
+4.1. Definição 
+4.2. Aplicação 
+5. Redes Virtuais Privadas (VPN) 
+5.1. Definição 
+5.2. Aplicação 
+6. Segurança cibernética 
+6.1. Definição 
+6.2. Ameaças  
+6.3. Vulnerabilidades 
+6.4. Credenciais 
+6.5. Engenharia Social 
+6.6. Intervenções  
+6.6.1. Proteção 
+6.6.2. Prevenção 
+7. Política de Segurança da Informação - 
+PSI 
+7.1. Definição dos objetivos 
+
+===== PDF 40 | impresso: Página 40 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 40 de 76 
+MÓDULO BÁSICO 
+UNIDADE CURRICULAR: SISTEMAS OPERACIONAIS — 90 horas 
+7.2. Escopo  
+7.3. Responsabilidades 
+8. Legislação 
+8.1. Marco Civil da Internet 
+8.2. Lei Geral de Proteção de Dados 
+(LGPD) 
+ 
+Recomendações Metodológicas: 
+• 
+Recomendar o aluno a realizar o curso Pacote Office; 
+• 
+Em Sistemas Operacionais, recomenda-se ao docente utilizar como estratégia a construção 
+de uma situação de aprendizagem que permita acesso em firewall nativo de sistema 
+operacional onde irá abranger a configuração de (habilitar/desabilitar) um firewall através do 
+sistema operacional Windows. Como também propor situações desafiadoras de modo 
+gradativo, de modo que o aluno possa aplicar o conhecimento adquirido de forma autônoma.   
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+COSTA, Celso Maciel da. Sistemas operacionais: programação concorrente com 
+pthreads. Porto Alegre: EDIPUCRS, 2010. 
+• 
+SILBERSCHATZ, Abraham, GALVIN, Peter B, GAGNE, Greg. Operating system concepts. 9 
+ed., John Wiley & sons Inc., 2013. 
+• 
+STALLINGS, WILLIAM. Operating systems internals and design principles. 7 ed., Prentice 
+Hall, 2011. 
+• 
+LEWIS, Bil; Berg, Daniel J. Threads primer: a guide to multithreaded programming. New 
+Jersey: Prentice-Hall, 1996. 
+Referências Complementares: 
+• 
+KERRISK, Michael. The Linux programming interface: A Linux and UNIX system 
+programming handbook. 1 ed., No Starch Press, 2010. 
+• 
+SHOTTS, William E. The Linux command line: a complete introduction. Willian Pollock, 
+2012. 
+• 
+TANENBAUM, A. S., WOODHULL, A. S. Sistemas Operacionais: Projeto e Implementação. 
+3 ed., Porto Alegre: Bookman 2008. 
+ 
+
+===== PDF 41 | impresso: Página 41 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 41 de 76 
+ 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: BANCO DE DADOS — 75 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais relativas à criação da estrutura para 
+armazenamento, manipulação e persistência de dados. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Identificar as características de banco de dados 
+relacionais e não-relacionais  
+2. Configurar o ambiente para utilização de banco 
+de dados relacional  
+3. Utilizar tipos de dados para definição dos 
+atributos do banco de dados  
+4. Elaborar diagramas de modelagem do banco de 
+dados de acordo com a arquitetura definida  
+5. Utilizar relacionamentos entre as tabelas do 
+banco de dados  
+6. Normalizar a estrutura do banco de dados  
+7. Documentar a estrutura do banco de dados por 
+meio de dicionário de dados  
+8. Configurar usuário e permissões de acesso ao 
+banco de dados  
+9. Utilizar linguagem de definição de dados (DDL)  
+10. Utilizar linguagem de manipulação de dados 
+(DML)  
+11. Utilizar funções nativas do banco de dados  
+12. Aplicar programação em banco de dados 
+utilizando functions, stored procedures, triggers 
+e eventos  
+13. Executar importação e exportação da base de 
+dados  
+ 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos  
+1. Sistema Gerenciador de Banco de 
+Dados (SGBD)  
+1.1. Definição  
+1.2. Tipos  
+1.2.1. Relacional  
+1.2.2. Não relacional  
+1.3. Características  
+1.4. Estrutura  
+1.4.1. Tabela  
+1.4.2. Registro  
+1.4.3. Campo  
+1.4.4. Tipos de dados  
+1.5. Instalação e configuração  
+2. Modelo relacional  
+2.1. Modelagem  
+2.1.1. Dicionário de dados  
+2.1.2. Modelo Entidade 
+Relacionamento - MER  
+2.1.3. Diagrama Entidade 
+Relacionamento - DER  
+2.1.4. Formas normais  
+2.2. SQL (Structured Query Language)  
+2.3. DCL (Data Control Language)  
+2.3.1. GRANT  
+2.3.2. REVOKE  
+2.4. DDL (Data Definition Language)  
+2.4.1. CREATE DATABASE  
+2.4.2. DROP DATABASE  
+2.4.3. USE  
+2.4.4. CREATE TABLE  
+2.4.5. ALTER TABLE  
+2.4.6. DROP TABLE  
+2.4.7. CREATE INDEX 
+
+===== PDF 42 | impresso: Página 42 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 42 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: BANCO DE DADOS — 75 horas 
+2.4.8. DROP INDEX 
+2.5. Migração de dados  
+2.5.1. Exportação de dados  
+2.5.2. Importação de dados  
+2.6. DML (Data Manipulation Language)  
+2.6.1. INSERT  
+2.6.2. UPDATE  
+2.6.3. DELETE  
+2.6.4. SELECT  
+2.7. Operadores  
+2.7.1. Aritméticos  
+2.7.2. Relacionais  
+2.7.3. Lógicos  
+2.7.4. Auxiliares  
+2.8. Funções  
+2.8.1. Data e hora  
+2.8.2. Matemáticas  
+2.8.3. String  
+2.8.4. De agregação  
+2.9. Agrupamento de dados (GROUP BY)  
+2.10. União de dados (UNION)  
+2.11. Associação de tabelas  
+2.11.1. WHERE  
+2.11.2. CROSS JOIN  
+2.11.3. INNER JOIN  
+2.11.4. OUTER JOIN  
+2.11.5. LEFT  
+2.11.6. RIGTH  
+2.12. Subconsultas  
+2.12.1. IN e NOT IN  
+2.12.2. ALL e ANY  
+2.12.3. EXISTS  
+2.13. TCL (transaction control language)  
+2.13.1. COMMIT  
+2.13.2. ROLLBACK  
+2.13.3. SAVEPOINT  
+2.14. VIEW  
+2.15. STORED PROCEDURE  
+
+===== PDF 43 | impresso: Página 43 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 43 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: BANCO DE DADOS — 75 horas 
+2.16. FUNCTION 
+2.17. TRIGGERS  
+2.18. EVENT 
+Recomendações Metodológicas: 
+Recomenda-se o uso de softwares específicos como: MySQL, Postgree, SQLserver, MariaDB, entre 
+outros. 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno) 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+1. MACHADO, F.N.R, ABREU, M.P. Banco de dados – Projetos e Implementação. São Paulo: 
+Érica, 2020.  
+2. Carvalho, V., MySQL – Comece com o principal banco de dados Open Source do mercado. 
+São Paulo: Casa do Código, 2018.  
+3. Zhao, A., SQL Guia prático. São Paulo: Novatec, 2023.  
+Referências Complementares: 
+• 
+ALVES, William Pereira. Banco de Dados: Teoria e Desenvolvimento. São Paulo: Érica, 2009.  
+• 
+MANZANO, José Augusto N. G. MySQL 5.5 Interativo: Guia Essencial de Orientação e 
+Desenvolvimento. São Paulo: Saraiva, 2011.  
+• 
+KORTH, Henry F.; SILBERSCHATZ, Abraham. Sistema de Banco de Dados. São Paulo: 
+Makron Books, 1995.   
+• 
+BAPTISTA, Luciana Ferreira. Linguagem SQL: Guia Prático de Aprendizagem. São Paulo: 
+Érica, 2013.   
+• 
+MANZANO, José Augusto N. G. Microsoft SQL Server 2008 Express: Interativo: Guia 
+Prático. São Paulo: Érica, 2009.   
+ 
+ 
+ 
+
+===== PDF 44 | impresso: Página 44 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 44 de 76 
+ 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: Linguagem de Marcação — 75 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais que permitem a criação de páginas 
+WEB por meio de linguagem de marcação e estilização. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Identificar as características e tipos de 
+linguagem de marcação 
+2. Desenhar leiautes de tela para ambientes 
+web 
+3. Utilizar linguagem de marcação para 
+desenvolvimento de páginas web 
+4. Codificar leiautes de página web 
+5. Utilizar 
+semântica 
+de 
+linguagem 
+de 
+marcação conforme normas 
+6. Elaborar formulários de página web 
+7. Aplicar técnicas de estilização de páginas 
+web 
+8. Utilizar ferramentas gráficas para interface 
+web e mobile 
+9. Otimizar imagens para aplicação em 
+ambientes web e mobile 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. Linguagens de marcação 
+1.1. Definição 
+1.2. Tipos 
+2. World wide web (www) 
+2.1. Definição 
+2.2. Mudanças no world wide web 
+2.3. Registro e domínio 
+2.4. Hospedagem 
+2.5. Mercado de trabalho 
+3. Leiautes de tela 
+3.1. Definição 
+3.2. Planejamento 
+3.3. Wireframe 
+4. HTML - Hypertext Markup Language 
+4.1. Definição 
+4.2. Validação de código pelo W3C 
+4.3. Elementos da linguagem 
+4.3.1. Html 
+4.3.2. Head 
+4.3.3. Title 
+4.3.4. Body e seus atributos 
+4.3.5. Metas 
+4.3.6. Tags 
+4.3.7. Comentários 
+4.4. Semântica dos elementos 
+4.5. Elementos para manipulação de textos 
+4.5.1. Fonte 
+4.5.2. Estilos de formatação (b, strong, I, 
+em, sub, sup) 
+4.5.3. Parágrafo 
+4.5.4. Elementos de cabeçalho (h1 até h6) 
+4.5.5. Quebra de linha 
+4.5.6. Alinhamentos  
+
+===== PDF 45 | impresso: Página 45 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 45 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: Linguagem de Marcação — 75 horas 
+4.6. Elementos de cores e imagens  
+4.7. Formato de cores (hexadecimal, RGB) 
+4.7.1. Psicologia das cores 
+4.7.2. Cores em elementos de texto 
+4.7.3. Cores em elementos de fundo 
+(background) 
+4.7.4. Tipos 
+de 
+extensões 
+para 
+manipulação de imagens 
+4.7.5. Imagens como elemento da página e 
+seus atributos 
+4.7.6. Imagens em elementos de fundo 
+(background)  
+4.7.7. Vídeos 
+4.8. Elementos de ancoras (links) 
+4.8.1. Dentro de arquivos 
+4.8.2. Entre arquivos 
+4.8.3. Para páginas externas 
+4.8.4. Para download de arquivos 
+4.8.5. Formatação de links 
+4.9. Elementos de listas  
+4.9.1. Não numeradas  
+4.9.2. Numeradas 
+4.9.3. De definição  
+4.9.4. Encadeadas 
+4.10. Elementos de tabulação  
+4.10.1. Para criação de tabelas  
+4.10.2. Atributos da tabela (tamanhos, 
+alinhamentos, espaçamentos, 
+mesclagem)  
+4.10.3. Formatação de tabelas (cores e 
+imagens) 
+4.10.4. Tabelas encadeadas 
+4.11. Elementos de entrada de dados 
+(Formulários) 
+4.11.1. Atributos do formulário (métodos, 
+ações) 
+
+===== PDF 46 | impresso: Página 46 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 46 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: Linguagem de Marcação — 75 horas 
+4.11.2. Elementos de entrada de dados 
+(text, 
+textarea, 
+select, 
+radio, 
+checkbox, button, file) 
+4.11.3. Elementos para formulários 
+4.11.4. Atributos 
+para 
+elementos 
+de 
+formulário 
+4.11.5. Validação 
+de 
+campos 
+em 
+formulário 
+4.11.6. Expressões regulares 
+5. Estilização de páginas 
+5.1. Definição 
+5.2. Semântica de programação W3C 
+5.3. Validação de código pelo W3C 
+5.4. Tipos de seletores 
+5.4.1. Classe 
+5.4.2. Identificação 
+5.4.3. Tag 
+5.4.4. Universal 
+5.4.5. Seletores compartilhados 
+5.5. Formatação de elementos 
+5.5.1. Textos 
+5.5.2. Imagens 
+5.5.3. Listas 
+5.5.4. Tabelas 
+5.5.5. Ancoras (links) 
+5.6. Aplicação 
+de 
+estilos 
+de 
+menus 
+e 
+submenus 
+5.7. Box model 
+5.7.1. Margin 
+5.7.2. Border 
+5.7.3. Padding 
+5.7.4. Content 
+5.8. Diagramação de elemento (Div) 
+5.8.1. Atributos 
+de 
+formatação 
+e 
+alinhamento 
+5.8.2. Posicionamento 
+(static, 
+relative, 
+fixed e absolute, float, z-index, 
+display) 
+
+===== PDF 47 | impresso: Página 47 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 47 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: Linguagem de Marcação — 75 horas 
+5.9. Pseudo classes 
+5.10. Efeitos em elementos 
+5.10.1. 
+Transition 
+5.10.2. 
+Animations 
+5.10.3. 
+Rotate 
+5.10.4. 
+Scale 
+5.10.5. 
+Translate 
+5.10.6. 
+Gradiente 
+5.10.7. 
+Opacity 
+5.10.8. 
+Border-radius 
+5.11. Imagens 
+5.11.1. 
+Ferramentas gráficas 
+5.11.2. 
+Criação 
+5.11.3. 
+Edição 
+5.11.4. 
+Formatos 
+5.11.5. 
+Vetorização 
+5.11.6. 
+SVG 
+Recomendações Metodológicas: 
+Recomenda-se o uso de softwares específicos como: Visual Studio Code, Sublime, Brackts, 
+Notepad++, entre outros. 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+ANDRADE, Sidnei da Silva. Criação e interfaces para web HTML5 e CSS3. São Paulo: SENAI-
+SP Editora, 2017. 
+• 
+SENAI, Serviço Nacional de Aprendizagem Industrial. Desenvolvimento Web. Brasília: 
+SENAI/DN, 2012. 
+• 
+MANZANO, José Augusto N.G; TOLEDO, Suely Alves. Guia de orientação e desenvolvimento 
+de sites: HTML, XHTML, CSS e JavaScript/JScritp. São Paulo: Érica, 2010 
+Referências Complementares:  
+• 
+Barbosa, R. L. (2020). Linguagem de marcação: Uma introdução. Novatec Editora. 
+
+===== PDF 48 | impresso: Página 48 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 48 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: Linguagem de Marcação — 75 horas 
+• 
+Cunha, M. A., & Cintra, L. F. (2023). Nova gramática do português contemporâneo. Editora 
+Saraiva. 
+ 
+ 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO BACK-END — 225 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais que permitem desenvolver 
+sistemas promovendo a interação de aplicação entre cliente e servidor e outros sistemas 
+computacionais, realizando persistência de dados. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Utilizar o paradigma da programação 
+orientada a objetos  
+2. Elaborar diagramas de classe  
+3. Aplicar técnicas de código limpo (clean code)  
+4. Identificar as características de programação 
+back-end em ambiente web  
+5. Preparar o ambiente necessário ao 
+desenvolvimento back-end para a plataforma 
+web  
+6. Definir os elementos de entrada, 
+processamento e saída para a programação 
+da aplicação web  
+7. Utilizar design patterns no desenvolvimento 
+da aplicação web  
+8. Definir os frameworks a serem utilizados no 
+desenvolvimento da aplicação web  
+9. Utilizar interações com base de dados para 
+desenvolvimento de sistemas web  
+10. Transferir arquivos entre cliente e servidor por 
+meio da aplicação web  
+11. Estabelecer envio de notificações entre 
+cliente e servidor por meio de aplicação web  
+12. Desenvolver API (web services) para 
+integração de dados entre plataformas  
+Conhecimentos 
+1. Ambiente de desenvolvimento web 
+1.1. Definição 
+1.2. Histórico 
+1.3. Características 
+1.4. Ambiente de desenvolvimento 
+1.4.1. Instalação e configuração 
+1.4.2. Recursos e interfaces 
+1.4.3. Gerenciamento de dependências 
+2. Web Services 
+2.1. Definição 
+2.2. REST 
+2.2.1.  Recursos 
+2.2.2.  Semântica da URL REST 
+2.3.  Padrão JSON 
+2.3.1.  Sintaxe básica 
+2.3.2. Tipos de dados 
+2.3.3.  Formatação 
+2.3.4.  Coleção de objetos JSON 
+2.4.  XML 
+2.4.1.  Sintaxe básica 
+2.4.2.  Tipos de dados 
+2.4.3.  Formatação 
+3.  Protocolo HTTP 
+3.1. Definição 
+3.2. Métodos HTTP 
+
+===== PDF 49 | impresso: Página 49 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 49 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO BACK-END — 225 horas 
+13. Desenvolver sistemas web de acordo com as 
+regras de negócio estabelecidas  
+14. Publicar a aplicação web  
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+3.2.1.  GET 
+3.2.2.  POST 
+3.2.3.  PUT 
+3.2.4.  DELETE 
+3.2.5.  PATCH 
+3.2.6.  OPTIONS 
+3.3. Tipos de passagem de parâmetros 
+3.3.1.  Query parameters 
+3.3.2.  Body parameters 
+3.4. Cabeçalhos HTTP 
+3.4.1.  Host 
+3.4.2.  Accept 
+3.4.3.  User-Agent 
+3.4.4.  Request Method 
+3.4.5.  Accept-Language 
+3.4.6.  Content-Type 
+3.4.7.  application/json 
+3.4.8.  Authorization 
+3.5. Media Types 
+3.5.1. application 
+3.5.2. text 
+3.5.3. video 
+3.5.4. image 
+3.5.5. vnd 
+3.6. Códigos de status 
+3.6.1.  1XX – Informacionais 
+3.6.2.  2XX – Códigos de sucesso 
+3.6.3.  3XX – Redirecionamento 
+3.6.4.  4XX – Erros originados no cliente 
+3.6.5.  5XX – Erros originados no 
+servidor 
+4. Programação orientada a objetos 
+4.1. Definição 
+4.2. Pacotes 
+4.3. Classes 
+4.3.1. Abstrata 
+4.3.2. Interna 
+4.3.3. Anônima 
+
+===== PDF 50 | impresso: Página 50 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 50 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO BACK-END — 225 horas 
+4.3.4. Atributos 
+4.3.5. Métodos 
+4.3.6. Modificadores de acesso 
+(encapsulamento) 
+4.4. Objetos 
+4.5. Interface 
+4.6. Polimorfismo 
+4.7. Enumerações 
+4.8. Relacionamentos de objetos 
+4.8.1. Herança 
+4.8.2. Agregação 
+4.8.3. Composição 
+5. Documentação 
+5.1. Diagrama de classes 
+5.2. Documentação de API 
+5.2.1. Swagger 
+5.2.2. Postman 
+5.2.3. Insomnia 
+6. Padrão de desenvolvimento MVC 
+6.1. Definição 
+6.2. Aplicabilidade 
+6.3. Design patterns 
+7. Frameworks 
+7.1. Definição 
+7.2. Modelos e tipos 
+7.3. Instalação e configuração 
+7.4. Criação de projetos utilizando 
+framework 
+8. Persistência de dados 
+8.1. Conexão com base de dados 
+8.2. CRUD 
+8.3. Transferência de arquivos locais para 
+ambiente servidor 
+8.4. Geração de relatórios 
+8.5. Manipulação de dados utilizando XML 
+8.6. Manipulação de dados utilizando 
+JSON 
+8.7. Banco de dados de memória 
+
+===== PDF 51 | impresso: Página 51 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 51 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO BACK-END — 225 horas 
+8.8. Versionamento do banco de dados 
+9. Publicação da aplicação desenvolvida 
+Recomendações Metodológicas: 
+Recomenda-se ao professor a utilização das seguintes especificações para programação: 
+• 
+Linguagens de programação back-end, como Python, Java, JavaScript, PHP e Ruby. 
+• 
+Frameworks back-end, como Django, Laravel, Spring Boot e Rails. 
+• 
+Bancos de dados, como MySQL, PostgreSQL, MongoDB e DynamoDB. 
+• 
+APIs, como REST e SOAP. 
+• 
+Segurança web, como autenticação, autorização e criptografia.  
+Recomenda-se o uso de softwares específicos como: Visual Studio Code, Sublime, Brackts, 
+Notepad++, Eclipse, entre outros. 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno) 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+ALVES, W. P. Programação orientada a objetos com Java 8. São Paulo: SENAI-SP Editora, 
+2017.  
+• 
+ARAUJO, Kleitor F. C. Java EE 5: Guia Prático: Scriptlets, Servlets e JavaBeans. São 
+Paulo: Érica, 2007. 
+• 
+OLIVIERO, Carlos A. J. Faça um site: PHP 5.2 com MySQL 5.0: Comércio Eletrônico. São 
+Paulo: Érica, 2010. 
+• 
+SANCHES, Fabrício; ALTHMANN, Fábio. Desenvolvimento web com ASP.NET MVC. São 
+Paulo: Editora Casa do Código, 2013. 
+Referências Complementares: 
+• 
+SALVADOR, Fábio B. Programando em PHP: Integração com MySQL. São Paulo: Editora 
+Viena, 2012. 
+• 
+ALVES, William Pereira. Java para WEB: Desenvolvimento de Aplicações. São Paulo: Érica, 
+2015. 
+• 
+NIEDERAUER, Juliano. Desenvolvendo Websites com PHP. São Paulo: Novatec, 2011. 
+• 
+ALVES, Wesley Machado. Microsoft ASP: Recursos, Técnicas de Programação e Acesso 
+a Dados. São Paulo: Érica, 2000. 
+
+===== PDF 52 | impresso: Página 52 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 52 de 76 
+ 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO FRONT-END — 150 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais que permitem desenvolver 
+interfaces web, otimizando a interação com o usuário. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Utilizar semântica de linguagem de marcação 
+conforme normas 
+2. Elaborar formulários de página web 
+3. Utilizar ferramentas gráficas para interface web 
+e mobile 
+4. Adequar a interface web para diferentes 
+dispositivos de acesso 
+5. Desenvolver interfaces web interativas com 
+linguagem de programação 
+6. Aplicar técnicas de estilização de páginas web 
+7. Desenvolver interfaces web utilizando 
+frameworks 
+8. Desenvolver interfaces web consumindo API 
+9. Diferenciar os aspectos de aplicabilidade entre 
+as experiências do usuário (UX) e a interface 
+do usuário (UI) 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. JavaScript 
+1.1. Operadores 
+1.1.1. Aritméticos 
+1.1.2. Relacionais 
+1.1.3. Lógicos 
+1.2. Funções 
+1.2.1. Data e hora 
+1.2.2. Matemáticas 
+1.2.3. String 
+1.3. DOM (Document Object Model) 
+1.3.1. Seleção de elementos 
+1.3.2. Manipulação de elementos 
+1.4. Orientação a Objetos (OO) 
+1.4.1. Definição 
+1.4.2. Classes 
+1.4.3. Atributos 
+1.4.4. Funções Internas 
+1.5. API 
+1.5.1. Drag and drop 
+1.5.2. Câmera 
+1.5.3. Geolocation 
+1.6. Canvas 
+1.7. Requisições assíncronas 
+1.8. Web storage 
+1.9. Webpack 
+2. Design Responsivo 
+2.1. Definição 
+2.2. Aplicação 
+2.3. Media Queries 
+3. Frameworks 
+3.1. Definição 
+3.2. Tipos 
+
+===== PDF 53 | impresso: Página 53 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 53 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO FRONT-END — 150 horas 
+3.3. Instalação e configuração 
+3.4. Bibliotecas de estilos 
+3.5. Funcionalidades 
+3.6. Ciclos de vida 
+3.7. Aplicação 
+4. Acessibilidade 
+4.1. Definição 
+4.2. Recursos 
+4.3. Categorias 
+4.4. Accessible Rich Internet Aplications 
+(ARIA) 
+5. Web Apps 
+5.1. Service worker 
+5.2. Cache API 
+5.3. Push notifications 
+5.4. Background sync 
+5.5. Carregamento da página 
+5.5.1. Preload 
+5.5.2. Prefetch 
+5.5.3. Dns-prefetch 
+6. User experience (UX) design 
+6.1. Definição 
+6.2. Aplicação 
+6.3. Diagramas 
+6.4. Fluxos 
+7. User Interface (UI) design 
+7.1. Definição 
+7.2. Aplicação 
+7.3. Usabilidade 
+ 
+Recomendações Metodológicas: 
+Recomenda-se o uso de softwares específicos como: Visual Studio Code, Sublime, Brackts, 
+Notepad++, entre outros. 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno) 
+
+===== PDF 54 | impresso: Página 54 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 54 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO FRONT-END — 150 horas 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+OLIVIERO, C. A. J. Faça um site JavaScript: Orientado por objeto. São Paulo: Érica, 2001. 
+• 
+FILHO, Almir; LUNA, Bernard; GONDIM, Caio; MARQUES, Diego Eis; SHIOTA, Eudardo; 
+KEPPELEN, Giovanni; REAL, Luiz Corte; GOMES, Jaydson; FERRAZ, Reinaldo; LOPES, 
+Sérgio. Coletânea Front-end. São Paulo: Editora Casa do Códido, 2014. 
+Referências Complementares: 
+• 
+BALDUINO, Plinio. Dominando JavaScript com jQuery. São Paulo: Editora Casa do Código, 
+2014. 
+• 
+EIS, Diego. Guia Front-End. São Paulo: Editora Casa do Código, 2014. 
+• 
+LOPES, Sérgio; MAZZA, Lucas.ZEMEL, Tarcio. Guia Front-End. São Paulo: Editora Casa do 
+Código, 2014. 
+• 
+PUREWALL, Semmy. Aprendendo a desenvolver aplicações Web. São Paulo: Novatec, 2014. 
+ 
+ 
+
+===== PDF 55 | impresso: Página 55 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 55 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO PARA DISPOSITIVOS MÓVEIS — 120 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais que permitem criar aplicativos 
+para dispositivos móveis e fazer sua integração com outras plataformas. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Identificar as características de 
+programação de dispositivos móveis 
+2. Preparar o ambiente necessário ao 
+desenvolvimento do sistema para a 
+plataforma mobile 
+3. Interpretar os requisitos do sistema, tendo 
+em vista a elaboração dos componentes em 
+ambiente mobile 
+4. Definir os elementos de entrada, 
+processamento e saída para a codificação 
+das funcionalidades mobile 
+5. Projetar interfaces para dispositivos móveis 
+6. Implementar o código respeitando as 
+características da linguagem na plataforma 
+mobile 
+7. Persistir dados em dispositivos móveis 
+8. Realizar a integração de dispositivos móveis 
+aos serviços web 
+9. Realizar os testes unitários nos 
+componentes do sistema mobile 
+10. Publicar aplicativos para a plataforma 
+mobile 
+11. Utilizar os elementos da programação 
+orientada a objetos em aplicações para 
+dispositivos móveis 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. Dispositivos móveis 
+1.1 Definição 
+1.2 Histórico 
+1.3 Características 
+1.4 Arquitetura  
+1.5 Ambiente de desenvolvimento 
+1.5.1 
+Instalação e configuração 
+1.5.2 
+Gerenciamento de dependências 
+1.5.3 
+Recursos e interfaces 
+2. Criação de interface 
+2.1 Leiaute de tela 
+2.1.1 
+Estrutura 
+2.1.2 
+Tipos 
+2.1.3 
+Gerenciadores 
+2.1.4 
+Componentes de tela 
+2.1.5 
+Menu 
+2.1.6 
+Diálogos  
+2.1.7 
+Barra de ação 
+2.2 Controle dos elementos de tela 
+2.2.1 
+Tratamento de eventos e 
+exceções 
+2.2.2 
+Manipulação de listas na interface 
+2.2.3 
+Entrada, processamento e saída 
+de dados 
+2.2.4 
+Navegação entre telas 
+2.2.5 
+Passagem de parâmetros entre 
+telas 
+2.2.6 
+Tratamento gestual 
+3. Recursos de hardware 
+3.1 Bluetooth 
+3.2 GPS 
+3.3 Wifi 
+3.4 Acelerômetro 
+
+===== PDF 56 | impresso: Página 56 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 56 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO PARA DISPOSITIVOS MÓVEIS — 120 horas 
+3.5 Multimídia 
+3.5.1 Áudio 
+3.5.2 Câmera 
+4. APIs 
+4.1 Mapa e localização 
+4.2 Push notification 
+5. Persistência de dados em dispositivos 
+móveis 
+5.1 Armazenamento 
+5.1.1 Interno 
+5.1.2 Externo 
+5.2 Banco de dados interno 
+6. Consumo de RESTfull web service 
+6.1 Envio de requisições 
+6.1.1 GET 
+6.1.2 POST 
+6.1.3 PUT 
+6.1.4 DELETE 
+6.2 Manipulação de dados 
+6.2.1 JSON 
+6.2.2 XML 
+6.3 Requisições assíncronas 
+7. Publicação do aplicativo 
+7.1 Compilação 
+7.2 Distribuição 
+Recomendações Metodológicas: 
+Recomenda-se o uso de softwares específicos como: Android Studio, Visual Studio, IntelliJ, Unity 
+entre outros. 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno) 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+
+===== PDF 57 | impresso: Página 57 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 57 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: PROGRAMAÇÃO PARA DISPOSITIVOS MÓVEIS — 120 horas 
+• 
+BORGES, Junir, N.P. Aplicativos móveis: aplicativos para dispositivos móveis usando 
+C#.Net com a ferramenta Visual Studio.net e MySQL e SQL Sever. Rio de Janeiro: Ciência 
+Moderna, 2005. 
+• 
+DEITEL, H.M.; DEITEL, P.J. Java: como programar. São Paulo: Bookman, 2010. 
+• 
+LECHETA, Ricardo R. Google Android: aprenda a criar aplicações para dispositivos 
+móveis com Android SDK. São Paulo: Novatec, 2010. 
+Referências Complementares: 
+• 
+MORIMOTO, C. E. Smartphones: Guia prático. Porto Alegre: Sul Editora, 2009. 
+• 
+PERUCIA, A. S. Desenvolvimento de jogos eletrônicos: teoria e prática. São Paulo, 
+Novatec, 2007. 
+• 
+LECHETA, Ricardo R. Android Essencial. São Paulo: Novatec, 2016. 
+ 
+ 
+ 
+
+===== PDF 58 | impresso: Página 58 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 58 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: INTERNET DAS COISAS — 75 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais necessárias à implementação de 
+soluções com tecnologias de IoT para a integração de sistemas, por meio de sensores, atuadores e 
+aplicações de interfaces gráficas. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Identificar as diferenças entre as aplicações 
+do IoT e IIoT 
+2. Identificar os tipos de hardwares e soluções 
+disponíveis 
+3. Configurar ambientes de desenvolvimento 
+4. Implementar protocolos de comunicação  
+5. Integrar a automação em plataforma na 
+nuvem 
+6. Conectar as aplicações gráficas 
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia  
+Conhecimentos 
+1. Automação em IoT 
+1.1. Residencial  
+1.2. Pessoal 
+1.3. Industriais  
+1.4. Aplicações 
+2. Requisitos para Instalação 
+2.1. Hardware 
+2.1.1. Conectividade 
+2.1.2. Periféricos 
+2.2. Sensores e Atuadores 
+2.2.1. Interfaces de I/O 
+2.2.2. Analógica 
+3. Ambiente de desenvolvimento 
+3.1. IDE (Integrated Development 
+Enviroment) 
+3.1.1. Tipos 
+3.1.2. Seleção 
+3.2. Configuração 
+4. Protocolos de comunicação 
+4.1. Message Queuing Telemetry Transport 
+(MQTT) 
+4.2. Hypertext Transfer Protocol (HTTP) 
+4.3. Bluetooth e Bluetooth Low Energy (BLE) 
+4.4. Zigbee 
+4.5. LoRaWAN 
+4.6. NB-IoT (Narrowband IoT) e LTE-M 
+5. Preparação de dispositivo IoT 
+5.1. Conexão com a nuvem 
+5.2. Envio de dados  
+5.3. Configuração 
+5.3.1. Regras 
+5.3.2. Lógica 
+
+===== PDF 59 | impresso: Página 59 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 59 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: INTERNET DAS COISAS — 75 horas 
+5.4. Resultados 
+5.4.1. Visualização 
+5.4.2. Controle 
+6. Interfaces com elementos visuais 
+interativos 
+6.1. Linguagens 
+6.1.1. HTML 
+6.1.2. CSS  
+6.1.3. JavaScript 
+6.2. Aplicações  
+6.2.1. Visualização de Dados 
+6.2.2. Interatividade 
+6.2.3. Testes  
+6.2.4. Feedbacks 
+Recomendações Metodológicas: 
+Recomenda-se a utilização dos dispositivos abaixo: 
+• 
+Arduino 
+• 
+Raspberry Pi 
+• 
+ESP8266 e ESP32 
+• 
+Kit com sensores e atuadores 
+Para configurar o hardware, recomenda-se: 
+• 
+Arduino IDE 
+• 
+PlatformIO 
+• 
+Thonny 
+• 
+Visual Studio Code (VS Code) 
+• 
+MicroPython IDE 
+Para desenvolvimento do sistema, recomenda-se as seguintes linguagens de programação: 
+• 
+C e C++ 
+• 
+Python 
+• 
+Node.js 
+• 
+Lua 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+
+===== PDF 60 | impresso: Página 60 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 60 de 76 
+MÓDULO ESPECÍFICO I 
+UNIDADE CURRICULAR: INTERNET DAS COISAS — 75 horas 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+Bahga, A., & Madisetti, V. (2014). Internet of Things: A Hands-On Approach. VPT. 
+• 
+Lea, P., & Moffat, V. (2018). Internet of Things for Architects: Architecting IoT solutions by 
+implementing sensors, communication infrastructure, edge computing, analytics, and security. 
+Packt Publishing. 
+• 
+Hanes, D., Salgueiro, G., & Grossetete, P. (2017). IoT Fundamentals: Networking Technologies, 
+Protocols, and Use Cases for the Internet of Things. Cisco Press. 
+Referências Complementares: 
+• 
+Javed, A. (2016). Building Arduino Projects for the Internet of Things: Experiments with Real-
+World Applications. Apress. 
+• 
+Rowland, C., Goodman, E., Charlier, M., Light, A., & Lui, A. (2015). Designing Connected 
+Products: UX for the Consumer Internet of Things. O'Reilly Media. 
+• 
+Moeller, J. (2018). Practical Internet of Things for Beginners: Design, Deploy, and Secure 
+Your IoT Projects. CreateSpace Independent Publishing Platform. 
+• 
+Kranz, M. (2016). Building the Internet of Things: Implement New Business Models, Disrupt 
+Competitors, Transform Your Industry. Wiley. 
+• 
+Schwartz, M. (2016). Internet of Things with ESP8266: Build Exciting Internet of Things Projects 
+Using the ESP8266 Wi-Fi Chip. CreateSpace Independent Publishing Platform 
+ 
+ 
+ 
+ 
+
+===== PDF 61 | impresso: Página 61 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 61 de 76 
+MÓDULO ESPECÍFICO II 
+UNIDADE CURRICULAR: Teste de Software — 45 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais que permitem aplicar testes para 
+assegurar o atendimento dos requisitos funcionais e não funcionais da aplicação. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Definir as técnicas de testes a serem 
+utilizadas no roteiro de testes do sistema  
+2. Elaborar cenários de testes, considerando 
+os pontos do sistema a serem testados e as 
+técnicas definidas  
+3. Configurar o ambiente de teste de acordo 
+com o cenário elaborado  
+4. Executar os testes de acordo com o cenário 
+elaborado  
+5. Validar os cenários estabelecidos de acordo 
+com os resultados de testes   
+6. Elaborar relatório dos resultados da 
+validação do software  
+  
+Capacidades socioemocionais  
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+4. Demonstrar autonomia 
+Conhecimentos 
+1. Testes  
+1.1. Definição  
+1.2. Tipos  
+1.2.1. Funcionais  
+1.2.2. Não funcionais  
+1.3. Níveis  
+1.3.1. Unitário  
+1.3.2. De integração  
+1.3.3. De sistema  
+1.3.4. De aceitação  
+1.4. Técnicas  
+1.4.1. Regressão  
+1.4.2. Estresse  
+1.4.3. Recuperação  
+1.4.4. Performance  
+1.4.5. Segurança  
+1.4.6. Paralelo  
+2. Planejamento de testes  
+2.1. Análise de risco  
+2.2. Plano de teste  
+3. Execução de testes 
+3.1. Configuração do ambiente de teste  
+3.2. Equipe de testes  
+3.3. Casos de teste  
+3.4. Ferramentas  
+3.4.1. Gestão de teste  
+3.4.2. Gestão de defeitos  
+3.5. Relatório de teste  
+3.6. Normalização 
+Recomendações Metodológicas: 
+Recomenda-se o uso de softwares específicos como: Selenium, Ranorex Studio, TesteComplete, 
+Appium, JUnit, Pytest, Cypress, TestNG, entre outros. 
+
+===== PDF 62 | impresso: Página 62 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 62 de 76 
+MÓDULO ESPECÍFICO II 
+UNIDADE CURRICULAR: Teste de Software — 45 horas 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+RIOS, Emerson; BASTOS, Anderson; CRISTALLI, Ricardo; MOREIRA, Trayahú. Base de 
+conhecimento em teste de software. São Paulo: Martins Fontes, 2012.  
+• 
+CRISTALLI, Ricardo. et al. Gerenciando projetos de teste de software. Rio de Janeiro: 
+Imagem Art Studio, 2011.  
+• 
+MOLINARI, L. Testes de software: Produzindo sistemas melhores e mais confiáveis. 
+São Paulo, Érica, 2008. 
+Referências Complementares: 
+• 
+KOSCIANSKI, André; SOARES, Michel dos Santos. Qualidade de software. São Paulo: 
+Novatec, 2007.  
+• 
+ANICHE, Mauricio. Teste driven development. São Paulo: Editora Casa do Código, 2014.  
+• 
+MOLINARI, Leonardo. Testes de software – Produzindo sistemas melhores e mais 
+confiáveis. São Paulo: Editora Erica, 2003. 
+ 
+ 
+ 
+ 
+
+===== PDF 63 | impresso: Página 63 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 63 de 76 
+MÓDULO ESPECÍFICO II 
+UNIDADE CURRICULAR: Projetos de Software — 135 horas 
+Objetivo: Desenvolver capacidades técnicas e socioemocionais para a elaboração de soluções em 
+software utilizando as ferramentas e metodologias de projeto. 
+Competências Específicas e Socioemocionais 
+Capacidades Técnicas 
+1. Definir a sequência das atividades para 
+desenvolvimento dos componentes, de acordo 
+com os requisitos do sistema  
+2. Definir a infraestrutura física a ser utilizada no 
+desenvolvimento dos componentes  
+3. Projetar os componentes do sistema 
+considerando as plataformas computacionais  
+4. Definir os recursos humanos e materiais para o 
+desenvolvimento dos componentes  
+5. Elaborar cronograma das etapas sequenciadas 
+do desenvolvimento dos componentes, 
+considerando a integração com outros 
+profissionais envolvidos no projeto  
+6. Definir o custo estimado para o desenvolvimento 
+dos componentes  
+7. Definir os softwares a serem utilizados no 
+desenvolvimento do sistema  
+8. Definir as dependências de software 
+considerando os componentes do sistema, para 
+a sua implantação 
+9. Elaborar documentação técnica do sistema  
+10. Implementar as funcionalidades de acordo com 
+os requisitos definidos  
+11. Pesquisar em diversas fontes de informação 
+tendo em vista as melhores práticas de mercado 
+considerando, inclusive, a performance e a 
+qualidade de software  
+ 
+Capacidades Socioemocionais 
+1. Demonstrar autogestão 
+2. Demonstrar pensamento analítico 
+3. Demonstrar inteligência emocional 
+Conhecimentos 
+1. Qualidade de software 
+1.1. Definição  
+1.2. Ferramentas  
+1.3. Processos de trabalho  
+2. Metodologias de desenvolvimento 
+2.1. Clássicas  
+2.1.1. Definição  
+2.1.2. Características  
+2.1.3. Aplicabilidade  
+2.1.4. Fases de desenvolvimento  
+2.2. Ágeis  
+2.2.1. Aplicabilidade  
+2.2.2. Fases de desenvolvimento  
+3. Metodologia de gerenciamento de 
+projeto 
+3.1. Escopo 
+3.2. Revisão dos objetivos  
+3.3. Análise de riscos  
+3.4. Cronograma  
+3.5. Recursos  
+3.6. Custos  
+3.7. Documentação  
+3.8. Avaliação do projeto  
+3.8.1. Análise do projeto  
+3.8.2. Documentação de avaliação  
+4. Apresentação do projeto  
+4.1. Definição dos recursos necessários  
+4.2. Definição da programação  
+4.2.1. Tempo  
+4.2.2. Local  
+4.2.3. Público (participantes)  
+
+===== PDF 64 | impresso: Página 64 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 64 de 76 
+MÓDULO ESPECÍFICO II 
+UNIDADE CURRICULAR: Projetos de Software — 135 horas 
+4. Demonstrar autonomia 
+5. Demonstrar resiliência emocional 
+6. Trabalhar em equipe  
+7. Demonstrar criatividade e inovação 
+Recomendações Metodológicas: 
+Ambiente Pedagógico: 
+• 
+Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) 
+preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno 
+• 
+Laboratório de Desenvolvimento Web e Mobile (um workstation por aluno) 
+• 
+Ambiente colaborativo – Coworking 
+• 
+Espaço maker 
+• 
+Biblioteca 
+Referências Básicas: 
+• 
+MACHADO, F. N. R. Análise e gestão de requisitos de software: Onde nascem os sistemas. 
+São Paulo: Érica, 2014.  
+• 
+OLIVEIRA, J. F. Metodologia para desenvolvimento de projetos de sistemas: Guia prático. 
+São Paulo: Editora Érica Ltda., 2003.  
+• 
+TONSIG, S. L. Engenharia de software: Análise e projeto de sistemas. Rio de Janeiro: Ciência 
+Moderna Ltda., 2013 
+Referências Complementares: 
+• 
+GUEDES, Gilleanes T.A. UML 2 – Uma abordagem prática. São Paulo: Novatec, 2011.  
+• 
+PMI, Project Management Institute. Um guia do conhecimento em gerenciamento de projetos 
+(Guia PMBOK). São Paulo: Saraiva, 2014. 
+ 
+ 
+e) Organização de Turmas 
+Para cursos presenciais, as turmas matriculadas iniciam o curso com um número 
+mínimo de 16 e máximo de 40 alunos. 
+ 
+ 
+
+===== PDF 65 | impresso: Página 65 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 65 de 76 
+f) Estágio Supervisionado 
+Considerando o disposto pela Resolução nº 1/2021 do Conselho Pleno do Conselho 
+Nacional de Educação, Lei Federal nº 11.788/2008 e Resolução nº 1/2004 da Câmara 
+de Educação Básica do Conselho Nacional de Educação, com redação atualizada pela 
+Resolução nº 2/2005 da Câmara de Educação Básica do Conselho Nacional de 
+Educação, o estágio supervisionado, não obrigatório, torna-se disponível ao aluno 
+regularmente matriculado. 
+Critérios de operacionalização do estágio estão condicionados ao início da vigência de 
+instrução interna que regulamenta a operação no SENAI-SP. 
+g) Prática Profissional na Empresa  
+Atendimento às disposições da legislação da Aprendizagem Profissional 
+Na condição de política pública regulamentada, compete ao Ministério do Trabalho e 
+Previdência definir os parâmetros da oferta de cursos de formação técnico-profissional 
+metódicos que se prestem ao cumprimento de cotas de aprendizagem. Assim, o 
+disposto nesta seção alcança somente os alunos empregados na condição de 
+aprendizes. 
+Sobre as diretrizes relacionadas à formação profissional: 
+Os conteúdos de formação humana e científica exigidos são ministrados em caráter 
+transversal nos termos autorizados pela Resolução nº 1/2012 do Conselho Pleno do 
+Conselho Nacional de Educação. O SENAI atende a esta disposição uma vez que a 
+instituição é integrante do Sistema Federal de Ensino conforme disposto pelo artigo 20 
+da Lei Federal nº 12.513/2011. 
+Atividades práticas em “ambiente simulado” são realizadas no SENAI-SP para fins de 
+atingimento do perfil profissional de conclusão. O recurso das instalações dos 
+empregadores para prática profissional na empresa (PPE) é considerado como 
+atividade suplementar. 
+Sobre a distribuição de carga horária teórica e prática: 
+Considerando o disposto pelo artigo 62 do Decreto Federal nº 9.579/2018, o qual dispõe 
+que a definição das atividades teóricas e práticas do aprendiz é de responsabilidade da 
+entidade formadora à qual compete fixá-las em plano de curso, no que concerne aos 
+programas sob responsabilidade do SENAI-SP, cumpre informar as seguintes 
+disposições: 
+
+===== PDF 66 | impresso: Página 66 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 66 de 76 
+1. Cursos de Aprendizagem Industrial desenvolvidos de forma presencial, com fase 
+escolar a partir de 800 horas, prescindem de PPE para se configurarem como cursos 
+de formação técnico-profissional metódica para ampararem relações de 
+Aprendizagem Profissional (circunstância prevista nos termos do caput do artigo 65 
+do Decreto Federal nº 9.579/2018, entendida como “ambiente simulado”) e 
+2. Cursos de Aprendizagem Industrial desenvolvidos de forma presencial, com fase 
+escolar menor que 800 horas, Cursos de Aprendizagem Industrial desenvolvidos a 
+distância e Cursos Técnicos, independentemente da forma de desenvolvimento ou 
+carga horária, demandam obrigatoriamente o planejamento e realização de PPE 
+para se configurarem como cursos de formação técnico-profissional metódica para 
+ampararem relações de Aprendizagem Profissional. 
+Alunos contratados na condição de aprendizes, cujos contratos de aprendizagem estão 
+circunscritos às atividades teóricas e práticas exclusivamente no SENAI (fase escolar), 
+não realizam PPE. A carga horária realizada na Escola SENAI, na fase escolar, 
+contempla atividades teóricas e práticas. 
+Já nos casos de alunos contratados na condição de aprendizes, cujos contratos de 
+aprendizagem evidenciam atividades teóricas e práticas no SENAI (fase escolar) e 
+atividades suplementares de PEE, devem ser observados os números mínimo e máximo 
+de carga horária de PPE conforme tabela apresentada a seguir. 
+Para ambos os casos, as atividades teóricas (básica e específica) e práticas definidas na 
+sequência atendem à distribuição de carga horária presente em legislação, uma vez que 
+o percentual mínimo disposto para atividades teóricas corresponde a 20% da carga 
+horária total do programa e o máximo, 50%; ao passo que as atividades práticas transitam 
+entre o mínimo de 50% da carga horária total do programa e o máximo de 80%. 
+ 
+Tabela de cargas horárias mínima e máxima para prática profissional na empresa 
+de acordo com o curso, modalidade e carga horária total do curso 
+Curso 
+Modalidade 
+Carga 
+horária do 
+curso - fase 
+escolar 
+Carga horária** 
+inicial a ser 
+cumprida antes 
+da PPE 
+PPE* 
+carga horária 
+mínima 
+PPE* 
+carga horária 
+máxima 
+Total 
+máximo do 
+Programa de 
+Formação  
+CAI 
+Presencial ou 
+Online 
+400 
+ 
+40 
+400 
+1600 
+2000 
+CAI 
+Presencial 
+800 
+34 
+0 
+920 
+1720 
+CAI 
+Online 
+800 
+80 
+800 
+1840 
+2640 
+CAI  
+Presencial 
+1200 
+51 
+0 
+1380 
+2580 
+CAI 
+Presencial 
+1600 
+68 
+0 
+1840 
+3440 
+
+===== PDF 67 | impresso: Página 67 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 67 de 76 
+CAI  
+Presencial 
+2400 
+102 
+0 
+2760 
+5160 
+CT 
+Presencial ou 
+Online 
+1125 
+113 
+1125 
+1365 
+2490 
+CT 
+Presencial ou 
+Online 
+1200 
+120 
+1200 
+1365 
+2565 
+CT 
+Presencial ou 
+Online 
+1500 
+150 
+1500 
+1840 
+3340 
+*PPE - Prática Profissional na Empresa        ** Corresponde a 10% da carga horária teórica 
+ 
+Sobre os parâmetros referentes à prática profissional na empresa (PPE): 
+A prática profissional na empresa (PPE) deverá se iniciar somente após 
+transcorridas as horas de formação preliminar de fase escolar no SENAI, que 
+correspondem a 10% da carga horária de atividades teóricas desenvolvidas no 
+SENAI, em atendimento ao disposto pela legislação. Observada essa disposição, as 
+unidades escolares têm liberdade de articulação com a empresa para a definição do 
+início da PPE, devendo-se respeitar a impossibilidade de previsão de atividades na 
+empresa coincidentes com as férias trabalhistas, nos termos do §2º do artigo 136 da 
+CLT. 
+Atenção deve ser dada às normas técnicas, de qualidade, de preservação ambiental, 
+de saúde e segurança no trabalho e, em especial, o disposto pelo Decreto Federal nº 
+6.481/2008. 
+As atividades serão objeto de planejamento integrado entre a unidade escolar ofertante 
+e a respectiva empresa, devidamente registrado em documento específico e 
+suplementar a este plano de curso, doravante denominado “Guia de Aprendizagem”, no 
+qual constarão as atividades a serem desenvolvidas pelo aprendiz na empresa, nos 
+termos do §1º do artigo 65 do Decreto Federal nº 9.579/2018. 
+As atividades deverão ser planejadas de forma articulada àquelas realizadas na fase 
+escolar do SENAI, evitando-se a hipótese de ineditismo, e em prol da maior abrangência 
+possível de experiências, tendo em vista confrontar a amplitude do plano de curso com 
+a diversidade produtiva e ou tecnológica da empresa. Assim, de forma a evitar casos de 
+rotinização e precarização, convém sugerir a redução da atividade suplementar de PPE 
+ou até mesmo sua eliminação, quando necessário. 
+Ações que antecedem a esta atividade, como capacitação de orientadores de prática na 
+empresa (prerrogativa decorrente do disposto pelo §1º do artigo 65 do Decreto Federal 
+
+===== PDF 68 | impresso: Página 68 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 68 de 76 
+nº 9.579/2018) e análise das instalações do empregador, bem como aquelas que 
+sucedem ao desenvolvimento do Guia de Aprendizagem, como ações de supervisão em 
+prol 
+da 
+melhoria 
+contínua, 
+deverão 
+ser 
+implementadas, 
+considerando 
+a 
+responsabilidade do SENAI na gestão do programa (parágrafo único do artigo 48 do 
+Decreto Federal nº 9.579/2018). 
+Toda atividade suplementar de PPE com emprego do Guia de Aprendizagem deverá ter 
+sua carga horária apurada para que conste no histórico escolar do aluno, respeitando o 
+limite disposto na tabela apresentada nesta seção (“PPE máximo”). 
+As atividades suplementares de PPE não poderão ser desenvolvidas após a fase 
+escolar, de forma a evitar atividade de caráter subsequente àquela. Na melhor das 
+hipóteses, tais atividades deverão coincidir seu término no mesmo dia; na pior, na 
+mesma semana. Portanto, as atividades suplementares de PPE em períodos de recesso 
+de atividades do SENAI, não coincidentes com as férias trabalhistas, nos termos do §2º 
+do artigo 136 da CLT, são possíveis, desde que respeitado o limite de jornada diária de 
+6 horas, nos termos do art. 432 da CLT. 
+Sobre a aprendizagem na modalidade a distância: 
+De acordo com o inciso I do art. 315 da Portaria MTP nº 671/2021, a aprendizagem a 
+distância se refere à modalidade na qual as atividades teóricas são desenvolvidas por 
+mediação de tecnologia de informação e comunicação, podendo ser síncronas, 
+assíncronas, realizadas em tempo real ou não. Nestes casos, para que amparem uma 
+relação de aprendizagem, faz-se necessária a prática profissional na empresa (PPE), já 
+que a carga horária desenvolvida a distância configura-se como parte teórica do curso, 
+devendo ser observados os limites mínimo e máximo de carga horária de PPE indicados 
+na tabela anterior. 
+Ressalte-se que, conforme o art. 351 da referida portaria, atividades relacionadas a esta 
+estratégia somente poderão ser iniciadas após autorização pela Subsecretaria de 
+Capital Humano (SUCAP). Essa autorização está condicionada aos requisitos e critérios 
+indicados na referida portaria, em seus artigos 354 a 363. 
+
+===== PDF 69 | impresso: Página 69 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 69 de 76 
+V. 
+CRITÉRIOS DE APROVEITAMENTO DE CONHECIMENTOS E 
+EXPERIÊNCIAS ANTERIORES 
+Em conformidade com o artigo 46 da Resolução CNE/CP n.º 1, de 5 de janeiro de 2021, 
+que define as Diretrizes Curriculares Nacionais Gerais para a Educação Profissional e 
+Tecnológica 
+“Para prosseguimento de estudos, a instituição de ensino pode promover o 
+aproveitamento de estudos, de conhecimentos e de experiências anteriores, inclusive 
+no trabalho, desde que diretamente relacionados com o perfil profissional de conclusão 
+da respectiva qualificação profissional ou habilitação profissional técnica ou tecnológica, 
+que tenham sido desenvolvidos:  
+I. 
+em qualificações profissionais técnicas e unidades curriculares, etapas ou 
+módulos de cursos técnicos ou de Educação Profissional e Tecnológica de 
+Graduação regularmente concluídos em outros cursos;  
+II. 
+em cursos destinados à qualificação profissional, incluída a formação inicial, 
+mediante avaliação, reconhecimento e certificação do estudante, para fins de 
+prosseguimento ou conclusão de estudos;  
+III. 
+em outros cursos e programas de Educação Profissional e Tecnológica, inclusive 
+no trabalho, por outros meios formais, não formais ou informais, ou até mesmo 
+em outros cursos superiores de graduação, sempre mediante avaliação do 
+estudante; e  
+IV. 
+por reconhecimento, em processos formais de certificação profissional, realizado 
+em instituição devidamente credenciada pelo órgão normativo do respectivo 
+sistema de ensino ou no âmbito de sistemas nacionais de certificação 
+profissional de pessoas.”  
+A avaliação será feita por uma comissão de docentes do curso e especialistas em 
+educação, especialmente designada pela direção, atendidas as diretrizes e 
+procedimentos constantes na proposta pedagógica da unidade escolar.  
+VI. 
+CRITÉRIOS DE AVALIAÇÃO 
+Os critérios de avaliação, promoção, recuperação e retenção de alunos são os definidos 
+pelo Regimento Comum das Unidades Escolares do SENAI-SP, aprovado pelo 
+Conselho Regional do SENAI-SP e instituído pela Resolução RE 20/22, de 06/12/2022, 
+complementados na Proposta Pedagógica da unidade escolar. 
+
+===== PDF 70 | impresso: Página 70 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 70 de 76 
+VII. INSTALAÇÕES E EQUIPAMENTOS 
+Para o Curso Técnico em Desenvolvimento de Sistemas foi elaborada, pela Gerência 
+de Infraestrutura e Suprimentos – GIS, uma descrição dos ambientes contemplando a 
+infraestrutura necessária para o desenvolvimento do curso. Esta descrição está 
+disponível para download no Sistema de Gestão de Serviços Educacionais e 
+Tecnológicos do SENAI-SP – SGSET. 
+A unidade escolar é dotada de Biblioteca com acervo bibliográfico adequado para o 
+desenvolvimento do curso e faz parte do sistema de informação do SENAI. 
+VIII. PESSOAL DOCENTE E TÉCNICO 
+O quadro de docentes para o Curso Técnico em Desenvolvimento de Sistemas é 
+composto, preferencialmente, por profissionais com nível superior e experiência 
+profissional condizentes com as unidades curriculares que compõem a organização 
+curricular do curso, segundo os seguintes critérios6: 
+• 
+Licenciatura na área ou na unidade curricular, obtida em cursos regulares ou no 
+programa especial de formação pedagógica; 
+• 
+Graduação na área ou na unidade curricular, com licenciatura em qualquer outra 
+área; 
+• 
+Graduação na área ou na unidade curricular e mestrado ou doutorado na área 
+de educação; 
+• 
+Graduação em qualquer área, com mestrado ou doutorado na área da unidade 
+curricular. 
+Na ausência desses profissionais, a unidade escolar poderá contar, para a composição 
+do quadro de docentes, com instrutores de prática profissional, que tenham formação 
+técnica ou superior, preparados na própria escola. 
+ 
+ 
+ 
+6 Conforme disposto nas Indicações CEE nºs 08/00 e 64/07. 
+
+===== PDF 71 | impresso: Página 71 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 71 de 76 
+IX. 
+CERTIFICADOS E DIPLOMAS 
+O diploma de técnico é conferido ao concluinte da habilitação profissional de Técnico 
+em Desenvolvimento de Sistemas que comprove conclusão do ensino médio. 
+O aluno que não comprovar a conclusão do ensino médio receberá uma declaração da 
+qual deverá constar que o diploma de técnico só será fornecido após o atendimento às 
+exigências da legislação vigente. 
+O tempo para a conclusão da habilitação é de no máximo 5 anos a partir da data da 
+matrícula no curso. 
+
+===== PDF 72 | impresso: Página 72 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 72 de 76 
+COMITÊ TÉCNICO SETORIAL 
+Técnico em Desenvolvimento de Sistemas – 19/10/2023 
+Escola SENAI Paulo Antonio Skaf - CFP 1.34 – São Caetano do Sul – SP 
+ 
+Coordenação 
+NOME 
+CARGO 
+ENTIDADE 
+Eduardo Antônio Crepaldi  
+Especialista em Educação Profissional 
+GED 
+Maria do Carmo Vieira Serafim 
+Especialista em Educação Profissional 
+GED 
+ 
+Participantes – Empresas e demais Instituições 
+NOME 
+CARGO 
+EMPRESA 
+Bruno Henrique Arruda  
+Administrador de Redes 
+Reven Industria e Comércio de 
+Ferramentas LTDA 
+Carlos Eduardo Rust da Costa 
+Carmo 
+CEO 
+Rustcon 
+Carlos Harley 
+CEO 
+Skills 
+Felipe Pereira de Oliveira 
+Co-Fundador da 
+empresa 
+Klaus Fiscal 
+Marcelo Saugo Lima 
+Gerente de operação 
+BRQ Soluções em Informática 
+S.A. 
+Ricardo Kyomen 
+CEO 
+Vivo – Vita IT 
+Rafael Nogueira Leme 
+Coordenador Técnico 
+Ambev 
+Renê Esteves  
+Coordenador Técnico 
+2RP 
+Alan Correa Morais 
+Coordenador Técnico 
+Darede 
+Ricardo Lemos 
+Lider Técnico 
+Darede 
+Rodrigo Campos 
+CEO 
+Intelitrader 
+Frederico P. Vasconcelos 
+Gerente de projetos 
+Cisco 
+Priscila H. Medeiros dos Santos 
+Orientadora de Práticas 
+Profissionais 
+SENAI 
+Oliver Guerino Da Silva 
+Coordenador Técnico 
+SENAI 
+ 
+Participantes – SENAI 
+NOME 
+CARGO 
+EMPRESA 
+Ailton Jose Dos Santos  
+Instrutor de Formação Profissional 
+Escola SENAI “Roberto 
+Simonsen” – CFP1.01  
+Celso Marcos Furtado  
+Instrutor de Formação Profissional 
+Escola SENAI “Professor 
+Vicente Amato” – CFP 1.27  
+Eduardo Seiji Aozasa  
+Instrutor de Formação Profissional 
+Escola SENAI “Nadir Dias de 
+Figueiredo” – CFP 1.19  
+Mayara de Paula Ferreira  
+Instrutor de Formação Profissional 
+Escola SENAI “Manuel Garcia 
+Filho” – CFP 1.25  
+ 
+ 
+
+===== PDF 73 | impresso: Página 73 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 73 de 76 
+Observadores: 
+NOME 
+CARGO 
+UNIDADE 
+Caique Zenoti Kirilo 
+Instrutor de Formação Profissional III 
+1.34 
+Beatriz Cristina Rodrigues de Lima 
+Assistente Técnico 
+2RP 
+Thainá Fioretim Fernandes 
+Assistente Técnico 
+2RP 
+ 
+ 
+ 
+
+===== PDF 74 | impresso: Página 74 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 74 de 76 
+SENAI-SP, 2023 
+Diretoria Regional 
+Ricardo Figueiredo Terra 
+ 
+ 
+ 
+ 
+ 
+Coordenação 
+Gerência de Educação 
+Cássia Regina Souza da Cruz 
+ 
+ 
+Elaboração 
+Gerência de Educação 
+Eduardo Antonio Crepaldi 
+Maria do Carmo Vieira Serafim 
+ 
+Especialistas das Escolas do SENAI 
+Ailton Jose Dos Santos - Escola SENAI “Roberto Simonsen” – CFP1.01  
+Celso Marcos Furtado - Escola SENAI “Professor Vicente Amato” – CFP 1.27  
+Eduardo Seiji Aozasa - Escola SENAI “Nadir Dias de Figueiredo” – CFP 1.19  
+Mayara de Paula Ferreira - Escola SENAI “Manuel Garcia Filho” – CFP 1.25  
+Paulo Roberto Brandão da Silva- Escola SENAI “Paulo Antonio Skaf” – CFP 1.34  
+ 
+Comitê Técnico Setorial - Empresas 
+ 
+ 
+ 
+ 
+
+===== PDF 75 | impresso: Página 75 de 76 =====
+Plano de Curso para Habilitação em Técnico em Técnico em Desenvolvimento de Sistemas 
+Página 75 de 76 
+CONTROLE DE REVISÕES 
+REV 
+DATA 
+NATUREZA DA ALTERAÇÃO 
+00 
+03/2008 
+Primeira emissão. 
+01 
+25/06/2019 
+Alteração do item Práticas Profissionais na Empresa e nas tabelas 
+com as respectivas cargas horárias.   (Almir Ghensev) 
+02 
+27/08/2021 
+Alteração da carga horária de 1125 para 1200 horas para 
+adequação a nova versão do Catálogo Nacional de Cursos 
+Técnicos 2022. Foram adicionadas 25 horas nas unidades 
+curriculares: Fundamentos de Programação Orientada a Objeto, 
+Programação Web Back-End e Programação para Dispositivos 
+Móveis. A carga horária acrescida será desenvolvida por meio de 
+atividades não presenciais planejadas. Foi utilizada a nova máscara 
+para planos de curso regulares. (Sandra Fujita) 
+03 
+24/02/2022 
+Alteração nos textos “Prática Profissional na Empresa” e “Estágio 
+Supervisionado” para atendimento à legislação atualizada.  
+(Sandra Fujita) 
+04 
+08/08/2022 
+Em função do Novo Ensino Médio Integrado SESI SENAI, foram 
+realizadas as seguintes alterações: 
+• 
+Inserção do quadro de organização curricular para 
+operacionalização em 4 semestres; 
+ 
+Adequação da terminologia utilizada na MSEP – versão 2019. 
+(Sandra Fujita) 
+05 
+31/10/2022 
+Ajustes nas cargas horárias das unidades curriculares, 
+considerando aulas de 45 minutos. (Sandra Fujita) 
+06 
+21/03/2023 
+Atualização das referências bibliográficas de todas as unidades 
+curriculares. 
+Alteração no quadro de organização curricular, passando a unidade 
+curricular Banco de dados para o 2º semestre e a unidade 
+curricular, Programação Web Back-End, fica com 45 horas no 2º 
+semestre e 135 horas no 3º semestre. 
+(Sandra Fujita e Roseli Sivieri) 
+07 
+25/10/2023 
+Reestruturação do plano de curso com as seguintes modificações: 
+Atualização do perfil profissional por comitê técnico setorial 
+• 
+Alteração no desenho curricular com nova grade 
+
+===== PDF 76 | impresso: Página 76 de 76 =====
+Plano de Curso para Habilitação de Técnico em Desenvolvimento de Sistemas 
+Página 76 de 76 
+• 
+Atualização de campos conforme nova máscara  
+(Eduardo Antonio Crepaldi e Maria do Carmo Vieira Serafim) 
+ 
+ 

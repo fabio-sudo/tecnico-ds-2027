@@ -1,0 +1,34 @@
+/// Uma capacidade verificada por um critério
+table CriterioCapacidade
+	lineageTag: d63b47f2-a88a-58bf-a5dd-79d12f297e71
+
+	column IdCriterio
+		dataType: string
+		lineageTag: 19571dfa-9ab2-5284-82ac-1b8dc6f9b85e
+		summarizeBy: none
+		sourceColumn: IdCriterio
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdCapacidade
+		dataType: string
+		lineageTag: 76028767-52c2-5650-9fba-d4a9a8073e1c
+		summarizeBy: none
+		sourceColumn: IdCapacidade
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CriterioCapacidade = m
+		mode: import
+		queryGroup: Associacoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbCriterioCapacidade"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdCriterio", type text}, {"IdCapacidade", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdCriterio] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,34 @@
+/// Uma aula em uma SA
+table AulaSituacaoAprendizagem
+	lineageTag: dd5f99fe-e6a6-5631-abfc-391471a52c52
+
+	column CodigoAula
+		dataType: string
+		lineageTag: 6fbf5d32-e043-5c7b-9ec7-d508b465aaf1
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSA
+		dataType: string
+		lineageTag: 972a10ed-8373-5bb2-bd78-fd940d2efb4c
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AulaSituacaoAprendizagem = m
+		mode: import
+		queryGroup: Associacoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbAulaSituacaoAprendizagem"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"CodigoAula", type text}, {"IdSA", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [CodigoAula] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

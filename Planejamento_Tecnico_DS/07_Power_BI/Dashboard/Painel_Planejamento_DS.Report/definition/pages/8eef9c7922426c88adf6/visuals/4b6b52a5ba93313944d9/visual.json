@@ -1,0 +1,170 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "4b6b52a5ba93313944d9",
+  "position": {
+    "x": 196,
+    "y": 62,
+    "z": 8000,
+    "height": 112,
+    "width": 1068,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Materiais Previstos"
+                }
+              },
+              "queryRef": "_Medidas.Materiais Previstos",
+              "nativeQueryRef": "Materiais Previstos",
+              "displayName": "Materiais previstos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Materiais Produzidos"
+                }
+              },
+              "queryRef": "_Medidas.Materiais Produzidos",
+              "nativeQueryRef": "Materiais Produzidos",
+              "displayName": "Mat. produzidos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Materiais Aprovados"
+                }
+              },
+              "queryRef": "_Medidas.Materiais Aprovados",
+              "nativeQueryRef": "Materiais Aprovados",
+              "displayName": "Mat. aprovados"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Materiais Completos"
+                }
+              },
+              "queryRef": "_Medidas.% Materiais Completos",
+              "nativeQueryRef": "% Materiais Completos",
+              "displayName": "% completos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas com Material Completo"
+                }
+              },
+              "queryRef": "_Medidas.Aulas com Material Completo",
+              "nativeQueryRef": "Aulas com Material Completo",
+              "displayName": "Aulas completas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas sem Material"
+                }
+              },
+              "queryRef": "_Medidas.Aulas sem Material",
+              "nativeQueryRef": "Aulas sem Material",
+              "displayName": "Aulas sem material"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

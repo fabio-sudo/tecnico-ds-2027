@@ -1,0 +1,76 @@
+/// Um item de conhecimento de uma UC
+table DimConhecimento
+	lineageTag: c654078b-3d63-564b-98cf-9f67815aa939
+
+	column IdConhecimento
+		dataType: string
+		lineageTag: f65cafc9-348d-5e11-a212-5a4fd7ae97ae
+		summarizeBy: none
+		sourceColumn: IdConhecimento
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 28fa15d9-db63-512a-bf22-c79c24cb8e1e
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Codigo
+		dataType: string
+		lineageTag: 97324bc6-d8c5-59d1-b2f0-2d10fea41ec5
+		summarizeBy: none
+		sourceColumn: Codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nivel
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c145a05-ce38-51e8-b2ea-bf8e6b51f780
+		summarizeBy: none
+		sourceColumn: Nivel
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdConhecimentoPai
+		dataType: string
+		lineageTag: 1f7bee3d-fb93-5e1e-b4de-5d73e28f29e3
+		summarizeBy: none
+		sourceColumn: IdConhecimentoPai
+
+		annotation SummarizationSetBy = Automatic
+
+	column Conhecimento
+		dataType: string
+		lineageTag: 9e44e03e-cb08-5222-a92b-e327b45b7af2
+		summarizeBy: none
+		sourceColumn: Conhecimento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pagina
+		dataType: int64
+		formatString: 0
+		lineageTag: ffeaa120-1d5d-5717-8e04-95790753a5f4
+		summarizeBy: none
+		sourceColumn: Pagina
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimConhecimento = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimConhecimento"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdConhecimento", type text}, {"IdUC", type text}, {"Codigo", type text}, {"Nivel", Int64.Type}, {"IdConhecimentoPai", type text}, {"Conhecimento", type text}, {"Pagina", Int64.Type}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdConhecimento] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

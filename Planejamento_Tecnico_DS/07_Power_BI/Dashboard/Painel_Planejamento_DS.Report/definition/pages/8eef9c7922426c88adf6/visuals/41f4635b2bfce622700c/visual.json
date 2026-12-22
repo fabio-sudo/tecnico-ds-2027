@@ -1,0 +1,166 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "41f4635b2bfce622700c",
+  "position": {
+    "x": 196,
+    "y": 490,
+    "z": 11000,
+    "height": 218,
+    "width": 1068,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "IdMaterial"
+                }
+              },
+              "queryRef": "FatoMateriais.IdMaterial",
+              "nativeQueryRef": "IdMaterial",
+              "displayName": "Material"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "CodigoAula"
+                }
+              },
+              "queryRef": "FatoMateriais.CodigoAula",
+              "nativeQueryRef": "CodigoAula",
+              "displayName": "Aula"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "IdTipoMaterial"
+                }
+              },
+              "queryRef": "FatoMateriais.IdTipoMaterial",
+              "nativeQueryRef": "IdTipoMaterial",
+              "displayName": "Tipo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "StatusProducao"
+                }
+              },
+              "queryRef": "FatoMateriais.StatusProducao",
+              "nativeQueryRef": "StatusProducao",
+              "displayName": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "Responsavel"
+                }
+              },
+              "queryRef": "FatoMateriais.Responsavel",
+              "nativeQueryRef": "Responsavel",
+              "displayName": "Responsável"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "Observacao"
+                }
+              },
+              "queryRef": "FatoMateriais.Observacao",
+              "nativeQueryRef": "Observacao",
+              "displayName": "Observação"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Materiais Pendentes de Revisão"
+                }
+              },
+              "queryRef": "_Medidas.Materiais Pendentes de Revisão",
+              "nativeQueryRef": "Materiais Pendentes de Revisão",
+              "displayName": "Qtde"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Revisões pendentes (em revisão, aguardando validação ou com ajustes)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

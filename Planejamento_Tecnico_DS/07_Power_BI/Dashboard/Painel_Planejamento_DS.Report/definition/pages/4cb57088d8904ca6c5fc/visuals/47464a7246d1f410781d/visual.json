@@ -1,0 +1,153 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "47464a7246d1f410781d",
+  "position": {
+    "x": 196,
+    "y": 620,
+    "z": 9000,
+    "height": 372,
+    "width": 700,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "IdCriterio"
+                }
+              },
+              "queryRef": "DimCriterio.IdCriterio",
+              "nativeQueryRef": "IdCriterio",
+              "displayName": "Critério"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "IdSA"
+                }
+              },
+              "queryRef": "DimCriterio.IdSA",
+              "nativeQueryRef": "IdSA",
+              "displayName": "SA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "TipoCriterio"
+                }
+              },
+              "queryRef": "DimCriterio.TipoCriterio",
+              "nativeQueryRef": "TipoCriterio",
+              "displayName": "Tipo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "Criterio"
+                }
+              },
+              "queryRef": "DimCriterio.Criterio",
+              "nativeQueryRef": "Criterio",
+              "displayName": "Descrição"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCriterio"
+                    }
+                  },
+                  "Property": "Instrumentos"
+                }
+              },
+              "queryRef": "DimCriterio.Instrumentos",
+              "nativeQueryRef": "Instrumentos",
+              "displayName": "Instrumentos"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "DimCriterio"
+                  }
+                },
+                "Property": "IdCriterio"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Critérios e instrumentos de avaliação (MSEP p. 126-133)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

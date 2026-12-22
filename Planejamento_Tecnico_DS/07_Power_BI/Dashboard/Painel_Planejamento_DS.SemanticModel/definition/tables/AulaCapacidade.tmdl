@@ -1,0 +1,42 @@
+/// Uma capacidade trabalhada em uma aula
+table AulaCapacidade
+	lineageTag: dade94ea-5a63-55ed-820b-f66bc0118bdf
+
+	column CodigoAula
+		dataType: string
+		lineageTag: 31c65602-d9f8-50be-a43a-06e69bad0388
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdCapacidade
+		dataType: string
+		lineageTag: 1cb7f95b-5996-5b3b-9242-55c7c50ecb40
+		summarizeBy: none
+		sourceColumn: IdCapacidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column Avaliada
+		dataType: string
+		lineageTag: b3fbd9d0-a771-58fd-b161-b9c9bbdc95e5
+		summarizeBy: none
+		sourceColumn: Avaliada
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AulaCapacidade = m
+		mode: import
+		queryGroup: Associacoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbAulaCapacidade"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"CodigoAula", type text}, {"IdCapacidade", type text}, {"Avaliada", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [CodigoAula] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

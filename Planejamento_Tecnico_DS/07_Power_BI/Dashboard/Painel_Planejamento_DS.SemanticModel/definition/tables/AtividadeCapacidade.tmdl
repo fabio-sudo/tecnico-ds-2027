@@ -1,0 +1,34 @@
+/// Uma capacidade mobilizada por uma atividade
+table AtividadeCapacidade
+	lineageTag: 211cda59-1294-5c03-83eb-1a1704a9e4c0
+
+	column IdAtividade
+		dataType: string
+		lineageTag: c24e66d6-a993-57b3-a4a0-456fd7f6615f
+		summarizeBy: none
+		sourceColumn: IdAtividade
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdCapacidade
+		dataType: string
+		lineageTag: 3ded17ed-1736-5e25-9ec5-280b5a81fa11
+		summarizeBy: none
+		sourceColumn: IdCapacidade
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AtividadeCapacidade = m
+		mode: import
+		queryGroup: Associacoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbAtividadeCapacidade"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdAtividade", type text}, {"IdCapacidade", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdAtividade] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

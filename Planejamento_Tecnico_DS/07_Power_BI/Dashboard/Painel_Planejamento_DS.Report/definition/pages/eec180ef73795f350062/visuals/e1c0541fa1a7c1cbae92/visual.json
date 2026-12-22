@@ -1,0 +1,80 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e1c0541fa1a7c1cbae92",
+  "position": {
+    "x": 196,
+    "y": 234,
+    "z": 9000,
+    "height": 474,
+    "width": 528,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCapacidade"
+                    }
+                  },
+                  "Property": "IdCapacidade"
+                }
+              },
+              "queryRef": "DimCapacidade.IdCapacidade",
+              "nativeQueryRef": "IdCapacidade",
+              "displayName": "Capacidade",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Critérios Atingidos"
+                }
+              },
+              "queryRef": "_Medidas.% Critérios Atingidos",
+              "nativeQueryRef": "% Critérios Atingidos"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Desempenho por capacidade (% de critérios atingidos)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,100 @@
+/// Uma linha (o curso)
+table DimCurso
+	lineageTag: 9c4b7cfb-2214-5f30-8184-6df025e88fb0
+
+	column IdCurso
+		dataType: string
+		lineageTag: ebc5e088-7477-5202-95fe-d55f9230665e
+		summarizeBy: none
+		sourceColumn: IdCurso
+
+		annotation SummarizationSetBy = Automatic
+
+	column Curso
+		dataType: string
+		lineageTag: d34cbac3-0bcc-5a86-9d5c-fc2c9e32364f
+		summarizeBy: none
+		sourceColumn: Curso
+
+		annotation SummarizationSetBy = Automatic
+
+	column Eixo
+		dataType: string
+		lineageTag: 51faca8b-cccd-511e-831d-4466338890e0
+		summarizeBy: none
+		sourceColumn: Eixo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: d887af95-8751-5801-ac5b-dc4809ee02bd
+		summarizeBy: none
+		sourceColumn: Area
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segmento
+		dataType: string
+		lineageTag: 07ef7378-e0ca-58ed-8452-5345accd1554
+		summarizeBy: none
+		sourceColumn: Segmento
+
+		annotation SummarizationSetBy = Automatic
+
+	column NivelQualificacao
+		dataType: int64
+		formatString: 0
+		lineageTag: e2183bf9-1213-524e-831f-839a7a47c85d
+		summarizeBy: none
+		sourceColumn: NivelQualificacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column CBO
+		dataType: string
+		lineageTag: 81f1c091-487e-5de0-9b2e-dd83b7faf0dd
+		summarizeBy: none
+		sourceColumn: CBO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CargaHorariaTotal
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 5f7a537c-3a01-5e3d-86fa-c4375bff642b
+		summarizeBy: sum
+		sourceColumn: CargaHorariaTotal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Objetivo
+		dataType: string
+		lineageTag: d25c1ae0-827a-5a9a-bf2c-bd442298d95e
+		summarizeBy: none
+		sourceColumn: Objetivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fonte
+		dataType: string
+		lineageTag: da3972d4-41d4-5610-8d5d-dc435d9d9523
+		summarizeBy: none
+		sourceColumn: Fonte
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCurso = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimCurso"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdCurso", type text}, {"Curso", type text}, {"Eixo", type text}, {"Area", type text}, {"Segmento", type text}, {"NivelQualificacao", Int64.Type}, {"CBO", type text}, {"CargaHorariaTotal", type number}, {"Objetivo", type text}, {"Fonte", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdCurso] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

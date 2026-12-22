@@ -1,0 +1,109 @@
+/// Um tipo de material de uma aula presencial
+table FatoMateriais
+	lineageTag: 00f79ec1-bdcd-52ae-86b4-6010c6ebf1a5
+
+	column IdMaterial
+		dataType: string
+		lineageTag: fb1800eb-9926-5052-aad5-6fdee606e211
+		summarizeBy: none
+		sourceColumn: IdMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodigoAula
+		dataType: string
+		lineageTag: 69865e52-c445-5258-a5dc-2b4774dc4528
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 43dc0546-078d-587d-94ca-696a4073b190
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdTipoMaterial
+		dataType: string
+		lineageTag: fab3c79a-ed2d-56f6-acc5-74142ea96c3b
+		summarizeBy: none
+		sourceColumn: IdTipoMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aplicavel
+		dataType: string
+		lineageTag: 5935c23c-900d-5814-8ba6-2e93b4e912a7
+		summarizeBy: none
+		sourceColumn: Aplicavel
+
+		annotation SummarizationSetBy = Automatic
+
+	column StatusProducao
+		dataType: string
+		lineageTag: 441a1da6-8b08-5ef2-946c-1d572027c03d
+		summarizeBy: none
+		sourceColumn: StatusProducao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Versao
+		dataType: string
+		lineageTag: bec3d81c-c1b7-54ee-b3d5-7dbc9ccc27b3
+		summarizeBy: none
+		sourceColumn: Versao
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataAtualizacao
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: efd5bd12-0e2a-57f5-9be8-a87a4347f30c
+		summarizeBy: none
+		sourceColumn: DataAtualizacao
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Responsavel
+		dataType: string
+		lineageTag: 8437d5c9-2135-5a0d-a4b0-e00cc3e713af
+		summarizeBy: none
+		sourceColumn: Responsavel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Caminho
+		dataType: string
+		lineageTag: 150068be-c466-5719-93aa-f2bf3f45e6e6
+		summarizeBy: none
+		sourceColumn: Caminho
+
+		annotation SummarizationSetBy = Automatic
+
+	column Observacao
+		dataType: string
+		lineageTag: d5b87459-9f2e-54b9-aa8e-308629a92e27
+		summarizeBy: none
+		sourceColumn: Observacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FatoMateriais = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = fnTabelaBase("tbFatoMateriais"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdMaterial", type text}, {"CodigoAula", type text}, {"IdUC", type text}, {"IdTipoMaterial", type text}, {"Aplicavel", type text}, {"StatusProducao", type text}, {"Versao", type text}, {"DataAtualizacao", type date}, {"Responsavel", type text}, {"Caminho", type text}, {"Observacao", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdMaterial] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

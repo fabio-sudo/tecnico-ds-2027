@@ -1,0 +1,67 @@
+/// Caminho completo da base do planejamento (Base_Planejamento_DS.xlsx).
+expression CaminhoBase = "C:\Users\Admin\Desktop\Curso Ds 2027\Planejamento_Tecnico_DS\07_Power_BI\Base_de_Dados\Base_Planejamento_DS.xlsx" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: eeceb2f7-44c5-58d6-9c53-d132ed8d85c4
+	queryGroup: Parametros
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Text
+
+/// Caminho completo do cronograma mestre (variante 3S).
+expression CaminhoCronograma = "C:\Users\Admin\Desktop\Curso Ds 2027\Planejamento_Tecnico_DS\02_Calendario_e_Cronograma\Cronograma_Mestre_DS_3S_225min.xlsx" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: cce0b21b-ee18-51ec-8cc6-b61c005eebf4
+	queryGroup: Parametros
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Text
+
+/// Sufixo das tabelas do cronograma: 3S (adotada em 15/12/2026) ou 4S.
+expression Variante = "3S" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 291342d5-cd11-5c04-91a0-aad0854b6a7f
+	queryGroup: Parametros
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Text
+
+expression fnTabelaBase =
+		// Função auxiliar: lê uma tabela do Excel da base pelo nome.
+		(nome as text) as table =>
+		let
+		    Origem = Excel.Workbook(File.Contents(CaminhoBase), null, true),
+		    Tabela = Origem{[Item = nome, Kind = "Table"]}[Data]
+		in
+		    Tabela
+	lineageTag: 791b64c5-8c6a-5cb8-a28b-bd91994780fc
+	queryGroup: Funcoes
+
+	annotation PBI_ResultType = Function
+
+expression fnTabelaCronograma =
+		// Função auxiliar: lê uma tabela do cronograma (o nome termina com a variante, ex.: tbCronogramaOriginal3S).
+		(nome as text) as table =>
+		let
+		    Origem = Excel.Workbook(File.Contents(CaminhoCronograma), null, true),
+		    Tabela = Origem{[Item = nome & Variante, Kind = "Table"]}[Data]
+		in
+		    Tabela
+	lineageTag: 28cd4c9e-584e-5b55-bf10-b2f0b1bf8123
+	queryGroup: Funcoes
+
+	annotation PBI_ResultType = Function
+
+/// Consulta auxiliar (não carregada): base de DimStatusProducao e DimStatusExecucao.
+expression DimStatus =
+		let
+		    Fonte = fnTabelaBase("tbDimStatus"),
+		    Tipos = Table.TransformColumnTypes(Fonte, {{"IdStatus", type text}, {"Status", type text}, {"TipoStatus", type text}, {"Ordem", Int64.Type}, {"Descricao", type text}}),
+		    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+		    Linhas = Table.SelectRows(Tipos, each [IdStatus] <> null)
+		in
+		    Linhas
+	lineageTag: 68cb5c60-9a8d-51a4-a920-5f73ead3eaeb
+	queryGroup: Funcoes
+
+	annotation PBI_ResultType = Table
+

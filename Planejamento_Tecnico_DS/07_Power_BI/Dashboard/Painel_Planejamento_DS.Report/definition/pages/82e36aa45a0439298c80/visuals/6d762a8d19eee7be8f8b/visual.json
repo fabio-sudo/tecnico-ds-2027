@@ -1,0 +1,138 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "6d762a8d19eee7be8f8b",
+  "position": {
+    "x": 196,
+    "y": 450,
+    "z": 8000,
+    "height": 270,
+    "width": 1068,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pendencias"
+                    }
+                  },
+                  "Property": "Id"
+                }
+              },
+              "queryRef": "Pendencias.Id",
+              "nativeQueryRef": "Id",
+              "displayName": "Id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pendencias"
+                    }
+                  },
+                  "Property": "Informacao"
+                }
+              },
+              "queryRef": "Pendencias.Informacao",
+              "nativeQueryRef": "Informacao",
+              "displayName": "Informação"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pendencias"
+                    }
+                  },
+                  "Property": "QuemFornece"
+                }
+              },
+              "queryRef": "Pendencias.QuemFornece",
+              "nativeQueryRef": "QuemFornece",
+              "displayName": "Quem fornece"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pendencias"
+                    }
+                  },
+                  "Property": "Situacao"
+                }
+              },
+              "queryRef": "Pendencias.Situacao",
+              "nativeQueryRef": "Situacao",
+              "displayName": "Situação"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Pendencias"
+                  }
+                },
+                "Property": "Id"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Informações pendentes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

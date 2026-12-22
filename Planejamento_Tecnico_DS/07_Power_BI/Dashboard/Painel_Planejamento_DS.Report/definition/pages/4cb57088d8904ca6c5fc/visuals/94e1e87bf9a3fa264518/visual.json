@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "94e1e87bf9a3fa264518",
+  "position": {
+    "x": 904,
+    "y": 620,
+    "z": 10000,
+    "height": 372,
+    "width": 360,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCapacidade"
+                    }
+                  },
+                  "Property": "Tipo"
+                }
+              },
+              "queryRef": "DimCapacidade.Tipo",
+              "nativeQueryRef": "Tipo",
+              "displayName": "Tipo",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimCapacidade"
+                    }
+                  },
+                  "Property": "SituacaoCobertura"
+                }
+              },
+              "queryRef": "DimCapacidade.SituacaoCobertura",
+              "nativeQueryRef": "SituacaoCobertura",
+              "displayName": "Situação",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Capacidades Previstas"
+                }
+              },
+              "queryRef": "_Medidas.Capacidades Previstas",
+              "nativeQueryRef": "Capacidades Previstas"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Capacidades por tipo e situação de cobertura'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,107 @@
+table DimAula
+	lineageTag: 0341af84-c650-5e3a-b309-a49ab3fdca27
+
+	column CodigoAula
+		dataType: string
+		lineageTag: 33fd6c7e-2d2c-589c-a207-5f20fcc79e94
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: 52d00ee7-61a7-59af-8758-f9a9b78e66f2
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semestre
+		dataType: int64
+		formatString: 0
+		lineageTag: a9ed8a5e-f51e-5337-be3a-cf391a3a620c
+		summarizeBy: none
+		sourceColumn: Semestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Modalidade
+		dataType: string
+		lineageTag: 186e6250-5ee3-5d4d-a7c4-0af6f9c74800
+		summarizeBy: none
+		sourceColumn: Modalidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column CaminhoMaterial
+		dataType: string
+		lineageTag: 18799b81-1746-55ba-85a8-d1d2ab5a5799
+		summarizeBy: none
+		sourceColumn: CaminhoMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column NumeroAula
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a1590ee-f0e6-5c8d-9636-baab05905615
+		summarizeBy: none
+		sourceColumn: NumeroAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column SequenciaUC
+		dataType: int64
+		formatString: 0
+		lineageTag: c5d52e42-78c4-54ad-9c1c-5ace9d3b12f8
+		summarizeBy: none
+		sourceColumn: SequenciaUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tema
+		dataType: string
+		lineageTag: 6c9cf52f-6828-55b9-abea-32fb7401ba7e
+		summarizeBy: none
+		sourceColumn: Tema
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSA
+		dataType: string
+		lineageTag: e5ab25b9-8f73-5483-8592-ddc634ee0c71
+		summarizeBy: none
+		sourceColumn: IdSA
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aula
+		dataType: string
+		lineageTag: 8fa2a93d-f5d7-550e-8e07-6576c6a83612
+		summarizeBy: none
+		sourceColumn: Aula
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimAula = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				// Dimensão de aulas derivada do cronograma atualizado (inclui reposições que o docente acrescentar).
+				let
+				    Fonte = FatoExecucaoAulas,
+				    Seleciona = Table.SelectColumns(Fonte, {"CodigoAula", "IdUC", "Semestre", "Modalidade", "CaminhoMaterial"}),
+				    Plan = Table.SelectColumns(FatoPlanejamentoAulas, {"CodigoAula", "NumeroAula", "SequenciaUC", "Tema", "IdSA"}),
+				    Junta = Table.NestedJoin(Seleciona, {"CodigoAula"}, Plan, {"CodigoAula"}, "P", JoinKind.LeftOuter),
+				    Expande = Table.ExpandTableColumn(Junta, "P", {"NumeroAula", "SequenciaUC", "Tema", "IdSA"}),
+				    Unicas = Table.Distinct(Expande, {"CodigoAula"}),
+				    Tipos = Table.TransformColumnTypes(Unicas, {{"NumeroAula", Int64.Type}, {"SequenciaUC", Int64.Type},
+				        {"Tema", type text}, {"IdSA", type text}}),
+				    Rotulo = Table.AddColumn(Tipos, "Aula", each [CodigoAula] & " · " & (if [Tema] = null then "" else [Tema]),
+				        type text)
+				in
+				    Rotulo
+
+	annotation PBI_ResultType = Table
+

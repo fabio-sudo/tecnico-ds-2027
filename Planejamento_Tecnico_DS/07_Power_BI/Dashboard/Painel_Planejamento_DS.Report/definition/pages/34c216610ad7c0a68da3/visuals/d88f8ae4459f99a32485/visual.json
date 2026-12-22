@@ -1,0 +1,166 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "d88f8ae4459f99a32485",
+  "position": {
+    "x": 196,
+    "y": 62,
+    "z": 7000,
+    "height": 150,
+    "width": 1068,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAula"
+                    }
+                  },
+                  "Property": "CodigoAula"
+                }
+              },
+              "queryRef": "DimAula.CodigoAula",
+              "nativeQueryRef": "CodigoAula",
+              "displayName": "Aula"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAula"
+                    }
+                  },
+                  "Property": "Tema"
+                }
+              },
+              "queryRef": "DimAula.Tema",
+              "nativeQueryRef": "Tema",
+              "displayName": "Tema"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAula"
+                    }
+                  },
+                  "Property": "IdSA"
+                }
+              },
+              "queryRef": "DimAula.IdSA",
+              "nativeQueryRef": "IdSA",
+              "displayName": "SA"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAula"
+                    }
+                  },
+                  "Property": "Semestre"
+                }
+              },
+              "queryRef": "DimAula.Semestre",
+              "nativeQueryRef": "Semestre",
+              "displayName": "Semestre"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Data Prevista"
+                }
+              },
+              "queryRef": "_Medidas.Data Prevista",
+              "nativeQueryRef": "Data Prevista",
+              "displayName": "Data prevista (simulada)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Situação da Execução"
+                }
+              },
+              "queryRef": "_Medidas.Situação da Execução",
+              "nativeQueryRef": "Situação da Execução",
+              "displayName": "Execução"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAula"
+                    }
+                  },
+                  "Property": "CaminhoMaterial"
+                }
+              },
+              "queryRef": "DimAula.CaminhoMaterial",
+              "nativeQueryRef": "CaminhoMaterial",
+              "displayName": "Pasta da aula"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Identificação'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

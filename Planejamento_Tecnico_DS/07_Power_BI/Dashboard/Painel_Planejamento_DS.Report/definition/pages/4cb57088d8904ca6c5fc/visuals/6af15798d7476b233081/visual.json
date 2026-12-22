@@ -1,0 +1,215 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "6af15798d7476b233081",
+  "position": {
+    "x": 196,
+    "y": 62,
+    "z": 7000,
+    "height": 112,
+    "width": 1068,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Capacidades Previstas"
+                }
+              },
+              "queryRef": "_Medidas.Capacidades Previstas",
+              "nativeQueryRef": "Capacidades Previstas",
+              "displayName": "Capacidades"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Capacidades Contempladas"
+                }
+              },
+              "queryRef": "_Medidas.Capacidades Contempladas",
+              "nativeQueryRef": "Capacidades Contempladas",
+              "displayName": "Contempladas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Capacidades Trabalhadas"
+                }
+              },
+              "queryRef": "_Medidas.Capacidades Trabalhadas",
+              "nativeQueryRef": "Capacidades Trabalhadas",
+              "displayName": "Trabalhadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Capacidades Avaliadas"
+                }
+              },
+              "queryRef": "_Medidas.Capacidades Avaliadas",
+              "nativeQueryRef": "Capacidades Avaliadas",
+              "displayName": "Com critério"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Capacidades sem Cobertura"
+                }
+              },
+              "queryRef": "_Medidas.Capacidades sem Cobertura",
+              "nativeQueryRef": "Capacidades sem Cobertura",
+              "displayName": "Sem cobertura"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Cobertura Curricular"
+                }
+              },
+              "queryRef": "_Medidas.% Cobertura Curricular",
+              "nativeQueryRef": "% Cobertura Curricular",
+              "displayName": "% cobertura"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Conhecimentos Previstos"
+                }
+              },
+              "queryRef": "_Medidas.Conhecimentos Previstos",
+              "nativeQueryRef": "Conhecimentos Previstos",
+              "displayName": "Conhecimentos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Conhecimentos Contemplados"
+                }
+              },
+              "queryRef": "_Medidas.Conhecimentos Contemplados",
+              "nativeQueryRef": "Conhecimentos Contemplados",
+              "displayName": "Conh. contempl."
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "SAs Propostas"
+                }
+              },
+              "queryRef": "_Medidas.SAs Propostas",
+              "nativeQueryRef": "SAs Propostas",
+              "displayName": "SAs propostas"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,57 @@
+table DimStatusExecucao
+	lineageTag: 54f5c268-ad04-5e84-9f8e-6b7198981f1c
+
+	column IdStatus
+		dataType: string
+		lineageTag: e35cb70f-b035-526e-be34-453671ac3c2f
+		summarizeBy: none
+		sourceColumn: IdStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		lineageTag: e7382a3e-acd8-55b4-897a-1bf121a24dec
+		summarizeBy: none
+		sourceColumn: Status
+		sortByColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoStatus
+		dataType: string
+		lineageTag: 106c1801-f1e4-583c-b00b-d5ce3c13918f
+		summarizeBy: none
+		sourceColumn: TipoStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: 716b92f3-6459-57c3-a782-793b4e668d6b
+		summarizeBy: none
+		sourceColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descricao
+		dataType: string
+		lineageTag: 48f934d1-7044-514f-851c-3c35b3a3914a
+		summarizeBy: none
+		sourceColumn: Descricao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimStatusExecucao = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = DimStatus,
+				    Filtra = Table.SelectRows(Fonte, each [TipoStatus] = "Execução")
+				in
+				    Filtra
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,50 @@
+/// Uma relação proposta entre UC e subfunção
+table UCSubfuncao
+	lineageTag: 93fad9e5-6614-5045-93bc-b416714c8c71
+
+	column IdUC
+		dataType: string
+		lineageTag: 8d21a1ba-e9e7-5a04-bed0-94a43c48a8fc
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Subfuncao
+		dataType: string
+		lineageTag: 7a54f27a-f124-5cbb-bbfc-b5a12bc58e2e
+		summarizeBy: none
+		sourceColumn: Subfuncao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Justificativa
+		dataType: string
+		lineageTag: 154e8311-42f9-5397-b870-afc614efa9fc
+		summarizeBy: none
+		sourceColumn: Justificativa
+
+		annotation SummarizationSetBy = Automatic
+
+	column Situacao
+		dataType: string
+		lineageTag: 6f2134bd-014b-55b3-a565-ad9ae2efb6d7
+		summarizeBy: none
+		sourceColumn: Situacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition UCSubfuncao = m
+		mode: import
+		queryGroup: Referencia
+		source =
+				let
+				    Fonte = fnTabelaBase("tbUCSubfuncao"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdUC", type text}, {"Subfuncao", type text}, {"Justificativa", type text}, {"Situacao", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdUC] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

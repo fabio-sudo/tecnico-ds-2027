@@ -1,0 +1,183 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "69e5d1881890211724db",
+  "position": {
+    "x": 196,
+    "y": 182,
+    "z": 7000,
+    "height": 260,
+    "width": 1068,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoValidacao"
+                    }
+                  },
+                  "Property": "TipoItem"
+                }
+              },
+              "queryRef": "FatoValidacao.TipoItem",
+              "nativeQueryRef": "TipoItem",
+              "displayName": "Tipo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoValidacao"
+                    }
+                  },
+                  "Property": "Referencia"
+                }
+              },
+              "queryRef": "FatoValidacao.Referencia",
+              "nativeQueryRef": "Referencia",
+              "displayName": "Item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoValidacao"
+                    }
+                  },
+                  "Property": "Descricao"
+                }
+              },
+              "queryRef": "FatoValidacao.Descricao",
+              "nativeQueryRef": "Descricao",
+              "displayName": "Descrição"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoValidacao"
+                    }
+                  },
+                  "Property": "Responsavel"
+                }
+              },
+              "queryRef": "FatoValidacao.Responsavel",
+              "nativeQueryRef": "Responsavel",
+              "displayName": "Responsável"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoValidacao"
+                    }
+                  },
+                  "Property": "DataValidacao"
+                }
+              },
+              "queryRef": "FatoValidacao.DataValidacao",
+              "nativeQueryRef": "DataValidacao",
+              "displayName": "Data do parecer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoValidacao"
+                    }
+                  },
+                  "Property": "Versao"
+                }
+              },
+              "queryRef": "FatoValidacao.Versao",
+              "nativeQueryRef": "Versao",
+              "displayName": "Versão"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Status Vigente"
+                }
+              },
+              "queryRef": "_Medidas.Status Vigente",
+              "nativeQueryRef": "Status Vigente",
+              "displayName": "Status"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoValidacao"
+                  }
+                },
+                "Property": "Referencia"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Validação: registro vigente de cada item'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

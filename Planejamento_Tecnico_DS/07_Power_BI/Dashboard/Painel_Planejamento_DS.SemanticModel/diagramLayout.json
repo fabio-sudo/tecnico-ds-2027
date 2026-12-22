@@ -1,0 +1,425 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 2783.5917384440227,
+            "y": 797.34691741566985
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "6968bbcb-2974-5cd4-a247-721db4ffaff8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1377.8311928115468,
+            "y": 1381.2948628023687
+          },
+          "nodeIndex": "AtividadeCapacidade",
+          "nodeLineageTag": "211cda59-1294-5c03-83eb-1a1704a9e4c0",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1582.6279625138827,
+            "y": 609.70552381214475
+          },
+          "nodeIndex": "AulaCapacidade",
+          "nodeLineageTag": "dade94ea-5a63-55ed-820b-f66bc0118bdf",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1661.4806064695722,
+            "y": 438.78383526212019
+          },
+          "nodeIndex": "AulaConhecimento",
+          "nodeLineageTag": "dc6163f1-8489-533d-a362-2093e66064e0",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1634.5363407378459,
+            "y": 994.00266714258578
+          },
+          "nodeIndex": "AulaSituacaoAprendizagem",
+          "nodeLineageTag": "dd5f99fe-e6a6-5631-abfc-391471a52c52",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0.24802585078100492,
+            "y": 1052.1091206345945
+          },
+          "nodeIndex": "CriterioCapacidade",
+          "nodeLineageTag": "d63b47f2-a88a-58bf-a5dd-79d12f297e71",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 790.33887269151512,
+            "y": 0
+          },
+          "nodeIndex": "DimAula",
+          "nodeLineageTag": "0341af84-c650-5e3a-b309-a49ab3fdca27",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2381.0288916895365,
+            "y": 97.17103903774705
+          },
+          "nodeIndex": "DimCalendario",
+          "nodeLineageTag": "778061fa-220a-5c4f-819e-38ebb69d33a1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 815.407042031728,
+            "y": 850.27998838968915
+          },
+          "nodeIndex": "DimCapacidade",
+          "nodeLineageTag": "4186583e-8489-5c3b-96b7-07c84774b0c0",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1189.5393372793419,
+            "y": 423.88053538393024
+          },
+          "nodeIndex": "DimConhecimento",
+          "nodeLineageTag": "c654078b-3d63-564b-98cf-9f67815aa939",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 399.44849043860779,
+            "y": 887.09370424685244
+          },
+          "nodeIndex": "DimCriterio",
+          "nodeLineageTag": "188a4a9c-7c5c-50b3-9722-3e423937275e",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3186.1545851985088,
+            "y": 797.34691741566985
+          },
+          "nodeIndex": "DimCurso",
+          "nodeLineageTag": "9c4b7cfb-2214-5f30-8184-6df025e88fb0",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1191.7970049563414,
+            "y": 1082.2319167067233
+          },
+          "nodeIndex": "DimModulo",
+          "nodeLineageTag": "0d35788c-630d-526b-9dd4-514c2f30a527",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1981.8284271017096,
+            "y": 385.69127281617057
+          },
+          "nodeIndex": "DimSituacaoAprendizagem",
+          "nodeLineageTag": "e8584001-1932-5917-b32a-b829d88693b2",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2381.0288916895365,
+            "y": 665.83501503336356
+          },
+          "nodeIndex": "DimStatusExecucao",
+          "nodeLineageTag": "54f5c268-ad04-5e84-9f8e-6b7198981f1c",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2203.0622481592145,
+            "y": 1148.1996083579654
+          },
+          "nodeIndex": "DimStatusProducao",
+          "nodeLineageTag": "559bc7c7-b657-58f2-932e-60dcb7dbafb3",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3588.717431952995,
+            "y": 797.34691741566985
+          },
+          "nodeIndex": "DimTecnologia",
+          "nodeLineageTag": "ac7e27a1-265e-5c00-bebd-8726b446087c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2315.1474481109276,
+            "y": 900.3663269537426
+          },
+          "nodeIndex": "DimTipoMaterial",
+          "nodeLineageTag": "05102f48-3c00-5003-87ab-190a0fc27251",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1175.2110244615283,
+            "y": 745.25970655676838
+          },
+          "nodeIndex": "DimUnidadeCurricular",
+          "nodeLineageTag": "1f9daf76-8faf-5d96-8d06-d75c657a7132",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4393.8431254619672,
+            "y": 823.34691741566985
+          },
+          "nodeIndex": "Divergencias",
+          "nodeLineageTag": "07d9efe3-ea68-5fc3-ab97-bcc775524ba2",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1777.0316573993732,
+            "y": 1157.493370243513
+          },
+          "nodeIndex": "FatoAtividades",
+          "nodeLineageTag": "55dfd0c1-8de3-5710-973b-72b984ff207c",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 587.01610017658868
+          },
+          "nodeIndex": "FatoAvaliacoes",
+          "nodeLineageTag": "4af63526-50bb-5a4c-a26e-37b9a0a2987b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1969.6511242884512,
+            "y": 846.89173740399747
+          },
+          "nodeIndex": "FatoExecucaoAulas",
+          "nodeLineageTag": "556cc8c9-065d-5153-846d-03fb1e56ab54",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1789.6856188948195,
+            "y": 1594.6938348313397
+          },
+          "nodeIndex": "FatoMateriais",
+          "nodeLineageTag": "00f79ec1-bdcd-52ae-86b4-6010c6ebf1a5",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 399.20046458782679,
+            "y": 559.60967853696866
+          },
+          "nodeIndex": "FatoPlanejamentoAulas",
+          "nodeLineageTag": "e5b68570-daf8-5194-81c9-9b29106effb9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3991.2802787074811,
+            "y": 797.34691741566985
+          },
+          "nodeIndex": "FatoValidacao",
+          "nodeLineageTag": "d60ad397-d114-527f-bf7f-119fe3ae363a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4796.4059722164529,
+            "y": 823.34691741566985
+          },
+          "nodeIndex": "HistoricoAlteracoes",
+          "nodeLineageTag": "a0f3ba24-018e-562f-a766-5a5313ccddd7",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5198.9688189709386,
+            "y": 835.34691741566985
+          },
+          "nodeIndex": "Pendencias",
+          "nodeLineageTag": "1366f3eb-2952-52fc-ba42-f8ca0c3316ae",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 798.40092917565357,
+            "y": 356.05924196894148
+          },
+          "nodeIndex": "RefCargaHorariaPlano",
+          "nodeLineageTag": "a2ac8cd0-154e-5e4b-bc72-2b117edd5f9f",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5601.5316657254243,
+            "y": 835.34691741566985
+          },
+          "nodeIndex": "RefPerfilProfissional",
+          "nodeLineageTag": "cfe737bd-e1f7-5e6a-afd7-7a0904ef51d4",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1533.0498362302524,
+            "y": 82.680070796103337
+          },
+          "nodeIndex": "UCSubfuncao",
+          "nodeLineageTag": "93fad9e5-6614-5045-93bc-b416714c8c71",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

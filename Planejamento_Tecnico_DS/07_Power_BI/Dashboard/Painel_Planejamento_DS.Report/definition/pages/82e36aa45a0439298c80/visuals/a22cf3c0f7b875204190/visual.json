@@ -1,0 +1,200 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "a22cf3c0f7b875204190",
+  "position": {
+    "x": 196,
+    "y": 62,
+    "z": 6000,
+    "height": 112,
+    "width": 1068,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Itens Aguardando Validação"
+                }
+              },
+              "queryRef": "_Medidas.Itens Aguardando Validação",
+              "nativeQueryRef": "Itens Aguardando Validação",
+              "displayName": "A validar"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aulas Validadas"
+                }
+              },
+              "queryRef": "_Medidas.Aulas Validadas",
+              "nativeQueryRef": "Aulas Validadas",
+              "displayName": "Aulas validadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Itens com Ajustes"
+                }
+              },
+              "queryRef": "_Medidas.Itens com Ajustes",
+              "nativeQueryRef": "Itens com Ajustes",
+              "displayName": "Com ajustes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Aulas Validadas"
+                }
+              },
+              "queryRef": "_Medidas.% Aulas Validadas",
+              "nativeQueryRef": "% Aulas Validadas",
+              "displayName": "% validadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Última Revisão"
+                }
+              },
+              "queryRef": "_Medidas.Última Revisão",
+              "nativeQueryRef": "Última Revisão",
+              "displayName": "Última revisão"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Aprovações sem Responsável"
+                }
+              },
+              "queryRef": "_Medidas.Aprovações sem Responsável",
+              "nativeQueryRef": "Aprovações sem Responsável",
+              "displayName": "Aprov. s/ resp."
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Execuções com Data Futura"
+                }
+              },
+              "queryRef": "_Medidas.Execuções com Data Futura",
+              "nativeQueryRef": "Execuções com Data Futura",
+              "displayName": "Exec. futura"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "UCs com Plano Aprovado"
+                }
+              },
+              "queryRef": "_Medidas.UCs com Plano Aprovado",
+              "nativeQueryRef": "UCs com Plano Aprovado",
+              "displayName": "Planos aprov."
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f4ed8a41eba5e95b3857",
+  "position": {
+    "x": 196,
+    "y": 220,
+    "z": 8000,
+    "height": 240,
+    "width": 528,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAtividades"
+                    }
+                  },
+                  "Property": "IdAtividade"
+                }
+              },
+              "queryRef": "FatoAtividades.IdAtividade",
+              "nativeQueryRef": "IdAtividade",
+              "displayName": "Atividade"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAtividades"
+                    }
+                  },
+                  "Property": "TipoAtividade"
+                }
+              },
+              "queryRef": "FatoAtividades.TipoAtividade",
+              "nativeQueryRef": "TipoAtividade",
+              "displayName": "Tipo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAtividades"
+                    }
+                  },
+                  "Property": "Descricao"
+                }
+              },
+              "queryRef": "FatoAtividades.Descricao",
+              "nativeQueryRef": "Descricao",
+              "displayName": "Descrição"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoAtividades"
+                    }
+                  },
+                  "Property": "StatusProducao"
+                }
+              },
+              "queryRef": "FatoAtividades.StatusProducao",
+              "nativeQueryRef": "StatusProducao",
+              "displayName": "Status"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Atividades'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

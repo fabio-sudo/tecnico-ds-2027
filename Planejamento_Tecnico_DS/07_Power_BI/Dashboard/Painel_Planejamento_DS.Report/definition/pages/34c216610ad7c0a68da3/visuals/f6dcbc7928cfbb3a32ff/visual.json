@@ -1,0 +1,138 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f6dcbc7928cfbb3a32ff",
+  "position": {
+    "x": 732,
+    "y": 468,
+    "z": 11000,
+    "height": 240,
+    "width": 532,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "IdTipoMaterial"
+                }
+              },
+              "queryRef": "FatoMateriais.IdTipoMaterial",
+              "nativeQueryRef": "IdTipoMaterial",
+              "displayName": "Tipo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "StatusProducao"
+                }
+              },
+              "queryRef": "FatoMateriais.StatusProducao",
+              "nativeQueryRef": "StatusProducao",
+              "displayName": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "Versao"
+                }
+              },
+              "queryRef": "FatoMateriais.Versao",
+              "nativeQueryRef": "Versao",
+              "displayName": "Versão"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FatoMateriais"
+                    }
+                  },
+                  "Property": "Caminho"
+                }
+              },
+              "queryRef": "FatoMateriais.Caminho",
+              "nativeQueryRef": "Caminho",
+              "displayName": "Arquivo"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FatoMateriais"
+                  }
+                },
+                "Property": "IdTipoMaterial"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Materiais da aula'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

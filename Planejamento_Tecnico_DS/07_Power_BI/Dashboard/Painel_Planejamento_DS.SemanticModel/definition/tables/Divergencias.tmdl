@@ -1,0 +1,74 @@
+/// Uma divergência registrada
+table Divergencias
+	lineageTag: 07d9efe3-ea68-5fc3-ab97-bcc775524ba2
+
+	column Id
+		dataType: string
+		lineageTag: 106d5842-e66c-51fa-af5b-2d02170558f5
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tema
+		dataType: string
+		lineageTag: 58dfcfb9-868e-5d6a-9fe1-d41f13e1a067
+		summarizeBy: none
+		sourceColumn: Tema
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descricao
+		dataType: string
+		lineageTag: 07599f30-d5d9-5689-8ce7-575998cad3c4
+		summarizeBy: none
+		sourceColumn: Descricao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fontes
+		dataType: string
+		lineageTag: 12d14818-262d-5aab-8cc4-fe1c278c85cb
+		summarizeBy: none
+		sourceColumn: Fontes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Impacto
+		dataType: string
+		lineageTag: 032b79f9-5f05-5c14-8f18-45bca680f053
+		summarizeBy: none
+		sourceColumn: Impacto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Encaminhamento
+		dataType: string
+		lineageTag: 7d7ff76c-d4c7-58db-9104-5e8ba3b94318
+		summarizeBy: none
+		sourceColumn: Encaminhamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Situacao
+		dataType: string
+		lineageTag: f7cba91c-34f3-5464-b66b-7df41a4c7d5c
+		summarizeBy: none
+		sourceColumn: Situacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Divergencias = m
+		mode: import
+		queryGroup: Referencia
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDivergencias"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"Id", type text}, {"Tema", type text}, {"Descricao", type text}, {"Fontes", type text}, {"Impacto", type text}, {"Encaminhamento", type text}, {"Situacao", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [Id] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

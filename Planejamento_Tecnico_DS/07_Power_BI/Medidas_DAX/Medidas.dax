@@ -1,0 +1,275 @@
+// Medidas DAX do painel de planejamento (tabela de medidas: _Medidas).
+// Situação: executadas no Power BI Desktop 2.160.1233.0 em 15/12/2026 (projeto PBIP em ../Dashboard).
+// Valores conferidos em ../Dashboard/Verificacao_PBIP_2026-12-15.md. Validação pedagógica pendente.
+
+// [Apoio] Variante lida do cronograma (3S adotada em 15/12/2026).
+Variante do Cronograma =
+    CALCULATE ( MAX ( FatoPlanejamentoAulas[Variante] ), REMOVEFILTERS () )
+
+// [Apoio] Hoje, limitado ao último dia do calendário. Não muda com o filtro de data. Usada em atrasos, próximas aulas e desvio.
+Data de Referência =
+    MIN ( TODAY (), CALCULATE ( MAX ( DimCalendario[Data] ), REMOVEFILTERS ( DimCalendario ) ) )
+
+// [Apoio] Rótulo da faixa lateral.
+Texto de Atualização =
+    "Ref. " & FORMAT ( [Data de Referência], "dd/MM/yy" ) & " · " & [Variante do Cronograma]
+
+// [Horas] Fonte única: RefCargaHorariaPlano (PC p. 23 para 3S; p. 24 para 4S). Respeita o filtro de semestre.
+Horas Oficiais =
+    VAR v = [Variante do Cronograma] RETURN CALCULATE ( SUM ( RefCargaHorariaPlano[HorasPresenciais] ) + SUM ( RefCargaHorariaPlano[HorasNaoPresenciais] ), RefCargaHorariaPlano[Variante] = v, TREATAS ( VALUES ( DimAula[Semestre] ), RefCargaHorariaPlano[Semestre] ) )
+
+// [Horas] Linha de base (cronograma original), presencial + não presencial.
+Horas Planejadas =
+    SUM ( FatoPlanejamentoAulas[HorasPrevistas] )
+
+// [Horas] Plano vigente após reprogramações.
+Horas Planejadas Atualizadas =
+    SUM ( FatoExecucaoAulas[HorasPrevistasAtual] )
+
+// [Horas] Só conta horas registradas pelo docente; aulas futuras não entram. Zero enquanto não houver registro.
+Horas Ministradas =
+    COALESCE ( CALCULATE ( SUM ( FatoExecucaoAulas[HorasRealizadas] ), FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" } ), 0 )
+
+// [Horas] Liga o calendário à data de realização por TREATAS (sem relacionamento, para não criar membro em branco).
+Horas Ministradas por Data =
+    CALCULATE ( SUM ( FatoExecucaoAulas[HorasRealizadas] ), FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" }, TREATAS ( VALUES ( DimCalendario[Data] ), FatoExecucaoAulas[DataRealizada] ) )
+
+// [Horas] Horas que faltam ministrar.
+Saldo de Horas =
+    [Horas Oficiais] - [Horas Ministradas]
+
+// [Horas] Quanto deveria ter sido ministrado até hoje.
+Horas Previstas até a Data =
+    VAR d = [Data de Referência] RETURN COALESCE ( CALCULATE ( [Horas Planejadas], FatoPlanejamentoAulas[DataReferencia] <= d ), 0 )
+
+// [Horas] Negativo = atraso em horas; positivo = adiantamento.
+Desvio do Cronograma (h) =
+    [Horas Ministradas] - [Horas Previstas até a Data]
+
+// [Horas] Curva da linha de base.
+Horas Planejadas Acumuladas =
+    VAR f = MAX ( DimCalendario[Data] ) RETURN CALCULATE ( [Horas Planejadas], REMOVEFILTERS ( DimCalendario ), DimCalendario[Data] <= f )
+
+// [Horas] Só aparece até a Data de Referência.
+Horas Ministradas Acumuladas =
+    VAR f = MAX ( DimCalendario[Data] ) RETURN IF ( MIN ( DimCalendario[Data] ) <= [Data de Referência], CALCULATE ( [Horas Ministradas por Data], REMOVEFILTERS ( DimCalendario ), DimCalendario[Data] <= f ) )
+
+// [Execução] Execução sobre o total planejado no filtro.
+% Execução =
+    DIVIDE ( [Horas Ministradas], [Horas Planejadas] )
+
+// [Execução] Execução sobre o que já deveria ter ocorrido.
+% Execução até a Data =
+    DIVIDE ( [Horas Ministradas], [Horas Previstas até a Data] )
+
+// [Execução] Encontros presenciais da linha de base.
+Aulas Planejadas =
+    CALCULATE ( COUNTROWS ( FatoPlanejamentoAulas ), FatoPlanejamentoAulas[Modalidade] = "Presencial" )
+
+// [Execução]
+Aulas Realizadas =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" } ), 0 )
+
+// [Execução] Usada no Gantt realizado (calendário ligado à data de realização por TREATAS).
+Aulas Realizadas por Data =
+    CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" }, TREATAS ( VALUES ( DimCalendario[Data] ), FatoExecucaoAulas[DataRealizada] ) )
+
+// [Execução]
+Aulas Pendentes =
+    [Aulas Planejadas] - [Aulas Realizadas]
+
+// [Execução] Aula que já passou da data e não foi registrada como realizada ou não realizada.
+Aulas Atrasadas =
+    VAR d = [Data de Referência] RETURN COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[DataPrevistaAtual] < d, FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" } ), 0 )
+
+// [Execução]
+Aulas Reprogramadas =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[StatusExecucao] = "Reprogramada" ), 0 )
+
+// [Execução]
+UCs Concluídas =
+    COALESCE ( COUNTROWS ( FILTER ( DimUnidadeCurricular, [Horas Ministradas] >= DimUnidadeCurricular[CargaHoraria] ) ), 0 )
+
+// [Execução]
+UCs em Andamento =
+    COALESCE ( COUNTROWS ( FILTER ( DimUnidadeCurricular, [Horas Ministradas] > 0 && [Horas Ministradas] < DimUnidadeCurricular[CargaHoraria] ) ), 0 )
+
+// [Cronograma] Cor das células do Gantt planejado.
+Cor Gantt Planejado =
+    IF ( [Aulas Planejadas] > 0, "#0B4F9C" )
+
+// [Cronograma] Cor das células do Gantt realizado.
+Cor Gantt Realizado =
+    IF ( [Aulas Realizadas por Data] > 0, "#1B998B" )
+
+// [Cronograma]
+UCs do Dia =
+    CONCATENATEX ( CALCULATETABLE ( VALUES ( FatoPlanejamentoAulas[IdUC] ), FatoPlanejamentoAulas[Modalidade] = "Presencial" ), FatoPlanejamentoAulas[IdUC], ", " )
+
+// [Cronograma] Calendário mensal: só dias úteis e só quando um único dia está no contexto.
+Dia no Calendário =
+    IF ( HASONEVALUE ( DimCalendario[Data] ) && SELECTEDVALUE ( DimCalendario[EhDiaUtil] ), VAR uc = [UCs do Dia] VAR nl = SELECTEDVALUE ( DimCalendario[DescricaoNaoLetivo] ) VAR pos = SEARCH ( " (", nl, 1, 0 ) VAR nlCurto = LEFT ( IF ( pos > 0, LEFT ( nl, pos - 1 ), nl ), 16 ) RETURN FORMAT ( SELECTEDVALUE ( DimCalendario[Data] ), "dd" ) & IF ( NOT ISBLANK ( uc ), "  " & uc, IF ( NOT ISBLANK ( nl ), "  " & nlCurto ) ) )
+
+// [Cronograma] Cinza para dia não letivo; azul-claro para dia com aula.
+Cor do Calendário =
+    IF ( SELECTEDVALUE ( DimCalendario[EhNaoLetivo] ), "#E4E7EB", IF ( NOT ISBLANK ( [UCs do Dia] ), "#DCE9F7" ) )
+
+// [Cronograma] Usada no detalhe da aula; em branco quando há mais de uma aula no contexto.
+Data Prevista =
+    IF ( HASONEVALUE ( DimAula[CodigoAula] ), MAX ( FatoExecucaoAulas[DataPrevistaAtual] ) )
+
+// [Execução] Lido do Cronograma_Atualizado; em branco quando há mais de uma aula no contexto.
+Situação da Execução =
+    IF ( HASONEVALUE ( DimAula[CodigoAula] ), SELECTEDVALUE ( FatoExecucaoAulas[StatusExecucao] ) )
+
+// [Cronograma] Em branco para as demais aulas (a tabela mostra só as 10 próximas).
+Próxima Aula =
+    VAR d = [Data de Referência] VAR dt = CALCULATE ( MIN ( FatoExecucaoAulas[DataPrevistaAtual] ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" } ) VAR antes = CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), ALLSELECTED ( DimAula ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" }, FatoExecucaoAulas[DataPrevistaAtual] >= d, FatoExecucaoAulas[DataPrevistaAtual] < dt ) RETURN IF ( NOT ISBLANK ( dt ) && dt >= d && COALESCE ( antes, 0 ) < 10, dt )
+
+// [Cronograma]
+Atraso (dias) =
+    VAR d = [Data de Referência] VAR dt = CALCULATE ( MIN ( FatoExecucaoAulas[DataPrevistaAtual] ), FatoExecucaoAulas[Modalidade] = "Presencial", FatoExecucaoAulas[StatusExecucao] IN { "Prevista", "Reprogramada" } ) RETURN IF ( NOT ISBLANK ( dt ) && dt < d, INT ( d - dt ) )
+
+// [Cronograma]
+Reprogramada para =
+    CALCULATE ( MAX ( FatoExecucaoAulas[DataPrevistaAtual] ), FatoExecucaoAulas[StatusExecucao] = "Reprogramada" )
+
+// [Cronograma]
+Motivo da Alteração =
+    CALCULATE ( MAX ( FatoExecucaoAulas[MotivoAlteracao] ), FatoExecucaoAulas[StatusExecucao] = "Reprogramada" )
+
+// [Cobertura] Capacidades oficiais das UCs no filtro.
+Capacidades Previstas =
+    COUNTROWS ( DimCapacidade )
+
+// [Cobertura] Planejamento (não indica que a aula ocorreu).
+Capacidades Contempladas =
+    COALESCE ( CALCULATE ( DISTINCTCOUNT ( AulaCapacidade[IdCapacidade] ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), AulaCapacidade[IdCapacidade] ) ), 0 )
+
+// [Cobertura] Capacidades de UCs cujo plano de ensino ainda não foi elaborado.
+Capacidades sem Cobertura =
+    [Capacidades Previstas] - [Capacidades Contempladas]
+
+// [Cobertura] Cobertura do planejamento sobre as capacidades oficiais.
+% Cobertura Curricular =
+    DIVIDE ( [Capacidades Contempladas], [Capacidades Previstas] )
+
+// [Cobertura] Execução (aula ocorreu).
+Capacidades Trabalhadas =
+    COALESCE ( CALCULATE ( DISTINCTCOUNT ( AulaCapacidade[IdCapacidade] ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), AulaCapacidade[IdCapacidade] ), FILTER ( VALUES ( DimAula[CodigoAula] ), CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[StatusExecucao] IN { "Realizada", "Realizada parcialmente" } ) > 0 ) ), 0 )
+
+// [Cobertura] Planejamento da avaliação.
+Capacidades Avaliadas =
+    COALESCE ( CALCULATE ( DISTINCTCOUNT ( CriterioCapacidade[IdCapacidade] ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), CriterioCapacidade[IdCapacidade] ) ), 0 )
+
+// [Cobertura]
+Conhecimentos Previstos =
+    COUNTROWS ( DimConhecimento )
+
+// [Cobertura]
+Conhecimentos Contemplados =
+    COALESCE ( CALCULATE ( DISTINCTCOUNT ( AulaConhecimento[IdConhecimento] ), TREATAS ( VALUES ( DimConhecimento[IdConhecimento] ), AulaConhecimento[IdConhecimento] ) ), 0 )
+
+// [Cobertura]
+% Cobertura de Conhecimentos =
+    DIVIDE ( [Conhecimentos Contemplados], [Conhecimentos Previstos] )
+
+// [Cobertura] SAs elaboradas (qualquer status de produção).
+SAs Propostas =
+    COALESCE ( COUNTROWS ( DimSituacaoAprendizagem ), 0 )
+
+// [Cobertura]
+Atividades Planejadas =
+    COALESCE ( COUNTROWS ( FatoAtividades ), 0 )
+
+// [Cobertura] Matriz de rastreabilidade e detalhe da aula.
+Vínculo Capacidade =
+    IF ( CALCULATE ( COUNTROWS ( AulaCapacidade ), TREATAS ( VALUES ( DimCapacidade[IdCapacidade] ), AulaCapacidade[IdCapacidade] ) ) > 0, "✓" )
+
+// [Cobertura]
+Vínculo Conhecimento =
+    IF ( CALCULATE ( COUNTROWS ( AulaConhecimento ), TREATAS ( VALUES ( DimConhecimento[IdConhecimento] ), AulaConhecimento[IdConhecimento] ) ) > 0, "✓" )
+
+// [Materiais]
+Materiais Previstos =
+    CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[Aplicavel] = "Sim" )
+
+// [Materiais]
+Materiais Produzidos =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[Aplicavel] = "Sim", NOT FatoMateriais[StatusProducao] IN { "Não iniciado", "Em elaboração" } ), 0 )
+
+// [Materiais]
+Materiais Aprovados =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[Aplicavel] = "Sim", FatoMateriais[StatusProducao] = "Aprovado" ), 0 )
+
+// [Materiais] Completo = aprovado pelo responsável.
+% Materiais Completos =
+    DIVIDE ( [Materiais Aprovados], [Materiais Previstos] )
+
+// [Materiais]
+Aulas com Material Completo =
+    COALESCE ( COUNTROWS ( FILTER ( VALUES ( DimAula[CodigoAula] ), [Materiais Previstos] > 0 && [Materiais Aprovados] = [Materiais Previstos] ) ), 0 )
+
+// [Materiais]
+Aulas sem Material =
+    COALESCE ( COUNTROWS ( FILTER ( VALUES ( DimAula[CodigoAula] ), [Materiais Previstos] > 0 && [Materiais Produzidos] = 0 ) ), 0 )
+
+// [Materiais] Em branco quando não há nenhum (a tabela só lista os pendentes).
+Materiais Pendentes de Revisão =
+    CALCULATE ( COUNTROWS ( FatoMateriais ), FatoMateriais[StatusProducao] IN { "Em revisão", "Aguardando validação", "Necessita ajustes" } )
+
+// [Validação] Deve ser zero por UC e por semestre; diferente de zero indica divergência de carga (regra R01).
+Diferença CH Planejada x Oficial =
+    [Horas Planejadas] - [Horas Oficiais]
+
+// [Validação] Deve ser zero.
+UCs com Divergência de CH =
+    COALESCE ( COUNTROWS ( FILTER ( VALUES ( DimUnidadeCurricular[IdUC] ), [Diferença CH Planejada x Oficial] <> 0 ) ), 0 )
+
+// [Validação] Só o responsável aprova (briefing, seção 15). Filtrada pelas aulas do contexto via TREATAS.
+Aulas Validadas =
+    COALESCE ( CALCULATE ( DISTINCTCOUNT ( FatoValidacao[CodigoAula] ), FatoValidacao[TipoItem] = "Aula", FatoValidacao[Vigente] = TRUE (), FatoValidacao[Status] = "Aprovado", TREATAS ( VALUES ( DimAula[CodigoAula] ), FatoValidacao[CodigoAula] ) ), 0 )
+
+// [Validação]
+% Aulas Validadas =
+    DIVIDE ( [Aulas Validadas], [Aulas Planejadas] )
+
+// [Validação]
+Itens Aguardando Validação =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoValidacao ), FatoValidacao[Vigente] = TRUE (), FatoValidacao[Status] = "Aguardando validação" ), 0 )
+
+// [Validação]
+Itens com Ajustes =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoValidacao ), FatoValidacao[Vigente] = TRUE (), FatoValidacao[Status] = "Necessita ajustes" ), 0 )
+
+// [Validação] "Nenhuma" enquanto não houver parecer registrado.
+Última Revisão =
+    VAR u = MAX ( FatoValidacao[DataValidacao] ) RETURN IF ( ISBLANK ( u ), "Nenhuma", FORMAT ( u, "dd/MM/yyyy" ) )
+
+// [Validação] A tabela de validação mostra só os registros vigentes.
+Status Vigente =
+    IF ( SELECTEDVALUE ( FatoValidacao[Vigente] ) = TRUE (), SELECTEDVALUE ( FatoValidacao[Status] ) )
+
+// [Validação] Regra R08: deve ser zero. Aprovado só com responsável e data.
+Aprovações sem Responsável =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoValidacao ), FatoValidacao[Status] = "Aprovado", ISBLANK ( FatoValidacao[Responsavel] ) || ISBLANK ( FatoValidacao[DataValidacao] ) ), 0 )
+
+// [Validação] Regra R09: deve ser zero.
+Execuções com Data Futura =
+    VAR d = [Data de Referência] RETURN COALESCE ( CALCULATE ( COUNTROWS ( FatoExecucaoAulas ), FatoExecucaoAulas[DataRealizada] > d ), 0 )
+
+// [Validação]
+UCs com Plano Aprovado =
+    COALESCE ( CALCULATE ( COUNTROWS ( DimUnidadeCurricular ), DimUnidadeCurricular[StatusPlanoEnsino] = "Aprovado" ), 0 )
+
+// [Aprendizagem] Desenvolvimento das capacidades pelos alunos. Zero até haver registros reais.
+Registros de Avaliação =
+    COALESCE ( COUNTROWS ( FatoAvaliacoes ), 0 )
+
+// [Aprendizagem]
+% Critérios Atingidos =
+    DIVIDE ( CALCULATE ( COUNTROWS ( FatoAvaliacoes ), FatoAvaliacoes[Resultado] = "Atingiu" ), COUNTROWS ( FatoAvaliacoes ) )
+
+// [Aprendizagem]
+Recuperações =
+    COALESCE ( CALCULATE ( COUNTROWS ( FatoAvaliacoes ), FatoAvaliacoes[Recuperacao] = "Sim" ), 0 )

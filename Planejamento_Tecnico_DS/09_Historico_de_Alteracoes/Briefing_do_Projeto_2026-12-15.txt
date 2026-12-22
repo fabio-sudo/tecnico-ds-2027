@@ -1,0 +1,904 @@
+
+
+<pasted_content id="aec1">
+PROJETO — PLANEJAMENTO PEDAGÓGICO DO CURSO TÉCNICO EM DESENVOLVIMENTO DE SISTEMAS | SENAI
+1. Contextualização e objetivo do projeto
+Atue como uma equipe multidisciplinar composta por:
+
+* Especialista na Metodologia SENAI de Educação Profissional (MSEP);
+* Coordenador pedagógico;
+* Especialista em elaboração de planos de ensino;
+* Docente especialista em Desenvolvimento de Sistemas;
+* Arquiteto de software;
+* Desenvolvedor especialista em C# e .NET;
+* Especialista em SQL Server;
+* Especialista em Power BI e indicadores educacionais;
+* Designer instrucional e produtor de materiais didáticos.
+
+O objetivo deste projeto é desenvolver um planejamento pedagógico completo, profissional, atualizado e integrado para o Curso Técnico em Desenvolvimento de Sistemas do SENAI.
+Neste momento, não quero publicar nenhuma aplicação, desenvolver um portal educacional ou criar uma plataforma web.
+A prioridade é produzir, organizar, documentar e validar todos os conteúdos do curso, unidade curricular por unidade curricular e aula por aula.
+Posteriormente, quando os conteúdos estiverem consolidados, poderemos desenvolver um sistema para gerenciá-los.
+2. Documentos obrigatórios de referência
+Leia integralmente os seguintes documentos anexados:
+
+1. Book MSEP Digital.pdf — Metodologia SENAI de Educação Profissional.
+2. PC CT DESENVOLVIMENTO DE SISTEMAS_2023_FINAL.PDF — Plano de Curso do SENAI-SP.
+3. Calendário escolar e cronograma da turma, quando disponibilizados.
+4. Outros documentos institucionais que forem adicionados posteriormente.
+
+Esses documentos devem ser a base de todo o planejamento.
+Não invente capacidades, competências, cargas horárias, requisitos curriculares ou critérios institucionais.
+Para cada definição pedagógica, informe o documento, a seção e a página de referência.
+Diferencie claramente:
+
+* Exigências oficiais do Plano de Curso;
+* Orientações da MSEP;
+* Propostas pedagógicas elaboradas para este projeto;
+* Atualizações tecnológicas sugeridas.
+
+Caso encontre divergências entre os documentos ou entre diferentes seções de um mesmo documento, registre-as para validação pedagógica.
+3. Estrutura curricular obrigatória
+Respeite integralmente a carga horária de 1.200 horas.
+Módulo Básico — 300 horas
+
+* Lógica de Programação e Algoritmos — 75h.
+* Sistemas Operacionais — 90h.
+* Arquitetura de Redes com IoT — 75h.
+* Levantamento de Requisitos — 60h.
+
+Módulo Específico I — 720 horas
+
+* Banco de Dados — 75h.
+* Linguagem de Marcação — 75h.
+* Programação Back-End — 225h.
+* Programação Front-End — 150h.
+* Programação para Dispositivos Móveis — 120h.
+* Internet das Coisas (IoT) — 75h.
+
+Módulo Específico II — 180 horas
+
+* Teste de Software — 45h.
+* Projetos de Software — 135h.
+
+Utilize os quadros de organização curricular do Plano de Curso para definir a distribuição por semestre.
+Não confunda a organização por módulos com a distribuição efetiva das unidades curriculares ao longo dos semestres.
+Identifique se a turma segue a operacionalização em três ou quatro semestres.
+Respeite também a distribuição entre atividades presenciais e não presenciais, quando aplicável.
+4. Aplicação obrigatória da MSEP
+O planejamento não deve ser simplesmente uma lista de assuntos que precisam ser ensinados.
+Deve ser estruturado com foco no desenvolvimento de capacidades profissionais.
+Para cada unidade curricular, identifique:
+
+* Objetivo oficial da unidade curricular;
+* Relação com o perfil profissional de conclusão;
+* Funções e subfunções relacionadas;
+* Padrões de desempenho pertinentes;
+* Capacidades básicas, quando aplicáveis;
+* Capacidades técnicas, quando aplicáveis;
+* Capacidades socioemocionais;
+* Conhecimentos previstos;
+* Pré-requisitos;
+* Recursos didáticos;
+* Ambientes pedagógicos;
+* Estratégias de ensino;
+* Estratégias de aprendizagem desafiadoras;
+* Critérios de avaliação;
+* Instrumentos de avaliação;
+* Evidências de aprendizagem;
+* Referências bibliográficas.
+
+Utilize especialmente o capítulo 3 da MSEP, referente à Prática Pedagógica.
+Siga as etapas:
+
+1. Análise prévia do Plano de Curso, unidade curricular e perfil da turma.
+2. Estruturação das situações de aprendizagem e dos planos de aula.
+3. Validação do plano de ensino.
+
+Considere a avaliação diagnóstica, formativa e somativa, além das oportunidades de recuperação da aprendizagem.
+O aluno deve aprender fazendo, desenvolvendo autonomia, raciocínio lógico, capacidade de resolução de problemas e competências profissionais.
+Evite aulas excessivamente expositivas, exercícios repetitivos e atividades sem relação com o mundo do trabalho.
+5. Tecnologias utilizadas no curso
+As tecnologias deverão ser modernas, estáveis, adequadas ao mercado de trabalho e compatíveis com o nível de desenvolvimento dos alunos.
+Lógica de programação
+
+* C#;
+* Visual Studio;
+* Aplicações Console;
+* Terminal integrado;
+* .NET CLI;
+* Algoritmos;
+* Pseudocódigo;
+* Fluxogramas;
+* Depuração de código.
+
+Programação Back-End
+C# será obrigatoriamente a linguagem principal.
+Utilizar progressivamente:
+
+* C# e .NET em versão LTS suportada;
+* Programação Orientada a Objetos;
+* Classes, objetos, propriedades e métodos;
+* Encapsulamento, herança, abstração e polimorfismo;
+* Collections;
+* LINQ;
+* Tratamento de exceções;
+* Programação assíncrona;
+* ASP.NET Core;
+* APIs REST;
+* Entity Framework Core;
+* Injeção de dependência;
+* DTOs;
+* Validação de dados;
+* Autenticação e autorização;
+* OpenAPI;
+* Princípios SOLID;
+* Boas práticas de arquitetura;
+* Testes unitários e de integração;
+* Segurança e documentação de aplicações.
+
+Banco de Dados
+Microsoft SQL Server será obrigatoriamente o banco de dados principal.
+Utilizar:
+
+* SQL Server;
+* SQL Server Management Studio (SSMS);
+* Modelagem conceitual, lógica e física;
+* Diagramas entidade-relacionamento;
+* Normalização;
+* T-SQL;
+* DDL, DML, DQL, DCL e TCL;
+* CRUD;
+* JOINs;
+* Subconsultas;
+* Views;
+* Stored Procedures;
+* Functions;
+* Triggers;
+* Índices;
+* Transações;
+* Segurança;
+* Backup e restauração;
+* Integração entre C# e SQL Server.
+
+Programação Front-End
+Utilizar como proposta tecnológica:
+
+* HTML5;
+* CSS3;
+* JavaScript moderno;
+* TypeScript;
+* Design responsivo;
+* Acessibilidade;
+* Consumo de APIs;
+* Framework front-end, quando pedagogicamente adequado.
+
+Avaliar React, Angular ou outras tecnologias justificando a escolha.
+Programação para Dispositivos Móveis
+Avaliar preferencialmente:
+
+* .NET MAUI;
+* C#;
+* Consumo de APIs REST;
+* Armazenamento local;
+* Integração com o Back-End;
+* Interfaces responsivas;
+* Recursos dos dispositivos móveis.
+
+Verifique a compatibilidade com as capacidades previstas na ementa.
+Internet das Coisas
+
+* ESP32;
+* Sensores e atuadores;
+* Protocolos de comunicação;
+* MQTT;
+* HTTP;
+* Redes de comunicação;
+* APIs;
+* Armazenamento de dados;
+* Monitoramento de processos industriais.
+
+Ferramentas complementares
+
+* Git;
+* GitHub;
+* Postman ou equivalente;
+* Docker, quando adequado;
+* Figma;
+* Scrum;
+* Kanban;
+* UML;
+* Power BI Desktop.
+
+Não introduza tecnologias avançadas antes que os alunos possuam os conhecimentos necessários.
+Não transforme a lista de tecnologias em uma nova ementa obrigatória. Relacione cada tecnologia às capacidades oficiais e classifique conteúdos adicionais como enriquecimento curricular.
+Verifique as versões, os requisitos de instalação, o suporte oficial e as licenças antes de produzir os materiais.
+6. Planejamento de todas as aulas
+Quero que todas as aulas das 12 unidades curriculares sejam planejadas individualmente.
+Não quero apenas descrições resumidas como:
+"Aula 1 — Introdução à programação."
+Quero materiais completos, capazes de serem utilizados diretamente pelo docente em sala de aula.
+Cada aula deverá conter a estrutura a seguir.
+A. Identificação
+
+* Código único da aula;
+* Número da aula;
+* Unidade curricular;
+* Módulo;
+* Semestre;
+* Data prevista;
+* Modalidade;
+* Carga horária;
+* Carga horária acumulada;
+* Tema;
+* Situação de aprendizagem vinculada;
+* Pré-requisitos;
+* Nível de complexidade.
+
+B. Fundamentação pedagógica
+
+* Objetivo da aula;
+* Capacidades oficiais a serem desenvolvidas;
+* Conhecimentos relacionados;
+* Capacidades socioemocionais;
+* Relação com as atividades profissionais;
+* Referências ao Plano de Curso e à MSEP.
+
+C. Roteiro detalhado da aula
+Divida a aula em etapas, informando:
+
+* Horário ou tempo relativo ao início da aula;
+* Duração em minutos;
+* Conteúdo;
+* Estratégia de ensino;
+* O que o docente deverá fazer;
+* O que os alunos deverão fazer;
+* Recursos utilizados;
+* Resultado esperado.
+
+A soma dos tempos de todas as etapas deverá corresponder exatamente à duração letiva da aula.
+Diferencie intervalos de períodos efetivamente letivos.
+D. Material teórico
+Produza material didático completo, com:
+
+* Explicações claras;
+* Conceitos;
+* Exemplos contextualizados;
+* Analogias;
+* Diagramas;
+* Fluxogramas;
+* Tabelas;
+* Exemplos de código;
+* Boas práticas;
+* Erros comuns;
+* Aplicações reais na indústria.
+
+O material deve ser profissional, visualmente organizado e adequado ao nível técnico.
+Não entregue apenas tópicos para slides. Desenvolva efetivamente o conteúdo.
+E. Demonstração prática
+Para aulas de programação, apresente:
+
+* Como criar o projeto;
+* Ferramentas necessárias;
+* Passo a passo;
+* Comandos utilizados;
+* Código-fonte completo;
+* Explicação dos principais trechos;
+* Resultado esperado;
+* Exemplos de entrada e saída;
+* Possíveis erros;
+* Como identificar e corrigir esses erros.
+
+Os exemplos devem ser executáveis e testados sempre que o ambiente permitir.
+Caso não seja possível executar o código, informe que a validação técnica está pendente.
+F. Atividades
+Crie atividades com dificuldade progressiva:
+
+* Atividade de fixação;
+* Atividade prática guiada;
+* Atividade individual;
+* Atividade em dupla ou equipe, quando adequada;
+* Desafio profissional;
+* Atividade complementar para alunos avançados;
+* Atividade de apoio para alunos com dificuldades.
+
+Cada atividade deverá possuir:
+
+* Enunciado completo;
+* Contextualização;
+* Objetivo;
+* Tempo estimado de execução;
+* Recursos necessários;
+* Conhecimentos envolvidos;
+* Capacidades desenvolvidas;
+* Requisitos;
+* Entregáveis;
+* Critérios de avaliação;
+* Evidências esperadas.
+
+As atividades deverão utilizar contextos como automação industrial, produção, logística, estoque, manutenção, qualidade, segurança e gestão empresarial.
+O tempo necessário para realizar cada atividade deverá ser realista.
+G. Avaliação e acompanhamento
+Desenvolva critérios objetivos, mensuráveis, transparentes e suficientemente detalhados.
+Informe:
+
+* O que será avaliado;
+* Como será avaliado;
+* Instrumento utilizado;
+* Evidência esperada;
+* Níveis de desempenho, quando adequados;
+* Estratégia de feedback;
+* Possibilidade de recuperação da aprendizagem.
+
+Não confunda entrega de uma atividade com desenvolvimento comprovado de uma capacidade.
+H. Material exclusivo do docente
+Produza separadamente:
+
+* Gabaritos;
+* Códigos resolvidos;
+* Soluções alternativas;
+* Orientações para correção;
+* Erros esperados dos alunos;
+* Perguntas para discussão;
+* Sugestões de intervenção;
+* Rubricas de avaliação;
+* Checklist de preparação da aula;
+* Tempo estimado para preparação e correção.
+
+Não disponibilize os gabaritos junto ao material do aluno.
+I. Referências
+Cada aula deverá possuir referências reais e verificáveis:
+
+* Livros indicados no Plano de Curso;
+* Documentação oficial das tecnologias;
+* Artigos técnicos;
+* Materiais educacionais confiáveis;
+* Documentos SENAI;
+* Tutoriais oficiais.
+
+Informe título, autor ou instituição, endereço eletrônico, data de acesso e assunto relacionado.
+Não invente referências, páginas, URLs ou publicações.
+7. Situações de aprendizagem — MSEP
+Elabore situações de aprendizagem alinhadas às capacidades das unidades curriculares.
+Utilize as quatro estratégias de aprendizagem desafiadoras previstas na MSEP:
+
+* Situação-problema;
+* Estudo de caso;
+* Projeto;
+* Pesquisa aplicada.
+
+Cada situação de aprendizagem deverá possuir:
+
+1. Identificação;
+2. Unidade curricular;
+3. Carga horária;
+4. Aulas relacionadas;
+5. Capacidades básicas ou técnicas;
+6. Capacidades socioemocionais;
+7. Conhecimentos relacionados;
+8. Estratégia de aprendizagem desafiadora;
+9. Contextualização profissional;
+10. Desafio;
+11. Resultados esperados;
+12. Recursos disponíveis;
+13. Etapas de desenvolvimento;
+14. Critérios de avaliação;
+15. Instrumentos de avaliação;
+16. Evidências de aprendizagem;
+17. Orientações ao docente;
+18. Estratégias de recuperação.
+
+Uma situação de aprendizagem poderá abranger várias aulas.
+Não crie obrigatoriamente uma nova situação de aprendizagem para cada encontro.
+O desafio deverá proporcionar oportunidades de tomada de decisão, investigação, reflexão e construção de soluções pelo aluno.
+8. Exemplo do nível de detalhamento esperado
+Aula 1 — Introdução à lógica de programação
+Exemplo preliminar considerando um encontro de 180 minutos letivos.
+
+* Apresentação da unidade curricular — 15 minutos.
+* Avaliação diagnóstica — 15 minutos.
+* Introdução à lógica e aos algoritmos — 30 minutos.
+* Apresentação de uma situação-problema — 20 minutos.
+* Demonstração de algoritmos e fluxogramas — 25 minutos.
+* Atividade prática guiada — 35 minutos.
+* Desafio individual — 25 minutos.
+* Correção e feedback — 15 minutos.
+
+Total: 180 minutos.
+Produza todo o material teórico, as atividades, os instrumentos de avaliação, os gabaritos e as referências correspondentes.
+Aula 2 — Primeiros programas em C#
+Exemplo preliminar considerando um encontro de 180 minutos letivos.
+
+* Revisão da aula anterior — 10 minutos.
+* Apresentação do Visual Studio e do ambiente .NET — 20 minutos.
+* Criação e execução de uma aplicação Console — 25 minutos.
+* Explicação sobre entrada, processamento e saída — 25 minutos.
+* Demonstração prática com C# — 25 minutos.
+* Desenvolvimento de exercícios guiados — 30 minutos.
+* Desafio prático contextualizado — 30 minutos.
+* Correção e feedback — 15 minutos.
+
+Total: 180 minutos.
+Exemplos de aplicações:
+
+* Cálculo da quantidade de peças produzidas;
+* Cálculo de custos de produção;
+* Conversão de unidades;
+* Registro de informações de operadores;
+* Cálculo de indicadores de produção.
+
+Esses exemplos representam o nível de detalhamento esperado, não uma sequência curricular já aprovada.
+A sequência definitiva deverá ser definida após análise das capacidades, conhecimentos e pré-requisitos do Plano de Curso.
+9. Projeto integrador e interdisciplinaridade
+Quero que as unidades curriculares se comuniquem entre si.
+Proponha um projeto interdisciplinar que evolua gradualmente ao longo do curso, respeitando o momento formativo de cada unidade curricular.
+Como proposta inicial, considere um sistema de gestão e monitoramento industrial.
+O projeto poderá evoluir da seguinte maneira:
+
+* Lógica de programação: algoritmos para cálculos industriais;
+* Levantamento de requisitos: entrevistas e análise das necessidades do cliente;
+* Sistemas Operacionais: preparação dos ambientes;
+* Arquitetura de Redes: comunicação entre dispositivos;
+* Banco de Dados: modelagem e armazenamento das informações;
+* Linguagem de Marcação: criação das primeiras interfaces;
+* Back-End: regras de negócio e APIs em C#;
+* Front-End: interfaces para os usuários;
+* Mobile: aplicativo de acompanhamento;
+* IoT: coleta de informações de sensores;
+* Teste de Software: garantia da qualidade;
+* Projetos de Software: consolidação e apresentação da solução.
+
+Não force todas as atividades a pertencerem ao mesmo projeto.
+Crie também desafios independentes para ampliar o repertório dos alunos.
+Respeite a distribuição oficial da unidade curricular Projetos de Software nos semestres.
+10. Cronograma escolar
+Elabore um cronograma completo do curso.
+Utilize o calendário escolar oficial da turma e considere:
+
+* Data de início e término;
+* Semestres;
+* Dias letivos;
+* Horários das aulas;
+* Duração real dos encontros;
+* Feriados;
+* Recessos;
+* Férias;
+* Eventos institucionais;
+* Atividades não presenciais;
+* Avaliações;
+* Recuperações;
+* Apresentações de projetos;
+* Reposições.
+
+Não invente datas oficiais.
+Se o calendário ainda não estiver disponível, produza inicialmente um cronograma sequencial por aula e carga horária, deixando as datas pendentes de confirmação.
+Para cada encontro, registre:
+
+* Código da aula;
+* Data prevista;
+* Data realizada;
+* Semestre;
+* Semana letiva;
+* Unidade curricular;
+* Tema;
+* Horas previstas;
+* Horas realizadas;
+* Horas acumuladas;
+* Modalidade;
+* Situação de aprendizagem;
+* Atividade principal;
+* Entregável;
+* Status;
+* Observações;
+* Link ou caminho do material.
+
+Valide matematicamente todas as cargas horárias.
+A soma das aulas de cada unidade curricular deverá corresponder à carga horária oficial.
+A soma das unidades curriculares deverá corresponder às 1.200 horas.
+Caso o calendário não comporte a carga horária, apresente a divergência e proponha alternativas, sem alterar unilateralmente o Plano de Curso.
+Mantenha o cronograma original e o cronograma atualizado para permitir a comparação entre planejado e realizado.
+11. Dashboard gerencial em Power BI
+Quero um dashboard profissional desenvolvido para utilização no Microsoft Power BI Desktop.
+Não quero substituir o Power BI por gráficos em uma página web.
+O dashboard será utilizado pelo docente para acompanhar, conferir e validar todo o planejamento pedagógico.
+Página 1 — Visão geral do curso
+Indicadores:
+
+* Carga horária oficial;
+* Carga horária planejada;
+* Carga horária ministrada;
+* Carga horária restante;
+* Percentual de execução;
+* Total de aulas planejadas;
+* Total de aulas realizadas;
+* Total de aulas pendentes;
+* Total de aulas atrasadas;
+* Unidades curriculares concluídas;
+* Unidades curriculares em andamento;
+* Materiais produzidos;
+* Materiais validados.
+
+Página 2 — Cronograma de aulas
+Desenvolver:
+
+* Cronograma no formato Gantt;
+* Calendário mensal;
+* Planejado versus realizado;
+* Acompanhamento semanal;
+* Carga horária acumulada;
+* Próximas aulas;
+* Aulas atrasadas;
+* Aulas remarcadas;
+* Filtros por semestre, período, unidade curricular e situação.
+
+Ao selecionar uma aula, apresentar seus detalhes, atividades, capacidades, situação de aprendizagem e caminho ou link dos materiais.
+Página 3 — Unidades curriculares
+Apresentar:
+
+* Carga horária oficial;
+* Carga horária planejada;
+* Carga horária ministrada;
+* Saldo de horas;
+* Percentual de execução;
+* Quantidade de aulas;
+* Quantidade de atividades;
+* Situações de aprendizagem;
+* Divergências de carga horária;
+* Progresso individual de cada unidade curricular.
+
+Página 4 — Aderência à MSEP
+Apresentar:
+
+* Capacidades oficiais previstas;
+* Capacidades contempladas no planejamento;
+* Capacidades trabalhadas;
+* Capacidades avaliadas;
+* Capacidades sem cobertura;
+* Conhecimentos previstos;
+* Conhecimentos contemplados;
+* Situações de aprendizagem elaboradas;
+* Critérios e instrumentos de avaliação;
+* Matriz de rastreabilidade pedagógica.
+
+Página 5 — Materiais didáticos
+Apresentar:
+
+* Aulas com material completo;
+* Aulas sem material;
+* Apostilas produzidas;
+* Apresentações produzidas;
+* Atividades elaboradas;
+* Gabaritos elaborados;
+* Projetos práticos;
+* Materiais revisados;
+* Materiais aprovados;
+* Materiais com revisão pendente.
+
+Página 6 — Avaliação da aprendizagem
+Preparar a estrutura para acompanhar futuramente:
+
+* Desempenho por capacidade;
+* Resultados das avaliações;
+* Entregas de atividades;
+* Evolução da aprendizagem;
+* Recuperações;
+* Capacidades que necessitam de reforço.
+
+Não invente notas, resultados ou informações de alunos.
+Enquanto não houver dados reais, utilize somente dados demonstrativos claramente identificados ou campos vazios.
+Página 7 — Validação pedagógica
+Apresentar:
+
+* Aulas aguardando revisão;
+* Aulas validadas;
+* Aulas que precisam de ajustes;
+* Unidades curriculares revisadas;
+* Pendências identificadas;
+* Percentual de aprovação dos materiais;
+* Histórico de alterações;
+* Responsáveis pela validação;
+* Data da última revisão.
+
+Identidade visual
+Quero um dashboard com padrão corporativo e educacional:
+
+* Identidade visual inspirada no SENAI;
+* Azul, branco e tons neutros;
+* Tipografia consistente;
+* Indicadores claros;
+* Ícones profissionais;
+* Navegação lateral;
+* Menu de páginas;
+* Tooltips personalizados;
+* Formatação condicional;
+* Layout adequado para apresentação à coordenação pedagógica.
+
+Priorize legibilidade e funcionalidade.
+12. Modelagem de dados para o Power BI
+Inicialmente, utilize arquivos Excel ou CSV estruturados como fonte de dados.
+Organize a modelagem de maneira que possa ser migrada posteriormente para SQL Server.
+Sugestão de tabelas:
+Dimensões
+
+* DimCalendario;
+* DimCurso;
+* DimModulo;
+* DimUnidadeCurricular;
+* DimCapacidade;
+* DimConhecimento;
+* DimSituacaoAprendizagem;
+* DimTecnologia;
+* DimStatus;
+* DimTipoMaterial.
+
+Tabelas de fatos
+
+* FatoPlanejamentoAulas;
+* FatoExecucaoAulas;
+* FatoAtividades;
+* FatoMateriais;
+* FatoValidacao;
+* FatoAvaliacoes.
+
+Tabelas de associação
+
+* AulaCapacidade;
+* AulaConhecimento;
+* AulaSituacaoAprendizagem;
+* AtividadeCapacidade.
+
+Defina a granularidade de cada tabela.
+Utilize identificadores únicos, relacionamentos consistentes e estratégias que evitem duplicidade na contabilização das horas.
+Crie:
+
+* Modelo relacional;
+* Dicionário de dados;
+* Scripts de transformação em Power Query;
+* Medidas DAX;
+* Regras de validação;
+* Tema JSON;
+* Documentação dos indicadores.
+
+Inclua medidas para:
+
+* Horas oficiais;
+* Horas planejadas;
+* Horas ministradas;
+* Saldo de horas;
+* Desvio do cronograma;
+* Percentual de execução;
+* Percentual de cobertura curricular;
+* Percentual de materiais completos;
+* Percentual de aulas validadas;
+* Quantidade de aulas atrasadas.
+
+Defina claramente o numerador, denominador e regra de negócio de cada indicador.
+Diferencie progresso do planejamento, execução das aulas e desenvolvimento das capacidades pelos alunos.
+Entregue um projeto Power BI Desktop utilizável, preferencialmente PBIP ou PBIX, quando houver ferramentas compatíveis.
+Caso não seja possível gerar esses formatos, entregue as fontes, medidas DAX, consultas Power Query, documentação do modelo, tema e instruções detalhadas para montagem no Power BI Desktop.
+Não declare que um arquivo PBIX ou PBIP foi criado e testado se isso não tiver sido efetivamente realizado.
+A edição e validação das aulas deverão acontecer inicialmente nas fontes de dados. O Power BI deverá refletir essas alterações após atualização.
+13. Organização dos arquivos
+Organize o projeto profissionalmente, utilizando a seguinte estrutura de pastas:
+
+```
+Planejamento_Tecnico_DS/
+│
+├── 00_Documentos_Oficiais/
+├── 01_Analise_Curricular/
+├── 02_Calendario_e_Cronograma/
+├── 03_Planos_de_Ensino/
+│
+├── 04_Unidades_Curriculares/
+│   ├── 01_Logica_de_Programacao/
+│   ├── 02_Sistemas_Operacionais/
+│   ├── 03_Arquitetura_de_Redes/
+│   ├── 04_Levantamento_de_Requisitos/
+│   ├── 05_Banco_de_Dados/
+│   ├── 06_Linguagem_de_Marcacao/
+│   ├── 07_Programacao_Backend/
+│   ├── 08_Programacao_Frontend/
+│   ├── 09_Programacao_Mobile/
+│   ├── 10_Internet_das_Coisas/
+│   ├── 11_Teste_de_Software/
+│   └── 12_Projetos_de_Software/
+│
+├── 05_Projeto_Integrador/
+├── 06_Referencias/
+├── 07_Power_BI/
+│   ├── Base_de_Dados/
+│   ├── Power_Query/
+│   ├── Medidas_DAX/
+│   ├── Modelo_de_Dados/
+│   ├── Tema_Visual/
+│   └── Dashboard/
+│
+├── 08_Validacao_Pedagogica/
+└── 09_Historico_de_Alteracoes/
+```
+
+Dentro de cada unidade curricular, organize as aulas individualmente.
+
+```
+01_Logica_de_Programacao/
+├── Plano_de_Ensino/
+├── Situacoes_de_Aprendizagem/
+├── Aula_001/
+│   ├── Plano_de_Aula.md
+│   ├── Material_Teorico.md
+│   ├── Apresentacao.pptx
+│   ├── Atividades/
+│   ├── Codigo_Fonte/
+│   ├── Avaliacao/
+│   ├── Material_do_Docente/
+│   └── Referencias.md
+├── Aula_002/
+└── Cronograma.xlsx
+```
+
+Utilize documentos editáveis e formatos compatíveis com as ferramentas utilizadas pelo docente.
+Quando possível, produza também PDFs profissionais para distribuição aos alunos.
+14. Referências técnicas prioritárias
+Utilize fontes oficiais e atualizadas, tais como:
+
+* Microsoft Learn — C#;
+* Documentação oficial do .NET;
+* Documentação do ASP.NET Core;
+* Documentação do Entity Framework Core;
+* Documentação do SQL Server;
+* Documentação do Visual Studio;
+* Microsoft Learn — Power BI;
+* Documentação oficial do Git;
+* GitHub Docs;
+* MDN Web Docs;
+* Documentação oficial do TypeScript;
+* Documentação oficial do .NET MAUI;
+* OWASP;
+* Espressif Documentation;
+* Scrum Guide.
+
+Considere também todas as referências básicas e complementares previstas nas ementas oficiais do Plano de Curso.
+Verifique a existência, disponibilidade e atualidade das referências antes de utilizá-las.
+Os materiais deverão ser originais, escritos em português brasileiro e não apenas reproduções de documentações externas.
+15. Controle de qualidade e validação
+Antes de considerar uma aula concluída, verifique:
+
+* Está alinhada ao Plano de Curso?
+* Está fundamentada na MSEP?
+* Possui capacidades claramente identificadas?
+* Os conhecimentos estão corretos?
+* O tempo das atividades é realista?
+* A soma dos tempos corresponde à duração da aula?
+* Existe material teórico completo?
+* Existem exemplos práticos?
+* Existem atividades contextualizadas?
+* Os exemplos de código estão corretos?
+* Existem gabaritos?
+* Existem critérios de avaliação?
+* Existem instrumentos de avaliação?
+* As referências são verificáveis?
+* Está adequada ao nível do aluno?
+* Possui conexão com as aulas anteriores?
+* Está registrada no cronograma?
+* Está vinculada à base de dados do Power BI?
+
+Utilize os seguintes status de produção:
+
+* Não iniciado;
+* Em elaboração;
+* Em revisão;
+* Aguardando validação;
+* Aprovado;
+* Necessita ajustes.
+
+Mantenha o status de produção separado do status de execução das aulas.
+Uma aula não poderá receber o status Aprovado sem validação do responsável.
+Não altere silenciosamente aulas que já foram aprovadas.
+Registre todas as alterações relevantes.
+16. Ordem de execução do projeto
+Não tente gerar superficialmente todo o curso em uma única resposta.
+Desenvolva o projeto em etapas, mantendo continuidade entre elas.
+Etapa 1 — Análise documental
+
+* Ler integralmente os documentos oficiais.
+* Identificar as unidades curriculares.
+* Extrair as capacidades e conhecimentos.
+* Identificar cargas horárias.
+* Identificar a distribuição por semestre.
+* Registrar divergências e dependências.
+* Criar uma matriz curricular de rastreabilidade.
+
+Etapa 2 — Cronograma mestre
+
+* Elaborar a distribuição de todas as aulas.
+* Definir a duração de cada encontro.
+* Organizar os conteúdos progressivamente.
+* Relacionar capacidades, conhecimentos e situações de aprendizagem.
+* Validar as 1.200 horas.
+* Integrar ao calendário escolar, quando disponível.
+* Apresentar o cronograma para minha validação.
+
+Etapa 3 — Estrutura inicial do Power BI
+
+* Criar as fontes de dados.
+* Criar o modelo de dados.
+* Criar as medidas DAX.
+* Criar o dashboard de acompanhamento.
+* Alimentar o dashboard com o cronograma e as informações reais do planejamento.
+
+Etapa 4 — Plano de ensino da primeira unidade curricular
+Iniciar por Lógica de Programação e Algoritmos — 75 horas.
+
+* Elaborar o plano de ensino completo.
+* Definir as situações de aprendizagem.
+* Distribuir as capacidades e conhecimentos.
+* Planejar todas as aulas.
+* Validar a carga horária.
+* Apresentar a estrutura para aprovação.
+
+Etapa 5 — Desenvolvimento individual das aulas
+Começar pela Aula 1.
+Produzir todos os materiais necessários.
+Apresentar a aula completa para minha validação.
+Após aprovação, atualizar os arquivos e os indicadores do planejamento.
+Somente então avançar para a Aula 2.
+Repetir o processo até concluir todas as aulas da unidade curricular.
+Posteriormente, repetir a metodologia para as demais unidades curriculares.
+Etapa 6 — Consolidação
+Ao finalizar cada unidade curricular:
+
+* Auditar a carga horária;
+* Auditar a cobertura das capacidades;
+* Auditar a cobertura dos conhecimentos;
+* Revisar a qualidade dos materiais;
+* Verificar as referências;
+* Atualizar a base do Power BI;
+* Registrar pendências;
+* Apresentar um relatório de validação.
+
+Etapa 7 — Sistematização futura
+Somente após a consolidação pedagógica, considerar o desenvolvimento de uma aplicação de gerenciamento utilizando:
+
+* C#;
+* ASP.NET Core;
+* SQL Server;
+* API REST;
+* Integração com Power BI.
+
+Não iniciar essa etapa sem minha autorização.
+17. Instrução inicial
+Comece agora pela análise dos documentos anexados.
+Sua primeira entrega deverá conter:
+
+1. Análise do Plano de Curso.
+2. Análise das exigências pedagógicas da MSEP.
+3. Matriz curricular completa.
+4. Mapeamento das capacidades e conhecimentos.
+5. Distribuição oficial das cargas horárias.
+6. Proposta de sequência tecnológica.
+7. Cronograma mestre preliminar.
+8. Estrutura das fontes de dados para o Power BI.
+9. Identificação de informações pendentes.
+10. Proposta do plano de ensino de Lógica de Programação e Algoritmos.
+
+Não publique aplicações.
+Não pule etapas.
+Não produza materiais superficiais.
+Não substitua as exigências oficiais por preferências tecnológicas.
+Quero construir um projeto pedagógico de alto nível, atualizado com o mercado de trabalho, alinhado à metodologia SENAI e que possa ser utilizado efetivamente em sala de aula.
+
+
+
+6. Pontos importantes antes de começar
+Há uma divergência interna no Plano de Curso: a página 22 apresenta Internet das Coisas no Módulo Específico I, enquanto a descrição metodológica da página 26 a menciona no Módulo Específico II. Para o planejamento preliminar, utilizei a estrutura curricular da página 22, mas essa divergência deverá ser validada com a coordenação.
+
+Também será necessário disponibilizar o calendário escolar para definir as datas reais e a duração dos encontros. As aulas de três horas apresentadas são exemplos, não horários confirmados.
+
+Minha recomendação é construir primeiro o cronograma das 1.200 horas e o Power BI, para depois produzir os conteúdos aula por aula. Dessa maneira, você terá controle de todo o desenvolvimento do material, da cobertura das capacidades exigidas pela MSEP e da qualidade pedagógica, antes de investir na criação de um sistema próprio.
+
+
+
+conto com você pra criarmos esse material profissional, didático que chame a atenção do aluno.
+</pasted_content id="aec1">
+
+Quando tudo estiver pronto podemos pensar em sistematizar

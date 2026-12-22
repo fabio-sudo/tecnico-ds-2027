@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "4cb57088d8904ca6c5fc",
+  "displayName": "Aderência à MSEP",
+  "displayOption": "FitToWidth",
+  "height": 1000,
+  "width": 1280
+}

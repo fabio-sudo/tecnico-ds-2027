@@ -1,0 +1,5958 @@
+[
+ {
+  "sigla": "LOG",
+  "nome_maiusculo": "LÓGICA DE PROGRAMAÇÃO E ALGORITMOS",
+  "nome": "",
+  "modulo": "Módulo Básico",
+  "carga_horaria": 75,
+  "pagina_inicial": 29,
+  "pagina_final": 31,
+  "objetivo": "proporcionar capacidades básicas e socioemocionais que permitem desenvolver algoritmos, por meio de lógica de programação e versionamento, para resolução de problemas.",
+  "pagina_objetivo": 29,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar a sequência lógica de passos em um algoritmo",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "2",
+    "texto": "Utilizar tomada de decisão para elaboração do algoritmo",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "3",
+    "texto": "Criar estruturas de repetição para executar um conjunto de instruções várias vezes",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "4",
+    "texto": "Representar algoritmos por meio de fluxogramas, seguindo as convenções de símbolos e conexões",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "5",
+    "texto": "Utilizar variáveis para armazenar valores durante a execução de um programa",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "6",
+    "texto": "Utilizar operadores aritméticos para realizar cálculos em expressões numéricas",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "7",
+    "texto": "Aplicar operadores lógicos para avaliar e combinar condições booleanas",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "8",
+    "texto": "Utilizar estruturas condicionais para executar instruções com base em uma condição",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "9",
+    "texto": "Utilizar lógica de programação para a resolução de problemas",
+    "pagina": 29,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "10",
+    "texto": "Utilizar vetores e matrizes na elaboração do programa",
+    "pagina": 30,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "11",
+    "texto": "Aplicar técnicas de código limpo (clean code)",
+    "pagina": 30,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "12",
+    "texto": "Manipular os diferentes tipos de dados na elaboração de programas",
+    "pagina": 30,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "13",
+    "texto": "Utilizar o ambiente integrado de desenvolvimento (IDE)",
+    "pagina": 30,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "14",
+    "texto": "Criar repositórios Git locais e remotos para controle de versionamento",
+    "pagina": 30,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 30,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 30,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 30,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 30,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Lógica e algoritmos",
+    "pagina": 29,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Estruturas",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2.1",
+    "texto": "Sequência",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.2",
+    "texto": "Seleção",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.3",
+    "texto": "Repetição",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Fluxogramas",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "Linguagem de programação",
+    "pagina": 29,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Princípios",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Caraterísticas",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Tipos",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3.1",
+    "texto": "Compilada",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.2",
+    "texto": "Interpretada",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Lógica de programação",
+    "pagina": 29,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Variáveis",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Constantes",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Operadores",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3.1",
+    "texto": "Atribuição",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.3.2",
+    "texto": "Aritméticos",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.3.3",
+    "texto": "Lógicos",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Condicionais",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4.1",
+    "texto": "Simples",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.2",
+    "texto": "Composta",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.3",
+    "texto": "Encadeada",
+    "pagina": 29,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Laços de repetição",
+    "pagina": 29,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5.1",
+    "texto": "Contador (for)",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5.2",
+    "texto": "Condicional (while)",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.6",
+    "texto": "Vetores",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.7",
+    "texto": "Matrizes",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.8",
+    "texto": "Técnicas de código limpo (clean code)",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "Ambiente de desenvolvimento",
+    "pagina": 30,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Instalação e configuração",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Gerenciamento de dependências",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Recursos e interfaces",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Manipulação de arquivos",
+    "pagina": 30,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Escrita",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Leitura",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "6",
+    "texto": "Git - Sistema de controle de versões distribuído",
+    "pagina": 30,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Evolução",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Comandos iniciais",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2.1",
+    "texto": "Init",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.2",
+    "texto": "Add",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.3",
+    "texto": "Status",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.4",
+    "texto": "Config",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.5",
+    "texto": "Commit",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.6",
+    "texto": "Log",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "7",
+    "texto": "Versionamento em nuvem",
+    "pagina": 30,
+    "nivel": 1
+   },
+   {
+    "codigo": "7.1",
+    "texto": "Serviços",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.1.1",
+    "texto": "Github",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.1.2",
+    "texto": "BitBucket",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.1.3",
+    "texto": "Azure Repository",
+    "pagina": 30,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.2",
+    "texto": "Pull Requests",
+    "pagina": 30,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.3",
+    "texto": "Resolução de conflitos",
+    "pagina": 30,
+    "nivel": 2
+   }
+  ],
+  "recomendacoes": "",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 30
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 30
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 31
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "PASCHOALINI, Glauber R. Princípios de lógica de programação. São Paulo: Editora SENAI, 2017.",
+    "pagina": 31
+   },
+   {
+    "texto": "ALVES, W. P. Lógica de programação de computadores: Ensino didático. São Paulo: Érica, 2010.",
+    "pagina": 31
+   },
+   {
+    "texto": "FEITOSA, M. P.; Custódio, P. S. Iniciação à programação de computadores: Uma abordagem baseada em exemplos. Rio de Janeiro: Ciência Moderna, 2016.",
+    "pagina": 31
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "MANZANO, J. A. N. G.; OLIVEIRA, J. F. Algoritmos: Lógica para desenvolvimento de programação de computadores. São Paulo: Érica, 2011.",
+    "pagina": 31
+   },
+   {
+    "texto": "MEDINA, M.; FERTIG, Cristina. Algoritmos e programação: Teoria e prática. São Paulo: Novatec Editora, 2006.",
+    "pagina": 31
+   },
+   {
+    "texto": "PEREIRA, S. L. Algoritmos e lógica de programação em C: Uma abordagem didática. São Paulo: Érica, 2014.",
+    "pagina": 31
+   },
+   {
+    "texto": "SOUZA, M. A. F.; GOMES, M. M.; Soares, V. M.; Concilio, R. Algoritmos e Lógica de Programação: Um Texto Introdutório para Engenharia. São Paulo: Cengage Learning, 2011.",
+    "pagina": 31
+   }
+  ],
+  "pagina_referencias": 31
+ },
+ {
+  "sigla": "REQ",
+  "nome_maiusculo": "LEVANTAMENTO DE REQUISITOS",
+  "nome": "",
+  "modulo": "Módulo Básico",
+  "carga_horaria": 60,
+  "pagina_inicial": 32,
+  "pagina_final": 34,
+  "objetivo": "Desenvolver capacidades básicas e socioemocionais relativas ao levantamento, análise e proposição de soluções para atender as necessidades do cliente considerando as metodologias ágeis.",
+  "pagina_objetivo": 32,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Aplicar técnicas para levantamento de necessidades do cliente considerando regras de negócios.",
+    "pagina": 32,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "2",
+    "texto": "Registrar requisitos funcionais e não funcionais, de acordo com as informações coletadas com o cliente.",
+    "pagina": 32,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "3",
+    "texto": "Identificar práticas ágeis de acordo com as características e requisitos do projeto",
+    "pagina": 32,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "4",
+    "texto": "Aplicar processos Design Thinking para abordar processos complexos e desenvolver soluções inovadoras",
+    "pagina": 32,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "5",
+    "texto": "Aplicar ferramentas de metodologias ágeis na gestão de projetos e desenvolvimento de produtos",
+    "pagina": 32,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 32,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 32,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 32,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 32,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Requisitos",
+    "pagina": 32,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Modelos de documentação",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Regras de Negócio",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Restrições",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.5",
+    "texto": "Tipos de Requisitos",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.5.1",
+    "texto": "Funcionais",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5.2",
+    "texto": "Não funcionais",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2",
+    "texto": "Levantamento de Requisitos",
+    "pagina": 32,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Definição",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Técnicas",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2.1",
+    "texto": "Briefing",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.2",
+    "texto": "Levantamento orientado a pontos de vista",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.3",
+    "texto": "Etnografia (observação)",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.4",
+    "texto": "Entrevistas",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.5",
+    "texto": "Brainstorming",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Fases",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3.1",
+    "texto": "Coleta",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.2",
+    "texto": "Análise",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.3",
+    "texto": "Registros",
+    "pagina": 32,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Gerenciamento de Requisitos",
+    "pagina": 32,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Definição",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Gestão de mudanças",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Validação de requisitos",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "Documentação de Requisitos",
+    "pagina": 32,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Normas técnicas",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Estrutura padrão (modelos de documentação)",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Controle de Versões",
+    "pagina": 32,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Metodologia Scrum",
+    "pagina": 32,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Definição",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Papéis e responsabilidades",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.3",
+    "texto": "Aplicação a Gestão de Projetos",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "6",
+    "texto": "Metodologia Kanban",
+    "pagina": 33,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Definição",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Criação do Quadro Base",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2.1",
+    "texto": "Identificação do trabalho",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.2",
+    "texto": "Prioridades do trabalho",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.3",
+    "texto": "Mapeamento do fluxo de trabalho",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.3",
+    "texto": "Gerenciamento do progresso e desempenho",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "7",
+    "texto": "Design Thinking",
+    "pagina": 33,
+    "nivel": 1
+   },
+   {
+    "codigo": "7.1",
+    "texto": "Definição",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.2",
+    "texto": "Etapas",
+    "pagina": 33,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.2.1",
+    "texto": "Empatia",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.2.2",
+    "texto": "Ideação",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.2.3",
+    "texto": "Prototipação",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.2.4",
+    "texto": "Teste",
+    "pagina": 33,
+    "nivel": 3
+   },
+   {
+    "codigo": "7.2.5",
+    "texto": "Implementação",
+    "pagina": 33,
+    "nivel": 3
+   }
+  ],
+  "recomendacoes": "Para o levantamento de requisitos recomenda-se ao docente preparar uma situação desafiadora no qual deve aplicar uma metodologia ágil e conduzir o aluno em um ambiente de entrevista/conversa com o cliente para interpretação do briefing e definição dos requisitos funcionais e não funcionais do projeto. O docente pode utilizar em metodologias ágeis ferramentas e recursos tais como: Scrum, Miro, Kanban, Trello, dentre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador por aluno) preferencialmente distribuído em ilhas",
+    "pagina": 34
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 34
+   },
+   {
+    "texto": "Espaço Maker",
+    "pagina": 34
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 34
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "SOMERVILLE, Ian. Engenharia de software. São Paulo: Pearson Prentice Hall, 2011.",
+    "pagina": 34
+   },
+   {
+    "texto": "FOWLER, M. UML Essencial: Um breve guia para a linguagem-padrão de modelagem de objetos. Porto Alegre: Bookman, 2005.",
+    "pagina": 34
+   },
+   {
+    "texto": "TONSIG, S. L. Engenharia de software: Análise e projeto de sistemas. Rio de Janeiro: Ciência Moderna, 2013",
+    "pagina": 34
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "GANE, C.; Sarson, T. Análise estruturada de sistemas. Rio de Janeiro: Livros Técnicos e Científicos. Editora S.A., 1983.",
+    "pagina": 34
+   },
+   {
+    "texto": "VAZQUEZ, C. E.; Simões, G. S.; Albert, R.M. Análise de pontos de função: medição, estimativas e gerenciamento de projetos de software. São Paulo: Érica, 2013.",
+    "pagina": 34
+   }
+  ],
+  "pagina_referencias": 34
+ },
+ {
+  "sigla": "RED",
+  "nome_maiusculo": "ARQUITETURA DE REDES COM IOT",
+  "nome": "",
+  "modulo": "Módulo Básico",
+  "carga_horaria": 75,
+  "pagina_inicial": 35,
+  "pagina_final": 37,
+  "objetivo": "desenvolver capacidades básicas e socioemocionais necessárias para utilizar serviços de redes locais e industriais, para aplicações em nuvens públicas e privadas",
+  "pagina_objetivo": 35,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar as topologias empregadas nas redes de computadores",
+    "pagina": 35,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "2",
+    "texto": "Identificar modelos e protocolo TCP/IP de rede e suas aplicações na comunicação entre sistemas computacionais",
+    "pagina": 35,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "3",
+    "texto": "Utilizar ativos e passivos que compõem uma rede de computadores",
+    "pagina": 35,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "4",
+    "texto": "Aplicar arquitetura de hardware em IoT",
+    "pagina": 35,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "5",
+    "texto": "Configurar os tipos de serviços fundamentais de redes",
+    "pagina": 35,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 35,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 35,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 35,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 35,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Arquitetura de Redes",
+    "pagina": 35,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 35,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Tipos",
+    "pagina": 35,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2.1",
+    "texto": "Rede Cliente-Servidor",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.2",
+    "texto": "Rede Peer-to-Peer (P2P)",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.3",
+    "texto": "Rede em Camadas",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.4",
+    "texto": "Rede em Árvore (Hierárquica)",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.5",
+    "texto": "Rede em Anel (Ring)",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.6",
+    "texto": "Rede em Malha (Mesh)",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Meios de transmissão de dados",
+    "pagina": 35,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3.1",
+    "texto": "Cabeado",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.2",
+    "texto": "Sem fio",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "2",
+    "texto": "Modelos e protocolo de redes",
+    "pagina": 35,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Definição",
+    "pagina": 35,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Protocolo TCP/IP",
+    "pagina": 35,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2.1",
+    "texto": "Definição",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.2",
+    "texto": "Endereçamento de IPv4",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.3",
+    "texto": "Endereçamento de IPv6",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.4",
+    "texto": "Portas",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Protocolo MQTT (Message Queuing Telemetry Transport)",
+    "pagina": 35,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3.1",
+    "texto": "Definição",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.2",
+    "texto": "Aplicação",
+    "pagina": 35,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Equipamentos de rede",
+    "pagina": 36,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Roteador",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Switch",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Access Point",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Gateway",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Firewall",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "Arquitetura de hardware IoT",
+    "pagina": 36,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Unidades de medidas computacionais",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "I/O (Inputs e Outputs)",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Processadores",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.4",
+    "texto": "Sensores",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.5",
+    "texto": "Memórias",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.6",
+    "texto": "Armazenamento",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Serviços de Redes",
+    "pagina": 36,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Definição",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Tipos",
+    "pagina": 36,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2.1",
+    "texto": "FTP (File Transfer Protocol)",
+    "pagina": 36,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.2.2",
+    "texto": "HTTP/HTTPS (Hypertext Transfer Protocol/Seguro)",
+    "pagina": 36,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.2.3",
+    "texto": "RDP (Remote Desktop Protocol)",
+    "pagina": 36,
+    "nivel": 3
+   }
+  ],
+  "recomendacoes": "• Para a trilha de Jogos e Dev: Em Arquitetura de Redes com IoT, recomenda-se ao docente utilizar como estratégia a construção de uma situação de aprendizagem que aborde implementar um novo protocolo de rede, resolver um problema de segurança na rede, otimizar o desempenho da rede e conectar duas redes diferentes. Propor situações desafiadoras de modo gradativo, de modo que o aluno possa aplicar o conhecimento adquirido de forma autônoma.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 37
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 37
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 37
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Arquitetura de Redes de Computadores - Serie Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2017.",
+    "pagina": 37
+   },
+   {
+    "texto": "SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Servidores de Redes - Serie Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2019.",
+    "pagina": 37
+   },
+   {
+    "texto": "SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Serviços de Rede Local - Serie Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2019.",
+    "pagina": 37
+   },
+   {
+    "texto": "SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL. Infraestrutura de Rede LAN E WLAN - Serie Tecnologia da Informação - Hardware, 1ª, Editora SENAI, 2019.",
+    "pagina": 37
+   },
+   {
+    "texto": "KUROSE, James; ROSS, Keith. Redes de computadores e a Internet, 8ª, Bookman Editora, 2020.",
+    "pagina": 37
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "SILVA, Cassian Fagundes. Arquitetura e práticas TCP/IP I e II. 1ª, Contentus, 2021.",
+    "pagina": 37
+   },
+   {
+    "texto": "FERNANDES, Alexandre. Redes de Computadores: Fundamentos, 8ª, Bookman Editora, 2020.",
+    "pagina": 37
+   },
+   {
+    "texto": "BASSO, Dougla Eduardo. Administração de Redes de Computadores. 1ª, Contentus, 2020.",
+    "pagina": 37
+   },
+   {
+    "texto": "COMER, Douglas E. Redes de Computadores e Internet. 1ª, Bookman Editora, 2016.",
+    "pagina": 37
+   },
+   {
+    "texto": "ENGST, Adam; FLEISHMAN, Glenn. Kit do iniciante em redes sem fio: o guia prático sobre redes Wi-Fi para Windowns e Macintosh. 2ª, Editora Pearson, 2005.",
+    "pagina": 37
+   }
+  ],
+  "pagina_referencias": 37
+ },
+ {
+  "sigla": "SO",
+  "nome_maiusculo": "SISTEMAS OPERACIONAIS",
+  "nome": "",
+  "modulo": "Módulo Básico",
+  "carga_horaria": 90,
+  "pagina_inicial": 38,
+  "pagina_final": 40,
+  "objetivo": "desenvolver capacidades básicas e socioemocionais necessárias à compreensão da estrutura, funcionamento, instalação, configuração e operação de sistemas operacionais de código aberto e fechado considerando segurança da informação.",
+  "pagina_objetivo": 38,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar as características técnicas dos sistemas de arquivo, tendo em vista a utilização de sistemas operacionais",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "2",
+    "texto": "Instalar sistemas operacionais em máquinas virtuais",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "3",
+    "texto": "Operar sistemas operacionais por meio de linha de comando e interface gráfica",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "4",
+    "texto": "Configurar sistemas operacionais considerando variáveis de ambiente, memória, disco, serviço, usuários e permissões",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "5",
+    "texto": "Compartilhar unidades e pastas em rede",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "6",
+    "texto": "Mapear unidades e pastas compartilhadas em rede",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "7",
+    "texto": "Utilizar VPN (Virtual Private Network) para comunicação entre serviços de rede",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "8",
+    "texto": "Identificar medidas de proteção e prevenção de ataques cibernéticos",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "9",
+    "texto": "Configurar firewall",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "10",
+    "texto": "Seguir políticas, procedimentos e legislação de segurança da informação",
+    "pagina": 38,
+    "tipo": "Básica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 38,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 38,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 38,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 38,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Sistema operacional de código fechado",
+    "pagina": 38,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Instalação",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Modo texto",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3.1",
+    "texto": "Navegação entre diretórios",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.2",
+    "texto": "Criação de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.3",
+    "texto": "Exclusão de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.4",
+    "texto": "Renomeação de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.5",
+    "texto": "Movimentação de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.6",
+    "texto": "Cópia de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.7",
+    "texto": "Edição de arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Modo gráfico (interface gráfica)",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4.1",
+    "texto": "Área de trabalho",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.2",
+    "texto": "Trabalho com janelas",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.3",
+    "texto": "Configuração do sistema",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.4",
+    "texto": "Ferramentas do sistema",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.5",
+    "texto": "Acessórios",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.6",
+    "texto": "Menu de ajuda",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.7",
+    "texto": "Gerenciamento de arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.8",
+    "texto": "Gerenciamento de usuários e permissões",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5",
+    "texto": "Níveis de inicialização e finalização",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "Sistema operacional de código aberto",
+    "pagina": 38,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Definição",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Instalação",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Modo texto (linha de comando)",
+    "pagina": 38,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3.1",
+    "texto": "Navegação entre diretórios",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.2",
+    "texto": "Criação de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.3",
+    "texto": "Exclusão de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.4",
+    "texto": "Renomeação de diretórios e arquivos",
+    "pagina": 38,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.5",
+    "texto": "Movimentação de diretórios e arquivos",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.6",
+    "texto": "Cópia de diretórios e arquivos",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.7",
+    "texto": "Edição de arquivos",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4",
+    "texto": "Modo gráfico (interface gráfica)",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.4.1",
+    "texto": "Área de trabalho",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.2",
+    "texto": "Trabalho com janelas",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.3",
+    "texto": "Configuração do sistema",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.4",
+    "texto": "Ferramentas do sistema",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.5",
+    "texto": "Acessórios",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.6",
+    "texto": "Menu de ajuda",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.7",
+    "texto": "Gerenciamento de arquivos",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.8",
+    "texto": "Gerenciamento de usuários e permissões",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.5",
+    "texto": "Níveis de inicialização e finalização",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "3",
+    "texto": "Unidades e pastas em rede",
+    "pagina": 39,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Compartilhamento",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Acesso",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Mapeamento",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "Firewall nativo de sistema operacional",
+    "pagina": 39,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Definição",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Aplicação",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Redes Virtuais Privadas (VPN)",
+    "pagina": 39,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Definição",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Aplicação",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6",
+    "texto": "Segurança cibernética",
+    "pagina": 39,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Definição",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Ameaças",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.3",
+    "texto": "Vulnerabilidades",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.4",
+    "texto": "Credenciais",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.5",
+    "texto": "Engenharia Social",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.6",
+    "texto": "Intervenções",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.6.1",
+    "texto": "Proteção",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.6.2",
+    "texto": "Prevenção",
+    "pagina": 39,
+    "nivel": 3
+   },
+   {
+    "codigo": "7",
+    "texto": "Política de Segurança da Informação - PSI",
+    "pagina": 39,
+    "nivel": 1
+   },
+   {
+    "codigo": "7.1",
+    "texto": "Definição dos objetivos",
+    "pagina": 39,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.2",
+    "texto": "Escopo",
+    "pagina": 40,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.3",
+    "texto": "Responsabilidades",
+    "pagina": 40,
+    "nivel": 2
+   },
+   {
+    "codigo": "8",
+    "texto": "Legislação",
+    "pagina": 40,
+    "nivel": 1
+   },
+   {
+    "codigo": "8.1",
+    "texto": "Marco Civil da Internet",
+    "pagina": 40,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.2",
+    "texto": "Lei Geral de Proteção de Dados (LGPD)",
+    "pagina": 40,
+    "nivel": 2
+   }
+  ],
+  "recomendacoes": "Recomendar o aluno a realizar o curso Pacote Office; Em Sistemas Operacionais, recomenda-se ao docente utilizar como estratégia a construção de uma situação de aprendizagem que permita acesso em firewall nativo de sistema operacional onde irá abranger a configuração de (habilitar/desabilitar) um firewall através do sistema operacional Windows. Como também propor situações desafiadoras de modo gradativo, de modo que o aluno possa aplicar o conhecimento adquirido de forma autônoma.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 40
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 40
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 40
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "COSTA, Celso Maciel da. Sistemas operacionais: programação concorrente com pthreads. Porto Alegre: EDIPUCRS, 2010.",
+    "pagina": 40
+   },
+   {
+    "texto": "SILBERSCHATZ, Abraham, GALVIN, Peter B, GAGNE, Greg. Operating system concepts. 9 ed., John Wiley & sons Inc., 2013.",
+    "pagina": 40
+   },
+   {
+    "texto": "STALLINGS, WILLIAM. Operating systems internals and design principles. 7 ed., Prentice Hall, 2011.",
+    "pagina": 40
+   },
+   {
+    "texto": "LEWIS, Bil; Berg, Daniel J. Threads primer: a guide to multithreaded programming. New Jersey: Prentice-Hall, 1996.",
+    "pagina": 40
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "KERRISK, Michael. The Linux programming interface: A Linux and UNIX system programming handbook. 1 ed., No Starch Press, 2010.",
+    "pagina": 40
+   },
+   {
+    "texto": "SHOTTS, William E. The Linux command line: a complete introduction. Willian Pollock, 2012.",
+    "pagina": 40
+   },
+   {
+    "texto": "TANENBAUM, A. S., WOODHULL, A. S. Sistemas Operacionais: Projeto e Implementação. 3 ed., Porto Alegre: Bookman 2008.",
+    "pagina": 40
+   }
+  ],
+  "pagina_referencias": 40
+ },
+ {
+  "sigla": "BD",
+  "nome_maiusculo": "BANCO DE DADOS",
+  "nome": "",
+  "modulo": "Módulo Específico I",
+  "carga_horaria": 75,
+  "pagina_inicial": 41,
+  "pagina_final": 43,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais relativas à criação da estrutura para armazenamento, manipulação e persistência de dados.",
+  "pagina_objetivo": 41,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar as características de banco de dados relacionais e não-relacionais",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Configurar o ambiente para utilização de banco de dados relacional",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Utilizar tipos de dados para definição dos atributos do banco de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Elaborar diagramas de modelagem do banco de dados de acordo com a arquitetura definida",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Utilizar relacionamentos entre as tabelas do banco de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Normalizar a estrutura do banco de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "7",
+    "texto": "Documentar a estrutura do banco de dados por meio de dicionário de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "8",
+    "texto": "Configurar usuário e permissões de acesso ao banco de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "9",
+    "texto": "Utilizar linguagem de definição de dados (DDL)",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "10",
+    "texto": "Utilizar linguagem de manipulação de dados (DML)",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "11",
+    "texto": "Utilizar funções nativas do banco de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "12",
+    "texto": "Aplicar programação em banco de dados utilizando functions, stored procedures, triggers e eventos",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "13",
+    "texto": "Executar importação e exportação da base de dados",
+    "pagina": 41,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 41,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 41,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 41,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 41,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Sistema Gerenciador de Banco de Dados (SGBD)",
+    "pagina": 41,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Tipos",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2.1",
+    "texto": "Relacional",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.2",
+    "texto": "Não relacional",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Características",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Estrutura",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4.1",
+    "texto": "Tabela",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.2",
+    "texto": "Registro",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.3",
+    "texto": "Campo",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.4",
+    "texto": "Tipos de dados",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5",
+    "texto": "Instalação e configuração",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "Modelo relacional",
+    "pagina": 41,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Modelagem",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.1.1",
+    "texto": "Dicionário de dados",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.2",
+    "texto": "Modelo Entidade Relacionamento - MER",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.3",
+    "texto": "Diagrama Entidade Relacionamento - DER",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.4",
+    "texto": "Formas normais",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2",
+    "texto": "SQL (Structured Query Language)",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3",
+    "texto": "DCL (Data Control Language)",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3.1",
+    "texto": "GRANT",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.2",
+    "texto": "REVOKE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4",
+    "texto": "DDL (Data Definition Language)",
+    "pagina": 41,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.4.1",
+    "texto": "CREATE DATABASE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.2",
+    "texto": "DROP DATABASE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.3",
+    "texto": "USE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.4",
+    "texto": "CREATE TABLE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.5",
+    "texto": "ALTER TABLE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.6",
+    "texto": "DROP TABLE",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.7",
+    "texto": "CREATE INDEX",
+    "pagina": 41,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.8",
+    "texto": "DROP INDEX",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.5",
+    "texto": "Migração de dados",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.5.1",
+    "texto": "Exportação de dados",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.5.2",
+    "texto": "Importação de dados",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.6",
+    "texto": "DML (Data Manipulation Language)",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.6.1",
+    "texto": "INSERT",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.6.2",
+    "texto": "UPDATE",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.6.3",
+    "texto": "DELETE",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.6.4",
+    "texto": "SELECT",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.7",
+    "texto": "Operadores",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.7.1",
+    "texto": "Aritméticos",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.7.2",
+    "texto": "Relacionais",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.7.3",
+    "texto": "Lógicos",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.7.4",
+    "texto": "Auxiliares",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.8",
+    "texto": "Funções",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.8.1",
+    "texto": "Data e hora",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.8.2",
+    "texto": "Matemáticas",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.8.3",
+    "texto": "String",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.8.4",
+    "texto": "De agregação",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.9",
+    "texto": "Agrupamento de dados (GROUP BY)",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.10",
+    "texto": "União de dados (UNION)",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.11",
+    "texto": "Associação de tabelas",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.11.1",
+    "texto": "WHERE",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.11.2",
+    "texto": "CROSS JOIN",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.11.3",
+    "texto": "INNER JOIN",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.11.4",
+    "texto": "OUTER JOIN",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.11.5",
+    "texto": "LEFT",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.11.6",
+    "texto": "RIGTH",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.12",
+    "texto": "Subconsultas",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.12.1",
+    "texto": "IN e NOT IN",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.12.2",
+    "texto": "ALL e ANY",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.12.3",
+    "texto": "EXISTS",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.13",
+    "texto": "TCL (transaction control language)",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.13.1",
+    "texto": "COMMIT",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.13.2",
+    "texto": "ROLLBACK",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.13.3",
+    "texto": "SAVEPOINT",
+    "pagina": 42,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.14",
+    "texto": "VIEW",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.15",
+    "texto": "STORED PROCEDURE",
+    "pagina": 42,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.16",
+    "texto": "FUNCTION",
+    "pagina": 43,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.17",
+    "texto": "TRIGGERS",
+    "pagina": 43,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.18",
+    "texto": "EVENT",
+    "pagina": 43,
+    "nivel": 2
+   }
+  ],
+  "recomendacoes": "Recomenda-se o uso de softwares específicos como: MySQL, Postgree, SQLserver, MariaDB, entre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 43
+   },
+   {
+    "texto": "Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno)",
+    "pagina": 43
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 43
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 43
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "MACHADO, F.N.R, ABREU, M.P. Banco de dados - Projetos e Implementação. São Paulo: Érica, 2020.",
+    "pagina": 43
+   },
+   {
+    "texto": "Carvalho, V., MySQL - Comece com o principal banco de dados Open Source do mercado. São Paulo: Casa do Código, 2018.",
+    "pagina": 43
+   },
+   {
+    "texto": "Zhao, A., SQL Guia prático. São Paulo: Novatec, 2023.",
+    "pagina": 43
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "ALVES, William Pereira. Banco de Dados: Teoria e Desenvolvimento. São Paulo: Érica, 2009.",
+    "pagina": 43
+   },
+   {
+    "texto": "MANZANO, José Augusto N. G. MySQL 5.5 Interativo: Guia Essencial de Orientação e Desenvolvimento. São Paulo: Saraiva, 2011.",
+    "pagina": 43
+   },
+   {
+    "texto": "KORTH, Henry F.; SILBERSCHATZ, Abraham. Sistema de Banco de Dados. São Paulo: Makron Books, 1995.",
+    "pagina": 43
+   },
+   {
+    "texto": "BAPTISTA, Luciana Ferreira. Linguagem SQL: Guia Prático de Aprendizagem. São Paulo: Érica, 2013.",
+    "pagina": 43
+   },
+   {
+    "texto": "MANZANO, José Augusto N. G. Microsoft SQL Server 2008 Express: Interativo: Guia Prático. São Paulo: Érica, 2009.",
+    "pagina": 43
+   }
+  ],
+  "pagina_referencias": 43
+ },
+ {
+  "sigla": "MAR",
+  "nome_maiusculo": "LINGUAGEM DE MARCAÇÃO",
+  "nome": "",
+  "modulo": "Módulo Específico I",
+  "carga_horaria": 75,
+  "pagina_inicial": 44,
+  "pagina_final": 48,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais que permitem a criação de páginas WEB por meio de linguagem de marcação e estilização.",
+  "pagina_objetivo": 44,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar as características e tipos de linguagem de marcação",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Desenhar leiautes de tela para ambientes web",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Utilizar linguagem de marcação para desenvolvimento de páginas web",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Codificar leiautes de página web",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Utilizar semântica de linguagem de marcação conforme normas",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Elaborar formulários de página web",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "7",
+    "texto": "Aplicar técnicas de estilização de páginas web",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "8",
+    "texto": "Utilizar ferramentas gráficas para interface web e mobile",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "9",
+    "texto": "Otimizar imagens para aplicação em ambientes web e mobile",
+    "pagina": 44,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 44,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 44,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 44,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 44,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Linguagens de marcação",
+    "pagina": 44,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Tipos",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "World wide web (www)",
+    "pagina": 44,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Definição",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Mudanças no world wide web",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Registro e domínio",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.4",
+    "texto": "Hospedagem",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.5",
+    "texto": "Mercado de trabalho",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "3",
+    "texto": "Leiautes de tela",
+    "pagina": 44,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Definição",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Planejamento",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Wireframe",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "HTML - Hypertext Markup Language",
+    "pagina": 44,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Definição",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Validação de código pelo W3C",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Elementos da linguagem",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3.1",
+    "texto": "Html",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.2",
+    "texto": "Head",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.3",
+    "texto": "Title",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.4",
+    "texto": "Body e seus atributos",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.5",
+    "texto": "Metas",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.6",
+    "texto": "Tags",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.7",
+    "texto": "Comentários",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.4",
+    "texto": "Semântica dos elementos",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.5",
+    "texto": "Elementos para manipulação de textos",
+    "pagina": 44,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.5.1",
+    "texto": "Fonte",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.5.2",
+    "texto": "Estilos de formatação (b, strong, I, em, sub, sup)",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.5.3",
+    "texto": "Parágrafo",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.5.4",
+    "texto": "Elementos de cabeçalho (h1 até h6)",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.5.5",
+    "texto": "Quebra de linha",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.5.6",
+    "texto": "Alinhamentos",
+    "pagina": 44,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.6",
+    "texto": "Elementos de cores e imagens",
+    "pagina": 45,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.7",
+    "texto": "Formato de cores (hexadecimal, RGB)",
+    "pagina": 45,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.7.1",
+    "texto": "Psicologia das cores",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.7.2",
+    "texto": "Cores em elementos de texto",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.7.3",
+    "texto": "Cores em elementos de fundo (background)",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.7.4",
+    "texto": "Tipos de extensões para manipulação de imagens",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.7.5",
+    "texto": "Imagens como elemento da página e seus atributos",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.7.6",
+    "texto": "Imagens em elementos de fundo (background)",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.7.7",
+    "texto": "Vídeos",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8",
+    "texto": "Elementos de ancoras (links)",
+    "pagina": 45,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.8.1",
+    "texto": "Dentro de arquivos",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8.2",
+    "texto": "Entre arquivos",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8.3",
+    "texto": "Para páginas externas",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8.4",
+    "texto": "Para download de arquivos",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8.5",
+    "texto": "Formatação de links",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.9",
+    "texto": "Elementos de listas",
+    "pagina": 45,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.9.1",
+    "texto": "Não numeradas",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.9.2",
+    "texto": "Numeradas",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.9.3",
+    "texto": "De definição",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.9.4",
+    "texto": "Encadeadas",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.10",
+    "texto": "Elementos de tabulação",
+    "pagina": 45,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.10.1",
+    "texto": "Para criação de tabelas",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.10.2",
+    "texto": "Atributos da tabela (tamanhos, alinhamentos, espaçamentos, mesclagem)",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.10.3",
+    "texto": "Formatação de tabelas (cores e imagens)",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.10.4",
+    "texto": "Tabelas encadeadas",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.11",
+    "texto": "Elementos de entrada de dados (Formulários)",
+    "pagina": 45,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.11.1",
+    "texto": "Atributos do formulário (métodos, ações)",
+    "pagina": 45,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.11.2",
+    "texto": "Elementos de entrada de dados (text, textarea, select, radio, checkbox, button, file)",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.11.3",
+    "texto": "Elementos para formulários",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.11.4",
+    "texto": "Atributos para elementos de formulário",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.11.5",
+    "texto": "Validação de campos em formulário",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.11.6",
+    "texto": "Expressões regulares",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5",
+    "texto": "Estilização de páginas",
+    "pagina": 46,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Definição",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Semântica de programação W3C",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.3",
+    "texto": "Validação de código pelo W3C",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.4",
+    "texto": "Tipos de seletores",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.4.1",
+    "texto": "Classe",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.4.2",
+    "texto": "Identificação",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.4.3",
+    "texto": "Tag",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.4.4",
+    "texto": "Universal",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.4.5",
+    "texto": "Seletores compartilhados",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5",
+    "texto": "Formatação de elementos",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.5.1",
+    "texto": "Textos",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5.2",
+    "texto": "Imagens",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5.3",
+    "texto": "Listas",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5.4",
+    "texto": "Tabelas",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5.5",
+    "texto": "Ancoras (links)",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.6",
+    "texto": "Aplicação de estilos de menus e submenus",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.7",
+    "texto": "Box model",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.7.1",
+    "texto": "Margin",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.7.2",
+    "texto": "Border",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.7.3",
+    "texto": "Padding",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.7.4",
+    "texto": "Content",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.8",
+    "texto": "Diagramação de elemento (Div)",
+    "pagina": 46,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.8.1",
+    "texto": "Atributos de formatação e alinhamento",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.8.2",
+    "texto": "Posicionamento (static, relative, fixed e absolute, float, z-index, display)",
+    "pagina": 46,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.9",
+    "texto": "Pseudo classes",
+    "pagina": 47,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.10",
+    "texto": "Efeitos em elementos",
+    "pagina": 47,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.10.1",
+    "texto": "Transition",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.2",
+    "texto": "Animations",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.3",
+    "texto": "Rotate",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.4",
+    "texto": "Scale",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.5",
+    "texto": "Translate",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.6",
+    "texto": "Gradiente",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.7",
+    "texto": "Opacity",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.10.8",
+    "texto": "Border-radius",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.11",
+    "texto": "Imagens",
+    "pagina": 47,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.11.1",
+    "texto": "Ferramentas gráficas",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.11.2",
+    "texto": "Criação",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.11.3",
+    "texto": "Edição",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.11.4",
+    "texto": "Formatos",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.11.5",
+    "texto": "Vetorização",
+    "pagina": 47,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.11.6",
+    "texto": "SVG",
+    "pagina": 47,
+    "nivel": 3
+   }
+  ],
+  "recomendacoes": "Recomenda-se o uso de softwares específicos como: Visual Studio Code, Sublime, Brackts, Notepad++, entre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 47
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 47
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 47
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "ANDRADE, Sidnei da Silva. Criação e interfaces para web HTML5 e CSS3. São Paulo: SENAI- SP Editora, 2017.",
+    "pagina": 47
+   },
+   {
+    "texto": "SENAI, Serviço Nacional de Aprendizagem Industrial. Desenvolvimento Web. Brasília: SENAI/DN, 2012.",
+    "pagina": 47
+   },
+   {
+    "texto": "MANZANO, José Augusto N.G; TOLEDO, Suely Alves. Guia de orientação e desenvolvimento de sites: HTML, XHTML, CSS e JavaScript/JScritp. São Paulo: Érica, 2010",
+    "pagina": 47
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "Barbosa, R. L. (2020). Linguagem de marcação: Uma introdução. Novatec Editora.",
+    "pagina": 47
+   },
+   {
+    "texto": "Cunha, M. A., & Cintra, L. F. (2023). Nova gramática do português contemporâneo. Editora Saraiva.",
+    "pagina": 48
+   }
+  ],
+  "pagina_referencias": 47
+ },
+ {
+  "sigla": "BE",
+  "nome_maiusculo": "PROGRAMAÇÃO BACK-END",
+  "nome": "",
+  "modulo": "Módulo Específico I",
+  "carga_horaria": 225,
+  "pagina_inicial": 48,
+  "pagina_final": 51,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais que permitem desenvolver sistemas promovendo a interação de aplicação entre cliente e servidor e outros sistemas computacionais, realizando persistência de dados.",
+  "pagina_objetivo": 48,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Utilizar o paradigma da programação orientada a objetos",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Elaborar diagramas de classe",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Aplicar técnicas de código limpo (clean code)",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Identificar as características de programação back-end em ambiente web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Preparar o ambiente necessário ao desenvolvimento back-end para a plataforma web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Definir os elementos de entrada, processamento e saída para a programação da aplicação web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "7",
+    "texto": "Utilizar design patterns no desenvolvimento da aplicação web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "8",
+    "texto": "Definir os frameworks a serem utilizados no desenvolvimento da aplicação web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "9",
+    "texto": "Utilizar interações com base de dados para desenvolvimento de sistemas web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "10",
+    "texto": "Transferir arquivos entre cliente e servidor por meio da aplicação web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "11",
+    "texto": "Estabelecer envio de notificações entre cliente e servidor por meio de aplicação web",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "12",
+    "texto": "Desenvolver API (web services) para integração de dados entre plataformas",
+    "pagina": 48,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "13",
+    "texto": "Desenvolver sistemas web de acordo com as regras de negócio estabelecidas",
+    "pagina": 49,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "14",
+    "texto": "Publicar a aplicação web",
+    "pagina": 49,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 49,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 49,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 49,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 49,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Ambiente de desenvolvimento web",
+    "pagina": 48,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Histórico",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Características",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Ambiente de desenvolvimento",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4.1",
+    "texto": "Instalação e configuração",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.2",
+    "texto": "Recursos e interfaces",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.3",
+    "texto": "Gerenciamento de dependências",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2",
+    "texto": "Web Services",
+    "pagina": 48,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Definição",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "REST",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2.1",
+    "texto": "Recursos",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.2",
+    "texto": "Semântica da URL REST",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Padrão JSON",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3.1",
+    "texto": "Sintaxe básica",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.2",
+    "texto": "Tipos de dados",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.3",
+    "texto": "Formatação",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.3.4",
+    "texto": "Coleção de objetos JSON",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4",
+    "texto": "XML",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.4.1",
+    "texto": "Sintaxe básica",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.2",
+    "texto": "Tipos de dados",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.4.3",
+    "texto": "Formatação",
+    "pagina": 48,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Protocolo HTTP",
+    "pagina": 48,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Definição",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Métodos HTTP",
+    "pagina": 48,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2.1",
+    "texto": "GET",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.2.2",
+    "texto": "POST",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.2.3",
+    "texto": "PUT",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.2.4",
+    "texto": "DELETE",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.2.5",
+    "texto": "PATCH",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.2.6",
+    "texto": "OPTIONS",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Tipos de passagem de parâmetros",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3.1",
+    "texto": "Query parameters",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.3.2",
+    "texto": "Body parameters",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Cabeçalhos HTTP",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4.1",
+    "texto": "Host",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.2",
+    "texto": "Accept",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.3",
+    "texto": "User-Agent",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.4",
+    "texto": "Request Method",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.5",
+    "texto": "Accept-Language",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.6",
+    "texto": "Content-Type",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.7",
+    "texto": "application/json",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.8",
+    "texto": "Authorization",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Media Types",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5.1",
+    "texto": "application",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5.2",
+    "texto": "text",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5.3",
+    "texto": "video",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5.4",
+    "texto": "image",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5.5",
+    "texto": "vnd",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.6",
+    "texto": "Códigos de status",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.6.1",
+    "texto": "1XX - Informacionais",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.6.2",
+    "texto": "2XX - Códigos de sucesso",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.6.3",
+    "texto": "3XX - Redirecionamento",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.6.4",
+    "texto": "4XX - Erros originados no cliente",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.6.5",
+    "texto": "5XX - Erros originados no servidor",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "4",
+    "texto": "Programação orientada a objetos",
+    "pagina": 49,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Definição",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Pacotes",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Classes",
+    "pagina": 49,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3.1",
+    "texto": "Abstrata",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.2",
+    "texto": "Interna",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.3",
+    "texto": "Anônima",
+    "pagina": 49,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.4",
+    "texto": "Atributos",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.5",
+    "texto": "Métodos",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.3.6",
+    "texto": "Modificadores de acesso (encapsulamento)",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.4",
+    "texto": "Objetos",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.5",
+    "texto": "Interface",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.6",
+    "texto": "Polimorfismo",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.7",
+    "texto": "Enumerações",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.8",
+    "texto": "Relacionamentos de objetos",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.8.1",
+    "texto": "Herança",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8.2",
+    "texto": "Agregação",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.8.3",
+    "texto": "Composição",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "5",
+    "texto": "Documentação",
+    "pagina": 50,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Diagrama de classes",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Documentação de API",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2.1",
+    "texto": "Swagger",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.2.2",
+    "texto": "Postman",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.2.3",
+    "texto": "Insomnia",
+    "pagina": 50,
+    "nivel": 3
+   },
+   {
+    "codigo": "6",
+    "texto": "Padrão de desenvolvimento MVC",
+    "pagina": 50,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Definição",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Aplicabilidade",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.3",
+    "texto": "Design patterns",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "7",
+    "texto": "Frameworks",
+    "pagina": 50,
+    "nivel": 1
+   },
+   {
+    "codigo": "7.1",
+    "texto": "Definição",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.2",
+    "texto": "Modelos e tipos",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.3",
+    "texto": "Instalação e configuração",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.4",
+    "texto": "Criação de projetos utilizando framework",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8",
+    "texto": "Persistência de dados",
+    "pagina": 50,
+    "nivel": 1
+   },
+   {
+    "codigo": "8.1",
+    "texto": "Conexão com base de dados",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.2",
+    "texto": "CRUD",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.3",
+    "texto": "Transferência de arquivos locais para ambiente servidor",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.4",
+    "texto": "Geração de relatórios",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.5",
+    "texto": "Manipulação de dados utilizando XML",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.6",
+    "texto": "Manipulação de dados utilizando JSON",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.7",
+    "texto": "Banco de dados de memória",
+    "pagina": 50,
+    "nivel": 2
+   },
+   {
+    "codigo": "8.8",
+    "texto": "Versionamento do banco de dados",
+    "pagina": 51,
+    "nivel": 2
+   },
+   {
+    "codigo": "9",
+    "texto": "Publicação da aplicação desenvolvida",
+    "pagina": 51,
+    "nivel": 1
+   }
+  ],
+  "recomendacoes": "Recomenda-se ao professor a utilização das seguintes especificações para programação: Linguagens de programação back-end, como Python, Java, JavaScript, PHP e Ruby. Frameworks back-end, como Django, Laravel, Spring Boot e Rails. Bancos de dados, como MySQL, PostgreSQL, MongoDB e DynamoDB. APIs, como REST e SOAP. Segurança web, como autenticação, autorização e criptografia. Recomenda-se o uso de softwares específicos como: Visual Studio Code, Sublime, Brackts, Notepad++, Eclipse, entre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 51
+   },
+   {
+    "texto": "Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno)",
+    "pagina": 51
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 51
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 51
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "ALVES, W. P. Programação orientada a objetos com Java 8. São Paulo: SENAI-SP Editora, 2017.",
+    "pagina": 51
+   },
+   {
+    "texto": "ARAUJO, Kleitor F. C. Java EE 5: Guia Prático: Scriptlets, Servlets e JavaBeans. São Paulo: Érica, 2007.",
+    "pagina": 51
+   },
+   {
+    "texto": "OLIVIERO, Carlos A. J. Faça um site: PHP 5.2 com MySQL 5.0: Comércio Eletrônico. São Paulo: Érica, 2010.",
+    "pagina": 51
+   },
+   {
+    "texto": "SANCHES, Fabrício; ALTHMANN, Fábio. Desenvolvimento web com ASP.NET MVC. São Paulo: Editora Casa do Código, 2013.",
+    "pagina": 51
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "SALVADOR, Fábio B. Programando em PHP: Integração com MySQL. São Paulo: Editora Viena, 2012.",
+    "pagina": 51
+   },
+   {
+    "texto": "ALVES, William Pereira. Java para WEB: Desenvolvimento de Aplicações. São Paulo: Érica, 2015.",
+    "pagina": 51
+   },
+   {
+    "texto": "NIEDERAUER, Juliano. Desenvolvendo Websites com PHP. São Paulo: Novatec, 2011.",
+    "pagina": 51
+   },
+   {
+    "texto": "ALVES, Wesley Machado. Microsoft ASP: Recursos, Técnicas de Programação e Acesso a Dados. São Paulo: Érica, 2000.",
+    "pagina": 51
+   }
+  ],
+  "pagina_referencias": 51
+ },
+ {
+  "sigla": "FE",
+  "nome_maiusculo": "PROGRAMAÇÃO FRONT-END",
+  "nome": "",
+  "modulo": "Módulo Específico I",
+  "carga_horaria": 150,
+  "pagina_inicial": 52,
+  "pagina_final": 54,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais que permitem desenvolver interfaces web, otimizando a interação com o usuário.",
+  "pagina_objetivo": 52,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Utilizar semântica de linguagem de marcação conforme normas",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Elaborar formulários de página web",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Utilizar ferramentas gráficas para interface web e mobile",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Adequar a interface web para diferentes dispositivos de acesso",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Desenvolver interfaces web interativas com linguagem de programação",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Aplicar técnicas de estilização de páginas web",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "7",
+    "texto": "Desenvolver interfaces web utilizando frameworks",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "8",
+    "texto": "Desenvolver interfaces web consumindo API",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "9",
+    "texto": "Diferenciar os aspectos de aplicabilidade entre as experiências do usuário (UX) e a interface do usuário (UI)",
+    "pagina": 52,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 52,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 52,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 52,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 52,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "JavaScript",
+    "pagina": 52,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Operadores",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.1.1",
+    "texto": "Aritméticos",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.1.2",
+    "texto": "Relacionais",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.1.3",
+    "texto": "Lógicos",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Funções",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2.1",
+    "texto": "Data e hora",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.2",
+    "texto": "Matemáticas",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.3",
+    "texto": "String",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3",
+    "texto": "DOM (Document Object Model)",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3.1",
+    "texto": "Seleção de elementos",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.2",
+    "texto": "Manipulação de elementos",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Orientação a Objetos (OO)",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4.1",
+    "texto": "Definição",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.2",
+    "texto": "Classes",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.3",
+    "texto": "Atributos",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.4",
+    "texto": "Funções Internas",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5",
+    "texto": "API",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.5.1",
+    "texto": "Drag and drop",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5.2",
+    "texto": "Câmera",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5.3",
+    "texto": "Geolocation",
+    "pagina": 52,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.6",
+    "texto": "Canvas",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.7",
+    "texto": "Requisições assíncronas",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.8",
+    "texto": "Web storage",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.9",
+    "texto": "Webpack",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "Design Responsivo",
+    "pagina": 52,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Definição",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Aplicação",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.3",
+    "texto": "Media Queries",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "3",
+    "texto": "Frameworks",
+    "pagina": 52,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Definição",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Tipos",
+    "pagina": 52,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Instalação e configuração",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Bibliotecas de estilos",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Funcionalidades",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.6",
+    "texto": "Ciclos de vida",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.7",
+    "texto": "Aplicação",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "Acessibilidade",
+    "pagina": 53,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Definição",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Recursos",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Categorias",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.4",
+    "texto": "Accessible Rich Internet Aplications (ARIA)",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Web Apps",
+    "pagina": 53,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Service worker",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Cache API",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.3",
+    "texto": "Push notifications",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.4",
+    "texto": "Background sync",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.5",
+    "texto": "Carregamento da página",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.5.1",
+    "texto": "Preload",
+    "pagina": 53,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5.2",
+    "texto": "Prefetch",
+    "pagina": 53,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.5.3",
+    "texto": "Dns-prefetch",
+    "pagina": 53,
+    "nivel": 3
+   },
+   {
+    "codigo": "6",
+    "texto": "User experience (UX) design",
+    "pagina": 53,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Definição",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Aplicação",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.3",
+    "texto": "Diagramas",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.4",
+    "texto": "Fluxos",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "7",
+    "texto": "User Interface (UI) design",
+    "pagina": 53,
+    "nivel": 1
+   },
+   {
+    "codigo": "7.1",
+    "texto": "Definição",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.2",
+    "texto": "Aplicação",
+    "pagina": 53,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.3",
+    "texto": "Usabilidade",
+    "pagina": 53,
+    "nivel": 2
+   }
+  ],
+  "recomendacoes": "Recomenda-se o uso de softwares específicos como: Visual Studio Code, Sublime, Brackts, Notepad++, entre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 53
+   },
+   {
+    "texto": "Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno)",
+    "pagina": 53
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 54
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 54
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "OLIVIERO, C. A. J. Faça um site JavaScript: Orientado por objeto. São Paulo: Érica, 2001.",
+    "pagina": 54
+   },
+   {
+    "texto": "FILHO, Almir; LUNA, Bernard; GONDIM, Caio; MARQUES, Diego Eis; SHIOTA, Eudardo; KEPPELEN, Giovanni; REAL, Luiz Corte; GOMES, Jaydson; FERRAZ, Reinaldo; LOPES, Sérgio. Coletânea Front-end. São Paulo: Editora Casa do Códido, 2014.",
+    "pagina": 54
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "BALDUINO, Plinio. Dominando JavaScript com jQuery. São Paulo: Editora Casa do Código, 2014.",
+    "pagina": 54
+   },
+   {
+    "texto": "EIS, Diego. Guia Front-End. São Paulo: Editora Casa do Código, 2014.",
+    "pagina": 54
+   },
+   {
+    "texto": "LOPES, Sérgio; MAZZA, Lucas.ZEMEL, Tarcio. Guia Front-End. São Paulo: Editora Casa do Código, 2014.",
+    "pagina": 54
+   },
+   {
+    "texto": "PUREWALL, Semmy. Aprendendo a desenvolver aplicações Web. São Paulo: Novatec, 2014.",
+    "pagina": 54
+   }
+  ],
+  "pagina_referencias": 54
+ },
+ {
+  "sigla": "MOB",
+  "nome_maiusculo": "PROGRAMAÇÃO PARA DISPOSITIVOS MÓVEIS",
+  "nome": "",
+  "modulo": "Módulo Específico I",
+  "carga_horaria": 120,
+  "pagina_inicial": 55,
+  "pagina_final": 57,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais que permitem criar aplicativos para dispositivos móveis e fazer sua integração com outras plataformas.",
+  "pagina_objetivo": 55,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar as características de programação de dispositivos móveis",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Preparar o ambiente necessário ao desenvolvimento do sistema para a plataforma mobile",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Interpretar os requisitos do sistema, tendo em vista a elaboração dos componentes em ambiente mobile",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Definir os elementos de entrada, processamento e saída para a codificação das funcionalidades mobile",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Projetar interfaces para dispositivos móveis",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Implementar o código respeitando as características da linguagem na plataforma mobile",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "7",
+    "texto": "Persistir dados em dispositivos móveis",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "8",
+    "texto": "Realizar a integração de dispositivos móveis aos serviços web",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "9",
+    "texto": "Realizar os testes unitários nos componentes do sistema mobile",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "10",
+    "texto": "Publicar aplicativos para a plataforma mobile",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "11",
+    "texto": "Utilizar os elementos da programação orientada a objetos em aplicações para dispositivos móveis",
+    "pagina": 55,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 55,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 55,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 55,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 55,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Dispositivos móveis",
+    "pagina": 55,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Histórico",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Características",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Arquitetura",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.5",
+    "texto": "Ambiente de desenvolvimento",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.5.1",
+    "texto": "Instalação e configuração",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5.2",
+    "texto": "Gerenciamento de dependências",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.5.3",
+    "texto": "Recursos e interfaces",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2",
+    "texto": "Criação de interface",
+    "pagina": 55,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Leiaute de tela",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.1.1",
+    "texto": "Estrutura",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.2",
+    "texto": "Tipos",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.3",
+    "texto": "Gerenciadores",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.4",
+    "texto": "Componentes de tela",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.5",
+    "texto": "Menu",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.6",
+    "texto": "Diálogos",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.7",
+    "texto": "Barra de ação",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Controle dos elementos de tela",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2.1",
+    "texto": "Tratamento de eventos e exceções",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.2",
+    "texto": "Manipulação de listas na interface",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.3",
+    "texto": "Entrada, processamento e saída de dados",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.4",
+    "texto": "Navegação entre telas",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.5",
+    "texto": "Passagem de parâmetros entre telas",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.6",
+    "texto": "Tratamento gestual",
+    "pagina": 55,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Recursos de hardware",
+    "pagina": 55,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Bluetooth",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "GPS",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Wifi",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Acelerômetro",
+    "pagina": 55,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Multimídia",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5.1",
+    "texto": "Áudio",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5.2",
+    "texto": "Câmera",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "4",
+    "texto": "APIs",
+    "pagina": 56,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Mapa e localização",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Push notification",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Persistência de dados em dispositivos móveis",
+    "pagina": 56,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Armazenamento",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.1.1",
+    "texto": "Interno",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.1.2",
+    "texto": "Externo",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Banco de dados interno",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "6",
+    "texto": "Consumo de RESTfull web service",
+    "pagina": 56,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Envio de requisições",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.1.1",
+    "texto": "GET",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.1.2",
+    "texto": "POST",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.1.3",
+    "texto": "PUT",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.1.4",
+    "texto": "DELETE",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Manipulação de dados",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2.1",
+    "texto": "JSON",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.2",
+    "texto": "XML",
+    "pagina": 56,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.3",
+    "texto": "Requisições assíncronas",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "7",
+    "texto": "Publicação do aplicativo",
+    "pagina": 56,
+    "nivel": 1
+   },
+   {
+    "codigo": "7.1",
+    "texto": "Compilação",
+    "pagina": 56,
+    "nivel": 2
+   },
+   {
+    "codigo": "7.2",
+    "texto": "Distribuição",
+    "pagina": 56,
+    "nivel": 2
+   }
+  ],
+  "recomendacoes": "Recomenda-se o uso de softwares específicos como: Android Studio, Visual Studio, IntelliJ, Unity entre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 56
+   },
+   {
+    "texto": "Laboratório de Desenvolvimento Web e Mobile(um workstation por aluno)",
+    "pagina": 56
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 56
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 56
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "BORGES, Junir, N.P. Aplicativos móveis: aplicativos para dispositivos móveis usando C#.Net com a ferramenta Visual Studio.net e MySQL e SQL Sever. Rio de Janeiro: Ciência Moderna, 2005.",
+    "pagina": 57
+   },
+   {
+    "texto": "DEITEL, H.M.; DEITEL, P.J. Java: como programar. São Paulo: Bookman, 2010.",
+    "pagina": 57
+   },
+   {
+    "texto": "LECHETA, Ricardo R. Google Android: aprenda a criar aplicações para dispositivos móveis com Android SDK. São Paulo: Novatec, 2010.",
+    "pagina": 57
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "MORIMOTO, C. E. Smartphones: Guia prático. Porto Alegre: Sul Editora, 2009.",
+    "pagina": 57
+   },
+   {
+    "texto": "PERUCIA, A. S. Desenvolvimento de jogos eletrônicos: teoria e prática. São Paulo, Novatec, 2007.",
+    "pagina": 57
+   },
+   {
+    "texto": "LECHETA, Ricardo R. Android Essencial. São Paulo: Novatec, 2016.",
+    "pagina": 57
+   }
+  ],
+  "pagina_referencias": 56
+ },
+ {
+  "sigla": "IOT",
+  "nome_maiusculo": "INTERNET DAS COISAS",
+  "nome": "",
+  "modulo": "Módulo Específico I",
+  "carga_horaria": 75,
+  "pagina_inicial": 58,
+  "pagina_final": 60,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais necessárias à implementação de soluções com tecnologias de IoT para a integração de sistemas, por meio de sensores, atuadores e aplicações de interfaces gráficas.",
+  "pagina_objetivo": 58,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Identificar as diferenças entre as aplicações do IoT e IIoT",
+    "pagina": 58,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Identificar os tipos de hardwares e soluções disponíveis",
+    "pagina": 58,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Configurar ambientes de desenvolvimento",
+    "pagina": 58,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Implementar protocolos de comunicação",
+    "pagina": 58,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Integrar a automação em plataforma na nuvem",
+    "pagina": 58,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Conectar as aplicações gráficas",
+    "pagina": 58,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 58,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 58,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 58,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 58,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Automação em IoT",
+    "pagina": 58,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Residencial",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Pessoal",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Industriais",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Aplicações",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "Requisitos para Instalação",
+    "pagina": 58,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Hardware",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.1.1",
+    "texto": "Conectividade",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.2",
+    "texto": "Periféricos",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Sensores e Atuadores",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2.1",
+    "texto": "Interfaces de I/O",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.2",
+    "texto": "Analógica",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Ambiente de desenvolvimento",
+    "pagina": 58,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "IDE (Integrated Development Enviroment)",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.1.1",
+    "texto": "Tipos",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.1.2",
+    "texto": "Seleção",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Configuração",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "4",
+    "texto": "Protocolos de comunicação",
+    "pagina": 58,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Message Queuing Telemetry Transport (MQTT)",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Hypertext Transfer Protocol (HTTP)",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.3",
+    "texto": "Bluetooth e Bluetooth Low Energy (BLE)",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.4",
+    "texto": "Zigbee",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.5",
+    "texto": "LoRaWAN",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.6",
+    "texto": "NB-IoT (Narrowband IoT) e LTE-M",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "5",
+    "texto": "Preparação de dispositivo IoT",
+    "pagina": 58,
+    "nivel": 1
+   },
+   {
+    "codigo": "5.1",
+    "texto": "Conexão com a nuvem",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.2",
+    "texto": "Envio de dados",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.3",
+    "texto": "Configuração",
+    "pagina": 58,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.3.1",
+    "texto": "Regras",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.3.2",
+    "texto": "Lógica",
+    "pagina": 58,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.4",
+    "texto": "Resultados",
+    "pagina": 59,
+    "nivel": 2
+   },
+   {
+    "codigo": "5.4.1",
+    "texto": "Visualização",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "5.4.2",
+    "texto": "Controle",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6",
+    "texto": "Interfaces com elementos visuais interativos",
+    "pagina": 59,
+    "nivel": 1
+   },
+   {
+    "codigo": "6.1",
+    "texto": "Linguagens",
+    "pagina": 59,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.1.1",
+    "texto": "HTML",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.1.2",
+    "texto": "CSS",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.1.3",
+    "texto": "JavaScript",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2",
+    "texto": "Aplicações",
+    "pagina": 59,
+    "nivel": 2
+   },
+   {
+    "codigo": "6.2.1",
+    "texto": "Visualização de Dados",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.2",
+    "texto": "Interatividade",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.3",
+    "texto": "Testes",
+    "pagina": 59,
+    "nivel": 3
+   },
+   {
+    "codigo": "6.2.4",
+    "texto": "Feedbacks",
+    "pagina": 59,
+    "nivel": 3
+   }
+  ],
+  "recomendacoes": "Recomenda-se a utilização dos dispositivos abaixo: Arduino Raspberry Pi ESP8266 e ESP32 Kit com sensores e atuadores Para configurar o hardware, recomenda-se: Arduino IDE PlatformIO Thonny Visual Studio Code (VS Code) MicroPython IDE Para desenvolvimento do sistema, recomenda-se as seguintes linguagens de programação: C e C++ Python Node.js Lua",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 59
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 60
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 60
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "Bahga, A., & Madisetti, V. (2014). Internet of Things: A Hands-On Approach. VPT.",
+    "pagina": 60
+   },
+   {
+    "texto": "Lea, P., & Moffat, V. (2018). Internet of Things for Architects: Architecting IoT solutions by implementing sensors, communication infrastructure, edge computing, analytics, and security. Packt Publishing.",
+    "pagina": 60
+   },
+   {
+    "texto": "Hanes, D., Salgueiro, G., & Grossetete, P. (2017). IoT Fundamentals: Networking Technologies, Protocols, and Use Cases for the Internet of Things. Cisco Press.",
+    "pagina": 60
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "Javed, A. (2016). Building Arduino Projects for the Internet of Things: Experiments with Real- World Applications. Apress.",
+    "pagina": 60
+   },
+   {
+    "texto": "Rowland, C., Goodman, E., Charlier, M., Light, A., & Lui, A. (2015). Designing Connected Products: UX for the Consumer Internet of Things. O'Reilly Media.",
+    "pagina": 60
+   },
+   {
+    "texto": "Moeller, J. (2018). Practical Internet of Things for Beginners: Design, Deploy, and Secure Your IoT Projects. CreateSpace Independent Publishing Platform.",
+    "pagina": 60
+   },
+   {
+    "texto": "Kranz, M. (2016). Building the Internet of Things: Implement New Business Models, Disrupt Competitors, Transform Your Industry. Wiley.",
+    "pagina": 60
+   },
+   {
+    "texto": "Schwartz, M. (2016). Internet of Things with ESP8266: Build Exciting Internet of Things Projects Using the ESP8266 Wi-Fi Chip. CreateSpace Independent Publishing Platform",
+    "pagina": 60
+   }
+  ],
+  "pagina_referencias": 60
+ },
+ {
+  "sigla": "TST",
+  "nome_maiusculo": "TESTE DE SOFTWARE",
+  "nome": "",
+  "modulo": "Módulo Específico II",
+  "carga_horaria": 45,
+  "pagina_inicial": 61,
+  "pagina_final": 62,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais que permitem aplicar testes para assegurar o atendimento dos requisitos funcionais e não funcionais da aplicação.",
+  "pagina_objetivo": 61,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Definir as técnicas de testes a serem utilizadas no roteiro de testes do sistema",
+    "pagina": 61,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Elaborar cenários de testes, considerando os pontos do sistema a serem testados e as técnicas definidas",
+    "pagina": 61,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Configurar o ambiente de teste de acordo com o cenário elaborado",
+    "pagina": 61,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Executar os testes de acordo com o cenário elaborado",
+    "pagina": 61,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Validar os cenários estabelecidos de acordo com os resultados de testes",
+    "pagina": 61,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Elaborar relatório dos resultados da validação do software",
+    "pagina": 61,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 61,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 61,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 61,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 61,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Testes",
+    "pagina": 61,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Tipos",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2.1",
+    "texto": "Funcionais",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.2.2",
+    "texto": "Não funcionais",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Níveis",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3.1",
+    "texto": "Unitário",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.2",
+    "texto": "De integração",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.3",
+    "texto": "De sistema",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.3.4",
+    "texto": "De aceitação",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4",
+    "texto": "Técnicas",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.4.1",
+    "texto": "Regressão",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.2",
+    "texto": "Estresse",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.3",
+    "texto": "Recuperação",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.4",
+    "texto": "Performance",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.5",
+    "texto": "Segurança",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "1.4.6",
+    "texto": "Paralelo",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "2",
+    "texto": "Planejamento de testes",
+    "pagina": 61,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Análise de risco",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Plano de teste",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "3",
+    "texto": "Execução de testes",
+    "pagina": 61,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Configuração do ambiente de teste",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Equipe de testes",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Casos de teste",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Ferramentas",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4.1",
+    "texto": "Gestão de teste",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.4.2",
+    "texto": "Gestão de defeitos",
+    "pagina": 61,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Relatório de teste",
+    "pagina": 61,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.6",
+    "texto": "Normalização",
+    "pagina": 61,
+    "nivel": 2
+   }
+  ],
+  "recomendacoes": "Recomenda-se o uso de softwares específicos como: Selenium, Ranorex Studio, TesteComplete, Appium, JUnit, Pytest, Cypress, TestNG, entre outros.",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 62
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 62
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 62
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "RIOS, Emerson; BASTOS, Anderson; CRISTALLI, Ricardo; MOREIRA, Trayahú. Base de conhecimento em teste de software. São Paulo: Martins Fontes, 2012.",
+    "pagina": 62
+   },
+   {
+    "texto": "CRISTALLI, Ricardo. et al. Gerenciando projetos de teste de software. Rio de Janeiro: Imagem Art Studio, 2011.",
+    "pagina": 62
+   },
+   {
+    "texto": "MOLINARI, L. Testes de software: Produzindo sistemas melhores e mais confiáveis. São Paulo, Érica, 2008.",
+    "pagina": 62
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "KOSCIANSKI, André; SOARES, Michel dos Santos. Qualidade de software. São Paulo: Novatec, 2007.",
+    "pagina": 62
+   },
+   {
+    "texto": "ANICHE, Mauricio. Teste driven development. São Paulo: Editora Casa do Código, 2014.",
+    "pagina": 62
+   },
+   {
+    "texto": "MOLINARI, Leonardo. Testes de software - Produzindo sistemas melhores e mais confiáveis. São Paulo: Editora Erica, 2003.",
+    "pagina": 62
+   }
+  ],
+  "pagina_referencias": 62
+ },
+ {
+  "sigla": "PRJ",
+  "nome_maiusculo": "PROJETOS DE SOFTWARE",
+  "nome": "",
+  "modulo": "Módulo Específico II",
+  "carga_horaria": 135,
+  "pagina_inicial": 63,
+  "pagina_final": 64,
+  "objetivo": "Desenvolver capacidades técnicas e socioemocionais para a elaboração de soluções em software utilizando as ferramentas e metodologias de projeto.",
+  "pagina_objetivo": 63,
+  "capacidades": [
+   {
+    "numero": "1",
+    "texto": "Definir a sequência das atividades para desenvolvimento dos componentes, de acordo com os requisitos do sistema",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "2",
+    "texto": "Definir a infraestrutura física a ser utilizada no desenvolvimento dos componentes",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "3",
+    "texto": "Projetar os componentes do sistema considerando as plataformas computacionais",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "4",
+    "texto": "Definir os recursos humanos e materiais para o desenvolvimento dos componentes",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "5",
+    "texto": "Elaborar cronograma das etapas sequenciadas do desenvolvimento dos componentes, considerando a integração com outros profissionais envolvidos no projeto",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "6",
+    "texto": "Definir o custo estimado para o desenvolvimento dos componentes",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "7",
+    "texto": "Definir os softwares a serem utilizados no desenvolvimento do sistema",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "8",
+    "texto": "Definir as dependências de software considerando os componentes do sistema, para a sua implantação",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "9",
+    "texto": "Elaborar documentação técnica do sistema",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "10",
+    "texto": "Implementar as funcionalidades de acordo com os requisitos definidos",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "11",
+    "texto": "Pesquisar em diversas fontes de informação tendo em vista as melhores práticas de mercado considerando, inclusive, a performance e a qualidade de software",
+    "pagina": 63,
+    "tipo": "Técnica"
+   },
+   {
+    "numero": "1",
+    "texto": "Demonstrar autogestão",
+    "pagina": 63,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "2",
+    "texto": "Demonstrar pensamento analítico",
+    "pagina": 63,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "3",
+    "texto": "Demonstrar inteligência emocional",
+    "pagina": 63,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "4",
+    "texto": "Demonstrar autonomia",
+    "pagina": 64,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "5",
+    "texto": "Demonstrar resiliência emocional",
+    "pagina": 64,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "6",
+    "texto": "Trabalhar em equipe",
+    "pagina": 64,
+    "tipo": "Socioemocional"
+   },
+   {
+    "numero": "7",
+    "texto": "Demonstrar criatividade e inovação",
+    "pagina": 64,
+    "tipo": "Socioemocional"
+   }
+  ],
+  "conhecimentos": [
+   {
+    "codigo": "1",
+    "texto": "Qualidade de software",
+    "pagina": 63,
+    "nivel": 1
+   },
+   {
+    "codigo": "1.1",
+    "texto": "Definição",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.2",
+    "texto": "Ferramentas",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "1.3",
+    "texto": "Processos de trabalho",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "2",
+    "texto": "Metodologias de desenvolvimento",
+    "pagina": 63,
+    "nivel": 1
+   },
+   {
+    "codigo": "2.1",
+    "texto": "Clássicas",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.1.1",
+    "texto": "Definição",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.2",
+    "texto": "Características",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.3",
+    "texto": "Aplicabilidade",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.1.4",
+    "texto": "Fases de desenvolvimento",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2",
+    "texto": "Ágeis",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "2.2.1",
+    "texto": "Aplicabilidade",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "2.2.2",
+    "texto": "Fases de desenvolvimento",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "3",
+    "texto": "Metodologia de gerenciamento de projeto",
+    "pagina": 63,
+    "nivel": 1
+   },
+   {
+    "codigo": "3.1",
+    "texto": "Escopo",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.2",
+    "texto": "Revisão dos objetivos",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.3",
+    "texto": "Análise de riscos",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.4",
+    "texto": "Cronograma",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.5",
+    "texto": "Recursos",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.6",
+    "texto": "Custos",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.7",
+    "texto": "Documentação",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.8",
+    "texto": "Avaliação do projeto",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "3.8.1",
+    "texto": "Análise do projeto",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "3.8.2",
+    "texto": "Documentação de avaliação",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "4",
+    "texto": "Apresentação do projeto",
+    "pagina": 63,
+    "nivel": 1
+   },
+   {
+    "codigo": "4.1",
+    "texto": "Definição dos recursos necessários",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2",
+    "texto": "Definição da programação",
+    "pagina": 63,
+    "nivel": 2
+   },
+   {
+    "codigo": "4.2.1",
+    "texto": "Tempo",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.2.2",
+    "texto": "Local",
+    "pagina": 63,
+    "nivel": 3
+   },
+   {
+    "codigo": "4.2.3",
+    "texto": "Público (participantes)",
+    "pagina": 63,
+    "nivel": 3
+   }
+  ],
+  "recomendacoes": "",
+  "ambiente": [
+   {
+    "texto": "Laboratório de Desenvolvimento de Sistemas (com um computador/notebook por aluno) preferencialmente distribuído em ilhas ou Sala de aula com notebooks para cada aluno",
+    "pagina": 64
+   },
+   {
+    "texto": "Laboratório de Desenvolvimento Web e Mobile (um workstation por aluno)",
+    "pagina": 64
+   },
+   {
+    "texto": "Ambiente colaborativo - Coworking",
+    "pagina": 64
+   },
+   {
+    "texto": "Espaço maker",
+    "pagina": 64
+   },
+   {
+    "texto": "Biblioteca",
+    "pagina": 64
+   }
+  ],
+  "ref_basicas": [
+   {
+    "texto": "MACHADO, F. N. R. Análise e gestão de requisitos de software: Onde nascem os sistemas. São Paulo: Érica, 2014.",
+    "pagina": 64
+   },
+   {
+    "texto": "OLIVEIRA, J. F. Metodologia para desenvolvimento de projetos de sistemas: Guia prático. São Paulo: Editora Érica Ltda., 2003.",
+    "pagina": 64
+   },
+   {
+    "texto": "TONSIG, S. L. Engenharia de software: Análise e projeto de sistemas. Rio de Janeiro: Ciência Moderna Ltda., 2013",
+    "pagina": 64
+   }
+  ],
+  "ref_complementares": [
+   {
+    "texto": "GUEDES, Gilleanes T.A. UML 2 - Uma abordagem prática. São Paulo: Novatec, 2011.",
+    "pagina": 64
+   },
+   {
+    "texto": "PMI, Project Management Institute. Um guia do conhecimento em gerenciamento de projetos (Guia PMBOK). São Paulo: Saraiva, 2014.",
+    "pagina": 64
+   }
+  ],
+  "pagina_referencias": 64
+ }
+]

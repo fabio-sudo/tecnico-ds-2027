@@ -1,0 +1,104 @@
+/// Uma UC
+table DimUnidadeCurricular
+	lineageTag: 1f9daf76-8faf-5d96-8d06-d75c657a7132
+
+	column IdUC
+		dataType: string
+		lineageTag: f13e8b51-cf8f-5688-b399-ed742feb4f86
+		summarizeBy: none
+		sourceColumn: IdUC
+		sortByColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ordem
+		dataType: int64
+		formatString: 0
+		lineageTag: ef47aac6-8c93-5a48-a1fc-859f1e5d6064
+		summarizeBy: none
+		sourceColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnidadeCurricular
+		dataType: string
+		lineageTag: c6b57c4b-99ef-5c6c-8a97-4b75915504cb
+		summarizeBy: none
+		sourceColumn: UnidadeCurricular
+		sortByColumn: Ordem
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdModulo
+		dataType: string
+		lineageTag: 2523ce82-f171-5be5-8c15-7ad7aea29fd0
+		summarizeBy: none
+		sourceColumn: IdModulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column CargaHoraria
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: ea4caa37-cf04-59c5-a871-c9589549b39e
+		summarizeBy: sum
+		sourceColumn: CargaHoraria
+
+		annotation SummarizationSetBy = Automatic
+
+	column PaginaInicial
+		dataType: int64
+		formatString: 0
+		lineageTag: 330656a6-41ad-5a9e-b11e-c408360e3cee
+		summarizeBy: none
+		sourceColumn: PaginaInicial
+
+		annotation SummarizationSetBy = Automatic
+
+	column PaginaFinal
+		dataType: int64
+		formatString: 0
+		lineageTag: 6d56175e-196c-59a0-b038-8ce7fbac175a
+		summarizeBy: none
+		sourceColumn: PaginaFinal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Objetivo
+		dataType: string
+		lineageTag: 6efe7d85-5b81-5665-a3c0-8513853432a1
+		summarizeBy: none
+		sourceColumn: Objetivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pasta
+		dataType: string
+		lineageTag: 60469a74-2355-5a34-b1ce-fc6d8b4430fe
+		summarizeBy: none
+		sourceColumn: Pasta
+
+		annotation SummarizationSetBy = Automatic
+
+	column StatusPlanoEnsino
+		dataType: string
+		lineageTag: 4794fbe6-1088-5595-8e6b-8d785ac9695b
+		summarizeBy: none
+		sourceColumn: StatusPlanoEnsino
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimUnidadeCurricular = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				let
+				    Fonte = fnTabelaBase("tbDimUnidadeCurricular"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"IdUC", type text}, {"Ordem", Int64.Type}, {"UnidadeCurricular", type text}, {"IdModulo", type text}, {"CargaHoraria", type number}, {"PaginaInicial", Int64.Type}, {"PaginaFinal", Int64.Type}, {"Objetivo", type text}, {"Pasta", type text}, {"StatusPlanoEnsino", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [IdUC] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

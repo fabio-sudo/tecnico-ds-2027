@@ -1,0 +1,31 @@
+# Repositório local do planejamento do Técnico em Desenvolvimento de Sistemas 2027 (sem servidor remoto).
+# Explicação de cada item no LEIA-ME.md da raiz, seção "O que fica fora do repositório".
+
+# Gerados ou reinstaláveis
+_fontes/node_modules/
+_fontes/build/
+__pycache__/
+*.pyc
+
+# Documentos oficiais do SENAI: ficam só nas pastas, fora do repositório
+/*.pdf
+/*.PDF
+Planejamento_Tecnico_DS/00_Documentos_Oficiais/*.pdf
+Planejamento_Tecnico_DS/00_Documentos_Oficiais/*.PDF
+
+# Repositórios Git prontos que vão para os alunos na Aula 5 (o Git não guarda um repositório dentro de outro).
+# São recriados iguais, com os mesmos commits, por _fontes/codigo_a005.py (autor e datas fixos).
+Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/Codigo_Fonte/AT04_RepositorioDoColega/
+Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/Codigo_Fonte/Exemplo_PlacarFutsal/
+Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/Material_do_Docente/Gabaritos/Codigo/TreinoGit_FichaJogador_concluido/
+
+# Demonstração anterior ao briefing, que já é um repositório Git próprio
+_fontes/demo/
+
+# Temporários do Office, do Windows e do Visual Studio
+~$*
+desktop.ini
+Thumbs.db
+.vs/
+bin/
+obj/

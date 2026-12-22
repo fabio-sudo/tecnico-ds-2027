@@ -1,0 +1,66 @@
+/// Uma informação pendente
+table Pendencias
+	lineageTag: 1366f3eb-2952-52fc-ba42-f8ca0c3316ae
+
+	column Id
+		dataType: string
+		lineageTag: 13e7f18c-26de-5cd1-ba93-2a0f870cf8b5
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Informacao
+		dataType: string
+		lineageTag: 9d9d13b2-ba78-5439-8397-43101affb9d9
+		summarizeBy: none
+		sourceColumn: Informacao
+
+		annotation SummarizationSetBy = Automatic
+
+	column NecessariaPara
+		dataType: string
+		lineageTag: bb6b3fd4-d139-5ddf-89db-890a671ad5b5
+		summarizeBy: none
+		sourceColumn: NecessariaPara
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuemFornece
+		dataType: string
+		lineageTag: 5df1777b-dc92-5474-9beb-d1169e9f5b14
+		summarizeBy: none
+		sourceColumn: QuemFornece
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImpactoSeFaltar
+		dataType: string
+		lineageTag: f4355f67-6018-5b46-baf8-3c3a51a3510c
+		summarizeBy: none
+		sourceColumn: ImpactoSeFaltar
+
+		annotation SummarizationSetBy = Automatic
+
+	column Situacao
+		dataType: string
+		lineageTag: 0077392c-407d-5063-bd4c-efd4c7c8645c
+		summarizeBy: none
+		sourceColumn: Situacao
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Pendencias = m
+		mode: import
+		queryGroup: Referencia
+		source =
+				let
+				    Fonte = fnTabelaBase("tbPendencias"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"Id", type text}, {"Informacao", type text}, {"NecessariaPara", type text}, {"QuemFornece", type text}, {"ImpactoSeFaltar", type text}, {"Situacao", type text}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [Id] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

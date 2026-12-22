@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "35496137308403dddeb4",
+  "position": {
+    "x": 196,
+    "y": 468,
+    "z": 10000,
+    "height": 240,
+    "width": 528,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimConhecimento"
+                    }
+                  },
+                  "Property": "IdConhecimento"
+                }
+              },
+              "queryRef": "DimConhecimento.IdConhecimento",
+              "nativeQueryRef": "IdConhecimento",
+              "displayName": "Id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimConhecimento"
+                    }
+                  },
+                  "Property": "Conhecimento"
+                }
+              },
+              "queryRef": "DimConhecimento.Conhecimento",
+              "nativeQueryRef": "Conhecimento",
+              "displayName": "Conhecimento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Vínculo Conhecimento"
+                }
+              },
+              "queryRef": "_Medidas.Vínculo Conhecimento",
+              "nativeQueryRef": "Vínculo Conhecimento",
+              "displayName": "✓"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Conhecimentos da aula'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

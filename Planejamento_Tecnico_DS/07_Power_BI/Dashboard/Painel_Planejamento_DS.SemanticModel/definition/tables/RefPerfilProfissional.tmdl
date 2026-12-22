@@ -1,0 +1,67 @@
+/// Um elemento do perfil (função, subfunção ou padrão)
+table RefPerfilProfissional
+	lineageTag: cfe737bd-e1f7-5e6a-afd7-7a0904ef51d4
+
+	column Nivel
+		dataType: string
+		lineageTag: 91dc8f03-4c83-5b51-8a8a-91a8a8f608ee
+		summarizeBy: none
+		sourceColumn: Nivel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Codigo
+		dataType: string
+		lineageTag: fd0557cb-d847-5cd6-81c4-24229d3b0712
+		summarizeBy: none
+		sourceColumn: Codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Funcao
+		dataType: string
+		lineageTag: a29b4047-03fa-5da7-a0fc-61100deda7a1
+		summarizeBy: none
+		sourceColumn: Funcao
+
+		annotation SummarizationSetBy = Automatic
+
+	column CodigoPai
+		dataType: string
+		lineageTag: c8b40f0f-5c3e-566f-bce2-594c25fc10e0
+		summarizeBy: none
+		sourceColumn: CodigoPai
+
+		annotation SummarizationSetBy = Automatic
+
+	column Texto
+		dataType: string
+		lineageTag: 51d2c93b-d970-5b0b-844a-a302702376e8
+		summarizeBy: none
+		sourceColumn: Texto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pagina
+		dataType: int64
+		formatString: 0
+		lineageTag: 4468b0f8-2dcd-53a3-8442-c4bdf6a0de69
+		summarizeBy: none
+		sourceColumn: Pagina
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RefPerfilProfissional = m
+		mode: import
+		queryGroup: Referencia
+		source =
+				let
+				    Fonte = fnTabelaBase("tbRefPerfilProfissional"),
+				    Tipos = Table.TransformColumnTypes(Fonte, {{"Nivel", type text}, {"Codigo", type text}, {"Funcao", type text}, {"CodigoPai", type text}, {"Texto", type text}, {"Pagina", Int64.Type}}),
+				    // Tabela do Excel sem dados tem uma linha em branco: descartada.
+				    Linhas = Table.SelectRows(Tipos, each [Nivel] <> null)
+				in
+				    Linhas
+
+	annotation PBI_ResultType = Table
+

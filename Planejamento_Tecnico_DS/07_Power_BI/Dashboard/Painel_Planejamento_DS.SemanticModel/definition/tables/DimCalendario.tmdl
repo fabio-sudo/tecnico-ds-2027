@@ -1,0 +1,155 @@
+table DimCalendario
+	lineageTag: 778061fa-220a-5c4f-819e-38ebb69d33a1
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/MM/yyyy
+		lineageTag: 88c99da3-40a5-5163-a4e5-7f33202484dc
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 05b352d9-5a52-5ccb-8ce8-69ad966d2ea0
+		summarizeBy: none
+		sourceColumn: Ano
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b4479d8b-f531-5594-a21f-43213c59c9cb
+		summarizeBy: none
+		sourceColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column NomeMes
+		dataType: string
+		lineageTag: 5813a7f5-7326-54cb-9305-bdb7540ed604
+		summarizeBy: none
+		sourceColumn: NomeMes
+		sortByColumn: Mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnoMes
+		dataType: string
+		lineageTag: 468be052-bd3d-5009-b28d-c099cca6b34a
+		summarizeBy: none
+		sourceColumn: AnoMes
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaSemanaNumero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: bcba167c-b124-5b8a-ae81-ae14a9ca7b30
+		summarizeBy: none
+		sourceColumn: DiaSemanaNumero
+
+		annotation SummarizationSetBy = Automatic
+
+	column DiaSemana
+		dataType: string
+		lineageTag: 6a592b62-bb54-541e-921f-255cb713c46e
+		summarizeBy: none
+		sourceColumn: DiaSemana
+		sortByColumn: DiaSemanaNumero
+
+		annotation SummarizationSetBy = Automatic
+
+	column SemanaDoMes
+		dataType: int64
+		formatString: 0
+		lineageTag: c5a17499-959c-5d85-bf68-1de83bd0a842
+		summarizeBy: none
+		sourceColumn: SemanaDoMes
+
+		annotation SummarizationSetBy = Automatic
+
+	column InicioSemana
+		dataType: dateTime
+		formatString: dd/MM/yy
+		lineageTag: a254eeed-3714-5d30-a203-da75cd994fa0
+		summarizeBy: none
+		sourceColumn: InicioSemana
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DescricaoNaoLetivo
+		dataType: string
+		lineageTag: 56c76c16-0eea-54ad-b0c8-213d6e88d174
+		summarizeBy: none
+		sourceColumn: DescricaoNaoLetivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column TipoNaoLetivo
+		dataType: string
+		lineageTag: 828b7970-6d55-5a14-b68f-c6fc95c75184
+		summarizeBy: none
+		sourceColumn: TipoNaoLetivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column EhDiaUtil
+		dataType: boolean
+		lineageTag: 2c4a1129-48e3-503e-bd2c-b2e28601865b
+		summarizeBy: none
+		sourceColumn: EhDiaUtil
+
+		annotation SummarizationSetBy = Automatic
+
+	column EhNaoLetivo
+		dataType: boolean
+		lineageTag: f2dabcf6-678b-59ae-b982-b608c15ec1d7
+		summarizeBy: none
+		sourceColumn: EhNaoLetivo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCalendario = m
+		mode: import
+		queryGroup: Dimensoes
+		source =
+				// Calendário de 2027 e 2028 com os dias não letivos do cronograma.
+				let
+				    Origem = Excel.Workbook(File.Contents(CaminhoCronograma), null, true),
+				    NaoLetivo = Table.TransformColumnTypes(Origem{[Item = "tbNaoLetivo", Kind = "Table"]}[Data], {{"Data", type date}}),
+				    Inicio = #date(2027, 1, 1),
+				    Fim = #date(2028, 12, 31),
+				    Datas = List.Dates(Inicio, Duration.Days(Fim - Inicio) + 1, #duration(1, 0, 0, 0)),
+				    Tabela = Table.TransformColumnTypes(Table.FromList(Datas, Splitter.SplitByNothing(), {"Data"}), {{"Data", type date}}),
+				    Ano = Table.AddColumn(Tabela, "Ano", each Date.Year([Data]), Int64.Type),
+				    Mes = Table.AddColumn(Ano, "Mes", each Date.Month([Data]), Int64.Type),
+				    NomeMes = Table.AddColumn(Mes, "NomeMes", each Text.Proper(Date.MonthName([Data], "pt-BR")), type text),
+				    AnoMes = Table.AddColumn(NomeMes, "AnoMes", each Date.ToText([Data], "yyyy-MM"), type text),
+				    DiaNum = Table.AddColumn(AnoMes, "DiaSemanaNumero", each Date.DayOfWeek([Data], Day.Monday) + 1, Int64.Type),
+				    Dia = Table.AddColumn(DiaNum, "DiaSemana",
+				        each {"Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"}{Date.DayOfWeek([Data], Day.Monday)}, type text),
+				    SemMes = Table.AddColumn(Dia, "SemanaDoMes", each Date.WeekOfMonth([Data], Day.Monday), Int64.Type),
+				    Semana = Table.AddColumn(SemMes, "InicioSemana", each Date.StartOfWeek([Data], Day.Monday), type date),
+				    Junta = Table.NestedJoin(Semana, {"Data"}, NaoLetivo, {"Data"}, "NL", JoinKind.LeftOuter),
+				    Expande = Table.ExpandTableColumn(Junta, "NL", {"Descricao", "Tipo"}, {"DescricaoNaoLetivo", "TipoNaoLetivo"}),
+				    TiposNL = Table.TransformColumnTypes(Expande, {{"DescricaoNaoLetivo", type text}, {"TipoNaoLetivo", type text}}),
+				    Util = Table.AddColumn(TiposNL, "EhDiaUtil", each [DiaSemanaNumero] <= 5, type logical),
+				    NaoLet = Table.AddColumn(Util, "EhNaoLetivo", each [DescricaoNaoLetivo] <> null, type logical),
+				    Ordena = Table.Sort(NaoLet, {{"Data", Order.Ascending}})
+				in
+				    Ordena
+
+	annotation PBI_ResultType = Table
+

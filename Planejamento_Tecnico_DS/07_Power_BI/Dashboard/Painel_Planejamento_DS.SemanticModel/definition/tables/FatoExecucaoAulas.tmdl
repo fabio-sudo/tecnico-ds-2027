@@ -1,0 +1,155 @@
+table FatoExecucaoAulas
+	lineageTag: 556cc8c9-065d-5153-846d-03fb1e56ab54
+
+	column CodigoAula
+		dataType: string
+		lineageTag: 7d08b2ce-d8bf-526b-8bf2-a0d8b7b27433
+		summarizeBy: none
+		sourceColumn: CodigoAula
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdUC
+		dataType: string
+		lineageTag: b70d5b39-ed72-5921-8104-bf6765a92c5f
+		summarizeBy: none
+		sourceColumn: IdUC
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semestre
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d0594bf-92d0-5907-b5f6-1db1cf7041ce
+		summarizeBy: none
+		sourceColumn: Semestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column Modalidade
+		dataType: string
+		lineageTag: 61261011-5334-599d-a007-0074c9134068
+		summarizeBy: none
+		sourceColumn: Modalidade
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataPrevista
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 2c2374fa-9d67-5619-a606-cac93035477b
+		summarizeBy: none
+		sourceColumn: DataPrevista
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DataSimulada
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 1afe3412-c109-5666-9025-ab02b88f5071
+		summarizeBy: none
+		sourceColumn: DataSimulada
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column HorasPrevistasAtual
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 83753626-92c8-5b79-a267-8668e730a68d
+		summarizeBy: sum
+		sourceColumn: HorasPrevistasAtual
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataRealizada
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 58cff578-32e6-55f4-baa6-9f7de8a7871a
+		summarizeBy: none
+		sourceColumn: DataRealizada
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column HorasRealizadas
+		dataType: double
+		formatString: #,##0.0
+		lineageTag: 2eb2dfb8-e2cb-574c-b5a6-c031d1626332
+		summarizeBy: sum
+		sourceColumn: HorasRealizadas
+
+		annotation SummarizationSetBy = Automatic
+
+	column StatusExecucao
+		dataType: string
+		lineageTag: b3d9a18a-d9cb-5d0a-b2c2-88289971ba66
+		summarizeBy: none
+		sourceColumn: StatusExecucao
+
+		annotation SummarizationSetBy = Automatic
+
+	column MotivoAlteracao
+		dataType: string
+		lineageTag: fed10370-a9ca-564d-83c1-2371595b627f
+		summarizeBy: none
+		sourceColumn: MotivoAlteracao
+
+		annotation SummarizationSetBy = Automatic
+
+	column Observacoes
+		dataType: string
+		lineageTag: 8c1d70a6-8400-5587-998b-9354bf28efa7
+		summarizeBy: none
+		sourceColumn: Observacoes
+
+		annotation SummarizationSetBy = Automatic
+
+	column CaminhoMaterial
+		dataType: string
+		lineageTag: a1e2c64d-2baa-573b-ad89-b4be81480e7f
+		summarizeBy: none
+		sourceColumn: CaminhoMaterial
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataPrevistaAtual
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 7862737a-8e96-5881-badd-096c7528928e
+		summarizeBy: none
+		sourceColumn: DataPrevistaAtual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition FatoExecucaoAulas = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				// Cópia de trabalho do docente: uma linha por aula; datas e horas atualizadas e execução.
+				let
+				    Fonte = fnTabelaCronograma("tbCronogramaAtualizado"),
+				    Linhas = Table.SelectRows(Fonte, each [CodigoAula] <> null),
+				    Seleciona = Table.SelectColumns(Linhas, {"CodigoAula", "SiglaUC", "Semestre", "Modalidade", "DataPrevista",
+				        "DataSimulada", "HorasPrevistas", "DataRealizada", "HorasRealizadas", "StatusExecucao", "MotivoAlteracao",
+				        "Observacoes", "CaminhoMaterial"}),
+				    Tipos = Table.TransformColumnTypes(Seleciona, {
+				        {"CodigoAula", type text}, {"SiglaUC", type text}, {"Semestre", Int64.Type}, {"Modalidade", type text},
+				        {"DataPrevista", type date}, {"DataSimulada", type date}, {"HorasPrevistas", type number},
+				        {"DataRealizada", type date}, {"HorasRealizadas", type number}, {"StatusExecucao", type text},
+				        {"MotivoAlteracao", type text}, {"Observacoes", type text}, {"CaminhoMaterial", type text}}),
+				    DataAtual = Table.AddColumn(Tipos, "DataPrevistaAtual",
+				        each if [DataPrevista] <> null then [DataPrevista] else [DataSimulada], type date),
+				    Status = Table.ReplaceValue(DataAtual, null, "Prevista", Replacer.ReplaceValue, {"StatusExecucao"}),
+				    Renomeia = Table.RenameColumns(Status, {{"SiglaUC", "IdUC"}, {"HorasPrevistas", "HorasPrevistasAtual"}})
+				in
+				    Renomeia
+
+	annotation PBI_ResultType = Table
+

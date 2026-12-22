@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "6b8d5258131ecfa5f339",
+  "displayName": "Cronograma de aulas",
+  "displayOption": "FitToWidth",
+  "height": 1570,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "c4d511e80ace90aacd3b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "14ba50ec44c00319c2bb",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "c105a824e9ad5b71fa99",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "b241df8fab8b1780e28c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "5ac0956acc6da906764e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "e54d6941438f55e11473",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "c1033e5074969305b6f1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "8b5f873e382d77b75b01",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "fd2ab28ba633447906d2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "03e105881845c09c301a",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "935fb574aecf789e90e4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "2c7108c4b72cdf21bcd8",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "37161c786c3a9919dedd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "015acb9cf86cf7e8c354",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e1195965bbf6151566a0",
+      "target": "9110b94bc7c86cdf36a7",
+      "type": "NoFilter"
+    }
+  ]
+}

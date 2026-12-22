@@ -1,0 +1,89 @@
+relationship 79e5521b-27fd-5fbc-a44e-9610ee8213f7
+	fromColumn: DimUnidadeCurricular.IdModulo
+	toColumn: DimModulo.IdModulo
+
+relationship 68843c87-9c18-5691-8a65-98aca6b2d6b0
+	fromColumn: DimAula.IdUC
+	toColumn: DimUnidadeCurricular.IdUC
+
+relationship 512a0565-8304-5bf8-aa7b-ad1b75005109
+	fromColumn: DimCapacidade.IdUC
+	toColumn: DimUnidadeCurricular.IdUC
+
+relationship 80b070bd-7924-501e-9a9c-2dd026b054e8
+	fromColumn: DimConhecimento.IdUC
+	toColumn: DimUnidadeCurricular.IdUC
+
+relationship b94b020c-991b-53c8-9156-18cc4a657228
+	fromColumn: DimSituacaoAprendizagem.IdUC
+	toColumn: DimUnidadeCurricular.IdUC
+
+relationship 5f21c82f-fa77-5d0f-929d-8b57444571ed
+	fromColumn: RefCargaHorariaPlano.IdUC
+	toColumn: DimUnidadeCurricular.IdUC
+
+relationship fec6fb2d-a4ba-5af4-8fd4-66e1c42a10fd
+	fromColumn: UCSubfuncao.IdUC
+	toColumn: DimUnidadeCurricular.IdUC
+
+relationship c053de43-fdcc-5fdd-ac72-a073a6009dcb
+	fromColumn: FatoPlanejamentoAulas.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship bf759aa4-8bdb-59a2-b9e3-40106aed83f8
+	fromColumn: FatoExecucaoAulas.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship d5de92ff-fe66-5129-be43-9c3aeac4bf15
+	fromColumn: FatoMateriais.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship 3c0bc3e4-9403-5b10-850f-83d22de00e91
+	fromColumn: FatoAtividades.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship 7e28ba06-a03c-57cc-ba52-8e7dad98ad6e
+	fromColumn: AulaCapacidade.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship 586c558c-1f0f-58e8-8d0e-25c45b8fd1ad
+	fromColumn: AulaConhecimento.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship 9c835c57-75b2-5242-a7c2-8f89eee29da1
+	fromColumn: AulaSituacaoAprendizagem.CodigoAula
+	toColumn: DimAula.CodigoAula
+
+relationship dbdb7f25-6e1d-591b-8876-226acfc44242
+	fromColumn: AtividadeCapacidade.IdAtividade
+	toColumn: FatoAtividades.IdAtividade
+
+relationship f64ebeb9-b99c-5e37-819a-57c2ba1f5a09
+	fromColumn: CriterioCapacidade.IdCriterio
+	toColumn: DimCriterio.IdCriterio
+
+relationship 0b507ad2-b55e-54f1-87f8-f387dd6e929f
+	fromColumn: FatoAvaliacoes.IdCriterio
+	toColumn: DimCriterio.IdCriterio
+
+relationship 3c4dd6b7-e71e-5375-9766-3a796825623e
+	fromColumn: FatoAvaliacoes.IdCapacidade
+	toColumn: DimCapacidade.IdCapacidade
+
+relationship 919d71a1-b7eb-5cb1-b7f8-a6795fc9ffab
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FatoPlanejamentoAulas.DataReferencia
+	toColumn: DimCalendario.Data
+
+relationship 2ff929c7-b17d-5664-a170-2c12a09b70b8
+	fromColumn: FatoMateriais.IdTipoMaterial
+	toColumn: DimTipoMaterial.IdTipoMaterial
+
+relationship abd2b9de-a74f-54e1-addd-7a4d6046d5de
+	fromColumn: FatoMateriais.StatusProducao
+	toColumn: DimStatusProducao.Status
+
+relationship d8af580e-72da-599c-9a32-8664c2ae09f7
+	fromColumn: FatoExecucaoAulas.StatusExecucao
+	toColumn: DimStatusExecucao.Status
+
