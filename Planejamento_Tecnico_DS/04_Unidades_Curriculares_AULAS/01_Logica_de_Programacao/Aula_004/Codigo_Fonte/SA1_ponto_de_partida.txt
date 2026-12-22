@@ -1,0 +1,16 @@
+﻿// Fechamento do turno - versão 2 (Aula 4)
+// Metalúrgica Horizonte (empresa fictícia)
+// Copie estas linhas para o Program.cs do projeto SA1_FechamentoTurno.
+Console.WriteLine("==============================================");
+Console.WriteLine("  METALÚRGICA HORIZONTE");
+Console.WriteLine("  Fechamento do turno - Linha de estampagem");
+Console.WriteLine("==============================================");
+Console.WriteLine("Bem-vindo(a) ao fechamento do turno.");
+
+// Plano (pseudocódigo da Aula 2):
+// leia pecas_produzidas
+// leia pecas_refugadas
+// pecas_boas <- pecas_produzidas - pecas_refugadas
+// percentual_refugo <- pecas_refugadas / pecas_produzidas * 100
+// escreva pecas_boas
+// escreva percentual_refugo
