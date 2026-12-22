@@ -166,6 +166,42 @@ Os arquivos da Aula 2 trazem uma **legenda** com os símbolos já no estilo cert
 
 > Para trocar o símbolo de um passo que já existe: insira o símbolo novo, escreva o texto, apague o antigo (**Delete**) e ligue as setas de novo (seção 5).
 
+## 12. Decisão: o losango e as saídas Sim e Não (a partir da Aula 6)
+
+Quando o algoritmo precisa **escolher** um caminho, o fluxograma usa o **losango**. Dentro dele vai uma pergunta de sim ou não, terminada com `?`. Do losango saem **duas** setas, sempre com rótulo: **Sim** e **Não**.
+
+> **Sobre as telas desta seção:** capturadas em 22/12/2026. O draw.io mudou um pouco desde as telas das seções 1 a 11. O painel **Formas** ganhou a seção **Recentes**, os títulos das seções não estão mais em letras maiúsculas e o botão do fim do painel agora se chama **Mais formas** (antes, **Bibliotecas**). Os símbolos e os passos são os mesmos.
+
+### Inserir o losango e escrever a pergunta
+
+No painel **Formas**, seção **Geral**, clique no losango (1). Ele aparece na área de desenho, selecionado. Aperte **F2** (ou dê dois cliques nele) e escreva a pergunta (2). Clique fora para terminar.
+
+![O losango inserido, com a pergunta gols ≥ 3?](img/drawio_16_losango_inserido.png)
+
+Se a pergunta quebrar em muitas linhas, aumente o losango: com ele selecionado, arraste um dos cantos da seleção para fora.
+
+> Nos arquivos da Aula 6, o losango já está na legenda, com a cor certa. Copie com **Ctrl + C** e **Ctrl + V**, como na seção 11.
+
+### Escrever Sim ou Não na seta
+
+Ligue o losango ao próximo símbolo, como na seção 5. Depois, dê dois cliques **em cima da seta** e escreva **Sim** (1). Clique fora para terminar: o texto fica no meio da seta.
+
+![A seta que sai do losango com o rótulo Sim](img/drawio_17_seta_com_sim.png)
+
+### As duas saídas e o ponto de encontro
+
+Todo losango tem **duas** setas de saída: a do **Sim** (1) e a do **Não** (2). Cada uma leva ao passo do seu caminho. Depois, os dois caminhos se juntam no mesmo passo seguinte (3); no exemplo, o **Fim**.
+
+![O exemplo Passa de fase, com as saídas Sim e Não e o ponto de encontro](img/drawio_18_saidas_e_juncao.png)
+
+Confira sempre:
+
+- a pergunta termina com `?` e tem a mesma condição do `if` do programa;
+- as duas setas que saem do losango têm rótulo;
+- os dois caminhos chegam ao mesmo passo seguinte, como no código depois do `if/else`.
+
+Para saber mais: tutorial oficial *Basic flowchart* (em inglês), com o losango de decisão: <https://www.drawio.com/docs/getting-started/basic-flowchart/>. Acesso em: 22 dez. 2026.
+
 ---
 
 ## Para saber mais

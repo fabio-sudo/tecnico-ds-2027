@@ -596,6 +596,62 @@ PRODUCAO_AULAS = {
                          '(`../Aula_004/Avaliacao/Recuperacao_SA1_Embalagem.pdf`) é entregue só aos alunos que precisam '
                          'dela.'),
     },
+    6: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (respostas só nas '
+                        'anotações, projeto da SA2 criado no Terminal, dois commits, leitura 6 NÃO CRÍTICO até a Aula 7, '
+                        'LOG-CS02 sem nível, casos de dúvida de S1 a S6, placar da AT01 sem nota).')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Jogo: verdadeiro ou falso? (cartões V, F, E e OU, por equipe)',
+             ['LOG-CB07']),
+            (2, 'Atividade prática guiada', 'AT02 — O bônus do artilheiro (if, || e else no Visual Studio)',
+             ['LOG-CB08', 'LOG-CB07']),
+            (3, 'Atividade individual', 'AT03 — O fluxograma do bônus do artilheiro (draw.io)', ['LOG-CB04']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Fim da partida de basquete 3x3: caça aos erros',
+             ['LOG-CB07', 'LOG-CB08', 'LOG-CS02']),
+            (5, 'Desafio profissional', 'AT05 — Desafio da SA2: CRÍTICO ou não (etapas 2 a 4, com 2 commits)',
+             ['LOG-CB02', 'LOG-CB07', 'LOG-CB08', 'LOG-CB04', 'LOG-CS02']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Quando a prensa está NORMAL?', ['LOG-CB07']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB02', 'LOG-CB07', 'LOG-CB08', 'LOG-CB04']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com os exemplos resolvidos da barra de energia, do '
+                      '"Passa de fase?" e dos cartões do futsal (saídas reais e fluxogramas reais do draw.io). Seções '
+                      'novas nos guias de ferramentas: draw.io 12 (losango), Visual Studio 13 (projeto de '
+                      'inicialização) e Git 17 (projeto novo na mesma solução), com telas reais (md e pdf)',
+            'MAT-03': '54 slides em sequência didática (abertura de cada atividade), com notas; as respostas das 10 '
+                      'rodadas da AT01 e da correção da AT05 ficam só nas anotações; Apresentacao.pdf para os alunos; '
+                      'gerado por _fontes/slides_log_a006.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2, etapas 2 a 4), com os cartões V, F, E e OU '
+                      'para recortar e o semáforo de autoavaliação; arquivos iniciais do draw.io em Atividades/drawio',
+            'MAT-05': '5 projetos para o aluno (Exemplo_BarraDeEnergia, Exemplo_PassaDeFase, Exemplo_CartoesFutsal, '
+                      'AT02_BonusArtilheiro, AT04_FimDePartida) e o ponto de partida da SA2; 15 programas (exemplos, '
+                      'soluções e variantes com erro) compilados sem avisos e executados com o .NET 10 em 22/12/2026; '
+                      'erros comuns testados (_fontes/erros_a006.py); gerados por _fontes/codigo_a006.py',
+            'MAT-06': 'Critérios e instrumentos da aula (LOG-SA2-CR01 a CR06 hoje e na avaliação, lista S1 a S6 com '
+                      'casos de dúvida, gameficação da AT01 sem nota, segunda observação do pensamento analítico sem '
+                      'nível, semáforo, devolutiva da Aula 5, registro vazio)',
+            'MAT-07': 'Gabarito com as respostas das rodadas da AT01, as saídas reais das atividades, as soluções da '
+                      'AT03 e da AT05 no draw.io, o histórico real do Git da SA2 e os erros testados (CS0029, CS0642, '
+                      'CS8641, CS1513)',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com as telas reais do draw.io, do Terminal '
+                      'e do Visual Studio, a demonstração "Passa de fase?" (projeto em Material_do_Docente) e as '
+                      'saídas reais; tabela de problemas comuns',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/` (imprima uma folha '
+                         'de cartões por equipe: a última página do caderno), as pastas `Codigo_Fonte` e '
+                         '`Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), `Referencias.md` e os '
+                         'guias das ferramentas (`../Ferramentas/Guia_drawio.pdf`, seção 12; '
+                         '`../Ferramentas/Guia_Visual_Studio.pdf`, seção 13; `../Ferramentas/Guia_Git.pdf`, seção 17). '
+                         'São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem '
+                         'as respostas das rodadas e da correção), `Avaliacao/` (lista S1 a S6, observação e registro) '
+                         'e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
+                         'material do aluno.'),
+    },
 }
 
 
