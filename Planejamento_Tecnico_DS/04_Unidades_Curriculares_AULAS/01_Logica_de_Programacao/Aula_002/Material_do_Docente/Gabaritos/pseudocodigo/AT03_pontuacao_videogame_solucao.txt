@@ -1,0 +1,8 @@
+// Solução da AT03: pontuação no videogame
+algoritmo pontuacao_videogame
+inicio
+    leia pontos_fase1
+    leia pontos_fase2
+    total <- pontos_fase1 + pontos_fase2
+    escreva total
+fim

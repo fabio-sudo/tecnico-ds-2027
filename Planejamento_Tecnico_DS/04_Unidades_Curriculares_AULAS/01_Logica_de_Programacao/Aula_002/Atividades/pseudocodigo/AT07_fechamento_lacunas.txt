@@ -1,0 +1,10 @@
+// AT07 - Apoio: complete as lacunas (troque cada ____ pelo que falta)
+algoritmo fechamento_do_turno
+inicio
+    leia pecas_produzidas
+    leia ____
+    pecas_boas <- pecas_produzidas - ____
+    percentual_refugo <- pecas_refugadas / pecas_produzidas * ____
+    escreva ____
+    escreva percentual_refugo
+fim

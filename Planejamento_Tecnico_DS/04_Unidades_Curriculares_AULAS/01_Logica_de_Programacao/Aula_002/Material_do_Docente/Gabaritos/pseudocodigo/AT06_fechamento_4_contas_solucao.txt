@@ -1,0 +1,16 @@
+// Solução da AT06: fechamento do turno com as quatro contas
+algoritmo fechamento_do_turno_completo
+inicio
+    leia pecas_produzidas
+    leia pecas_refugadas
+    leia minutos_parada
+    pecas_boas <- pecas_produzidas - pecas_refugadas
+    percentual_refugo <- pecas_refugadas / pecas_produzidas * 100
+    horas_efetivas <- (480 - minutos_parada) / 60
+    producao_por_hora <- pecas_boas / horas_efetivas
+    percentual_meta <- pecas_boas / 960 * 100
+    escreva pecas_boas
+    escreva percentual_refugo
+    escreva producao_por_hora
+    escreva percentual_meta
+fim

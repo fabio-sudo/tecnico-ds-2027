@@ -1,0 +1,8 @@
+// Exemplo resolvido: total de peças de dois turnos (fábrica)
+algoritmo total_dois_turnos
+inicio
+    leia pecas_turno_a
+    leia pecas_turno_b
+    total <- pecas_turno_a + pecas_turno_b
+    escreva total
+fim

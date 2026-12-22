@@ -1,0 +1,8 @@
+// Exemplo resolvido: saldo de gols (esporte)
+algoritmo saldo_de_gols
+inicio
+    leia gols_marcados
+    leia gols_sofridos
+    saldo <- gols_marcados - gols_sofridos
+    escreva saldo
+fim

@@ -1,0 +1,10 @@
+// Solução da AT05 e da AT07: fechamento do turno (versão 1)
+algoritmo fechamento_do_turno
+inicio
+    leia pecas_produzidas
+    leia pecas_refugadas
+    pecas_boas <- pecas_produzidas - pecas_refugadas
+    percentual_refugo <- pecas_refugadas / pecas_produzidas * 100
+    escreva pecas_boas
+    escreva percentual_refugo
+fim
