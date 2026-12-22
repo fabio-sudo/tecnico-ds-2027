@@ -38,6 +38,7 @@ td:empty { height: 8mm; }
 table { break-inside: avoid; }
 img[src*='exemplo_'], img[src*='_solucao'] { max-height: 165mm; }
 img[src*='embaralhado'] { max-height: 95mm; }
+img[src*='cartoes_at'] { max-height: 225mm; }
 hr { border: 0; border-top: 1px solid #D0D5DD; margin: 14pt 0; }
 .cartoes table { font-size: 13pt; }
 .cartoes td { border: 2px dashed #5B6B7F; height: 24mm; width: 50%; padding: 3mm 4mm; vertical-align: middle; background: #fff !important; }
@@ -51,6 +52,8 @@ def para_html(md_path: Path) -> str:
     if md_path.name.startswith(('Avaliacao_Diagnostica', 'Ficha_do_Turno')):
         ext.append('nl2br')  # formulários: cada linha do .md vira uma linha impressa
     corpo = markdown.markdown(texto, extensions=ext)
+    # Numa tabela, o | de um código (ex.: `\|\|`) vem escapado no .md, como no GitHub; aqui o \ sobraria no texto.
+    corpo = corpo.replace('\\|', '|')
     classe = 'cartoes' if 'Cartoes' in md_path.name else ''
     base = md_path.parent.as_uri() + '/'
     titulo = re.search(r'^# (.+)$', texto, re.M)
