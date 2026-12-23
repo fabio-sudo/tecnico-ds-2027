@@ -480,6 +480,17 @@ HISTORICO = [
      'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
      'seção G do plano de aula. O ramo aula-008 foi juntado ao main, com a tag LOG-A008, e enviado ao GitHub',
      'Docente responsável', 'v2.5'],
+    ['ALT-0041', date(2026, 12, 22), 'Aula 9 de LOG (LOG-A009) v0.1',
+     'Aula completa para validação, que abre a SA3: plano, material teórico, 49 slides, atividades AT01 a AT07, código '
+     'testado, critérios formativos (M1 a M6), folha da devolutiva da SA2, gabarito e guia do docente. Seções novas nos '
+     'guias das ferramentas: draw.io (14), Visual Studio (15) e Git (19), só com acréscimos',
+     'Formato autorizado pelo docente em 22/12/2026 ("Pode começar"): devolutiva da SA2, um comando novo só (while), papel '
+     'e fluxograma antes do código, o programa que nunca para provocado de propósito, planejamento em grupo com papel e '
+     'post-it e programa individual; for, contadores e totais ficam para a Aula 10', 'Equipe (Claude)', 'v2.6'],
+    ['ALT-0042', date(2026, 12, 22), 'Aula 9 de LOG (LOG-A009) v0.1', 'Status de produção: Aprovado',
+     'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
+     'seção G do plano de aula. O ramo aula-009 foi juntado ao main, com a tag LOG-A009, e enviado ao GitHub',
+     'Docente responsável', 'v2.7'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

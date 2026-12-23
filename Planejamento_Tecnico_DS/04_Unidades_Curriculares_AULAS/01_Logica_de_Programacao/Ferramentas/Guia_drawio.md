@@ -247,6 +247,66 @@ Confira sempre:
 
 ---
 
+## 14. A seta que volta: a repetição (a partir da Aula 9)
+
+A repetição usa o **mesmo losango** da decisão (seção 12). O que muda é uma seta: do último passo do lado do **Sim** sai uma seta que **volta para a pergunta**.
+
+> **Sobre as telas desta seção:** capturadas em 22/12/2026, no mesmo draw.io das seções anteriores. O exemplo é a partida que continua enquanto houver vidas.
+
+### O que falta ligar
+
+No fluxograma abaixo, só falta a seta que volta. Ela sai do **último passo** da repetição (1) e chega na **pergunta** (2).
+
+![O fluxograma das vidas sem a seta que volta](img/drawio_21_caixas_para_ligar.png)
+
+### Desenhar a seta
+
+1. Passe o mouse sobre a caixa do último passo, **sem clicar**. Aparecem cruzes azuis na borda dela.
+2. Leve o mouse até a cruz do lado **direito** (1). Um círculo verde marca o ponto. Segure o botão do mouse e **arraste** até a ponta de **cima** do losango (2). Solte quando o círculo verde aparecer lá.
+
+![A seta sendo arrastada do último passo até a pergunta](img/drawio_22_ligando_a_seta_que_volta.png)
+
+A seta já está ligada nas duas pontas, mas nasce **reta**, atravessando as caixas. Falta arrumar o caminho.
+
+### Fazer a seta dar a volta
+
+1. Com a seta selecionada, olhe o painel **Conector**, à direita. Clique em **Reto** (1) e escolha o segundo desenho, a linha com cantos retos (2). O nome dela é **Ortogonal**: ele aparece quando o mouse para em cima do desenho.
+
+![O menu do tipo de linha, com a opção Ortogonal](img/drawio_23_menu_ortogonal.png)
+
+2. A linha ganha cantos, mas ainda passa entre as caixas. Clique no **ponto azul do meio do trecho em pé** (1) e arraste para a **direita**, até passar das caixas (2).
+
+![O ponto azul do trecho em pé e o lugar para onde arrastar](img/drawio_24_arrastar_o_trecho.png)
+
+O resultado: a seta que volta (1) dá a volta por fora e chega em cima da pergunta. O **Sim** (2) entra na repetição, e o **Não** (3) sai dela.
+
+![O fluxograma pronto, com a seta que volta](img/drawio_25_seta_que_volta.png)
+
+> **A seta ficou reta e você está sem tempo?** O fluxograma continua certo: o que vale é de onde ela sai e aonde chega. A volta por fora só deixa o desenho mais fácil de ler.
+
+### `if` ou repetição?
+
+| Para onde vai a seta do último passo do Sim? | O que é |
+|---|---|
+| Para o ponto de encontro ou para o Fim | Uma decisão (`if`) |
+| De volta para a pergunta | Uma repetição (`while`) |
+
+Confira sempre:
+
+- a seta que volta sai do **último** passo da repetição, e não do primeiro;
+- ela chega **na pergunta** (ou na linha logo acima dela), e não no Início nem no passo que guarda o primeiro valor;
+- o losango tem as duas saídas, com **Sim** e **Não**;
+- o caminho do **Não** chega ao **Fim**: é por ele que o programa para.
+
+| Problema | O que fazer |
+|---|---|
+| A seta não gruda na caixa | Solte só quando o círculo verde aparecer. Se ficou solta, clique nela e arraste a ponta até a caixa. |
+| O painel Conector não aparece | Clique na seta para selecioná-la. Se o lado direito estiver vazio, abra o painel pelo botão no alto da tela, ao lado da busca. |
+| Arrastei e a caixa se moveu | O arraste começou no meio da caixa. Desfaça com **Ctrl + Z** e comece na cruz da borda. |
+| A linha criou uma quebra errada | Desfaça com **Ctrl + Z** e arraste de novo, pelo ponto do meio do trecho em pé. |
+
+---
+
 ## Para saber mais
 
 - Documentação oficial do draw.io (em inglês): <https://www.drawio.com/doc/>. Acesso em: 17 dez. 2026.
