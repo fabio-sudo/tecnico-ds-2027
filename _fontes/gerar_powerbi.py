@@ -517,6 +517,14 @@ HISTORICO = [
      'Aprovação do docente responsável em 23/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
      'seção G do plano de aula. O ramo aula-010 foi juntado ao main, com a tag LOG-A010, e enviado ao GitHub',
      'Docente responsável', 'v2.11'],
+    ['ALT-0047', date(2026, 12, 23), 'Aula 11 de LOG (LOG-A011) v0.1',
+     'Aula completa para validação, preparação da Etapa 2 da SA3: plano, material teórico, 50 slides, atividades AT01 a '
+     'AT07, cartões do jogo, código testado, critérios formativos (V1 a V6), gabarito e guia do docente. Seção nova no Guia '
+     'do Visual Studio (16), só com acréscimo. As "funções de estatística com vetores" do plano são feitas direto no '
+     'programa e viram métodos na Aula 14',
+     'Formato autorizado pelo docente ("Pode começar"): o vetor como fileira de armários, o vetor humano com cartões, treino '
+     'com esporte e videogame, o erro de propósito e as leituras da prensa P-07 no Monitor de Turno; métodos ficam para a '
+     'Aula 14', 'Equipe (Claude)', 'v2.12'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

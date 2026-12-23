@@ -353,6 +353,52 @@ Para saber mais:
 
 ---
 
+## 16. A posição que não existe: ler a exceção (a partir da Aula 11)
+
+Quando o programa procura no vetor uma posição que não existe, ele **para no meio**. Isso se chama **exceção**. Não é defeito do Visual Studio: a mensagem diz o que aconteceu, e a janela Locais mostra por quê.
+
+> **Sobre a tela desta seção:** capturada em 23/12/2026, no mesmo Visual Studio 2026 Enterprise das seções anteriores, com o projeto `Exemplo_PosicaoQueNaoExiste` da Aula 11. Os destaques em vermelho foram colocados por nós.
+
+### O que aparece
+
+Execute com o botão verde (**F5**). O Visual Studio volta para a frente e mostra:
+
+![O programa parado na linha 8, com a mensagem da exceção e a janela Locais](img/vs_19_posicao_que_nao_existe.png)
+
+| Número | O que é | O que procurar |
+|---|---|---|
+| (1) | A linha onde o programa parou | Qual vetor é usado e o que está entre os colchetes: `gols[i]` |
+| (2) | O nome e a mensagem da exceção | `IndexOutOfRangeException`: a posição está fora do vetor |
+| (3) | A janela **Locais** | `i` vale **4**. `gols` é `{int[4]}`: tem 4 lugares, com posições de 0 a **3** |
+
+A posição 4 não existe. Está descoberto o problema.
+
+Para ver o que há dentro do vetor, clique na **setinha** à esquerda do nome `gols`, na janela Locais: ela abre a lista das posições com os valores.
+
+### O que fazer
+
+1. Leia o nome da exceção e a linha marcada.
+2. Na janela Locais, compare o valor da posição com o tamanho do vetor.
+3. Clique em **Parar Depuração** (**Shift + F5**), o quadrado vermelho.
+4. Corrija e execute de novo.
+
+| Valor da posição | Causa provável | Como corrigir |
+|---|---|---|
+| Igual ao tamanho do vetor | `<=` na pergunta do `for` | Troque por `<` |
+| Igual ao tamanho do vetor | A pessoa digitou o último número, e o programa não tirou 1 | `gols[numero - 1]` |
+| Maior que o tamanho, ou menor que 0 | A pessoa digitou um número que não existe | Recuse com um `while` antes de usar |
+
+> **Sem o depurador** (**Ctrl + F5** ou pelo Terminal), a mesma mensagem aparece no console, com o número da linha no fim: `Program.cs:line 8`.
+
+Se o Visual Studio mostrar o botão **Analisar com o Copilot**, você não precisa dele aqui: a mensagem e a janela Locais já respondem.
+
+Para saber mais:
+
+- Microsoft Learn. *Inspecionar e interromper exceções ao depurar*: <https://learn.microsoft.com/pt-br/visualstudio/debugger/exception-helper>. Acesso em: 23 dez. 2026.
+- Microsoft Learn. *Classe IndexOutOfRangeException*: <https://learn.microsoft.com/pt-br/dotnet/api/system.indexoutofrangeexception>. Acesso em: 23 dez. 2026.
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.

@@ -41,7 +41,7 @@ Aulas 9 a 16 · 30 h · Projeto · [Situação de aprendizagem completa](Situaco
 |---|---|---|---|---|
 | 9 | [Projeto Monitor de Turno: planejamento e laço while](Aula_009/README.md) | Quadro de etapas e menu funcionando | Aprovada | [Guia](Aula_009/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_009/Apresentacao.pptx) · [Atividades](Aula_009/Atividades/Atividades_Aula_009.pdf) |
 | 10 | [Laço for, contadores e acumuladores — Etapa 1](Aula_010/README.md) | Etapa 1 do projeto | Aprovada | [Guia](Aula_010/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_010/Apresentacao.pptx) · [Atividades](Aula_010/Atividades/Atividades_Aula_010.pdf) |
-| 11 | [Vetores: as leituras do turno](Aula_011/README.md) | Funções de estatística com vetores | A produzir | — |
+| 11 | [Vetores: as leituras do turno](Aula_011/README.md) | Funções de estatística com vetores | Aguardando validação | [Guia](Aula_011/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_011/Apresentacao.pptx) · [Atividades](Aula_011/Atividades/Atividades_Aula_011.pdf) |
 | 12 | [Matrizes: máquinas × horas — Etapa 2](Aula_012/README.md) | Etapa 2 do projeto | A produzir | — |
 | 13 | [Lendo o arquivo do coletor (CSV) e gerenciando dependências](Aula_013/README.md) | Leitura do CSV funcionando | A produzir | — |
 | 14 | [Gerando o relatório e limpando o código — Etapa 3](Aula_014/README.md) | Etapa 3 do projeto | A produzir | — |

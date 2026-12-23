@@ -123,6 +123,25 @@ for (int i = 0; i < passos.Length; i++)
 Console.WriteLine($"Dias na meta: {diasNaMeta} de {passos.Length}");
 """
 
+# ---------------------------------------------------------------- respostas da verificação do Material Teórico (seção 16)
+_C = 'int[] cestas = { 4, 9, 2, 7 };\n\n'
+SALTOS = '''double[] saltos = { 4.82, 5.31, 5.10 };
+double melhor = 0;
+int tentativa = 1;
+
+for (int i = 0; i < saltos.Length; i++)
+{
+    if (saltos[i] > melhor)
+    {
+        melhor = saltos[i];
+        tentativa = i + 1;
+    }
+}
+
+Console.WriteLine($"Melhor marca: {melhor} m, na tentativa {tentativa}");
+'''
+CESTAS = _C + ''.join(f'Console.WriteLine({e});\n' for e in ('cestas[0]', 'cestas[3]', 'cestas.Length', 'cestas[1] + 1', 'cestas[1 + 1]')) + 'cestas[2] = 5;\nConsole.WriteLine(cestas[2]);\nConsole.WriteLine(cestas[4]);\n'
+
 # ---------------------------------------------------------------- exemplo que serve de modelo para a AT05
 VOLTAS = """// Exemplo resolvido: os tempos das voltas da corrida
 // O vetor guarda todos os tempos. Depois, o programa mostra cada um e acha a melhor volta.
@@ -360,6 +379,9 @@ CONTAS = """            double soma = 0;          // acumulador
             }
 
 """
+CONTAS_D4 = CONTAS.replace('            int leituraDaMaxima = 1;  // até aparecer outra, a maior é a primeira\n            int alertas = 0;          // contador\n', '').replace(
+    '                    leituraDaMaxima = i + 1;\n', '').replace('\n                if (temperaturas[i] >= 70)\n                {\n                    alertas = alertas + 1;\n                }\n', '')
+PARTE_D4 = troca(PARTE_C, (''.join(_V[2:]), ''), (c10.ZERAR, ''), (c10.SOMA + c10.MAX + c10.MIN, ''), (c10.MEDIA, CONTAS_D4 + c10.MEDIA))
 R_MAX = '            Console.WriteLine($"Máxima: {maxima:F1} °C");\n'
 R_MIN = '            Console.WriteLine($"Mínima: {minima:F1} °C");\n'
 AULA11 = troca(PARTE_C, (''.join(_V[2:]), ''), (c10.ZERAR, ''), (c10.SOMA + c10.MAX + c10.MIN, ''), (c10.MEDIA, CONTAS + c10.MEDIA),
@@ -459,7 +481,8 @@ CASOS = {
     'Exemplo_CamisasSemVetor': [[]], 'Exemplo_CamisasComVetor': [[]], 'Demonstracao_Camisas': [[]],
     'Exemplo_PassosDaSemana': [[]], 'Exemplo_PosicaoQueNaoExiste': [[]],
     'AT01_parteA': [[]], 'AT01_parteB': [[]], 'AT01_parteC': [[]],
-    'Exemplo_VoltasDaCorrida': [[3, '95,2', '88,7', '91,4']],
+    'Exemplo_VoltasDaCorrida': [[3, '95,2', '88,7', '91,4'], [3, 92, 90, 90]],
+    'MT_cestas': [[]], 'MT_passos_maior': [[]], 'SL_saltos': [[]], 'DEMO_sete_camisas': [[]],
     'AT03_GolsJogoAJogo': [JG],
     'AT03_GolsJogoAJogo_solucao': [JG + [2], JG + [5, 0, 3]],
     'AT04_RankingDaRodada': [[]], 'AT04_RankingDaRodada_solucao': [[]],
@@ -472,14 +495,17 @@ CASOS = {
     'AT04_teste2': [[]], 'AT04_teste3': [[]], 'AT04_teste3_maior_ou_igual': [[]], 'AT06_maior_ou_igual': [[]],
     'AT05_parteB': [T2 + [2, 1, 9, -1, 1, 50, 2, 0]],
     'AT05_parteC': [[3] + T2 + [3, 2, 0]],
+    'AT05_parteD_passo4': [T2 + [2, 2, 1, 1, 50, 2, 0]],
 }
 VARIANTES = {
+    'SL_saltos': SALTOS, 'DEMO_sete_camisas': troca(CAMISAS_COM, ('23, 5 }', '23, 5, 11, 8 }')),
+    'MT_cestas': CESTAS, 'MT_passos_maior': troca(PASSOS, ('>= 8000', '> 8000')),
     'AT01_parteA': BAUS_A, 'AT01_parteB': BAUS_B, 'AT01_parteC': BAUS_C,
     'AT02_desempate': DESEMPATE, 'AT02_soma_da_posicao': SOMA_DA_POSICAO,
     'AT03_passo2_vetor': GOLS_P2, 'AT03_passo3_lista': GOLS_P3, 'AT03_cinco_jogos': GOLS_5_JOGOS,
     'AT04_teste2': RANK_T2, 'AT04_teste3': RANK_T3, 'AT04_teste3_maior_ou_igual': troca(RANK_T3, ('pontos[i] > recorde', 'pontos[i] >= recorde')),
     'AT06_maior_ou_igual': troca(ARTILHEIRO, ('gols[i] > maisGols', 'gols[i] >= maisGols')),
-    'AT05_parteB': PARTE_B, 'AT05_parteC': PARTE_C,
+    'AT05_parteB': PARTE_B, 'AT05_parteC': PARTE_C, 'AT05_parteD_passo4': PARTE_D4,
 }
 for _n, (_c, _r, _p) in RODADAS.items():
     VARIANTES[f'AT02_rodada{_n}'], CASOS[f'AT02_rodada{_n}'] = JOGO + _c, [[]]
