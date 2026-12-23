@@ -761,8 +761,14 @@ PRODUCAO_AULAS = {
                          'recuperação é entregue só a quem precisa dela.'),
     },
     9: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (pasta e repositório '
+                        'próprios do Monitor de Turno, um padrão só de laço, menu começando em -1 e escrito primeiro sem '
+                        'while, opções 1 e 2 em construção, quadro de papel por grupo, cartão em Feito só com o teste de '
+                        'todos, seta reta aceita, letras ainda param o programa, LOG-CS04 sem nível, placar sem nota, '
+                        'casos de dúvida da lista M1 a M6).')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — A senha da fase (papel, draw.io e conferência no Visual Studio)',
              ['LOG-CB03', 'LOG-CB09']),

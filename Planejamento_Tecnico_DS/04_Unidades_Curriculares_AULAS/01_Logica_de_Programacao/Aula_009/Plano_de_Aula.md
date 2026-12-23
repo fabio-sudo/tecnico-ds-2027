@@ -1,6 +1,6 @@
 # LOG-A009 — Projeto Monitor de Turno: planejamento e laço while
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** aprovada pelo docente responsável em 22/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -402,7 +402,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: um comando novo; papel e fluxograma antes do código; o menu funciona uma vez antes de repetir; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: devolve o resultado da SA2; usa o losango da Aula 6, o `if / else if / else` da Aula 7 e os comandos do Git da Aula 5. |
 | Está registrada no cronograma? | Sim, LOG-A009 no cronograma mestre (ENC-0043, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1, aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
@@ -410,3 +410,4 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 |---|---|---|
 | — | 22/12/2026 | Formato autorizado pelo docente: só o `while`; papel e fluxograma antes do código; o programa que nunca para; planejamento em grupo e programa individual. |
 | v0.1 | 22/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 22/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

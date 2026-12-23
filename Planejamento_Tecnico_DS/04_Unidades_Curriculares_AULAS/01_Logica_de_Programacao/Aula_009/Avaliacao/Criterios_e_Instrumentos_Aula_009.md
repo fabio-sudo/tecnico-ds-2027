@@ -1,6 +1,6 @@
 # Aula 9 — Critérios e instrumentos de avaliação
 
-**LOG-A009 · LOG-SA3 (abertura e início da etapa 1) · Status de produção: Aguardando validação (v0.1, 22/12/2026)**
+**LOG-A009 · LOG-SA3 (abertura e início da etapa 1) · Status de produção: Aprovado (v0.1, 22/12/2026)**
 
 Fundamentos:
 
