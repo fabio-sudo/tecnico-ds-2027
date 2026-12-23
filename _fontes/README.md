@@ -1,0 +1,40 @@
+# Programas que geram os materiais
+
+[← Início do repositório](../README.md)
+
+**Para dar aula, você não precisa abrir esta pasta.** Ela serve para quem produz ou corrige o material.
+
+## Ordem para refazer os documentos
+
+Execute com Python, nesta pasta:
+
+| Ordem | Programa | O que refaz |
+|---|---|---|
+| 1 | `extrair_ementas.py` | Ementas do Plano de Curso (precisa do PDF oficial) |
+| 2 | `gerar_cronograma.py` | Cronogramas |
+| 3 | `gerar_matriz.py` | Matriz curricular e rastreabilidade |
+| 4 | `gerar_powerbi.py` | Base de dados do Power BI |
+| 5 | `gerar_pbip.py` | Projeto do painel do Power BI |
+| 6 | `gerar_plano_log.py` | Plano de ensino e situações de aprendizagem de Lógica |
+| 7 | `gerar_estrutura.py` | Histórico, índices, páginas das unidades curriculares e **trilha do docente** |
+| 8 | `recalcular_excel.ps1` | Valores das planilhas com fórmulas (usa o Excel) |
+| 9 | `conferir_links.py` | Confere todos os links das páginas |
+
+Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AULAS`) e o histórico em `gerar_powerbi.py`, e rode os passos 4, 7, 8 e 9.
+
+## Materiais de uma aula
+
+| O que | Programas |
+|---|---|
+| Programas em C# testados | `codigo_a003.py` a `codigo_a009.py` |
+| Diagramas do draw.io | `drawio_a001.py` e os seguintes, com `drawio_fluxo.py` |
+| Telas reais das ferramentas | `capturas_*.py`, `telas_*.py` e `capturar_janela.ps1` |
+| Slides | `slides_log_a001.js` a `slides_log_a009.js` (Node com pptxgenjs; `npm install` na primeira vez) |
+| PDF dos slides sem anotações | `exportar_pptx_pdf.ps1` (usa o PowerPoint) |
+| PDF dos textos | `gerar_pdfs_aula.py <pasta da aula> <arquivos .md>` (usa o Microsoft Edge) |
+
+Os textos `.md` das aulas são escritos à mão. Depois de editar um deles, refaça o PDF.
+
+## Painel do Power BI
+
+Abra `Planejamento_Tecnico_DS/07_Power_BI/Dashboard/Painel_Planejamento_DS.pbip` no Power BI Desktop e clique em **Atualizar**. Os parâmetros `CaminhoBase` e `CaminhoCronograma` guardam o caminho completo das planilhas: se a pasta do projeto mudar de lugar, ajuste-os em **Transformar dados > Editar parâmetros** ou rode `gerar_pbip.py` de novo.
