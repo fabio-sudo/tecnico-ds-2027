@@ -93,7 +93,7 @@ O Plano de Curso pede que estes conteúdos sejam desenvolvidos ao longo do curso
 
 | Tema | Onde aparece |
 |---|---|
-| Raciocínio Lógico e Análise de Dados | A média, a máxima e a mínima do turno. Na E6, a pergunta "a média está boa, mas a máxima passou do limite: a prensa está bem?" |
+| Raciocínio Lógico e Análise de Dados | A média, a máxima e a mínima do turno. Na E6, a pergunta "e se a média for boa, mas a máxima passar do limite? A prensa está bem?" |
 | Planejamento e Organização do Trabalho | O quadro da SA3 (E1 e E7) e o desafio em cinco partes, com teste no fim de cada uma |
 | Relações Socioprofissionais | O jogo em equipe, em que cada pessoa cuida de uma parte e o resultado depende de todas (AT02) |
 
@@ -213,7 +213,7 @@ O slide 33 fica na tela.
 ### E6 — A Etapa 1 do Monitor de Turno (T+130 a T+210, 80 min)
 
 - **Docente:**
-    - mostra a tela esperada e pergunta: "a média está boa, mas a máxima passou do limite: a prensa está bem?" (3 min);
+    - mostra a tela esperada e pergunta: "e se a média for boa, mas a máxima passar do limite? A prensa está bem?" (3 min);
     - apresenta o exemplo das notas do skate e a correspondência com o Monitor (7 min);
     - acompanha a **AT05**, conferindo P1 a P6 quando o aluno chama e indicando a AT07 a quem travar (70 min: Parte A 8, Parte B 20, Parte C 15, Parte D 14, Parte E 8, conferência 5).
 - **Alunos:** completam as opções 1 e 2, uma parte de cada vez; fazem os cinco testes; gravam o commit da Etapa 1; preenchem o registro de decisões.

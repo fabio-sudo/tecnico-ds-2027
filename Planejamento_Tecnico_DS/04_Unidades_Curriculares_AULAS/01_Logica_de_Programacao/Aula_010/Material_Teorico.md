@@ -97,10 +97,10 @@ A mudança também pode **diminuir**. É a contagem da largada, na AT01: começa
 
 Quando a contagem é para trás, a **pergunta também muda de lado**: em vez de `<=`, usa-se `>=`. Se você mudar só uma das duas, o programa não começa ou não para. Os dois testes reais, no programa do aquecimento:
 
-| O que foi escrito | O que aconteceu |
+| O que foi trocado | O que aconteceu |
 |---|---|
-| `for (int volta = 1; volta >= 5; volta++)` | Só apareceu `Aquecimento completo!`: a primeira resposta já foi Não |
-| `for (int volta = 1; volta <= 5; volta--)` | Nunca parou: 1, 0, -1, -2... |
+| a pergunta: `volta >= 5` | Só apareceu `Aquecimento completo!`: a primeira resposta já foi Não |
+| a mudança: `volta--` | Nunca parou: 1, 0, -1, -2... |
 
 ## 5. O contador e o acumulador
 
@@ -139,7 +139,7 @@ Console.WriteLine($"Jogos com gol: {jogosComGol}");
 Console.WriteLine($"Total de gols: {total}");
 ```
 
-Execução real, com 2, 0, 3 e 1:
+#### Execução real, com 2, 0, 3 e 1
 
 ```text
 Gols no jogo 1: 2
@@ -269,7 +269,7 @@ double media = soma / 3;
 Console.WriteLine($"Média da manobra: {media:F1}");
 ```
 
-Execução real. O juiz 2 digita 12, que não existe:
+#### Execução real: o juiz 2 digita 12, que não existe
 
 ```text
 Nota do juiz 1, de 0 a 10: 8,5

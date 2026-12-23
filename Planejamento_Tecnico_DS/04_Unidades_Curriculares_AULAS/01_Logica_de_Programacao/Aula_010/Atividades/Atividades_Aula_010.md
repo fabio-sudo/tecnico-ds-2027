@@ -99,7 +99,7 @@ Guias das ferramentas (pasta `../../Ferramentas`):
 - **Critérios de avaliação:** formativa, sem nota. O placar é só do jogo. A equipe acerta pelo menos 5 dos 8 pontos das rodadas 2 a 5 e explica quando o docente pede.
 - **Evidências esperadas:** os cartões no fim de cada rodada; as explicações.
 
-**Quem faz o quê:**
+#### Quem faz o quê
 
 | Papel | O que faz |
 |---|---|
@@ -110,7 +110,7 @@ Guias das ferramentas (pasta `../../Ferramentas`):
 
 Em equipe de 3, o Locutor também é o Laço. Troquem de papel a cada rodada.
 
-**Regras do jogo.**
+#### Regras do jogo
 
 1. Escrevam nos cartões o valor de antes de cada variável.
 2. O Locutor lê os gols de um jogo. Cada um atualiza o seu cartão, seguindo **a linha do programa**, e não o que "parece certo".
@@ -119,7 +119,7 @@ Em equipe de 3, o Locutor também é o Laço. Troquem de papel a cada rodada.
 5. A rodada 1 é **treino**, sem pontos. Nas rodadas 2 a 5, cada cartão certo vale **1 ponto**.
 6. Empate no fim: vence a equipe que responder primeiro, e certo, a pergunta de desempate do docente.
 
-**O programa do jogo (rodada 1):**
+#### O programa do jogo (rodada 1)
 
 ```csharp
 int jogosComGol = 0;
@@ -137,7 +137,7 @@ for (int jogo = 1; jogo <= 4; jogo++)
 }
 ```
 
-**O que muda nas rodadas:**
+#### O que muda nas rodadas
 
 | Rodada | Gols, em ordem | Mudança no programa |
 |---|---|---|
@@ -195,7 +195,7 @@ for (int jogo = 1; jogo <= 4; jogo++)
 
 Execute com os quatro jogos. "Vitória!" aparece quantas vezes? ______
 
-**Passo 3 — Contar e somar (8 min).**
+#### Passo 3 — Contar e somar (8 min)
 
 1. **Antes** do laço, crie `vitorias` e `total`, começando com 0.
 2. Dentro do `if`, conte a vitória.
@@ -243,7 +243,7 @@ Quantas vezes o recorde foi batido? ______
 
 **2. No Visual Studio (4 min).** Abra o projeto e execute com os mesmos pontos. O que falta no fim? ______________________
 
-**3. O código (8 min).**
+#### 3. O código (8 min)
 
 1. Antes do laço, crie `recorde` começando com 0.
 2. Dentro do laço, depois da leitura, escreva a pergunta da tabela num `if`.
@@ -276,7 +276,7 @@ Guarde essa resposta: ela vai ser útil na AT05.
 - **Critérios de avaliação:** formativa, no portfólio. Lista P1 a P6, abaixo.
 - **Evidências esperadas:** o programa executando os cinco testes; o `git log --oneline` e o `git status`.
 
-**A tela esperada** (execução real, com 2 leituras e dois valores recusados):
+#### A tela esperada (execução real, com 2 leituras e dois valores recusados)
 
 ```text
 1 - Registrar leituras
@@ -303,13 +303,15 @@ Mínima: 64,5 °C
 
 > **Uma parte de cada vez.** Execute e teste no fim de cada parte. Só passe para a próxima quando a atual funcionar.
 
-**Parte A — O ponto de partida (8 min).**
+#### Parte A — O ponto de partida (8 min)
 
 1. Abra o seu projeto `SA3_MonitorDeTurno`. Execute com 1, 2 e 0: o menu volta e o 0 termina?
 2. No Terminal, na pasta do projeto, digite `git status`. Precisa aparecer `working tree clean`.
 3. No menu, troque o texto da opção 1 por `1 - Registrar leituras`, porque agora serão várias.
 
-**Parte B — Ler as temperaturas, com recusa (20 min).** Troque a mensagem "em construção" da opção 1:
+#### Parte B — Ler as temperaturas, com recusa (20 min)
+
+Troque a mensagem "em construção" da opção 1:
 
 1. Antes do `while` do menu, crie `quantidade`, começando com 0.
 2. Dentro da opção 1, pergunte `Quantas leituras?` e guarde a resposta em `quantidade`.
@@ -324,7 +326,7 @@ Mínima: 64,5 °C
 5. Depois do laço, mostre `Leituras registradas.`.
 6. Teste com 2 leituras, digitando 200, -5, 71,5 e 64,5. O 200 e o -5 foram recusados? A leitura 1 foi perguntada de novo, até vir um valor possível?
 
-**Parte C — A soma e a média (15 min).**
+#### Parte C — A soma e a média (15 min)
 
 1. Crie o acumulador `soma`. Ele precisa ser lembrado até a opção 2: ele nasce antes ou dentro do `while` do menu? ______________
 2. No começo da opção 1, volte `soma` para 0. Por quê? ______________________
@@ -332,14 +334,16 @@ Mínima: 64,5 °C
 4. Na opção 2, se não houver nenhuma leitura, mostre `Nenhuma leitura registrada.`. Se houver, calcule a média e mostre o título, a quantidade e a média com `:F1`.
 5. Teste: opção 2 antes de registrar; depois as mesmas 2 leituras da Parte B e a opção 2. A média é **68,0**?
 
-**Parte D — A máxima e a mínima (14 min).**
+#### Parte D — A máxima e a mínima (14 min)
 
 1. A **máxima** é igual ao recorde da AT04. Com que valor ela começa? ______
 2. A **mínima** é com você. Volte à última pergunta da AT04. Como fica o `if`? ______________________ Com que valor ela começa, se o sensor vai de 0 a 150? ______
 3. No começo da opção 1, volte as duas para o valor inicial.
 4. Na opção 2, mostre as duas com `:F1`.
 
-**Parte E — Testar e gravar (8 min).** Faça os cinco testes **em ordem, sem fechar o programa**:
+#### Parte E — Testar e gravar (8 min)
+
+Faça os cinco testes **em ordem, sem fechar o programa**:
 
 | Teste | O que fazer | O que deve aparecer na opção 2 | Aconteceu? |
 |---|---|---|---|
@@ -356,14 +360,16 @@ Tudo certo? Grave a versão (Guia do Git, seção 20):
 3. `git commit -m "Etapa 1: leituras com recusa e resumo do turno"`
 4. `git log --oneline` e `git status`
 
-**Registro de decisões.** Quando travar, tente nesta ordem: **ler a mensagem**, **procurar no material ou no guia**, **perguntar a um colega**, **chamar o docente**. Anote pelo menos uma vez:
+Quando travar, tente nesta ordem: **ler a mensagem**, **procurar no material ou no guia**, **perguntar a um colega**, **chamar o docente**.
+
+#### Registro de decisões (anote pelo menos uma vez)
 
 | Onde travei | Onde procurei | O que decidi |
 |---|---|---|
 | | | |
 | | | |
 
-**Confira antes de chamar o docente (5 min):**
+#### Confira antes de chamar o docente (5 min)
 
 | Item | Descrição | Sim | Ainda não |
 |---|---|---|---|
@@ -436,7 +442,9 @@ Tudo certo? Grave a versão (Guia do Git, seção 20):
 
 Lembre de criar `int quantidade = 0;` antes do `while` do menu.
 
-**Passo 3 — Um comentário de cada vez.** Abra o exemplo do skate ao lado. Troque cada comentário pelo código e **execute a cada troca**. Com 2 leituras, digitando 200, -5, 71,5 e 64,5, a tela deve ficar assim:
+**Passo 3 — Um comentário de cada vez.** Abra o exemplo do skate ao lado. Troque cada comentário pelo código e **execute a cada troca**.
+
+#### A tela com 2 leituras, digitando 200, -5, 71,5 e 64,5
 
 ```text
 Opção: 1
@@ -448,7 +456,7 @@ Temperatura 2, de 0 a 150 °C: 64,5
 Leituras registradas.
 ```
 
-**Passo 4 — A soma e a média.** São quatro linhas, em quatro lugares:
+#### Passo 4 — A soma e a média: quatro linhas, em quatro lugares
 
 | Linha | Onde fica |
 |---|---|
@@ -471,9 +479,9 @@ Média: 68,0 °C
 
 ![git status mostrando Program.cs modificado e git add](../../Ferramentas/img/git_24_sa3_etapa1_modificado.png)
 
-A faixa cinza cobre o caminho da pasta: no seu computador, aparece o caminho da **sua** pasta.
+No seu computador, o começo do caminho é diferente: aparece onde está a **sua** pasta `LOG`.
 
-**Passo 7 — O commit da Etapa 1.** Grave e confira os 2 commits:
+#### Passo 7 — O commit da Etapa 1: grave e confira os 2 commits
 
 ![O commit da Etapa 1, o histórico com 2 commits e o git status limpo](../../Ferramentas/img/git_25_sa3_etapa1_commit.png)
 

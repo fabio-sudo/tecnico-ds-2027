@@ -44,7 +44,7 @@ Soma: 15 + 40 + 20 + 30 + 25 + 80 + 15 = **225 min letivos**. O intervalo de 15 
 
 - [ ] Fazer a AT03 e a AT05 num computador do laboratório, do começo ao fim (PEN-05).
 - [ ] Preparar os cartões da AT02: por equipe, 3 pedaços de papel, com os nomes `jogo`, `jogosComGol` e `total` bem grandes, e uns 12 post-its, ou lápis e borracha, para trocar os números.
-- [ ] Imprimir, por aluno: a AT01, a AT03, a AT04, a AT05 e o semáforo do caderno; a folha `../Avaliacao/Portfolio_SA3.pdf`. Por equipe: a AT02.
+- [ ] Imprimir, por aluno: a AT01, a AT03, a AT04, a AT05 e o semáforo do caderno; a folha `../Avaliacao/Portfolio_SA3.pdf`, em frente e verso. Por equipe: a AT02.
 - [ ] Compactar `Codigo_Fonte` e `Atividades/drawio` num `.zip` para a turma. **Não** copie `Material_do_Docente` nem `Avaliacao`.
 - [ ] Conferir as anotações dos slides: as **respostas das atividades** estão só lá. Para os alunos, disponibilize só `Apresentacao.pdf`.
 
@@ -198,13 +198,13 @@ Aponte as três peças no quadro e depois na linha do `for`: "é a mesma coisa, 
 
 #### O que o Monitor faz hoje (3 min · slide 39)
 
-Mostre a tela esperada. Pergunte: "a média está boa, mas a máxima passou do limite. A prensa está bem?". A turma percebe que a média esconde o pico. É para isso que o resumo tem a máxima e a mínima.
+Mostre a tela esperada. Pergunte: "e se a média for boa, mas a máxima passar do limite? A prensa está bem?". A turma percebe que a média esconde o pico. É para isso que o resumo tem a máxima e a mínima.
 
 #### Exemplo — As notas do skate (7 min · slides 40 a 42)
 
 1. Execute o `Exemplo_NotasDoSkate` com 8,5, depois 12 e 9, depois 6,5. O juiz 2 é perguntado de novo.
 2. Aponte os dois laços: o de fora conta os juízes; o de dentro insiste no mesmo juiz (slide 40).
-3. Faça as três perguntas do slide 41: por que -1? Por que `||`? Por que a soma vem depois?
+3. Faça as três perguntas do slide 41: por que -1? Por que `||`? Por que `nota` nasce dentro do `for`?
 4. Mostre a correspondência do slide 42: `juiz` vira `leitura`; `nota` vira `temperatura`; 10 vira 150. **Não escreva o código do Monitor.**
 
 #### Atividade 5 — A Etapa 1 do Monitor de Turno (AT05 · 70 min)
@@ -224,7 +224,7 @@ Mostre a tela esperada. Pergunte: "a média está boa, mas a máxima passou do l
 | 57 a 65 min | E — testes e commit (slide 46) | Os cinco testes na mesma execução. Só depois, o commit. |
 | 65 a 70 min | Conferência (slide 47) | P1 a P6 com cada aluno. |
 
-**Como ajudar sem dar a resposta:**
+#### Como ajudar sem dar a resposta
 
 | Sintoma | Pergunta |
 |---|---|
