@@ -810,6 +810,58 @@ PRODUCAO_AULAS = {
                          'acompanham o material do aluno. A folha `Devolutiva_SA2`, preenchida pelo docente, é entregue '
                          'a cada aluno em particular.'),
     },
+    10: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 23), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (resumo do turno na '
+                        'Etapa 1, leituras não guardadas uma a uma, só temperatura, laço com nome, x++ só na linha do for, '
+                        'máxima começa em 0 e mínima em 150, registrar de novo zera, quantidade sem recusa, folha do '
+                        'portfólio única para as quatro etapas, LOG-CS04 sem nível, placar sem nota, campos Educação para o '
+                        'Trabalho e Adequações, casos de dúvida da lista P1 a P6).')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — A contagem da largada, do while para o for (papel, draw.io e Visual Studio)',
+             ['LOG-CB03']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: o placar vivo, com contador e acumulador (cartões, por equipe)',
+             ['LOG-CB03', 'LOG-CB06']),
+            (3, 'Atividade prática guiada', 'AT03 — O campeonato: contar, somar e calcular a média (Visual Studio)',
+             ['LOG-CB03', 'LOG-CB06']),
+            (4, 'Atividade prática guiada', 'AT04 — O recorde do videogame: o maior valor (papel e Visual Studio)',
+             ['LOG-CB03']),
+            (5, 'Desafio profissional', 'AT05 — A Etapa 1 do Monitor de Turno: leituras com recusa, resumo e commit',
+             ['LOG-CB03', 'LOG-CB06']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A disputa de pênaltis', ['LOG-CB03', 'LOG-CB06']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB03', 'LOG-CB06']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o for a partir do while, contador, acumulador, média, '
+                      'maior valor e a leitura que insiste. Seção nova no Guia do Git (20), com telas reais',
+            'MAT-03': '51 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades '
+                      'e o código pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; '
+                      'gerado por _fontes/slides_log_a010.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; 3 arquivos do draw.io em Atividades/drawio (2 '
+                      'exemplos prontos e as caixas da AT01, sem as setas)',
+            'MAT-05': '8 projetos para o aluno (5 exemplos resolvidos e os pontos de partida da AT01, da AT03 e da AT04); 44 '
+                      'programas testados com o .NET 10 em 23/12/2026: 41 compilam e 3 falham de propósito (CS0103, '
+                      'CS0642 e CS1002); gerados por _fontes/codigo_a010.py',
+            'MAT-06': 'Critérios formativos (lista P1 a P6, observação da autonomia sem nível, registro vazio) e a folha '
+                      'Portfolio_SA3, em branco, para as quatro etapas, em .md e .pdf',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT01, da AT03, da AT04, da '
+                      'AT05 e da AT06, 3 fluxogramas no draw.io e as versões com erro testadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com o projeto Demonstracao_Aquecimento para '
+                      'escrever o for ao vivo, o PontoDePartida_Menu para quem não terminou a Aula 9, perguntas para ajudar '
+                      'sem dar a resposta e a tabela de problemas comuns',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, as pastas '
+                         '`Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), '
+                         '`Referencias.md` e o Guia do Git atualizado da pasta `Ferramentas`. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                         'acompanham o material do aluno. A folha `Portfolio_SA3` é impressa, uma por aluno, e fica com o '
+                         'docente entre as etapas.'),
+    },
 }
 
 
