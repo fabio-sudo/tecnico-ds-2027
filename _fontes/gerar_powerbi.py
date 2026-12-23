@@ -505,6 +505,14 @@ HISTORICO = [
      '(PC p. 28), que não estão registradas nos planos de aula. As aulas aprovadas não foram alteradas',
      'Pedido do docente: "verificasse se a forma que estamos fazendo atende o plano de curso se não pulamos nada"',
      'Equipe (Claude)', 'v2.9'],
+    ['ALT-0045', date(2026, 12, 23), 'Aula 10 de LOG (LOG-A010) v0.1',
+     'Aula completa para validação, que entrega a Etapa 1 da SA3: plano, material teórico, 51 slides, atividades AT01 a '
+     'AT07, código testado, critérios formativos (P1 a P6), folha do portfólio da SA3, gabarito e guia do docente. Seção '
+     'nova no Guia do Git (20), só com acréscimo. O plano de aula passa a ter os campos Educação para o Trabalho e '
+     'Adequações (PC p. 28)',
+     'Formato autorizado pelo docente ("Pode começar" e "Continue a Aula 10"): o for nasce do while, contador e acumulador '
+     'num jogo com cartões, treino com esporte e videogame e Etapa 1 individual, no portfólio; vetores ficam para a Aula '
+     '11', 'Equipe (Claude)', 'v2.10'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
