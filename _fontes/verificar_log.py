@@ -84,11 +84,12 @@ def relatorio():
          f'| 14 capacidades básicas (p. 29 e 30) | 14 | {sum(1 for c in trab if "CB" in c)} com atividade |',
          f'| 4 capacidades socioemocionais (p. 30) | 4 | {sum(1 for c in trab if "CS" in c)} com avaliação |',
          f'| 75 horas (p. 22) | 75 h (20 × 3,75 h) | {numero(h)} h |', '',
-         '**Dois pontos do Plano ainda não estão nas aulas e precisam de ajuste:**', '',
-         '1. **Acessibilidade (p. 28).** Os planos de aula não trazem as adequações. É uma falta nossa: a análise inicial '
+         '**Dois pontos do Plano ainda não estão em todas as aulas e precisam de ajuste:**', '',
+         '1. **Acessibilidade (p. 28).** Os planos das Aulas 1 a 9 não trazem as adequações. É uma falta nossa: a análise inicial '
          'prometia esse campo em cada plano.',
-         '2. **Educação para o Trabalho (p. 28).** Cinco dos seis temas aparecem nas aulas, mas sem registro. O tema '
+         '2. **Educação para o Trabalho (p. 28).** Cinco dos seis temas aparecem nas aulas; nas Aulas 1 a 9, sem registro. O tema '
          '**Cidadania e Ética** ainda não aparece em nenhuma.', '',
+         'O plano da Aula 10 já traz os dois campos.', '',
          'As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.', '',
          '> Esta verificação compara documentos. Ela não mede se a turma aprendeu, nem substitui o parecer da coordenação.', '',
          '## 1. Carga horária', '',
@@ -134,17 +135,17 @@ def relatorio():
           'Atendida |',
           '| Ver o curso como um todo, com interdisciplinaridade | p. 26 | O plano de ensino liga Lógica às outras unidades; '
           'ainda não há atividade em comum, porque as outras não foram planejadas | Em parte |',
-          '| Educação para o Trabalho | p. 28 | Cinco de seis temas aparecem, sem registro; falta Cidadania e Ética | '
+          '| Educação para o Trabalho | p. 28 | Cinco de seis temas aparecem, com registro desde a Aula 10; falta Cidadania e Ética | '
           '**Ajustar** |',
-          '| Acessibilidade e adequações | p. 28 | Sem registro nos planos de aula | **Ajustar** |',
-          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As nove aulas usam o laboratório; coworking e '
+          '| Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |',
+          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As dez aulas usam o laboratório; coworking e '
           'biblioteca ainda não foram usados | Em parte |',
           '| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação está planejada; a conversão em nota '
           'espera o documento | Depende da escola (PEN-04) |', '',
           '## 5. O que precisa de ajuste', '',
           '### 5.1 Acessibilidade', '',
           'O Plano assegura as adequações de grande e pequeno porte e manda indicar as condições das capacidades que envolvem '
-          'risco (p. 28). Lógica não tem atividade com máquina ou risco físico; faltam as adequações.', '',
+          'risco (p. 28). Lógica não tem atividade com máquina ou risco físico; faltam as adequações das Aulas 1 a 9.', '',
           '**Proposta da equipe.** A adequação certa depende de cada aluno e deve ser combinada com ele e com a equipe '
           'pedagógica (PEN-07).', '',
           '| Situação nas aulas | Aulas | Possível barreira | Adequação de pequeno porte |', '|---|---|---|---|',
@@ -163,7 +164,7 @@ def relatorio():
           '### 5.2 Educação para o Trabalho', '',
           '| Tema (PC p. 28) | Onde já aparece | Situação |', '|---|---|---|',
           '| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5) | Aparece |',
-          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas nove aulas | Aparece |',
+          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas dez aulas | Aparece |',
           '| Cidadania e Ética | — | **Não aparece** |',
           '| Saúde e Segurança do Trabalho | Ordem dos passos no setup da prensa (Aula 1); intertravamento com E e OU (Aula 6); '
           'alerta da prensa P-07 (Aulas 5 a 8) | Aparece |',
@@ -177,7 +178,7 @@ def relatorio():
           '### 5.3 Como corrigir', '',
           '| Onde | O que fazer | Precisa de aprovação? |', '|---|---|---|',
           '| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a '
-          'aprovação de cada aula |',
+          'aprovação de cada aula (a Aula 10 já tem) |',
           '| Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do '
           'docente responsável** |', '',
           '### 5.4 Observação', '',

@@ -513,6 +513,10 @@ HISTORICO = [
      'Formato autorizado pelo docente ("Pode começar" e "Continue a Aula 10"): o for nasce do while, contador e acumulador '
      'num jogo com cartões, treino com esporte e videogame e Etapa 1 individual, no portfólio; vetores ficam para a Aula '
      '11', 'Equipe (Claude)', 'v2.10'],
+    ['ALT-0046', date(2026, 12, 23), 'Aula 10 de LOG (LOG-A010) v0.1', 'Status de produção: Aprovado',
+     'Aprovação do docente responsável em 23/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
+     'seção G do plano de aula. O ramo aula-010 foi juntado ao main, com a tag LOG-A010, e enviado ao GitHub',
+     'Docente responsável', 'v2.11'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

@@ -1,6 +1,6 @@
 # Aula 10 — Critérios e instrumentos de avaliação
 
-**LOG-A010 · LOG-SA3 (entrega da Etapa 1) · Status de produção: Aguardando validação (v0.1, 23/12/2026)**
+**LOG-A010 · LOG-SA3 (entrega da Etapa 1) · Status de produção: Aprovado (v0.1, 23/12/2026)**
 
 Fundamentos:
 
@@ -59,7 +59,7 @@ O texto do LOG-SA3-CR01 é: "Usa laço de repetição para validar a entrada e p
 
 **Do item para o critério.** O LOG-SA3-CR01 aparece como "atende" no portfólio quando **P1 e P2** estão em "sim". P3 e P4 preparam o LOG-SA3-CR02, e P6, o LOG-SA3-CR05: são anotados na folha, sem registro de critério hoje.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 23/12/2026):
 
 - **A leitura foi copiada e colada várias vezes, sem laço:** P1 "ainda não". O critério pede "sem repetir blocos de código". Pergunte: "E se forem 24 leituras?".
 - **As leituras são contadas com `while`, e não com `for`:** o LOG-SA3-CR01 atende, porque pede um laço de repetição. P1 fica "ainda não" até o aluno reescrever com `for`, como fez na AT01.

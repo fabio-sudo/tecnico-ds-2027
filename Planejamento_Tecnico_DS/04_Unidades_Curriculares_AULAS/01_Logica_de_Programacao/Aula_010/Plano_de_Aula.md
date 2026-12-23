@@ -1,6 +1,6 @@
 # LOG-A010 — Laço for, contadores e acumuladores: a Etapa 1 do Monitor de Turno
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 23/12/2026 · **Validação:** pendente, do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 23/12/2026 · **Validação:** aprovada pelo docente responsável em 23/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -361,7 +361,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para validação)
+### Decisões propostas na v0.1 (aprovadas em 23/12/2026)
 
 1. **O resumo do turno entra na Etapa 1.** A LOG-SA3 (seção 13) pede "menu e validação de entrada com while e for". A linha LOG-A010 do plano de ensino pede "calcular média, máxima e mínima de leituras digitadas". A Etapa 1 junta os dois. O LOG-SA3-CR02 continua para a Aula 12, com vetor e matriz.
 2. **As leituras não ficam guardadas uma a uma.** O programa guarda a quantidade, a soma, a máxima e a mínima. É o motivo para aprender vetores na Aula 11.
@@ -420,7 +420,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: o `for` nasce do `while` que a turma já conhece; papel e jogo antes do código; uma parte de cada vez no desafio; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a média e a divisão de inteiros da Aula 4, a faixa do sensor da Aula 7 e o menu da Aula 9. |
 | Está registrada no cronograma? | Sim, LOG-A010 no cronograma mestre (ENC-0048, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
@@ -428,3 +428,4 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 |---|---|---|
 | — | 22/12/2026 | Formato autorizado pelo docente: o `for` a partir do `while`; o jogo com cartões; treino com esporte e videogame; a Etapa 1 individual, no portfólio. |
 | v0.1 | 23/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 23/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

@@ -811,8 +811,14 @@ PRODUCAO_AULAS = {
                          'a cada aluno em particular.'),
     },
     10: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 23), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (resumo do turno na '
+                        'Etapa 1, leituras não guardadas uma a uma, só temperatura, laço com nome, x++ só na linha do for, '
+                        'máxima começa em 0 e mínima em 150, registrar de novo zera, quantidade sem recusa, folha do '
+                        'portfólio única para as quatro etapas, LOG-CS04 sem nível, placar sem nota, campos Educação para o '
+                        'Trabalho e Adequações, casos de dúvida da lista P1 a P6).')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — A contagem da largada, do while para o for (papel, draw.io e Visual Studio)',
              ['LOG-CB03']),
