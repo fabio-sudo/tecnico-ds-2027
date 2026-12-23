@@ -3,7 +3,8 @@
 
 Gera: 00_Documentos_Oficiais (cópia dos PDFs), READMEs das UCs, pastas das aulas de LOG, 03_Matriz_Curricular.md,
 04_Divergencias_e_Pendencias.md, tabela da sequência tecnológica, Referencias_Tecnicas.md, checklist de qualidade,
-controle de validação da entrega 1, histórico de alterações e índice dos planos de ensino. Executar sem -I.
+controle de validação da entrega 1, histórico de alterações, índice dos planos de ensino e a trilha do docente
+(gerar_trilha.py). Executar sem -I.
 """
 import shutil
 from datetime import date
@@ -11,9 +12,11 @@ from datetime import date
 import calendario as cal
 import divergencias as dv
 import gerar_powerbi as gp
+import gerar_trilha
 import plano_oficial as po
 import proposta_log as pl
 import tecnologias as tc
+import verificar_log
 from estilo import RAIZ
 
 PROJ = RAIZ.parent
@@ -38,7 +41,7 @@ def pastas():
         destino = RAIZ / '00_Documentos_Oficiais' / nome
         if not destino.exists():
             shutil.copy2(PROJ / nome, destino)
-    escrever('00_Documentos_Oficiais/LEIA-ME.md', [
+    escrever('00_Documentos_Oficiais/README.md', [
         '# Documentos oficiais', '',
         '| Documento | Arquivo | Situação |', '|---|---|---|',
         '| Plano de Curso Técnico em Desenvolvimento de Sistemas (SENAI-SP, 2023), 76 páginas | '
@@ -64,31 +67,27 @@ def uc_readmes():
         ns = len(e['capacidades']) - nb
         sem3 = ', '.join(f'S{k}: {p} h' + (f' + {n} h NP' if n else '') for k, (p, n) in po.QUADRO_3S[s].items())
         sem4 = ', '.join(f'S{k}: {h} h' for k, h in po.QUADRO_4S[s].items())
-        if s == 'LOG':
-            ap = pl.APROVACAO_PLANO
-            prod = ', '.join(f'Aula {n}: {p["status"]} ({p["versao"]})' for n, p in sorted(pl.PRODUCAO_AULAS.items()))
-            status = (f'Plano de ensino aprovado ({ap["versao_plano"]}, '
-                      f'{date(*ap["data"]):%d/%m/%Y}); aulas em produção, uma a uma — {prod}')
-        else:
-            status = 'Não iniciado'
-        escrever(f'04_Unidades_Curriculares_AULAS/{pasta}/LEIA-ME.md', [
-            f'# {nome} ({s})', '',
+        if s == 'LOG':   # a página de LOG é a trilha (gerar_trilha.py)
+            continue
+        escrever(f'04_Unidades_Curriculares_AULAS/{pasta}/README.md', [
+            f'# {nome}', '', '[← Início do repositório](../../../README.md)', '',
+            '> **A iniciar.** O plano de ensino desta unidade curricular ainda não foi elaborado. Abaixo está o que o '
+            'Plano de Curso (PC) define para ela.', '',
             f'| Campo | Valor |', '|---|---|',
             f'| Módulo | {mod} (PC p. 22) |', f'| Carga horária | {ch} h |',
             f'| Ementa | PC p. {e["pagina_inicial"]}-{e["pagina_final"]} |',
             f'| Capacidades | {nb} básicas/técnicas + {ns} socioemocionais |',
             f'| Conhecimentos | {len(e["conhecimentos"])} itens |',
             f'| Distribuição 3 semestres (PC p. 23) | {sem3} |', f'| Distribuição 4 semestres (PC p. 24) | {sem4} |',
-            f'| Status de produção | **{status}** |', '',
+            '',
             '## Estrutura', '',
             '- `Plano_de_Ensino/` — plano de ensino da UC (MSEP 3.2.1.5).',
             '- `Situacoes_de_Aprendizagem/` — uma SA por arquivo, com os 18 campos.',
             '- `Aula_nnn/` — criada quando a aula for detalhada: Plano_de_Aula.md, Material_Teorico.md, '
             'Apresentacao.pptx, Atividades/, Codigo_Fonte/, Avaliacao/, Material_do_Docente/ (gabaritos fora do '
             'material do aluno), Referencias.md.',
-            '- `Cronograma.xlsx` — extrato do cronograma mestre (não editar aqui).',
-            *(['- `Ferramentas/` — guias das ferramentas usadas na UC, com telas reais (hoje: `Guia_drawio` e `Guia_Visual_Studio`).']
-              if s == 'LOG' else []), '',
+            '- `Cronograma.xlsx` — extrato do cronograma mestre, com datas simuladas (não editar aqui).',
+            '',
             'Ordem de produção (briefing, seção 16): plano de ensino aprovado → aulas uma a uma, cada uma aprovada '
             'antes da próxima.'])
     # Pastas das aulas de LOG (esqueleto; conteúdo só após aprovação do plano)
@@ -96,37 +95,6 @@ def uc_readmes():
         base = RAIZ / '04_Unidades_Curriculares_AULAS' / '01_Logica_de_Programacao' / f'Aula_{a[0]:03d}'
         for sub in ['Atividades', 'Codigo_Fonte', 'Avaliacao', 'Material_do_Docente/Gabaritos']:
             (base / sub).mkdir(parents=True, exist_ok=True)
-        prod = pl.PRODUCAO_AULAS.get(a[0])
-        cab = [f'# LOG-A{a[0]:03d} — {a[2]}', '',
-               f'- **SA:** {a[1]}', f'- **Capacidades:** {", ".join(a[3])}', f'- **Conhecimentos:** {", ".join(a[4])}']
-        if prod:
-            arquivos = set()
-            for f in base.rglob('*'):
-                if not f.is_file() or f == base / 'LEIA-ME.md':
-                    continue
-                partes = f.relative_to(base).parts
-                if '.git' in partes:  # repositório Git pronto: uma linha só, sem os arquivos internos
-                    arquivos.add('/'.join(partes[:partes.index('.git') + 1]) + '/ (repositório Git)')
-                else:
-                    arquivos.add('/'.join(partes))
-            arquivos = sorted(arquivos)
-            corpo = [f'- **Status de produção:** {prod["status"]} ({prod["versao"]}, '
-                     f'{date(*prod["data"]):%d/%m/%Y})', '',
-                     'Comece por `Plano_de_Aula.md` (roteiro com tempos) e `Material_do_Docente/Guia_do_Docente.md`.',
-                     '', prod.get('distribuicao',
-                     '**Distribuição aos alunos:** os PDFs de `Material_Teorico`, `Atividades/` e `Avaliacao/`, a pasta '
-                     '`Atividades/drawio` (arquivos do draw.io), `Apresentacao.pdf` (só os slides), `Referencias.md` e '
-                     'o Guia do draw.io (`../Ferramentas/Guia_drawio.pdf`). São do docente: `Plano_de_Aula.md`, '
-                     '`Apresentacao.pptx` (as anotações do apresentador trazem respostas) e `Material_do_Docente/`; os '
-                     'gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'), '',
-                     '## Arquivos', ''] + [f'- `{f}`' for f in arquivos]
-        else:
-            corpo = ['- **Status de produção:** Não iniciado (as aulas são produzidas uma a uma, após a validação da '
-                     'anterior)', '',
-                     'Arquivos previstos: Plano_de_Aula.md, Material_Teorico.md, Apresentacao.pptx, Atividades/, '
-                     'Codigo_Fonte/, Avaliacao/, Material_do_Docente/ (Gabaritos/ separado do material do aluno), '
-                     'Referencias.md.']
-        escrever(f'04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_{a[0]:03d}/LEIA-ME.md', cab + corpo)
 
 
 def matriz_md():
@@ -277,7 +245,7 @@ def historico():
          '| Id | Data | Item | Alteração | Motivo | Responsável | Versão |', '|---|---|---|---|---|---|---|']
     L += [f'| {h[0]} | {h[1]:%d/%m/%Y} | {h[2]} | {h[3]} | {h[4]} | {h[5]} | {h[6]} |' for h in gp.HISTORICO]
     L += ['', '## Materiais anteriores ao briefing', '',
-          'Ficam fora de `Planejamento_Tecnico_DS`, na pasta do projeto, e não fazem parte do planejamento oficial:', '',
+          'Ficam na pasta `_arquivo`, fora de `Planejamento_Tecnico_DS`, e não fazem parte do planejamento oficial:', '',
           '- `modulo-logica-sa1/` (e o artefato publicado do módulo SA1) — **Em elaboração**. O conteúdo (fluxograma no '
           'draw.io, primeiros programas em C#, Git) será reaproveitado nas aulas LOG-A001 a LOG-A008 depois da '
           'aprovação do plano de ensino.',
@@ -301,24 +269,37 @@ def indice_planos():
     escrever('03_Planos_de_Ensino/Indice_Planos_de_Ensino.md', L)
 
 
-def leia_me_raiz():
-    L = ['# Planejamento Técnico em Desenvolvimento de Sistemas — SENAI', '',
-         f'**Entrega 1 — análise documental e estrutura do planejamento** · {HOJE} · Status: **Aguardando validação**',
-         '', '## Itens da entrega 1', '', '| Nº | Item | Onde está |', '|---|---|---|',
-         '| 1 | Análise do Plano de Curso | `01_Analise_Curricular/01_Analise_Plano_de_Curso.md` |',
-         '| 2 | Análise das exigências pedagógicas da MSEP | `01_Analise_Curricular/02_Analise_MSEP.md` |',
-         '| 3 | Matriz curricular completa | `01_Analise_Curricular/03_Matriz_Curricular.md` e '
-         '`Matriz_Curricular_e_Rastreabilidade.xlsx` |',
-         '| 4 | Mapeamento das capacidades e conhecimentos | `Matriz_Curricular_e_Rastreabilidade.xlsx` (abas '
-         'Capacidades, Conhecimentos, Rastreabilidade_*) |',
-         '| 5 | Distribuição oficial das cargas horárias | `03_Matriz_Curricular.md` e abas Carga_Horaria_3S/4S |',
-         '| 6 | Proposta de sequência tecnológica | `01_Analise_Curricular/05_Sequencia_Tecnologica.md` |',
-         '| 7 | Cronograma mestre preliminar | `02_Calendario_e_Cronograma/` (3S adotado em 15/12/2026; 4S só como referência) |',
-         '| 8 | Estrutura das fontes de dados para o Power BI | `07_Power_BI/` (fontes) e '
-         '`07_Power_BI/Dashboard/Painel_Planejamento_DS.pbip` (projeto do painel, testado em 15/12/2026) |',
-         '| 9 | Informações pendentes | `01_Analise_Curricular/04_Divergencias_e_Pendencias.md` |',
-         '| 10 | Proposta do plano de ensino de LOG | `04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/'
-         'Plano_de_Ensino/` e `Situacoes_de_Aprendizagem/` |', '',
+def pagina_planejamento():
+    arq = lambda rel, nome=None: f'[{nome or rel.split("/")[-1]}]({rel})'
+    A = '01_Analise_Curricular'
+    L = ['# Planejamento do Técnico em Desenvolvimento de Sistemas', '', '[← Início do repositório](../README.md)', '',
+         'Os documentos que sustentam as aulas: a análise do Plano de Curso, o cronograma, os planos de ensino e o painel.',
+         '', '## O que tem em cada pasta', '', '| Pasta | O que tem |', '|---|---|',
+         '| [00_Documentos_Oficiais](00_Documentos_Oficiais/README.md) | Lista dos documentos oficiais recebidos e pendentes |',
+         f'| `{A}` | {arq(A + "/01_Analise_Plano_de_Curso.md", "Análise do Plano de Curso")} · '
+         f'{arq(A + "/02_Analise_MSEP.md", "Análise da MSEP")} · {arq(A + "/03_Matriz_Curricular.md", "Matriz curricular")} · '
+         f'{arq(A + "/04_Divergencias_e_Pendencias.md", "Divergências e pendências")} · '
+         f'{arq(A + "/05_Sequencia_Tecnologica.md", "Sequência tecnológica")} |',
+         '| `02_Calendario_e_Cronograma` | Cronograma mestre de 3 semestres (adotado) e de 4 semestres (só referência), com datas '
+         'simuladas |',
+         '| `03_Planos_de_Ensino` | ' + arq('03_Planos_de_Ensino/Indice_Planos_de_Ensino.md', 'Índice dos planos de ensino') +
+         ' |',
+         '| `04_Unidades_Curriculares_AULAS` | As 12 unidades curriculares. As aulas prontas estão na ' +
+         arq('04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md', 'Trilha de Lógica') + ' |',
+         '| `06_Referencias` | ' + arq('06_Referencias/Referencias_Plano_de_Curso.md', 'Referências do Plano de Curso') + ' · ' +
+         arq('06_Referencias/Referencias_Tecnicas.md', 'Referências técnicas') + ' |',
+         '| `07_Power_BI` | Base de dados e ' + arq('07_Power_BI/Dashboard/Especificacao_e_Montagem.md',
+                                                    'painel do planejamento') + ' |',
+         '| `08_Validacao_Pedagogica` | Listas de conferência e ' +
+         arq('08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md', 'verificação de Lógica com o Plano de Curso') +
+         ' |',
+         '| `09_Historico_de_Alteracoes` | ' + arq('09_Historico_de_Alteracoes/Historico_de_Alteracoes.md',
+                                                   'Histórico de alterações') + ' e o briefing do projeto |', '',
+         '## Situação', '',
+         '- **Entrega 1** (análise dos documentos e estrutura do planejamento): aprovada pelo docente responsável em '
+         '15/12/2026.',
+         '- **Plano de ensino de Lógica:** aprovado em 15/12/2026. A ciência das coordenações está pendente (PEN-13).',
+         '- **Aulas:** aprovadas uma a uma; a situação de cada uma está na trilha.', '',
          '## Convenções', '',
          '- **PC** = Plano de Curso (SENAI-SP, 2023); **MSEP** = Metodologia SENAI de Educação Profissional (2019). '
          'Toda definição pedagógica cita documento e página.',
@@ -327,23 +308,8 @@ def leia_me_raiz():
          '- **Datas:** o cronograma tem `DataPrevista` vazia (sem calendário oficial) e `DataSimulada` (hipótese).',
          '- **Dados de alunos:** nenhum. `FatoAvaliacoes` está vazia.',
          '- **Gabaritos:** sempre em `Material_do_Docente/Gabaritos`, nunca no material do aluno.', '',
-         '## Como regenerar', '',
-         'Os arquivos gerados vêm dos scripts em `../_fontes` (executar com Python, nesta ordem): '
-         '`extrair_ementas.py`, `gerar_cronograma.py`, `gerar_matriz.py`, `gerar_powerbi.py`, `gerar_pbip.py`, '
-         '`gerar_plano_log.py`, `gerar_estrutura.py`; depois `recalcular_excel.ps1` nas planilhas com fórmulas.', '',
-         '**Materiais da Aula 1 de LOG.** Dados fictícios da SA1 em `sa1_dados.py`. Arquivos do draw.io: '
-         '`drawio_a001.py`. Telas reais do draw.io e imagens dos diagramas: `capturas_drawio.py` (Playwright com o '
-         'Edge instalado; precisa de internet). Figuras da AT02: `figuras_at02.py`. Registro da diagnóstica: '
-         '`gerar_registro_diagnostico.py` (depois '
-         '`recalcular_excel.ps1`). Slides: `node slides_log_a001.js` (Node com pptxgenjs; `npm install` em `_fontes` '
-         'na primeira vez); PDF dos slides sem as anotações: `exportar_pptx_pdf.ps1` (PowerPoint). PDFs dos textos: '
-         '`python gerar_pdfs_aula.py <pasta da aula> <arquivos .md>` (usa o Microsoft Edge). '
-         'Os textos `.md` da aula são editados à mão; refaça os PDFs depois de editar.', '',
-         '**Painel do Power BI.** Abra `07_Power_BI/Dashboard/Painel_Planejamento_DS.pbip` no Power BI Desktop e '
-         'clique em *Atualizar*. Os parâmetros `CaminhoBase` e `CaminhoCronograma` guardam o caminho completo das '
-         'planilhas: se a pasta do projeto mudar de lugar, ajuste-os em *Transformar dados > Editar parâmetros* '
-         '(ou rode de novo `gerar_pbip.py`). Detalhes em `07_Power_BI/Dashboard/Especificacao_e_Montagem.md`.']
-    escrever('LEIA-ME.md', L)
+         'Os arquivos gerados por programa são refeitos com os scripts de [`_fontes`](../_fontes/README.md).']
+    escrever('README.md', L)
 
 
 if __name__ == '__main__':
@@ -356,5 +322,7 @@ if __name__ == '__main__':
     validacao()
     historico()
     indice_planos()
-    leia_me_raiz()
+    pagina_planejamento()
+    gerar_trilha.gerar()
+    verificar_log.gerar()
     print('Estrutura e documentos gerados.')

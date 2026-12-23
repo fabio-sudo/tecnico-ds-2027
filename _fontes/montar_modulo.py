@@ -8,7 +8,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 MODELO = AQUI / 'modulo_sa1.template.html'
-DESTINO = AQUI.parent / 'modulo-logica-sa1'
+DESTINO = AQUI.parent / '_arquivo' / 'modulo-logica-sa1'
 URL_DRAWIO = Path(r'C:/Users/Admin/AppData/Local/Temp/claude/s/520383597846/scratchpad/drawio_url.txt')
 
 # As correções pontuais já foram aplicadas ao modelo, que é a fonte única da página.

@@ -9,7 +9,7 @@ from openpyxl.worksheet.table import Table, TableStyleInfo
 from openpyxl.utils import get_column_letter
 from curriculo import UCS, CORES, SEMESTRES, FERIADOS, BLOCOS, EAD, PLANO_HORAS
 
-OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "_arquivo"))
 DIAS = ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"]
 D = dt.date.fromisoformat
 

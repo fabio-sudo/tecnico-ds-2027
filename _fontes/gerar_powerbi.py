@@ -491,6 +491,20 @@ HISTORICO = [
      'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
      'seção G do plano de aula. O ramo aula-009 foi juntado ao main, com a tag LOG-A009, e enviado ao GitHub',
      'Docente responsável', 'v2.7'],
+    ['ALT-0043', date(2026, 12, 23), 'Repositório e trilha do docente no GitHub',
+     'Página inicial, página de LOG e uma página para cada aula (preparar, entregar aos alunos, dar a aula, registrar), '
+     'geradas do material aprovado por gerar_trilha.py. Os LEIA-ME das pastas passam a se chamar README, que o GitHub abre '
+     'sozinho; as instruções de uso ficam em COMO_USAR.md. Os materiais anteriores ao briefing vão para _arquivo. Os três '
+     'repositórios prontos da Aula 5 entram também em ZIP. O conteúdo das aulas aprovadas não mudou. O README do '
+     'planejamento passa a mostrar a Entrega 1 como aprovada (dizia "Aguardando validação")',
+     'Pedido do docente: "tem que ser algo profissional toda nossa trilha git hub de forma que o docente consiga seguir e '
+     'fique repositorio profissional"', 'Equipe (Claude)', 'v2.8'],
+    ['ALT-0044', date(2026, 12, 23), 'Verificação de LOG com o Plano de Curso',
+     'Relatório em 08_Validacao_Pedagogica: nada da ementa foi pulado nas Aulas 1 a 9 (38 de 53 conhecimentos com aula '
+     'pronta; os outros 15 têm aula marcada). Dois ajustes propostos: adequações de acessibilidade e Educação para o Trabalho '
+     '(PC p. 28), que não estão registradas nos planos de aula. As aulas aprovadas não foram alteradas',
+     'Pedido do docente: "verificasse se a forma que estamos fazendo atende o plano de curso se não pulamos nada"',
+     'Equipe (Claude)', 'v2.9'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
