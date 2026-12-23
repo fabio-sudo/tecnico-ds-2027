@@ -399,6 +399,44 @@ Para saber mais:
 
 ---
 
+## 17. A linha trocada com a coluna: ler a exceção com dois números (a partir da Aula 12)
+
+Na matriz, cada lugar tem **dois** números: `gols[linha, coluna]`. A exceção é a mesma da seção 16. A diferença é que agora é preciso conferir os dois.
+
+> **Sobre a tela desta seção:** capturada em 23/12/2026, no mesmo Visual Studio 2026 Enterprise das seções anteriores, com o projeto `Exemplo_LinhaTrocada` da Aula 12. Os destaques em vermelho foram colocados por nós.
+
+### O que a tela mostra
+
+![O programa parado na linha 15, com a mensagem da exceção e a janela Locais com a matriz e as duas variáveis](img/vs_20_linha_trocada_com_coluna.png)
+
+| Número | O que é | O que procurar |
+|---|---|---|
+| (1) | A linha onde o programa parou | O que está em cada lado da vírgula: `gols[rodada, time]` |
+| (2) | O nome e a mensagem da exceção | `IndexOutOfRangeException`: um dos dois números está fora da tabela |
+| (3) | A janela **Locais** | `gols` é `{int[3, 4]}`: 3 linhas (0 a 2) e 4 colunas (0 a 3). `time` vale **0**, e `rodada` vale **3** |
+
+### Como descobrir
+
+1. Escreva num papel os números no lugar dos nomes: `gols[rodada, time]` vira `gols[3, 0]`.
+2. O primeiro número é a **linha**. Existe a linha 3? Não: elas vão de 0 a 2.
+3. O segundo é a **coluna**. Existe a coluna 0? Sim.
+4. O problema está no primeiro. A linha é o time, e o programa usou a rodada.
+5. Pare a depuração (**Shift + F5**) e corrija: `gols[time, rodada]`.
+
+| O número fora da tabela é | Causa provável |
+|---|---|
+| Igual à quantidade de linhas, e as variáveis estão trocadas | A linha trocada com a coluna |
+| Igual à quantidade de linhas ou de colunas, com as variáveis na ordem certa | `<=` na pergunta de um dos laços |
+| Maior que a tabela, ou menor que 0 | A pessoa digitou um número que não existe |
+
+> **Quando a tabela é quadrada**, como 3 × 3, a troca não para o programa. Ele mostra os valores no lugar errado, sem avisar. Confira um valor da tela com o da tabela do código.
+
+Para saber mais:
+
+- Microsoft Learn. *O tipo de referência de matriz*, parte da matriz multidimensional: <https://learn.microsoft.com/pt-br/dotnet/csharp/language-reference/builtin-types/arrays>. Acesso em: 23 dez. 2026.
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.

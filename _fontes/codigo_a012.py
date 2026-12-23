@@ -103,6 +103,41 @@ for (int linha = 0; linha < 3; linha++)
 Console.WriteLine($"{escritas} escritas e {trocas} trocas de linha");
 """
 
+CESTAS_TOTAIS = """// Exemplo resolvido: as cestas com o total de cada jogadora e o de cada jogo
+// linha: jogadora (3); coluna: jogo (4)
+
+string[] nomes = { "Ana", "Bia", "Lia" };
+""" + _M.rstrip() + """
+int jogadoras = 3;
+int jogos = 4;
+
+// total da linha: a jogadora fica no laço de fora
+for (int jogadora = 0; jogadora < jogadoras; jogadora++)
+{
+    int total = 0;   // começa de novo a cada jogadora
+
+    for (int jogo = 0; jogo < jogos; jogo++)
+    {
+        total = total + cestas[jogadora, jogo];
+    }
+
+    Console.WriteLine($"{nomes[jogadora]}: {total} cestas");
+}
+
+// total da coluna: o jogo passa para o laço de fora
+for (int jogo = 0; jogo < jogos; jogo++)
+{
+    int total = 0;   // começa de novo a cada jogo
+
+    for (int jogadora = 0; jogadora < jogadoras; jogadora++)
+    {
+        total = total + cestas[jogadora, jogo];
+    }
+
+    Console.WriteLine($"Jogo {jogo + 1}: {total} cestas");
+}
+"""
+
 # ---------------------------------------------------------------- linha trocada com coluna (para no meio, de propósito)
 TROCADA = """// Exemplo: a linha trocada com a coluna
 // Este programa para no meio, de propósito. A matriz tem 3 linhas (0, 1 e 2) e 4 colunas (0, 1, 2 e 3).
@@ -619,6 +654,7 @@ Console.WriteLine();
 PROGRAMAS = {
     ALUNO / 'Exemplo_CestasComVetores': CESTAS_VETORES,
     ALUNO / 'Exemplo_CestasComMatriz': CESTAS_MATRIZ,
+    ALUNO / 'Exemplo_CestasComTotais': CESTAS_TOTAIS,
     ALUNO / 'Exemplo_PassosDoGrupo': PASSOS,
     ALUNO / 'Exemplo_LinhaTrocada': TROCADA,
     ALUNO / 'AT03_TabelaDoCampeonato': CAMP_INICIO,
@@ -632,7 +668,7 @@ PROGRAMAS = {
 }
 P07 = c11.T2     # opção 1 com 68; 72,5; 91; 64,5: a mesma média da linha P-07 da tabela
 CASOS = {
-    **{n: [[]] for n in ('Exemplo_CestasComVetores', 'Exemplo_CestasComMatriz', 'Exemplo_PassosDoGrupo', 'Exemplo_LinhaTrocada', 'Demonstracao_Cestas',
+    **{n: [[]] for n in ('Exemplo_CestasComVetores', 'Exemplo_CestasComMatriz', 'Exemplo_CestasComTotais', 'Exemplo_PassosDoGrupo', 'Exemplo_LinhaTrocada', 'Demonstracao_Cestas',
                          'DEMO_quantas_vezes', 'DEMO_quatro_jogadoras', 'AT01_parteA', 'AT01_parteB', 'AT01_parteC', 'AT02_treino', 'AT02_fora', 'AT02_totais',
                          'AT03_TabelaDoCampeonato', 'AT03_TabelaDoCampeonato_solucao', 'AT03_passo2_um_por_linha', 'AT03_passo3_tabela', 'AT03_quatro_times',
                          'MT_verifica', 'MT_vazia')},
@@ -640,7 +676,7 @@ CASOS = {
     'AT06_BatalhaNaval_solucao': [[1, 3, 3, 1, 4, -1, 2, 5, 4, 1, 3, 0, 1]],
     'PontoDePartida_Aula11': [P07 + [2, 3, 0]],
     'SA3_MonitorDeTurno_etapa2': [[4, 0], P07 + [2, 3, 4, 7, 0], [2, 3, 4, 4, 0]],
-    'AT05_parteB': [[4, 0]], 'AT05_parteC': [[4, 0]], 'AT05_turno_B': [[4, 0]],
+    'AT05_parteB': [[4, 0]], 'AT05_parteC': [[4, 0]], 'AT05_turno_B': [[4, 0]], 'AT05_conferencia_P03': [[4, 0]],
 }
 VARIANTES = {
     'DEMO_quantas_vezes': QUANTAS_VEZES,
@@ -649,6 +685,7 @@ VARIANTES = {
     'AT02_treino': NAVAL_TREINO, 'AT02_fora': NAVAL_FORA, 'AT02_totais': NAVAL_TOTAIS,
     'AT03_passo2_um_por_linha': CAMP_P2, 'AT03_passo3_tabela': CAMP_P3, 'AT03_quatro_times': CAMP_4_TIMES,
     'AT05_parteB': PARTE_B, 'AT05_parteC': PARTE_C, 'AT05_turno_B': ETAPA2_B,
+    'AT05_conferencia_P03': troca(ETAPA2, ('{ 61.0, 63.5, 66.0, 64.0 }', '{ 70.0, 70.0, 70.0, 70.0 }')),
     'MT_verifica': MT_VERIFICA, 'MT_vazia': MT_VAZIA,
 }
 for _n, (_c, _v) in ERROS.items():
