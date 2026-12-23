@@ -21,14 +21,15 @@ Por onde começar:
 | 7 | LOG-A005 v0.1 — Git local: versionando o trabalho; apresentação da SA2 | `LOG-A005` | Aprovada em 22/12/2026 |
 | 8 | LOG-A006 v0.1 — Decisões: if/else, operadores lógicos e tabela-verdade | `LOG-A006` | Aprovada em 22/12/2026 |
 | 9 | LOG-A007 v0.1 — Decisões encadeadas, teste de mesa e depuração | `LOG-A007` | Aprovada em 22/12/2026 |
-| 10 | LOG-A008 v0.1 — Entrega da SA2: classificador da P-07 | ramo `aula-008` | Aguardando validação |
+| 10 | LOG-A008 v0.1 — Entrega da SA2: classificador da P-07 | `LOG-A008` | Aprovada em 22/12/2026 |
+| 11 | LOG-A009 — Projeto Monitor de Turno: planejamento e laço while | ramo `aula-009` | A produzir |
 
 As datas de aprovação são as do registro em `Historico_de_Alteracoes.md`. Os commits das etapas 1 a 7 foram feitos em 22/12/2026, quando o repositório foi criado, na ordem acima: as datas dos commits são as da criação, e a data de cada aprovação está na mensagem. A partir da etapa 8, cada aula é produzida no seu ramo (com os commits de cada parte do trabalho) e juntada ao `main` na aprovação.
 
 ## Os ramos
 
 - `main`: **só o material aprovado**.
-- `aula-008` (depois `aula-009`, e assim por diante): a aula em produção; o ramo aparece no GitHub quando a produção começa. O `aula-006` foi o primeiro. Quando o docente aprova a aula, o ramo é juntado ao `main` e a aprovação ganha a tag da aula (`LOG-A007`, `LOG-A008`...).
+- `aula-009` (depois `aula-010`, e assim por diante): a aula em produção; o ramo aparece no GitHub quando a produção começa. O `aula-006` foi o primeiro. Quando o docente aprova a aula, o ramo é juntado ao `main` e a aprovação ganha a tag da aula (`LOG-A008`, `LOG-A009`...).
 
 Assim, uma aula aprovada não muda sem aparecer no histórico.
 
@@ -42,8 +43,8 @@ No Terminal, nesta pasta:
 | Ver o que entrou numa etapa | `git show --stat LOG-A003` |
 | Ver o material como estava numa aprovação | `git switch --detach LOG-A003` (para voltar: `git switch main`) |
 | Ver o que mudou entre duas aulas | `git diff --stat LOG-A004 LOG-A005` |
-| Ver a aula em produção | `git switch aula-008` |
-| Ver os passos da produção de uma aula | `git log --oneline LOG-A006..LOG-A007` |
+| Ver a aula em produção | `git switch aula-009` |
+| Ver os passos da produção de uma aula | `git log --oneline LOG-A007..LOG-A008` |
 
 No Visual Studio, a janela de histórico do Git (a mesma mostrada aos alunos na Aula 5) mostra os mesmos commits e tags.
 

@@ -1,6 +1,6 @@
 # LOG-A008 — Entrega da SA2: o classificador da P-07
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 22/12/2026 · **Validação:** aprovada pelo docente responsável em 22/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -360,7 +360,7 @@ Pastas `Material_do_Docente/` e `Avaliacao/` (não distribuir):
 | Está adequada ao nível do aluno? | Sim: revisão antes da prova; nada novo; roteiro de apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: devolve as folhas da Aula 7 e entrega o repositório começado na Aula 5. |
 | Está registrada no cronograma? | Sim, LOG-A008 no cronograma mestre (ENC-0038, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
@@ -368,3 +368,4 @@ Pastas `Material_do_Docente/` e `Avaliacao/` (não distribuir):
 |---|---|---|
 | — | 22/12/2026 | Formato definido pelo docente: revisão com jogo, prova individual com bateria, conversa com cada aluno, evidências da Aula 7 válidas, autoavaliação e recuperação. |
 | v0.1 | 22/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 22/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

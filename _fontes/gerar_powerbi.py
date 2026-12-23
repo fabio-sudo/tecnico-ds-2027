@@ -476,6 +476,10 @@ HISTORICO = [
      'Formato autorizado pelo docente em 22/12/2026 ("Pode começar"): devolutiva e revisão com jogo, prova individual com '
      'bateria de casos, conversa rápida com cada aluno, aproveitamento do que foi feito na Aula 7, autoavaliação e '
      'recuperação', 'Equipe (Claude)', 'v2.4'],
+    ['ALT-0040', date(2026, 12, 22), 'Aula 8 de LOG (LOG-A008) v0.1', 'Status de produção: Aprovado',
+     'Aprovação do docente responsável em 22/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
+     'seção G do plano de aula. O ramo aula-008 foi juntado ao main, com a tag LOG-A008, e enviado ao GitHub',
+     'Docente responsável', 'v2.5'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

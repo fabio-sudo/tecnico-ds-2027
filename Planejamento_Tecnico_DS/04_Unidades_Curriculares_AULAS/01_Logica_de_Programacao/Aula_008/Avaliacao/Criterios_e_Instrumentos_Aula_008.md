@@ -1,6 +1,6 @@
 # Aula 8 — Critérios e instrumentos de avaliação
 
-**LOG-A008 · LOG-SA2 (entrega) · Status de produção: Aguardando validação (v0.1) · Só para o docente**
+**LOG-A008 · LOG-SA2 (entrega) · Status de produção: Aprovado (v0.1, 22/12/2026) · Só para o docente**
 
 Fundamentos: situação-problema (MSEP p. 116); funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127), prova prática (MSEP p. 128) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); menção (MSEP p. 153-157); feedback e recuperação (MSEP p. 157-158); critérios, instrumentos e evidências da SA2 (`../../Situacoes_de_Aprendizagem/LOG-SA2.md`, seções 14 a 16).
 

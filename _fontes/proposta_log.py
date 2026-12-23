@@ -710,8 +710,13 @@ PRODUCAO_AULAS = {
                          '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
     },
     8: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 22), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (12 casos certos no '
+                        'CR01, correção até o fim da prova, prova com consulta, explicação escrita na Parte C, commit da '
+                        'entrega, AT07 pelos mesmos critérios, conferidor opcional, casos de dúvida da lista de '
+                        'verificação, compressor fictício na recuperação).')],
         'atividades': [
             (1, 'Atividade prática guiada', 'AT01 — A parada nos boxes (Visual Studio)',
              ['LOG-CB02', 'LOG-CB07', 'LOG-CB08']),
