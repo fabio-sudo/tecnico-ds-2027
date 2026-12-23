@@ -51,6 +51,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 10 | Aula 8 v0.1 — Entrega da SA2: classificador da P-07 | `LOG-A008` | Aprovada em 22/12/2026 |
 | 11 | Aula 9 v0.1 — Projeto Monitor de Turno: planejamento e laço while | `LOG-A009` | Aprovada em 22/12/2026 |
 | 12 | Aula 10 v0.1 — Laço for, contadores e acumuladores — Etapa 1 | `LOG-A010` | Aprovada em 23/12/2026 |
+| 13 | Aula 11 v0.1 — Vetores: as leituras do turno | `LOG-A011` | Aprovada em 23/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 
