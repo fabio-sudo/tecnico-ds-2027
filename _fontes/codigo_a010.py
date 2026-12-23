@@ -195,6 +195,26 @@ Console.WriteLine($"Recorde da rodada: {recorde}");
 """))
 PONTOS = [1200, 900, 2500, 1800, 2100]
 
+# ---------------------------------------------------------------- exemplo do maior valor, com números decimais
+SALTO = """// Exemplo resolvido: a melhor marca no salto em distância
+// O atleta tem 3 tentativas. O programa guarda a maior distância.
+
+double melhor = 0;   // o menor valor possível: qualquer salto ganha dele
+
+for (int tentativa = 1; tentativa <= 3; tentativa++)
+{
+    Console.Write($"Distância da tentativa {tentativa}, em metros: ");
+    double distancia = Convert.ToDouble(Console.ReadLine());
+
+    if (distancia > melhor)
+    {
+        melhor = distancia;
+    }
+}
+
+Console.WriteLine($"Melhor marca: {melhor:F2} m");
+"""
+
 # ---------------------------------------------------------------- exemplo da leitura que insiste
 SKATE = """// Exemplo resolvido: as notas dos juízes no skate
 // Cada nota vai de 0 a 10. Fora disso, o programa pergunta de novo.
@@ -285,10 +305,11 @@ V_OPCAO = 'int opcao = -1;   // ainda não escolheu nenhuma opção\n'
 ETAPA1 = troca(c9.MENU, ('// Etapa 1: o menu que volta até o usuário escolher Sair.', '// Etapa 1: o menu, as leituras da P-07 com recusa e o resumo do turno.'),
                (V_OPCAO, VARS), ('1 - Registrar leitura"', '1 - Registrar leituras"'), (V_REG, REGISTRA), (V_RES, RESUMO))
 ETAPA1_COM_NOME = troca(ETAPA1, ('empresa fictícia)\n', 'empresa fictícia)\n// Autora: Ana Souza\n'))
-# O programa no fim de cada parte da AT05: todas têm de compilar e funcionar
-PARTE_A = troca(c9.MENU, (V_OPCAO, VARS), ('1 - Registrar leitura"', '1 - Registrar leituras"'))
-PARTE_B = troca(PARTE_A, (V_REG, '    if (opcao == 1)\n    {\n' + QUANTAS + FOR + LEITURA + '        }\n\n        Console.WriteLine("Leituras registradas.");\n    }\n'))
-PARTE_C = troca(PARTE_B, (QUANTAS, '        soma = 0;\n\n' + QUANTAS), (LEITURA + '        }\n', LEITURA + SOMA + '        }\n'),
+# O programa no fim de cada parte da AT05: todas têm de compilar e funcionar. Cada variável nasce na parte em que é usada.
+_V = VARS.splitlines(keepends=True)
+PARTE_A = troca(c9.MENU, ('1 - Registrar leitura"', '1 - Registrar leituras"'))
+PARTE_B = troca(PARTE_A, (V_OPCAO, _V[0] + _V[1]), (V_REG, '    if (opcao == 1)\n    {\n' + QUANTAS + FOR + LEITURA + '        }\n\n        Console.WriteLine("Leituras registradas.");\n    }\n'))
+PARTE_C = troca(PARTE_B, (_V[1], _V[1] + _V[2]), (QUANTAS, '        soma = 0;\n\n' + QUANTAS), (LEITURA + '        }\n', LEITURA + SOMA + '        }\n'),
                 (V_RES, troca(RESUMO, (R_MAXMIN, ''))))
 
 # ---------------------------------------------------------------- AT06 — complementar: a disputa de pênaltis
@@ -346,6 +367,7 @@ PROGRAMAS = {
     ALUNO / 'Exemplo_AquecimentoComFor': AQUEC_FOR,
     ALUNO / 'Exemplo_GolsDoCraque': CRAQUE,
     ALUNO / 'Exemplo_NotasDoSkate': SKATE,
+    ALUNO / 'Exemplo_SaltoEmDistancia': SALTO,
     ALUNO / 'AT01_ContagemDaLargada': LARGADA_WHILE,
     ALUNO / 'AT03_Campeonato': CAMP_INICIO,
     ALUNO / 'AT04_RecordeDoVideogame': RECORDE_INICIO,
@@ -361,6 +383,7 @@ CASOS = {
     'Exemplo_AquecimentoComWhile': [[]], 'Exemplo_AquecimentoComFor': [[]], 'Demonstracao_Aquecimento': [[]],
     'Exemplo_GolsDoCraque': [[2, 0, 3, 1], BONUS],
     'Exemplo_NotasDoSkate': [['8,5', 12, 9, '6,5'], [10, 10, 10]],
+    'Exemplo_SaltoEmDistancia': [['4,82', '5,31', '5,1']],
     'AT01_ContagemDaLargada': [[]], 'AT01_ContagemDaLargada_solucao': [[]],
     'AT03_Campeonato': [[3, 1]],
     'AT03_Campeonato_solucao': [JOGOS, [0, 1, 0, 2, 0, 3, 0, 1]],
