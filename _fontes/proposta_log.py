@@ -760,6 +760,50 @@ PRODUCAO_AULAS = {
                          'os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno. A folha da '
                          'recuperação é entregue só a quem precisa dela.'),
     },
+    9: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 22), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 22), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — A senha da fase (papel, draw.io e conferência no Visual Studio)',
+             ['LOG-CB03', 'LOG-CB09']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: quantas vezes? (dedos, por equipe)', ['LOG-CB03']),
+            (3, 'Atividade prática guiada', 'AT03 — O narrador da partida, com o programa que nunca para (Visual Studio)',
+             ['LOG-CB03', 'LOG-CB09']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O quadro do Monitor de Turno (papel e post-it)', ['LOG-CB09']),
+            (5, 'Desafio profissional', 'AT05 — O menu que volta até Sair e o primeiro commit do projeto da SA3',
+             ['LOG-CB03', 'LOG-CB09']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Adivinhe a camisa do craque', ['LOG-CB03']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB03', 'LOG-CB09']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a ideia de repetição pelas vidas do jogo, a seta '
+                      'que volta, o while em três peças, o programa que nunca para e a abertura da SA3. Seções novas nos '
+                      'guias: draw.io (14), Visual Studio (15) e Git (19), com telas reais',
+            'MAT-03': '49 slides em sequência didática (abertura de cada atividade), com notas; as respostas da AT01 e '
+                      'das 7 rodadas da AT02 ficam só nas anotações, e o código pronto do menu não aparece; '
+                      'Apresentacao.pdf para os alunos; gerado por _fontes/slides_log_a009.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; 3 arquivos do draw.io em Atividades/drawio (2 '
+                      'exemplos prontos e as caixas da AT01, sem as setas)',
+            'MAT-05': '4 projetos para o aluno (Exemplo_Vidas, Exemplo_VoltasNaPista, AT01_SenhaDaFase, '
+                      'AT03_NarradorDaPartida); 29 programas testados com o .NET 10 em 22/12/2026: 27 compilam e 2 falham '
+                      'de propósito (CS0136 e CS0029); gerados por _fontes/codigo_a009.py',
+            'MAT-06': 'Critérios formativos (lista M1 a M6, conferência Q1 a Q4 do quadro, primeira observação da '
+                      'autonomia sem nível, registro vazio) e a folha Devolutiva_SA2, em branco, em .md e .pdf',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03, da AT05 e da AT06, '
+                      '3 fluxogramas no draw.io e as versões com erro testadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com o projeto Demonstracao_Vidas para '
+                      'escrever o while ao vivo, perguntas para ajudar sem dar a resposta e a tabela de problemas comuns',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, as pastas '
+                         '`Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), '
+                         '`Referencias.md` e os guias atualizados da pasta `Ferramentas`. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                         'acompanham o material do aluno. A folha `Devolutiva_SA2`, preenchida pelo docente, é entregue '
+                         'a cada aluno em particular.'),
+    },
 }
 
 
