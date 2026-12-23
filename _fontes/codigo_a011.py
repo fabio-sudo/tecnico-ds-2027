@@ -65,6 +65,46 @@ DEMO = troca(CAMISAS_SEM, (
     '// Exemplo resolvido: as camisas do vestiário, uma variável para cada armário\n// Com 5 armários já são 10 linhas. E se fossem 24?\n',
     '// Demonstração do docente (E2): de cinco variáveis para um vetor\n// Ponto de partida: uma variável para cada armário. O vetor é escrito ao vivo, no lugar das cinco.\n'))
 
+# ---------------------------------------------------------------- a posição que não existe (Guia do Visual Studio, seção 16)
+PARA = """// Exemplo: a posição que não existe
+// Este programa para no meio, de propósito. O vetor tem 4 posições: 0, 1, 2 e 3.
+
+int[] gols = { 2, 0, 3, 1 };
+
+for (int i = 0; i <= gols.Length; i++)
+{
+    Console.WriteLine($"Jogo {i + 1}: {gols[i]}");
+}
+"""
+
+# ---------------------------------------------------------------- AT01 — os baús do jogo (papel): programas de conferência
+BAUS = 'int[] moedas = { 15, 8, 30, 8, 12, 20 };\n\n'
+BAUS_A = BAUS + ''.join(f'Console.WriteLine({e});\n' for e in ('moedas.Length', 'moedas[0]', 'moedas[2]', 'moedas[5]', 'moedas[2] + 1', 'moedas[2 + 1]', 'moedas[moedas.Length - 1]'))
+BAUS_B = BAUS + """moedas[1] = 50;
+moedas[4] = moedas[4] + 3;
+moedas[0] = moedas[5];
+
+for (int i = 0; i < moedas.Length; i++)
+{
+    Console.WriteLine($"{i}: {moedas[i]}");
+}
+"""
+BAUS_C = BAUS + """int bausCheios = 0;
+int i = 0;
+
+for (i = 0; i < moedas.Length; i++)
+{
+    if (moedas[i] > 10)
+    {
+        bausCheios = bausCheios + 1;
+    }
+
+    Console.WriteLine($"{i}: {moedas[i]} -> {bausCheios}");
+}
+
+Console.WriteLine($"i no fim: {i}");
+"""
+
 # ---------------------------------------------------------------- exemplo da contagem com vetor
 PASSOS = """// Exemplo resolvido: os passos da semana, no relógio
 // O vetor já nasce com os valores. O programa conta em quantos dias a meta foi batida.
@@ -404,6 +444,7 @@ PROGRAMAS = {
     ALUNO / 'Exemplo_CamisasSemVetor': CAMISAS_SEM,
     ALUNO / 'Exemplo_CamisasComVetor': CAMISAS_COM,
     ALUNO / 'Exemplo_PassosDaSemana': PASSOS,
+    ALUNO / 'Exemplo_PosicaoQueNaoExiste': PARA,
     ALUNO / 'Exemplo_VoltasDaCorrida': VOLTAS,
     ALUNO / 'AT03_GolsJogoAJogo': GOLS_INICIO,
     ALUNO / 'AT04_RankingDaRodada': RANK_INICIO,
@@ -416,7 +457,8 @@ PROGRAMAS = {
 }
 CASOS = {
     'Exemplo_CamisasSemVetor': [[]], 'Exemplo_CamisasComVetor': [[]], 'Demonstracao_Camisas': [[]],
-    'Exemplo_PassosDaSemana': [[]],
+    'Exemplo_PassosDaSemana': [[]], 'Exemplo_PosicaoQueNaoExiste': [[]],
+    'AT01_parteA': [[]], 'AT01_parteB': [[]], 'AT01_parteC': [[]],
     'Exemplo_VoltasDaCorrida': [[3, '95,2', '88,7', '91,4']],
     'AT03_GolsJogoAJogo': [JG],
     'AT03_GolsJogoAJogo_solucao': [JG + [2], JG + [5, 0, 3]],
@@ -432,6 +474,7 @@ CASOS = {
     'AT05_parteC': [[3] + T2 + [3, 2, 0]],
 }
 VARIANTES = {
+    'AT01_parteA': BAUS_A, 'AT01_parteB': BAUS_B, 'AT01_parteC': BAUS_C,
     'AT02_desempate': DESEMPATE, 'AT02_soma_da_posicao': SOMA_DA_POSICAO,
     'AT03_passo2_vetor': GOLS_P2, 'AT03_passo3_lista': GOLS_P3, 'AT03_cinco_jogos': GOLS_5_JOGOS,
     'AT04_teste2': RANK_T2, 'AT04_teste3': RANK_T3, 'AT04_teste3_maior_ou_igual': troca(RANK_T3, ('pontos[i] > recorde', 'pontos[i] >= recorde')),
