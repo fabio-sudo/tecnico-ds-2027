@@ -54,7 +54,7 @@ int[,] mapa =
 };
 ```
 
-![A matriz mapa, com 3 linhas e 4 colunas numeradas a partir do 0](img/at01_mapa.png)
+<img src="img/at01_mapa.png" alt="A matriz mapa, com 3 linhas e 4 colunas numeradas a partir do 0" width="300">
 
 #### Parte A — Onde e quanto (6 min)
 
@@ -79,7 +79,7 @@ mapa[2, 2] = mapa[2, 2] + 1;
 mapa[1, 0] = mapa[0, 3];
 ```
 
-![O mapa vazio, para preencher](img/at01_mapa_vazio.png)
+<img src="img/at01_mapa_vazio.png" alt="O mapa vazio, para preencher" width="330">
 
 #### Parte C — Somar cada linha (3 min)
 
@@ -374,7 +374,7 @@ int horas = 4;
 3. Depois do último laço da Parte C, crie `int totalDeAlertas = 0;` e mostre a palavra com `Console.Write("Alertas");`.
 4. Escreva os dois laços, agora com a hora por fora. O contador `alertasDaHora` nasce dentro do laço de \_\_\_\_\_\_\_\_\_\_.
 5. Mostre `alertasDaHora` com 8 espaços e some no `totalDeAlertas`.
-6. No fim, depois de todos os laços, mostre `   Total: ` e o total.
+6. No fim, depois de todos os laços, mostre três espaços, a palavra `Total:` e o total.
 7. A soma da **coluna** Alertas (0 + 2 + 3) é igual à soma da **linha** Alertas? ( ) Sim ( ) Não
 
 #### Parte E — Testar e gravar (8 min)
@@ -560,7 +560,11 @@ Os códigos dos commits e os números de linhas são diferentes em cada computad
 
 ---
 
+<div style="break-before: page"></div>
+
 ## Semáforo da aula
+
+Nome: ______________________________
 
 Marque uma cor para cada frase: **verde** (sei fazer sozinho), **amarelo** (sei com ajuda), **vermelho** (ainda não sei). Entregue esta folha ao docente.
 
@@ -571,5 +575,3 @@ Marque uma cor para cada frase: **verde** (sei fazer sozinho), **amarelo** (sei 
 | 3. Sei calcular o total de cada linha. | | | |
 | 4. Sei calcular o total de cada coluna, trocando os laços de lugar. | | | |
 | 5. Meu Monitor de Turno mostra a tabela das prensas, com a Etapa 2 gravada no Git. | | | |
-
-Nome: ______________________________

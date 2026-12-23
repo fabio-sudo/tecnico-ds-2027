@@ -529,6 +529,14 @@ HISTORICO = [
      'Aprovação do docente responsável em 23/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na '
      'seção G do plano de aula. O ramo aula-011 foi juntado ao main, com a tag LOG-A011, e enviado ao GitHub',
      'Docente responsável', 'v2.13'],
+    ['ALT-0049', date(2026, 12, 23), 'Aula 12 de LOG (LOG-A012) v0.1',
+     'Aula completa para validação, com a entrega da Etapa 2 da SA3: plano, material teórico, 50 slides, atividades AT01 a '
+     'AT07, folha da batalha naval, código testado, critérios formativos (V1 a V6), gabarito e guia do docente. Seção nova '
+     'no Guia do Visual Studio (17), só com acréscimo. O critério LOG-SA3-CR02 é conferido no portfólio, com devolutiva na '
+     'Aula 13',
+     'Produção em sequência autorizada pelo docente em 23/12/2026 ("pode continuar sem precisar da minha aprovação"), no '
+     'mesmo formato das aulas aprovadas. A aula ainda não foi vista pelo docente e por isso não está como Aprovada',
+     'Equipe (Claude)', 'v2.14'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

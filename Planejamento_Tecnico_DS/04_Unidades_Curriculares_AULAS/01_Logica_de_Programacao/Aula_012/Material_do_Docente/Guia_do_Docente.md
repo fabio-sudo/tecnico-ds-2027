@@ -99,7 +99,7 @@ Mostre o programa das cestas com três vetores. Pergunte: "o que muda de um laç
 
 Desenhe a tabela no quadro e deixe lá o dia todo:
 
-![A matriz cestas, com linhas 0 a 2 e colunas 0 a 3](../img/matriz_cestas.png)
+<img src="../img/matriz_cestas.png" alt="A matriz cestas, com linhas 0 a 2 e colunas 0 a 3" width="400">
 
 - Passe a mão **de lado** e diga "linha". Passe a mão **de cima para baixo** e diga "coluna". Peça que a turma faça o gesto junto.
 - Ache o 8 com a turma: "linha 1, coluna 2". Escreva `cestas[1, 2]`.
@@ -168,13 +168,13 @@ Desenhe a tabela no quadro e deixe lá o dia todo:
 3. **Em forma de tabela (8 min · slide 27).** Três mudanças: o nome **antes** do laço de dentro; `Write` com `,5` **dentro**; `WriteLine();` **depois**. Execute depois de cada uma: a turma vê para que serve cada peça.
 4. **O total (8 min · slide 28).** O total nasce, soma e aparece em três lugares diferentes do mesmo laço. Faça a pergunta antes de mostrar: "se o total nascer lá em cima, o que acontece com a 1B?". Dá 10, porque soma com os 6 da 1A.
 
-![A tabela do campeonato, no editor do Visual Studio](Gabaritos/img/vs_campeonato_codigo.png)
+<img src="Gabaritos/img/vs_campeonato_codigo.png" alt="A tabela do campeonato, no editor do Visual Studio" width="430">
 
 5. **O erro de propósito (6 min · slides 29 e 30).** Todos trocam para `gols[rodada, time]` e executam pelo **botão verde**. O programa mostra 2, 1, 0 e para:
 
 ![A exceção no Visual Studio: a linha, a mensagem e a janela Locais, com time 0 e rodada 3](../../Ferramentas/img/vs_20_linha_trocada_com_coluna.png)
 
-A tela acima é do `Exemplo_LinhaTrocada`; na AT03 a linha é outra, e a mensagem é a mesma. Leia com a turma, nesta ordem: **o nome da exceção, a linha, os dois valores**. No papel, `gols[rodada, time]` vira `gols[3, 0]`. A linha 3 não existe. Desfaça com **Ctrl + Z**.
+A tela acima é do `Exemplo_LinhaTrocada`; na AT03 a linha é outra, e a mensagem é a mesma. Leia com a turma, na ordem dos números da tela: **a linha onde parou (1), o nome da exceção (2) e os dois valores (3)**. No papel, `gols[rodada, time]` vira `gols[3, 0]`. A linha 3 não existe. Desfaça com **Ctrl + Z**.
 
 6. **Mais uma turma (4 min · slide 31).** Entra a 1D. Mudam os nomes, a tabela e o `times`. Os laços, não.
 
@@ -196,13 +196,13 @@ A tela acima é do `Exemplo_LinhaTrocada`; na AT03 a linha é outra, e a mensage
 
 1. **O que você quer um por um? (slide 34).** Volte às cestas, no quadro. "Um total por jogadora": a jogadora fica fora. "Um total por jogo": o jogo fica fora. Dentro dos colchetes, nada muda.
 
-![A coluna 2 pintada: a linha muda, a coluna fica parada](../img/matriz_coluna.png)
+<img src="../img/matriz_coluna.png" alt="A coluna 2 pintada: a linha muda, a coluna fica parada" width="320">
 
 2. **No papel (6 min, com o item anterior · slide 35).** A turma soma as linhas e as colunas e confere o canto: 2100 pelos dois lados.
 3. **Executar (3 min · slide 36).** O programa pede 6 números. A matriz nasce com `new int[jogadores, fases]`, tudo com 0.
 4. **O código (10 min · slide 36).** Cada um tenta escrever o laço de fora antes de você mostrar. A dúvida é sempre a mesma: "troco também os colchetes?". Não.
 
-![O início do placar, no editor do Visual Studio](Gabaritos/img/vs_placar_codigo.png)
+<img src="Gabaritos/img/vs_placar_codigo.png" alt="O início do placar, no editor do Visual Studio" width="470">
 
 5. **Testes (4 min · slide 36).** O teste 2 tem um jogador com 0 em tudo: a soma por fase dá 100, 100 e 100.
 6. **Para pensar (2 min).** O que mudou de um par de laços para o outro? Só a ordem.
@@ -280,7 +280,7 @@ Os códigos e os números de linhas mudam em cada computador. Quem gravou ajuste
 ### E7 — Fechamento (15 min · slides 47 a 50)
 
 1. **Mostre a um colega (4 min · slide 47).** Cada um escolhe a opção 4 e explica **uma linha** e **uma coluna**: "esta linha é a P-07; esta coluna é a hora 3". O colega aponta um número e pergunta onde ele está no código. Troquem.
-2. **O quadro (4 min · slide 48).** Cada grupo move os cartões da Etapa 2 para Pronto. O que ficou em Fazendo é a primeira tarefa da Aula 13.
+2. **O quadro (4 min · slide 48).** Cada grupo move os cartões da Etapa 2 para Feito. O que ficou em Fazendo é a primeira tarefa da Aula 13.
 3. **Semáforo (4 min · slide 49).** Individual, no papel. Recolha. Confira se todas as folhas do portfólio foram entregues.
 4. **Próxima aula (3 min · slide 50).** Pergunte: "os dados estão escritos no código. **E se o turno mudar?**". Hoje seria preciso abrir o programa e trocar os números. Na Aula 13, o Monitor lê o arquivo que o coletor grava.
 

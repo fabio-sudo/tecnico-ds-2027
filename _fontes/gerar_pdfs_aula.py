@@ -31,7 +31,7 @@ th { background: #0B4F9C; color: #fff; text-align: left; padding: 4pt 6pt; }
 td { border-bottom: 1px solid #D0D5DD; padding: 4pt 6pt; vertical-align: top; }
 tr:nth-child(even) td { background: #F5F8FC; }
 blockquote { margin: 8pt 0; padding: 6pt 10pt; background: #EEF3F9; border-radius: 6px; color: #0B3C73; }
-code { font-family: Consolas, 'Courier New', monospace; font-size: 9.5pt; background: #F2F4F7; padding: 0 3px; border-radius: 3px; }
+code { font-family: Consolas, 'Courier New', monospace; font-size: 9.5pt; background: #F2F4F7; padding: 0 3px; border-radius: 3px; white-space: pre-wrap; }
 pre { background: #1B2430; color: #E6EDF3; padding: 8pt 10pt; border-radius: 6px; font-size: 9pt; white-space: pre-wrap; break-inside: avoid; }
 pre code { background: none; color: inherit; padding: 0; }
 th code { background: none; color: inherit; padding: 0; }

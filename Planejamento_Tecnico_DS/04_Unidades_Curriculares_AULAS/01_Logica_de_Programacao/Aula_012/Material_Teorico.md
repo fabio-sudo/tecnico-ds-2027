@@ -44,7 +44,7 @@ O laço não consegue passar de uma jogadora para a outra, porque cada vetor tem
 
 A **matriz** é uma tabela com **um nome só**. Cada lugar é encontrado por dois números: a **linha** e a **coluna**.
 
-![A matriz cestas: linhas 0 a 2, uma para cada jogadora; colunas 0 a 3, uma para cada jogo](img/matriz_cestas.png)
+<img src="img/matriz_cestas.png" alt="A matriz cestas: linhas 0 a 2, uma para cada jogadora; colunas 0 a 3, uma para cada jogo" width="430">
 
 | Palavra | O que é | No desenho |
 |---|---|---|
@@ -100,7 +100,7 @@ int[,] cestas =
 int[,] pontos = new int[2, 3];
 ```
 
-![A matriz pontos recém-criada: duas linhas e três colunas, tudo com zero](img/matriz_vazia.png)
+<img src="img/matriz_vazia.png" alt="A matriz pontos recém-criada: duas linhas e três colunas, tudo com zero" width="270">
 
 São 2 × 3 = **6 lugares**, todos com 0.
 
@@ -110,7 +110,7 @@ São 2 × 3 = **6 lugares**, todos com 0.
 
 Para passar por uma **linha**, basta um laço: a linha fica parada e a coluna muda.
 
-![A linha 1 inteira pintada: a coluna muda de 0 a 3](img/matriz_linha.png)
+<img src="img/matriz_linha.png" alt="A linha 1 inteira pintada: a coluna muda de 0 a 3" width="340">
 
 Para passar pela **tabela inteira**, esse laço precisa se repetir em cada linha. Por isso ele fica **dentro de outro laço**.
 
@@ -208,7 +208,7 @@ Lia: 23 cestas
 
 Quantas cestas o time fez em cada jogo? Agora a **coluna** fica parada, e a linha muda:
 
-![A coluna 2 inteira pintada: a linha muda de 0 a 2](img/matriz_coluna.png)
+<img src="img/matriz_coluna.png" alt="A coluna 2 inteira pintada: a linha muda de 0 a 2" width="340">
 
 Por isso o jogo passa para o laço **de fora**:
 

@@ -915,6 +915,52 @@ PRODUCAO_AULAS = {
                          'acompanham o material do aluno. Os cartões `Cartoes_AT02.pdf` são impressos, uma folha por '
                          'equipe. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
+    12: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — O mapa do jogo: linha, coluna e valor (papel)', ['LOG-CB10']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: batalha naval, dupla contra dupla (folha impressa)', ['LOG-CB10']),
+            (3, 'Atividade prática guiada', 'AT03 — A tabela do campeonato, com a linha trocada com a coluna (Visual Studio)',
+             ['LOG-CB10', 'LOG-CB12']),
+            (4, 'Atividade prática guiada', 'AT04 — O placar das fases: o total de cada coluna (papel e Visual Studio)',
+             ['LOG-CB10']),
+            (5, 'Desafio profissional', 'AT05 — A tabela das prensas: médias, alertas e a entrega da Etapa 2',
+             ['LOG-CB10', 'LOG-CB12']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A batalha naval no computador', ['LOG-CB10']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB10', 'LOG-CB12']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a matriz como tabela, primeiro a linha e depois a '
+                      'coluna, um laço dentro do outro, total por linha, total por coluna e a linha trocada com a coluna. '
+                      'Seção nova no Guia do Visual Studio (17), com tela real',
+            'MAT-03': '50 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades '
+                      'e o código pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; '
+                      'gerado por _fontes/slides_log_a012.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; a folha do jogo da AT02 '
+                      '(Folha_BatalhaNaval_AT02.pdf) e 1 fluxograma pronto do draw.io em Atividades/drawio',
+            'MAT-05': '7 projetos para o aluno (5 exemplos resolvidos e os pontos de partida da AT03 e da AT04); 55 '
+                      'programas testados com o .NET 10 em 23/12/2026: 48 compilam, 8 deles param de propósito com exceção, '
+                      'e 7 não compilam de propósito (CS0022, CS0103, CS0136, CS0623 e CS0847); gerados por '
+                      '_fontes/codigo_a012.py',
+            'MAT-06': 'Critérios formativos (lista V1 a V6 com casos de dúvida, critério LOG-SA3-CR02 conferido na folha '
+                      'Portfolio_SA3 da Aula 10, Etapa 2, observação da autonomia sem nível, registro vazio)',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03, da AT04, da AT05 e da '
+                      'AT06, 2 fluxogramas no draw.io e as versões com erro testadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com o projeto Demonstracao_Cestas para '
+                      'escrever a matriz ao vivo, o PontoDePartida_Aula11 para quem não terminou a Aula 11, perguntas para '
+                      'ajudar sem dar a resposta e a tabela de problemas comuns',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, as pastas '
+                         '`Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), '
+                         '`Referencias.md` e o Guia do Visual Studio atualizado da pasta `Ferramentas`. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                         'acompanham o material do aluno. A folha `Folha_BatalhaNaval_AT02.pdf` é impressa, uma por '
+                         'dupla. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
+    },
 }
 
 
