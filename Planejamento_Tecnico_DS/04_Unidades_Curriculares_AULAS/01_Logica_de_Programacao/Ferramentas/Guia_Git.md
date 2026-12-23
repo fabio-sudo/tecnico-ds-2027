@@ -28,6 +28,7 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 17. Um projeto novo na mesma solução (a partir da Aula 6)
 18. Os commits da Aula 7: três faixas, recusa e fluxograma
 19. Um repositório novo para o projeto da SA3 (a partir da Aula 9)
+20. O commit que fecha uma etapa do projeto (a partir da Aula 10)
 
 ---
 
@@ -491,6 +492,52 @@ O commit responde `4 files changed, 534 insertions(+)`. Quase todas essas linhas
 | O `git log` mostra os commits da SA1 | O projeto foi criado dentro da pasta da SA1. Chame o docente para mover o projeto. |
 | A resposta do commit traz `Author identity unknown` | Faltou o `git config` neste repositório. Execute os dois comandos e repita o commit. |
 | Aparecem arquivos de `bin` ou `obj` em verde | O `git add` veio antes do `.gitignore`. Veja a seção 10. |
+
+## 20. O commit que fecha uma etapa do projeto (a partir da Aula 10)
+
+O repositório do Monitor de Turno já existe (seção 19) e tem 1 commit. Quando a Etapa 1 fica pronta **e testada**, ela ganha o seu commit. Não é preciso repetir o `git init` nem o `git config`: basta o ciclo de sempre. As telas são da AT05 da Aula 10, capturadas em 23/12/2026.
+
+### Antes: o repositório limpo
+
+No **começo** da atividade, abra o Terminal na pasta `LOG\SA3_MonitorDeTurno` e digite `git status`. Precisa aparecer `working tree clean`. Se aparecer um arquivo modificado, é trabalho da aula anterior sem commit: grave antes de começar.
+
+### Ver o que mudou e preparar
+
+Depois dos testes:
+
+```powershell
+git status
+git add .
+git status
+```
+
+![git status com Program.cs modificado, git add e git status de novo](img/git_24_sa3_etapa1_modificado.png)
+
+Só o `Program.cs` mudou, e por isso ele aparece sozinho. Leia o texto, e não só a cor:
+
+- em `Changes not staged for commit`, `modified` quer dizer que o arquivo mudou e ainda não foi preparado;
+- em `Changes to be committed`, ele está pronto para o commit.
+
+### Gravar a etapa
+
+```powershell
+git commit -m "Etapa 1: leituras com recusa e resumo do turno"
+git log --oneline
+git status
+```
+
+![O commit da Etapa 1, o histórico com 2 commits e o git status limpo](img/git_25_sa3_etapa1_commit.png)
+
+A resposta `1 file changed, 52 insertions(+), 5 deletions(-)` conta as linhas que entraram e as que saíram. Os números mudam com o seu código. O `git log` mostra **2 commits**, o mais novo em cima.
+
+**A mensagem começa com o nome da etapa.** Assim, no fim do projeto, o histórico mostra as quatro etapas em ordem.
+
+| Problema | O que fazer |
+|---|---|
+| `nothing to commit, working tree clean` antes do commit | O arquivo não foi salvo. No Visual Studio, salve com **Ctrl + S** e repita o `git status`. |
+| O `git status` mostra `modified` depois do commit | Você mudou o código depois do `git add`. Repita o `git add .` e grave outro commit. |
+| Esqueci o commit do menu na Aula 9 | Grave o menu antes de começar a Etapa 1, para o histórico ter os dois momentos. |
+| Gravei com a mensagem errada | Não apague nada. Grave o próximo commit com a mensagem certa e avise o docente. |
 
 ## Referências
 

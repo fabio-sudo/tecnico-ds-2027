@@ -352,7 +352,7 @@ ERROS = {   # nome: (código, casos) — versões com os erros típicos, para o 
     'E9_sem_zerar_na_opcao_1': (troca(ETAPA1, (ZERAR, '')), [[1, 3, 60, 75, 90, 1, 1, 50, 2, 0]]),
     'E10_leitura_nasce_fora': (troca(ETAPA1, ('            double temperatura = -1;   // leitura nova: ainda não foi feita\n\n', ''),
                                      (FOR, '        double temperatura = -1;\n\n' + FOR)), [[1, 3, 60, 2, 0]]),
-    'E11_soma_dentro_do_while': (troca(ETAPA1, (SOMA, ''), ('                temperatura = Convert.ToDouble(Console.ReadLine());\n', '                temperatura = Convert.ToDouble(Console.ReadLine());\n                soma = soma + temperatura;\n')), [[1, 2, 200, '71,5', '64,5', 2, 0]]),
+    'E11_soma_dentro_do_while': (troca(ETAPA1, (SOMA, ''), ('                temperatura = Convert.ToDouble(Console.ReadLine());\n', '                temperatura = Convert.ToDouble(Console.ReadLine());\n                soma = soma + temperatura;\n')), [[1, 2, 200, -5, '71,5', '64,5', 2, 0]]),
     'E12_sinal_da_maxima_trocado': (troca(ETAPA1, ('temperatura > maxima', 'temperatura < maxima')), [[1, 3, 60, 75, 90, 2, 0]]),
     'E13_media_sem_leituras': (troca(ETAPA1, ('quantidade <= 0', 'quantidade == 999')), [[2, 0]]),
     'E14_e_no_lugar_de_ou': (troca(ETAPA1, ('temperatura < 0 || temperatura > 150', 'temperatura < 0 && temperatura > 150')), [[1, 3, 2, 0]]),
@@ -360,6 +360,7 @@ ERROS = {   # nome: (código, casos) — versões com os erros típicos, para o 
     'E16_menor_sem_o_igual': (troca(ETAPA1, ('leitura <= quantidade', 'leitura < quantidade')), [[1, 3, 60, 75, 2, 0]]),
     'E17_ponto_no_lugar_da_virgula': (ETAPA1, [[1, 1, '71.5', '71,5', 2, 0], [1, 1, '7.5', 2, 0]]),
     'E18_media_dentro_do_for': (troca(CRAQUE, ('    total = total + gols;\n}\n', '    total = total + gols;\n    Console.WriteLine($"Total de gols: {total}");\n}\n'), ('Console.WriteLine($"Jogos com gol: {jogosComGol}");\nConsole.WriteLine($"Total de gols: {total}");\n', 'Console.WriteLine($"Jogos com gol: {jogosComGol}");\n')), [[2, 0, 3, 1]]),
+    'E19_recusa_com_if': (troca(ETAPA1, ('            while (temperatura < 0 || temperatura > 150)\n', '            Console.Write($"Temperatura {leitura}, de 0 a 150 °C: ");\n            temperatura = Convert.ToDouble(Console.ReadLine());\n\n            if (temperatura < 0 || temperatura > 150)\n')), [[1, 1, 200, 70, 2, 0], [1, 1, 200, 300, 2, 0], [1, 2, 200, -5, '71,5', '64,5', 2, 0]]),
 }
 
 PROGRAMAS = {
@@ -391,13 +392,13 @@ CASOS = {
     'AT04_RecordeDoVideogame_solucao': [PONTOS, [3000, 100, 200, 300, 400], [0, 0, 0, 0, 0]],
     'AT06_DisputaDePenaltis_solucao': [[1, 0, 7, 1, 1, 0]],
     'PontoDePartida_Menu': [[1, 2, 7, 0]],
-    'SA3_MonitorDeTurno_aula10': [[2, 0], [1, 3, 60, 75, 90, 2, 0], [1, 2, 200, '71,5', -5, '64,5', 2, 0],
+    'SA3_MonitorDeTurno_aula10': [[2, 0], [1, 3, 60, 75, 90, 2, 0], [1, 2, 200, -5, '71,5', '64,5', 2, 0],
                                   [1, 3, 60, 75, 90, 1, 1, 50, 2, 0], [1, 0, 2, 0], [7, 0], [1, 2, 0, 150, 2, 0]],
     'AT03_passo2_so_o_for': [JOGOS],
     'AT03_total_zera_dentro': [JOGOS],
     'AT05_parteA': [[1, 2, 7, 0]],
-    'AT05_parteB': [[1, 2, 200, '71,5', '64,5', 0]],
-    'AT05_parteC': [[2, 1, 2, 200, '71,5', '64,5', 2, 0]],
+    'AT05_parteB': [[1, 2, 200, -5, '71,5', '64,5', 0]],
+    'AT05_parteC': [[2, 1, 2, 200, -5, '71,5', '64,5', 2, 0]],
 }
 VARIANTES = {'AT03_passo2_so_o_for': CAMP_PASSO2, 'AT03_total_zera_dentro': CAMP_ZERA,
              'AT05_parteA': PARTE_A, 'AT05_parteB': PARTE_B, 'AT05_parteC': PARTE_C}
