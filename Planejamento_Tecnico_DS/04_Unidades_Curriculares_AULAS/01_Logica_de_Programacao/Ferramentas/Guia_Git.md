@@ -27,6 +27,7 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 16. Cartão de comandos
 17. Um projeto novo na mesma solução (a partir da Aula 6)
 18. Os commits da Aula 7: três faixas, recusa e fluxograma
+19. Um repositório novo para o projeto da SA3 (a partir da Aula 9)
 
 ---
 
@@ -423,6 +424,73 @@ O histórico fica com **8 commits**: os 3 da Aula 5, os 2 da Aula 6 e os 3 de ho
 | O `git status` mostra a pasta `SA2_VersaoAntiga_P07/` em `Untracked files` | A versão antiga foi copiada para dentro do repositório. **Antes** do `git add`, mova a pasta para `LOG\Aula07` pelo Explorador de Arquivos. |
 | O `git status` não mostra o `.drawio` como `modified` | O arquivo foi salvo com outro nome ou em outra pasta. Salve de novo, com o mesmo nome, na pasta da solução. |
 | O `git commit` responde `nothing to commit` | O arquivo não foi salvo. Salve (**Ctrl + S**) e repita o `git add`. |
+
+## 19. Um repositório novo para o projeto da SA3 (a partir da Aula 9)
+
+O Monitor de Turno é um projeto **novo**, com pasta própria (`LOG\SA3_MonitorDeTurno`). Por isso ele ganha um **repositório próprio**, separado do repositório da SA1 e da SA2. Os comandos são os da Aula 5. As telas são da AT05 da Aula 9, capturadas em 22/12/2026.
+
+### Antes: a pasta certa
+
+Abra o Terminal na pasta **de fora**, a que tem o arquivo `SA3_MonitorDeTurno.slnx` (seção 1). A pasta de dentro tem o mesmo nome e guarda o `Program.cs`: não é nela que o repositório nasce.
+
+```text
+LOG
+└── SA3_MonitorDeTurno            <- o Terminal fica aqui
+    ├── SA3_MonitorDeTurno.slnx
+    └── SA3_MonitorDeTurno
+        ├── Program.cs
+        └── SA3_MonitorDeTurno.csproj
+```
+
+### Criar o repositório e o `.gitignore`
+
+```powershell
+git init
+dotnet new gitignore
+git status
+```
+
+O `.gitignore` vem **antes** do primeiro `git add`, para que `bin`, `obj` e `.vs` nunca entrem no histórico (seção 10).
+
+![git init, dotnet new gitignore e git status](img/git_21_sa3_init_gitignore.png)
+
+Em vermelho aparecem três itens: `.gitignore`, `SA3_MonitorDeTurno.slnx` e `SA3_MonitorDeTurno/`. Se aparecer `.vs/`, o `.gitignore` não foi criado nesta pasta.
+
+### Dizer quem é você e preparar os arquivos
+
+O `git config` sem `--global` vale só para este repositório. Como ele é novo, repita os dois comandos (seção 6), com o **seu** nome e o **seu** e-mail:
+
+```powershell
+git config user.name "Ana Souza"
+git config user.email "ana.souza@example.com"
+git add .
+git status
+```
+
+![git config, git add e os 4 arquivos preparados](img/git_22_sa3_config_add.png)
+
+São **4 arquivos** em verde.
+
+### O primeiro commit do projeto
+
+```powershell
+git commit -m "Menu do Monitor de Turno com while"
+git log --oneline
+git status
+```
+
+![O primeiro commit da SA3, o histórico e o git status limpo](img/git_23_sa3_primeiro_commit.png)
+
+O commit responde `4 files changed, 534 insertions(+)`. Quase todas essas linhas são do `.gitignore`, que é um arquivo pronto e comprido.
+
+**Um commit por tarefa terminada e testada:** nas próximas aulas, o ciclo é o de sempre: `git status`, `git add .`, `git commit -m "..."`.
+
+| Problema | O que fazer |
+|---|---|
+| O `git status` mostra arquivos de outras aulas | O `git init` foi feito na pasta `LOG`, e não na do projeto. **Não apague nada sozinho:** chame o docente. |
+| O `git log` mostra os commits da SA1 | O projeto foi criado dentro da pasta da SA1. Chame o docente para mover o projeto. |
+| A resposta do commit traz `Author identity unknown` | Faltou o `git config` neste repositório. Execute os dois comandos e repita o commit. |
+| Aparecem arquivos de `bin` ou `obj` em verde | O `git add` veio antes do `.gitignore`. Veja a seção 10. |
 
 ## Referências
 

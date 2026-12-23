@@ -303,6 +303,56 @@ Para saber mais:
 
 ---
 
+## 15. O programa que nunca para: como encerrar (a partir da Aula 9)
+
+Um laço em que nada muda repete **para sempre**: é o **laço infinito**. O programa não travou e o computador não quebrou. Ele só precisa ser **encerrado** e corrigido.
+
+> **Sobre as telas desta seção:** a tela do console foi capturada em 22/12/2026, com o narrador da partida da Aula 9 executado de verdade, sem a linha da leitura. A barra de depuração é a da seção 14.
+
+### Como reconhecer
+
+A mesma mensagem se repete sem parar, e o programa não espera você digitar:
+
+![O console cheio da mesma pergunta](img/vs_18_programa_que_nunca_para.png)
+
+Às vezes acontece o contrário: o console fica **vazio** e nada aparece. É o que ocorre com um ponto e vírgula depois do `while (...)`.
+
+### Como encerrar
+
+**Se você executou com o botão verde (F5):** volte para o Visual Studio e clique em **Parar Depuração** (2), o quadrado vermelho, ou aperte **Shift + F5**.
+
+![Os botões Continuar, Parar Depuração e Pular método](img/vs_14_barra_de_depuracao.png)
+
+**Em qualquer janela de console:**
+
+- feche a janela no **X**; ou
+- clique na janela e aperte **Ctrl + C**, a combinação que interrompe um programa de console.
+
+| Problema | O que fazer |
+|---|---|
+| O quadrado vermelho não aparece | O programa foi executado **sem** o depurador (Ctrl + F5) ou pelo Terminal. Feche a janela do console ou use Ctrl + C. |
+| A janela do console continua aberta depois de parar | Feche no **X**. |
+| O Visual Studio diz que não consegue gravar o arquivo ao executar de novo | O programa antigo ainda está rodando. Encerre-o e execute de novo. |
+
+### Como corrigir
+
+Faça três perguntas, nesta ordem:
+
+1. **Qual variável está na pergunta do `while`?** Por exemplo, `lance` em `while (lance != 0)`.
+2. **Alguma linha muda essa variável?** Procure `lance = ...`. Se a linha não existe ou virou comentário (`//`), é esse o problema.
+3. **Essa linha está dentro das chaves do laço?** Se ela ficou antes do `{` ou depois do `}`, leve-a para dentro.
+
+Neste exemplo real, a linha 10 virou comentário, e `lance` vale sempre -1:
+
+![O narrador da partida com a linha da leitura em comentário](../Aula_009/img/vs_nunca_para_codigo.png)
+
+Para saber mais:
+
+- Microsoft Learn. *Instruções de iteração: for, foreach, do e while*: <https://learn.microsoft.com/pt-br/dotnet/csharp/language-reference/statements/iteration-statements>. Acesso em: 22 dez. 2026.
+- Microsoft Learn. *Evento Console.CancelKeyPress* (o que acontece com Ctrl + C): <https://learn.microsoft.com/pt-br/dotnet/api/system.console.cancelkeypress>. Acesso em: 22 dez. 2026.
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.

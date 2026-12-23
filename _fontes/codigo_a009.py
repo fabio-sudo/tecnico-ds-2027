@@ -95,7 +95,7 @@ Console.WriteLine("Fase liberada!");
 # ---------------------------------------------------------------- AT02 — jogo "quantas vezes?"
 MSG_JOGO, MSG_VOLTA, MSG_FIM = 'A partida continua!', 'Mais uma volta na pista!', 'FIM DE JOGO'
 RODADAS = {   # número: (código, valores digitados, mensagem contada, resposta)
-    1: (VIDAS, [2, 1, 0], MSG_JOGO, 3),
+    1: (VIDAS, [3, 1, 0], MSG_JOGO, 3),
     2: (VIDAS, [0], MSG_JOGO, 1),
     3: (troca(VIDAS, ('int vidas = 3;', 'int vidas = 0;')), [], MSG_JOGO, 0),
     4: (troca(VIDAS, ('while (vidas > 0)', 'while (vidas >= 0)')), [0, -1], MSG_JOGO, 2),
@@ -205,6 +205,7 @@ MENU = CAB + '\nint opcao = -1;   // ainda não escolheu nenhuma opção\n\nwhil
 MENU_COM_NOME = troca(MENU, ('empresa fictícia)\n', 'empresa fictícia)\n// Autora: Ana Souza\n'))
 ERROS = {   # nome: (código, casos) — versões com os erros típicos, para o gabarito e o guia
     'E1_leitura_fora_do_laco': (troca(MENU, (M_LE + M_DECIDE + '}\n', M_DECIDE + '}\n')), None),
+    'E1b_leitura_antes_do_laco': (troca(MENU, (M_LE, ''), ('while (opcao != 0)\n', M_LE.replace('    ', '', 1).replace('\n    ', '\n') + '\nwhile (opcao != 0)\n')), [[0]]),
     'E2_int_de_novo_no_laco': (troca(MENU, ('    opcao = Convert', '    int opcao = Convert')), []),
     'E3_um_igual_so': (troca(MENU, ('while (opcao != 0)', 'while (opcao = 0)')), []),
     'E4_ponto_e_virgula_no_while': (troca(VIDAS, ('while (vidas > 0)\n', 'while (vidas > 0);\n')), None),
@@ -237,8 +238,11 @@ CASOS = {   # None: programa que nunca para (executa por um instante e é encerr
     'SA3_MonitorDeTurno_aula9': [[1, 2, 7, 0], [0], [-1, 0]],
     'AT03_nao_para': None,
     'AT06_comeca_igual': [[]],
+    'AT05_parteB_menu_uma_vez': [[1], [2], [0], [7]],
 }
-VARIANTES = {'AT03_nao_para': NARRADOR_NAO_PARA, 'AT06_comeca_igual': CAMISA_COMECA_IGUAL}
+VARIANTES = {'AT03_nao_para': NARRADOR_NAO_PARA, 'AT06_comeca_igual': CAMISA_COMECA_IGUAL,
+             # AT05, Parte B: o menu uma vez, sem o while
+             'AT05_parteB_menu_uma_vez': troca(MENU, ('while (opcao != 0)\n{\n', ''), (M_DECIDE + '}\n', M_DECIDE))}
 for _n, (_c, _v, _m, _r) in RODADAS.items():
     VARIANTES[f'AT02_rodada{_n}'] = _c
     CASOS[f'AT02_rodada{_n}'] = None if _v is None else [_v]

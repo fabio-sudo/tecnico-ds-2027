@@ -23,6 +23,7 @@ body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; line-height: 1.
 h1 { font-family: Arial, sans-serif; color: #0B3C73; font-size: 20pt; margin: 0 0 6pt; }
 h2 { font-family: Arial, sans-serif; color: #0B4F9C; font-size: 14pt; margin: 18pt 0 6pt; break-after: avoid; }
 h3 { font-family: Arial, sans-serif; color: #0B3C73; font-size: 12pt; margin: 12pt 0 4pt; break-after: avoid; }
+h4 { font-size: 11pt; margin: 10pt 0 4pt; break-after: avoid; }
 p, li { orphans: 3; widows: 3; }
 table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 10pt; break-inside: auto; }
 tr { break-inside: avoid; }
@@ -37,6 +38,7 @@ th code { background: none; color: inherit; padding: 0; }
 img { max-width: 100%; max-height: 105mm; display: block; margin: 8pt auto; break-inside: avoid; }
 td:empty { height: 8mm; }
 table { break-inside: avoid; }
+blockquote { break-inside: avoid; }
 img[src*='exemplo_'], img[src*='_solucao'] { max-height: 165mm; }
 img[src*='embaralhado'] { max-height: 95mm; }
 img[src*='cartoes_at'] { max-height: 225mm; }
