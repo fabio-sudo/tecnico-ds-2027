@@ -89,7 +89,7 @@ def relatorio():
          'prometia esse campo em cada plano.',
          '2. **Educação para o Trabalho (p. 28).** Cinco dos seis temas aparecem nas aulas; nas Aulas 1 a 9, sem registro. O tema '
          '**Cidadania e Ética** ainda não aparece em nenhuma.', '',
-         'O plano da Aula 10 já traz os dois campos.', '',
+         'Os planos das Aulas 10 e 11 já trazem os dois campos.', '',
          'As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.', '',
          '> Esta verificação compara documentos. Ela não mede se a turma aprendeu, nem substitui o parecer da coordenação.', '',
          '## 1. Carga horária', '',
@@ -129,7 +129,7 @@ def relatorio():
           'começar | Atendida |',
           '| Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4 e 8 e fechamento com autoavaliação nas demais | '
           'Atendida |',
-          '| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das Aulas 2 a 9 e correção no fechamento | '
+          '| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das Aulas 2 a 9 e da Aula 11 e correção no fechamento | '
           'Atendida |',
           '| Avaliar em situação de trabalho, sem separar teoria e prática | p. 27 | Provas práticas com o caso da fábrica | '
           'Atendida |',
@@ -138,7 +138,7 @@ def relatorio():
           '| Educação para o Trabalho | p. 28 | Cinco de seis temas aparecem, com registro desde a Aula 10; falta Cidadania e Ética | '
           '**Ajustar** |',
           '| Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |',
-          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As dez aulas usam o laboratório; coworking e '
+          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As onze aulas usam o laboratório; coworking e '
           'biblioteca ainda não foram usados | Em parte |',
           '| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação está planejada; a conversão em nota '
           'espera o documento | Depende da escola (PEN-04) |', '',
@@ -164,7 +164,7 @@ def relatorio():
           '### 5.2 Educação para o Trabalho', '',
           '| Tema (PC p. 28) | Onde já aparece | Situação |', '|---|---|---|',
           '| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5) | Aparece |',
-          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas dez aulas | Aparece |',
+          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas onze aulas | Aparece |',
           '| Cidadania e Ética | — | **Não aparece** |',
           '| Saúde e Segurança do Trabalho | Ordem dos passos no setup da prensa (Aula 1); intertravamento com E e OU (Aula 6); '
           'alerta da prensa P-07 (Aulas 5 a 8) | Aparece |',
@@ -178,7 +178,7 @@ def relatorio():
           '### 5.3 Como corrigir', '',
           '| Onde | O que fazer | Precisa de aprovação? |', '|---|---|---|',
           '| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a '
-          'aprovação de cada aula (a Aula 10 já tem) |',
+          'aprovação de cada aula (as Aulas 10 e 11 já têm) |',
           '| Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do '
           'docente responsável** |', '',
           '### 5.4 Observação', '',

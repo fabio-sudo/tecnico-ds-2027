@@ -1,6 +1,6 @@
 # LOG-A011 — Vetores: as leituras do turno
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 23/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 23/12/2026 · **Validação:** aprovada pelo docente responsável em 23/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -362,7 +362,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para validação)
+### Decisões propostas na v0.1 (aprovadas em 23/12/2026)
 
 1. **As contas ficam direto no programa, sem métodos** (autorizado em 23/12/2026). A evidência "funções de estatística com vetores" do plano de ensino é atendida com a média, a máxima, a mínima e a contagem dos alertas. Na Aula 14, elas viram métodos.
 2. **A quantidade de leituras vai de 1 a 8:** uma por hora, num turno fictício de 8 horas. Fora disso, o programa recusa. A Aula 10 tinha deixado a quantidade sem recusa.
@@ -421,7 +421,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: um assunto novo só, o vetor; papel e jogo antes do código; uma parte de cada vez no desafio; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a faixa ATENÇÃO da Aula 7, o menu da Aula 9, e o `for`, o recorde e a recusa da Aula 10. |
 | Está registrada no cronograma? | Sim, LOG-A011 no cronograma mestre (ENC-0053, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
@@ -429,3 +429,4 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 |---|---|---|
 | — | 23/12/2026 | Formato autorizado pelo docente: os armários numerados no papel, o vetor humano, os gols e o ranking, a posição que não existe e as leituras da P-07. Contas direto no programa, com métodos só na Aula 14. |
 | v0.1 | 23/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 23/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

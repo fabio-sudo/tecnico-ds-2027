@@ -1,6 +1,6 @@
 # Aula 11 — Critérios e instrumentos de avaliação
 
-**LOG-A011 · LOG-SA3 (primeira metade da Etapa 2) · Status de produção: Aguardando validação (v0.1, 23/12/2026)**
+**LOG-A011 · LOG-SA3 (primeira metade da Etapa 2) · Status de produção: Aprovado (v0.1, 23/12/2026)**
 
 Fundamentos:
 
@@ -59,7 +59,7 @@ O texto do LOG-SA3-CR02 é: "Armazena as leituras em vetor e a tabela máquina �
 
 **Do item para o critério.** O LOG-SA3-CR01 continua como "atende" quando **V1 e V2** estão em "sim". V3 e V4 preparam o LOG-SA3-CR02, e V6, o LOG-SA3-CR05: ficam anotados, sem registro de critério hoje.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 23/12/2026):
 
 - **As contas estão certas, mas ainda são feitas na opção 1:** V4 "ainda não". O critério da Etapa 2 pede calcular a partir do que está guardado. É um ajuste pequeno, e precisa estar pronto antes da Aula 13, quando as leituras passam a vir de um arquivo.
 - **O aluno guarda no vetor dentro do `while` da recusa:** o resultado dá certo (teste real), porque a próxima leitura da mesma posição apaga a errada. Atende V1. Pergunte o que acontece com o 200 e peça que explique.

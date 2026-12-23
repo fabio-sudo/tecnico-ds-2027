@@ -863,8 +863,14 @@ PRODUCAO_AULAS = {
                          'docente entre as etapas.'),
     },
     11: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 23), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (contas sem métodos até a '
+                        'Aula 14, quantidade de 1 a 8, alerta a partir de 70 °C, só temperatura e só a P-07, posição com i e '
+                        'i + 1 na tela, vetor vazio antes do menu, contas da opção 1 para a opção 2, foreach, List e Max() não '
+                        'ensinados, palavra "matriz" reservada para a Aula 12, sem folha nova do portfólio, LOG-CS04 sem '
+                        'nível, placar sem nota, casos de dúvida da lista V1 a V6).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Os baús do jogo: posição, valor e percorrer (papel)', ['LOG-CB10']),
             (2, 'Atividade de fixação', 'AT02 — Jogo: o vetor humano (cartões, por equipe)', ['LOG-CB10', 'LOG-CB03']),
