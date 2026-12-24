@@ -1,0 +1,10 @@
+PESSOA 1
+
+O que mudou: a quadra só abre às 10h.
+
+No arquivo jogo_de_sabado.txt, troque a linha
+    Horário: 9h
+por
+    Horário: 10h
+
+Não mexa nas outras linhas.

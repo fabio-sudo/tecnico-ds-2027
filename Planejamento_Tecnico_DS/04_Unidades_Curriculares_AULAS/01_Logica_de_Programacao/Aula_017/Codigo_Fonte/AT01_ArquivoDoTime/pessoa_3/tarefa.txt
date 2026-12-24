@@ -1,0 +1,10 @@
+PESSOA 3
+
+O que mudou: a Duda machucou o pé, e a Nina vai no gol.
+
+No arquivo jogo_de_sabado.txt, troque a linha
+    Goleira: Duda
+por
+    Goleira: Nina
+
+Não mexa nas outras linhas.
