@@ -1,6 +1,6 @@
 # Recuperação da SA2 — Alerta do compressor de ar CP-02
 
-**Lógica de Programação e Algoritmos (LOG) · SA2 · Recuperação paralela (MSEP p. 157-158)**
+**Lógica de Programação e Algoritmos (LOG) · SA2 · Recuperação paralela (MSEP p. 157)**
 
 > Empresa, pessoas e dados **fictícios**, criados para fins didáticos. Os limites e a faixa do sensor também são fictícios: não vêm de norma nem de fabricante. Material entregue pelo docente só aos alunos que vão fazer a recuperação. A data e o horário seguem o Regimento da unidade e o calendário da escola.
 

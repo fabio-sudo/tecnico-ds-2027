@@ -113,7 +113,7 @@ Retomados: 1.3 Fluxogramas, 3.3.3 Lógicos e 3.4 Condicionais (PC p. 29); 6.2.2,
 | Instrumentos: ficha de observação, lista de verificação, autoavaliação | MSEP p. 127 e 129 |
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação (devolutiva da Aula 6; correção do teste de mesa) | MSEP p. 157-158 |
+| Feedback e recuperação (devolutiva da Aula 6; correção do teste de mesa) | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -359,7 +359,7 @@ Anexos:
 | Pensamento analítico (LOG-CS02), LOG-SA2-CR06 | Formativa, **sem nível hoje** | Ficha de observação (MSEP p. 127) | AT03, AT04 e AT05, Partes B e D |
 | Percepção do aluno | Autoavaliação, sem nota | Semáforo (MSEP p. 129) | Página do semáforo no caderno |
 | AT02, AT03, AT04 e AT06 | Formativa por observação | Contagem no roteiro do docente | Programas e tabelas |
-| Devolutiva da Aula 6 | Feedback e recuperação (MSEP p. 157-158) | Semáforo da Aula 6; conferência S1 a S6 | Repositórios |
+| Devolutiva da Aula 6 | Feedback e recuperação (MSEP p. 157) | Semáforo da Aula 6; conferência S1 a S6 | Repositórios |
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
@@ -408,7 +408,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. Capacidades LOG-CB08 e LOG-CB09 (PC p. 29) e LOG-CB13 (PC p. 30); socioemocional LOG-CS02 (PC p. 30); conhecimentos 3.4.3 (PC p. 29) e 4.3 (PC p. 30), os da linha LOG-A007 do plano de ensino aprovado. |
-| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), situação-problema (p. 116), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127, 129-133), mediação (p. 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), situação-problema (p. 116), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127, 129-133), mediação (p. 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29-30). O teste de mesa está marcado como técnica de verificação ligada à LOG-CB09 e à SA2; os operadores relacionais, como instrumentais (LOG-SA2, seção 17). |
 | O tempo das atividades é realista? | Em princípio sim. Riscos: a AT05 tem quatro partes e usa três ferramentas; o depurador é novo e depende de o console aparecer na frente. A AT07, o tempo de cada parte no quadro e o depurador treinado antes na AT04 reduzem o risco. Reavaliar depois da primeira aplicação. |

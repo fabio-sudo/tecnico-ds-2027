@@ -15,14 +15,12 @@ Verificação de 24/12/2026, das Aulas 1 a 20 aprovadas e do plano das 20 aulas.
 | 4 capacidades socioemocionais (p. 30) | 4 | 4 com avaliação |
 | 75 horas (p. 22) | 75 h (20 × 3,75 h) | 75 h |
 
-**Dois pontos do Plano ainda não estão em todas as aulas e precisam de ajuste:**
+**Acessibilidade e Educação para o Trabalho (p. 28)** têm registro nas vinte aulas:
 
-1. **Acessibilidade (p. 28).** Os planos das Aulas 1 a 9 não trazem as adequações. É uma falta nossa: a análise inicial prometia esse campo em cada plano.
-2. **Educação para o Trabalho (p. 28).** Os seis temas já aparecem nas aulas, com **Cidadania e Ética** desde a Aula 13; nas Aulas 1 a 9, falta o registro no plano de aula.
+- **Aulas 1 a 9:** na [folha complementar](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Folha_Complementar_Aulas_01_a_09.md), feita em 24/12/2026, com autorização do docente responsável. As aulas não mudaram.
+- **Aulas 10 a 20:** no próprio plano de aula.
 
-Os planos das Aulas 10 a 20 já trazem os dois campos.
-
-As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.
+O resumo está na [seção 5](#5-acessibilidade-e-educação-para-o-trabalho).
 
 > Esta verificação compara documentos. Ela não mede se a turma aprendeu, nem substitui o parecer da coordenação.
 
@@ -136,23 +134,23 @@ A coluna "Como aparece" vem dos planos de aula aprovados.
 | Discutir os resultados com os alunos | p. 27 | Devolutiva no início das aulas, individual ou coletiva, e correção no fechamento | Atendida |
 | Avaliar em situação de trabalho, sem separar teoria e prática | p. 27 | Provas práticas com o caso da fábrica | Atendida |
 | Ver o curso como um todo, com interdisciplinaridade | p. 26 | O plano de ensino liga Lógica às outras unidades; ainda não há atividade em comum, porque as outras não foram planejadas | Em parte |
-| Educação para o Trabalho | p. 28 | Os seis temas aparecem, com registro desde a Aula 10; falta o registro das Aulas 1 a 9 | **Ajustar** |
-| Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |
+| Educação para o Trabalho | p. 28 | Os seis temas aparecem, com registro nas vinte aulas | Atendida |
+| Acessibilidade e adequações | p. 28 | Propostas registradas para as vinte aulas; a adequação de cada aluno espera o perfil da turma | Em parte (PEN-07) |
 | Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As vinte aulas usam o laboratório; coworking e biblioteca ainda não foram usados | Em parte |
 | Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação das quatro situações tem material e tempo na Aula 20; a conversão em nota espera o documento | Depende da escola (PEN-04) |
 
-## 5. O que precisa de ajuste
+## 5. Acessibilidade e Educação para o Trabalho
 
 ### 5.1 Acessibilidade
 
-O Plano assegura as adequações de grande e pequeno porte e manda indicar as condições das capacidades que envolvem risco (p. 28). Lógica não tem atividade com máquina ou risco físico; faltam as adequações das Aulas 1 a 9.
+O Plano assegura as adequações de grande e pequeno porte e manda indicar as condições das capacidades que envolvem risco (p. 28). Lógica não tem atividade com máquina ou risco físico.
 
 **Proposta da equipe.** A adequação certa depende de cada aluno e deve ser combinada com ele e com a equipe pedagógica (PEN-07).
 
 | Situação nas aulas | Aulas | Possível barreira | Adequação de pequeno porte |
 |---|---|---|---|
 | Jogo com cartões ou dedos levantados ao sinal | 6 a 9 | Movimento das mãos, visão ou audição | Responder com cartão na mesa ou falando; dar o sinal com a voz e com a mão |
-| Dinâmica de ditar um desenho | 1 | Audição ou fala | Passar as instruções por escrito |
+| Descrever uma figura por escrito, para o colega desenhar | 1 | Visão, escrita ou coordenação motora | Ampliar a figura; ditar para alguém escrever |
 | Verde e vermelho no `git status` | 5 a 9 | Daltonismo | Ler o texto que acompanha a cor, como `modified` e `Untracked files` |
 | Arrastar caixas no draw.io | 1, 2 e 6 a 9 | Coordenação motora | Trabalhar em dupla ou completar um diagrama quase pronto |
 | Letra pequena no projetor e na tela | Todas | Baixa visão | Entregar o PDF dos slides antes e aumentar o zoom do programa |
@@ -184,12 +182,12 @@ As adequações de grande porte, como intérprete de Libras, leitor de tela e mo
 - **Aula 15**, publicação no GitHub: o que não pode ficar público e como dar crédito ao código de outra pessoa. **Feita.**
 - **Aula 18**, revisão de código: criticar o código com respeito, sem criticar a pessoa. **Feita.**
 
-### 5.3 Como corrigir
+### 5.3 Onde está o registro
 
-| Onde | O que fazer | Precisa de aprovação? |
+| Onde | O que foi feito | Situação |
 |---|---|---|
 | Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | **Feito**, junto com a aprovação de cada aula |
-| Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do docente responsável** |
+| Aulas 1 a 9 | Uma [folha complementar](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Folha_Complementar_Aulas_01_a_09.md) única com as adequações e os temas, sem mexer nas aulas aprovadas | **Feita** em 24/12/2026; o texto aguarda a validação do docente |
 
 ### 5.4 Observação
 
@@ -229,4 +227,4 @@ As divergências do próprio Plano de Curso estão em [Divergências e pendênci
 
 - O texto oficial das p. 22 a 31 e 69 e 70 foi relido e comparado com o plano de ensino e com os planos de aula.
 - O programa `_fontes/verificar_log.py` confere que nenhum conhecimento e nenhuma capacidade ficam sem aula, sem critério, ou previstos numa aula aprovada sem aparecer no plano dela.
-- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 20.
+- As exigências da p. 28 foram procuradas nos planos das Aulas 10 a 20 e na folha complementar das Aulas 1 a 9.

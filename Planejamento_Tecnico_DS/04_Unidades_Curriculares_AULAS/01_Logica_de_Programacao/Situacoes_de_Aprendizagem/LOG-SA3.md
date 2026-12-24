@@ -136,7 +136,7 @@ Dicotômico = atende/não atende (escala de cotejo); gradual = rubrica com 4 ní
 
 ## 18. Estratégias de recuperação
 
-Contínua: revisão da etapa entregue antes da etapa seguinte, com devolutiva por critério. Paralela: plano de estudos com novo conjunto de dados e entregas por etapa, negociado com o aluno (MSEP p. 158).
+Contínua: revisão da etapa entregue antes da etapa seguinte, com devolutiva por critério. Paralela: plano de estudos com novo conjunto de dados e entregas por etapa, negociado com o aluno (MSEP p. 157).
 
 ---
 *Gerado por `_fontes/gerar_plano_log.py` em 15/12/2026. Alterações: registrar em `09_Historico_de_Alteracoes`.*

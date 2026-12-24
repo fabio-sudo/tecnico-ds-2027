@@ -76,7 +76,7 @@ Variáveis, tipos de dados e leitura do teclado são da Aula 4 (conhecimento 3, 
 | Exposição dialogada, demonstração, atividade prática, trabalho em grupo | MSEP p. 121 |
 | Avaliação formativa (função) | MSEP p. 125 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -239,7 +239,7 @@ Pasta `Material_do_Docente/` (não distribuir):
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. Capacidades LOG-CB13 (PC p. 30) e LOG-CB09 (PC p. 29); conhecimentos 2, 2.1, 2.2, 2.3, 2.3.1, 2.3.2 (PC p. 29) e 4, 4.1, 4.3 (PC p. 30), conferidos com a ementa. |
-| Está fundamentada na MSEP? | Sim. Elementos do plano de aula (p. 143), estratégias (p. 116 e 121), avaliação (p. 125 e 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Elementos do plano de aula (p. 143), estratégias (p. 116 e 121), avaliação (p. 125 e 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29-30), na grafia do PC. |
 | O tempo das atividades é realista? | Sim para uma turma iniciante, com 10 min de folga na E6. A E3 depende de os computadores abrirem o Visual Studio rápido; reavaliar depois da primeira aplicação. |

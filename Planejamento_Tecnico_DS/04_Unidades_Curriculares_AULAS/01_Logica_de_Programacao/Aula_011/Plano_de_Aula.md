@@ -137,7 +137,7 @@ As adequações de grande porte, como intérprete de Libras, leitor de tela e mo
 | Instrumentos: ficha de observação, portfólio, autoavaliação | MSEP p. 127, 128 e 129 |
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -405,7 +405,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. As capacidades e os conhecimentos da linha LOG-A011 do plano de ensino aprovado: LOG-CB10 (PC p. 30) e LOG-CB03 (PC p. 29); socioemocional LOG-CS04 (PC p. 30); 3.6 Vetores (PC p. 30). Educação para o Trabalho e adequações (PC p. 28). |
-| Está fundamentada na MSEP? | Sim. Projeto (p. 118), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127-133), portfólio (p. 128), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Projeto (p. 118), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127-133), portfólio (p. 128), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29-30). |
 | O tempo das atividades é realista? | Em princípio sim. Risco: a AT05, com cinco partes em 70 min. As partes A a C já são uma entrega que funciona; a D pode ser terminada no início da Aula 12. A AT07 traz as telas esperadas. Reavaliar depois da primeira aplicação. |

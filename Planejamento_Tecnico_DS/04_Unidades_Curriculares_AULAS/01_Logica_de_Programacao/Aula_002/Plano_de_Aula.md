@@ -69,7 +69,7 @@ O pseudocódigo é usado como forma de escrever o algoritmo da sequência (1.2.1
 | Exposição dialogada, atividade prática, trabalho em grupo | MSEP p. 121 |
 | Avaliação formativa (função) | MSEP p. 125 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 

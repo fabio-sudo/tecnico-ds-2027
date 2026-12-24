@@ -72,7 +72,9 @@ Os guias podem ser entregues aos alunos.
 ## Documentos da unidade curricular
 
 - [Plano de ensino aprovado](Plano_de_Ensino/Plano_de_Ensino_LOG.md)
-- [Verificação com o Plano de Curso](../../08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md): o que já tem aula pronta, o que está previsto e o que falta ajustar
+- [Folha complementar das Aulas 1 a 9](Folha_Complementar_Aulas_01_a_09.md) ([PDF](Folha_Complementar_Aulas_01_a_09.pdf)): adequações e temas de Educação para o Trabalho
+- [Verificação com o Plano de Curso](../../08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md): cada capacidade e cada conhecimento, com a aula em que aparece
+- [Relatório de consolidação](../../08_Validacao_Pedagogica/Relatorio_de_Consolidacao_LOG.md): a auditoria da unidade inteira, os ajustes feitos e a lista de testes do laboratório
 - [Referências](Referencias.md)
 - [Cronograma](Cronograma.xlsx): extrato do cronograma mestre, com datas simuladas
 

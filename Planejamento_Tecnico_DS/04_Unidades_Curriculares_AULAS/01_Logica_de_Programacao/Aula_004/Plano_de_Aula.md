@@ -79,7 +79,7 @@ O conhecimento 4.3 (Recursos e interfaces da IDE, PC p. 30), da Aula 3, é retom
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
 | Menção (conversão depende do Regimento, PEN-04) | MSEP p. 153-157 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -269,7 +269,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. Capacidades LOG-CB05, LOG-CB06, LOG-CB09 (PC p. 29), LOG-CB12, LOG-CB13 e LOG-CS01 (PC p. 30); conhecimentos 3, 3.1, 3.2, 3.3, 3.3.1 e 3.3.2 (PC p. 29), os da linha LOG-A004 do plano de ensino aprovado. |
-| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), estratégias (p. 116 e 121), avaliação (p. 125, 127-133), mediação (p. 152), menção (p. 153-157), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), estratégias (p. 116 e 121), avaliação (p. 125, 127-133), mediação (p. 152), menção (p. 153-157), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29). |
 | O tempo das atividades é realista? | Em princípio sim: o ensino foi reduzido ao essencial (três tipos, um comando de leitura). Risco: a conferência individual da prova (cerca de 3 min por aluno) cabe nos 80 min se os alunos terminarem em momentos diferentes; se muitos terminarem juntos, o restante é conferido depois da aula. Reavaliar depois da primeira aplicação. |

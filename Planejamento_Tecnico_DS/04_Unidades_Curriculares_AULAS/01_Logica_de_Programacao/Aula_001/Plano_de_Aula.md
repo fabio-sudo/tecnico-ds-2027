@@ -98,7 +98,7 @@ Seleção (1.2.2), repetição (1.2.3) e fluxogramas (1.3) **não** são trabalh
 | Exposição dialogada, atividade prática, trabalho em grupo e dinâmica de grupo | MSEP p. 121 |
 | Avaliação diagnóstica (função) | MSEP p. 125 |
 | Diagnóstico e mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 

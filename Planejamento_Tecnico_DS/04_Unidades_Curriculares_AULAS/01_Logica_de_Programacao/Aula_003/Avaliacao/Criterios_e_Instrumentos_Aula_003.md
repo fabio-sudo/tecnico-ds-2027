@@ -2,7 +2,7 @@
 
 **LOG-A003 · LOG-SA1 · Status de produção: Aprovado (v0.1, 18/12/2026)**
 
-Fundamentos: funções da avaliação (MSEP p. 125); mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157-158); critérios da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`).
+Fundamentos: funções da avaliação (MSEP p. 125); mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157); critérios da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`).
 
 > Nesta aula **não há avaliação somativa**. A avaliação é **formativa, por observação**, como prevê o plano de ensino aprovado. O critério LOG-SA1-CR05 ("O projeto é criado, compilado e executado na IDE sem erros de compilação.") é treinado hoje e cobrado na Aula 4, na entrega da SA1.
 
@@ -15,7 +15,7 @@ Fundamentos: funções da avaliação (MSEP p. 125); mediação (MSEP p. 152); f
 | **Instrumento** | Lista de verificação (dicotômica: atende / não atende), a mesma impressa no caderno do aluno. |
 | **Evidência esperada** | Projeto `LOG\Aula03\AT05_BoasVindasTurno` (ou `AT07_BoasVindas_Lacunas`); console com a tela de boas-vindas; Lista de Erros vazia. |
 | **Estratégia de feedback** | Na hora, durante a E6: uma pergunta por critério "não atende" (exemplo: "O que a Lista de Erros está dizendo na linha 5?"). Coletivo na E7, com a solução executada no projetor. |
-| **Recuperação** | Contínua: na Aula 4, quem não atendeu C2 ou C3 começa pelo projeto de hoje, com o docente, antes de acrescentar a leitura dos números (MSEP p. 157-158). |
+| **Recuperação** | Contínua: na Aula 4, quem não atendeu C2 ou C3 começa pelo projeto de hoje, com o docente, antes de acrescentar a leitura dos números (MSEP p. 157). |
 
 ### Lista de verificação da tela de boas-vindas
 

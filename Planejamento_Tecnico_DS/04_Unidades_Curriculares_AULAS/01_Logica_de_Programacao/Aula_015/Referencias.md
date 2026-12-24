@@ -12,7 +12,7 @@ Endereços eletrônicos conferidos em **24/12/2026**.
 | Referência | Assunto relacionado nesta aula |
 |---|---|
 | SENAI-SP. *Plano de Curso Técnico em Desenvolvimento de Sistemas*. 2023. Documento institucional. | Função F1 (p. 13); padrão de desempenho 1.2.3 (p. 14); Educação para o Trabalho e acessibilidade (p. 28); capacidades LOG-CB03 e CB08 (p. 29); capacidades LOG-CB11 a CB14 e CS04 e conhecimentos 3.8, 7, 7.1 e 7.1.1 (p. 30); ambientes (p. 30-31); referências (p. 31). |
-| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Projeto (p. 118); estratégias de ensino (p. 121); gameficação (p. 123); funções da avaliação (p. 125); ficha de observação (p. 127), portfólio (p. 128) e autoavaliação (p. 129); critérios dicotômicos e graduais (p. 129-133); elementos do plano de aula (p. 143); mediação (p. 152); feedback e recuperação (p. 157-158). |
+| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Projeto (p. 118); estratégias de ensino (p. 121); gameficação (p. 123); funções da avaliação (p. 125); ficha de observação (p. 127), portfólio (p. 128) e autoavaliação (p. 129); critérios dicotômicos e graduais (p. 129-133); elementos do plano de aula (p. 143); mediação (p. 152); feedback e recuperação (p. 157). |
 | Situação de aprendizagem LOG-SA3 desta UC. | Contexto, desafio, etapas, recursos (a conta criada pelo próprio aluno), critérios, evidências e recuperação (`../Situacoes_de_Aprendizagem/LOG-SA3.md`). |
 | Plano de Ensino de LOG desta UC. | Linhas LOG-A015 a LOG-A017 (`../Plano_de_Ensino/Plano_de_Ensino_LOG.md`). |
 

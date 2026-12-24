@@ -641,6 +641,21 @@ HISTORICO = [
      'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo aula-020 foi juntado ao main, com a tag LOG-A020, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.28'],
+    ['ALT-0064', date(2026, 12, 24), 'Consolidação de LOG (Etapa 6 do briefing) v0.1',
+     'Auditoria da unidade inteira, para validação: 75 h, 18 capacidades, 53 conhecimentos, 23 critérios, 171 projetos em C#, '
+     '953 slides, citações e endereços. Cinco ajustes propostos em material já aprovado, nenhum aplicado, e a lista de testes do '
+     'laboratório. O painel do Power BI não foi aberto de novo: só a base foi atualizada',
+     'Etapa 6 do briefing: consolidação ao finalizar cada unidade curricular. O relatório ainda não foi visto pelo docente',
+     'Equipe (Claude)', 'v2.29'],
+    ['ALT-0065', date(2026, 12, 24), 'Cinco ajustes em aulas aprovadas de LOG',
+     '(1) Recuperação de estudos: MSEP p. 157, e não p. 157-158, nas 20 aulas, no plano de ensino, na SA1, na SA3, na análise da '
+     'MSEP e nas anotações dos slides das Aulas 3, 8, 9 e 16. (2) Critérios da Aula 16, seção 8: o trecho do plano de estudos é da '
+     'LOG-SA3. (3) Aula 5, slide 27: letra maior e comando em preto. (4) Aula 15: Material_Teorico.pdf gerado de novo, sem imagem '
+     'esticada. (5) Folha complementar das Aulas 1 a 9, com adequações e Educação para o Trabalho (PC p. 28). Na verificação com o '
+     'Plano de Curso, corrigida a descrição da dinâmica da Aula 1, que é escrita, e não ditada. Atividades, tempos e critérios não '
+     'mudaram',
+     'Autorizado pelo docente responsável em 24/12/2026 ("Pode fazer e enviar"). O texto da folha complementar ainda aguarda a '
+     'validação dele', 'Equipe (Claude)', 'v2.30'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

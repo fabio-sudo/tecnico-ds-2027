@@ -11,7 +11,7 @@ Endereços eletrônicos conferidos em **22/12/2026**.
 | Referência | Assunto relacionado nesta aula |
 |---|---|
 | SENAI-SP. *Plano de Curso Técnico em Desenvolvimento de Sistemas*. 2023. Documento institucional. | Função F1 (p. 13); padrão de desempenho 1.2.3 (p. 14); capacidades LOG-CB03, CB04, CB08 e CB09 e conhecimentos 1.2.3 e 3.5 (p. 29); conhecimento 3.5.2 (p. 29-30); capacidades LOG-CB13, CB14 e CS04 (p. 30); ambientes (p. 30-31); referências (p. 31); Metodologia Kanban, da UC de Levantamento de Requisitos (p. 33). |
-| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Projeto (p. 118); estratégias de ensino (p. 121); gameficação (p. 123); funções da avaliação (p. 125); ficha de observação (p. 127), portfólio (p. 128) e autoavaliação (p. 129); critérios dicotômicos e graduais (p. 129-133); elementos do plano de aula (p. 143); mediação (p. 152); feedback e recuperação (p. 157-158). |
+| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Projeto (p. 118); estratégias de ensino (p. 121); gameficação (p. 123); funções da avaliação (p. 125); ficha de observação (p. 127), portfólio (p. 128) e autoavaliação (p. 129); critérios dicotômicos e graduais (p. 129-133); elementos do plano de aula (p. 143); mediação (p. 152); feedback e recuperação (p. 157). |
 | Situação de aprendizagem LOG-SA3 desta UC. | Contexto, desafio, recursos, etapas, critérios, orientações e recuperação (`../Situacoes_de_Aprendizagem/LOG-SA3.md`, seções 9 a 18). |
 | Plano de Ensino de LOG desta UC. | Linhas LOG-A009 e LOG-A010 (`../Plano_de_Ensino/Plano_de_Ensino_LOG.md`). |
 

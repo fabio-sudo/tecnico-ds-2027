@@ -2,7 +2,7 @@
 
 **LOG-A004 · LOG-SA1 (entrega) · Status de produção: Aprovado (v0.1, 22/12/2026)**
 
-Fundamentos: funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127), prova prática (MSEP p. 128) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); menção (MSEP p. 153-157); feedback e recuperação (MSEP p. 157-158); critérios e instrumentos da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`, seções 14 e 15).
+Fundamentos: funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127), prova prática (MSEP p. 128) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); menção (MSEP p. 153-157); feedback e recuperação (MSEP p. 157); critérios e instrumentos da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`, seções 14 e 15).
 
 > Esta é a aula da **avaliação somativa da SA1**, como prevê o plano de ensino aprovado ("Somativa da SA1 (prova prática) e autoavaliação"). **A conversão dos critérios em menção ou nota depende do Regimento da unidade (PEN-04)**: este material não define nota mínima nem peso.
 
@@ -28,7 +28,7 @@ Fundamentos: funções da avaliação (MSEP p. 125); instrumentos: ficha de obse
 | **Instrumento** | Prova prática com lista de verificação (escala de cotejo: atende / não atende), MSEP p. 128-133. |
 | **Evidência esperada** | Projeto `LOG\Aula04\SA1_FechamentoTurno`; tabela de casos de teste preenchida pelo aluno. |
 | **Estratégia de feedback** | Na hora, ao conferir: para cada "não atende", uma pergunta, sem dar a resposta ("O caso 2 conferiu e o caso 1 não. O que o caso 1 tem que o caso 2 não tem?"). Coletivo na E6, com a solução executada no projetor. Individual e escrito na Aula 5, com a lista preenchida. |
-| **Recuperação** | Paralela, para quem não atender algum critério dicotômico: novo caso com os mesmos critérios (fechamento do turno do setor de embalagem), com roteiro de estudo e atendimento individual (seção 6; MSEP p. 157-158). |
+| **Recuperação** | Paralela, para quem não atender algum critério dicotômico: novo caso com os mesmos critérios (fechamento do turno do setor de embalagem), com roteiro de estudo e atendimento individual (seção 6; MSEP p. 157). |
 
 **Procedimento de conferência** (cerca de 3 min por aluno):
 
@@ -98,7 +98,7 @@ Preencha com **A** (atende) ou **N** (não atende) nos dicotômicos e com o nív
 
 ## 6. Recuperação paralela
 
-Conforme a SA1 (seção 18) e o MSEP (p. 157-158): "novo caso com os mesmos critérios (fechamento do turno do setor de embalagem), com roteiro de estudo e atendimento individual".
+Conforme a SA1 (seção 18) e o MSEP (p. 157): "novo caso com os mesmos critérios (fechamento do turno do setor de embalagem), com roteiro de estudo e atendimento individual".
 
 - **Para quem:** alunos com "não atende" em CR03, CR04 ou CR05 na prova. Para CR01 ou CR02, o aluno refaz o fluxograma ou o pseudocódigo da Aula 2 com o feedback, e o docente aplica de novo a lista da seção 3.
 - **Material do aluno:** `Recuperacao_SA1_Embalagem.md` (nesta pasta). O docente entrega só a quem precisa.

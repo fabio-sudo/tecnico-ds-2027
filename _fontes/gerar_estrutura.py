@@ -291,8 +291,8 @@ def pagina_planejamento():
          '| `07_Power_BI` | Base de dados e ' + arq('07_Power_BI/Dashboard/Especificacao_e_Montagem.md',
                                                     'painel do planejamento') + ' |',
          '| `08_Validacao_Pedagogica` | Listas de conferência e ' +
-         arq('08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md', 'verificação de Lógica com o Plano de Curso') +
-         ' |',
+         arq('08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md', 'verificação de Lógica com o Plano de Curso') + ' e ' +
+         arq('08_Validacao_Pedagogica/Relatorio_de_Consolidacao_LOG.md', 'relatório de consolidação de Lógica') + ' |',
          '| `09_Historico_de_Alteracoes` | ' + arq('09_Historico_de_Alteracoes/Historico_de_Alteracoes.md',
                                                    'Histórico de alterações') + ' e o briefing do projeto |', '',
          '## Situação', '',

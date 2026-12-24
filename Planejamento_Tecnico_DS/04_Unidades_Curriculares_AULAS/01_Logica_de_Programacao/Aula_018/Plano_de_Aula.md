@@ -135,7 +135,7 @@ As adequações de grande porte, como intérprete de Libras, leitor de tela e mo
 | Instrumentos: ficha de observação e autoavaliação | MSEP p. 127 e 129 |
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -421,7 +421,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. As capacidades e os conhecimentos da linha LOG-A018 do plano de ensino aprovado: LOG-CB14 e CB11; socioemocional LOG-CS03; 7.2 e 3.8 (PC p. 30). Educação para o Trabalho e adequações (PC p. 28). |
-| Está fundamentada na MSEP? | Sim. Estratégias (p. 121), estudo de caso (p. 116-117), avaliação (p. 125, 127, 129-133), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Estratégias (p. 121), estudo de caso (p. 116-117), avaliação (p. 125, 127, 129-133), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 30). |
 | O tempo das atividades é realista? | Em princípio sim. Riscos: o convite e o login na E3, e a revisão da E6. O Guia do Docente diz o que encurtar em cada caso. Reavaliar depois da primeira aplicação. |

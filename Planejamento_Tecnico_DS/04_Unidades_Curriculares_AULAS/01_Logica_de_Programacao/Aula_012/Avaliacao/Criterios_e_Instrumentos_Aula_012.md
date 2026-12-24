@@ -9,7 +9,7 @@ Fundamentos:
 - instrumentos: ficha de observação (MSEP p. 127), portfólio (MSEP p. 128) e autoavaliação (MSEP p. 129);
 - critérios dicotômicos e graduais (MSEP p. 129-133);
 - mediação (MSEP p. 152);
-- feedback e recuperação (MSEP p. 157-158);
+- feedback e recuperação (MSEP p. 157);
 - critérios, instrumentos, evidências e recuperação da SA3 (`../../Situacoes_de_Aprendizagem/LOG-SA3.md`, seções 14 a 18).
 
 > A avaliação desta aula é **formativa, no portfólio (Etapa 2)**, como está na linha LOG-A012 do plano de ensino aprovado. O resultado final de cada critério da SA3 é registrado na Aula 16. **A conversão em menção ou nota depende do Regimento da unidade (PEN-04).**

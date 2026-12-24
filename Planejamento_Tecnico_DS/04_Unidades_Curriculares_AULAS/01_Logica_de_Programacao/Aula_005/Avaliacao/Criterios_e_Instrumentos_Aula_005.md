@@ -2,7 +2,7 @@
 
 **LOG-A005 · LOG-SA2 (início) · Status de produção: Aprovado (v0.1, 22/12/2026)**
 
-Fundamentos: funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157-158); critérios e instrumentos da SA2 (`../../Situacoes_de_Aprendizagem/LOG-SA2.md`, seções 14 e 15).
+Fundamentos: funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157); critérios e instrumentos da SA2 (`../../Situacoes_de_Aprendizagem/LOG-SA2.md`, seções 14 e 15).
 
 > Esta aula tem avaliação **formativa** (plano de ensino aprovado, linha LOG-A005: "Formativa (git log)"). Nenhum critério da SA2 recebe registro de "atende" ou "não atende" hoje. O resultado da SA2 é registrado na Aula 8. **A conversão em menção ou nota depende do Regimento da unidade (PEN-04).**
 

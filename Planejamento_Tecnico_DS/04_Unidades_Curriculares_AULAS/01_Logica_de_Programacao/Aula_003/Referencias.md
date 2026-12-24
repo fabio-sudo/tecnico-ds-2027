@@ -7,7 +7,7 @@ Endereços eletrônicos conferidos em **18/12/2026**. Os livros são as referên
 | Referência | Assunto relacionado nesta aula |
 |---|---|
 | SENAI-SP. *Plano de Curso Técnico em Desenvolvimento de Sistemas*. 2023. Documento institucional. | Função F1 (p. 13); subfunção 1.2 (p. 14); capacidade LOG-CB09 e conhecimentos 2, 2.1, 2.2, 2.3, 2.3.1 e 2.3.2 (p. 29); capacidade LOG-CB13, LOG-CS01 e conhecimentos 4, 4.1 e 4.3 (p. 30); ambientes (p. 30-31); referências (p. 31). |
-| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Situação-problema (p. 116); estratégias de ensino (p. 121); funções da avaliação (p. 125); elementos do plano de aula (p. 143); mediação (p. 152); feedback e recuperação (p. 157-158). |
+| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Situação-problema (p. 116); estratégias de ensino (p. 121); funções da avaliação (p. 125); elementos do plano de aula (p. 143); mediação (p. 152); feedback e recuperação (p. 157). |
 
 ## Livros indicados no Plano de Curso (PC p. 31)
 

@@ -7,7 +7,7 @@ Endereços eletrônicos conferidos em **15/12/2026**; os do draw.io, em **17/12/
 | Referência | Assunto relacionado nesta aula |
 |---|---|
 | SENAI-SP. *Plano de Curso Técnico em Desenvolvimento de Sistemas*. 2023. Documento institucional (arquivo `PC CT DESENVOLVIMENTO DE SISTEMAS_2023_FINAL.PDF`). | Competência geral e função F1 (p. 13); subfunção 1.2 e padrões de desempenho (p. 14); capacidades e conhecimentos de LOG (p. 29-30); ambientes (p. 30-31); referências (p. 31). |
-| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional (arquivo `Book MSEP Digital.pdf`). | Situação-problema (p. 116); estratégias de ensino (p. 121); funções da avaliação (p. 125); elementos do plano de aula (p. 143); diagnóstico e mediação (p. 152); feedback e recuperação (p. 157-158). |
+| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional (arquivo `Book MSEP Digital.pdf`). | Situação-problema (p. 116); estratégias de ensino (p. 121); funções da avaliação (p. 125); elementos do plano de aula (p. 143); diagnóstico e mediação (p. 152); feedback e recuperação (p. 157). |
 
 ## Livros indicados no Plano de Curso (PC p. 31)
 

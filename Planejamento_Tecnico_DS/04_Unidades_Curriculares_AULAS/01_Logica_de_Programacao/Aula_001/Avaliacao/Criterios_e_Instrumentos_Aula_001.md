@@ -2,7 +2,7 @@
 
 **LOG-A001 · LOG-SA1 · Status de produção: Aprovado (v0.3, 17/12/2026)**
 
-Fundamentos: funções da avaliação (MSEP p. 125); diagnóstico e mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157-158); critérios da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`).
+Fundamentos: funções da avaliação (MSEP p. 125); diagnóstico e mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157); critérios da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`).
 
 > Nesta aula **não há avaliação somativa**. A conversão de resultados em menção ou nota depende do Regimento da unidade (PEN-04). Ela ocorre só a partir da Aula 4.
 
@@ -28,7 +28,7 @@ Fundamentos: funções da avaliação (MSEP p. 125); diagnóstico e mediação (
 | **Instrumento** | Lista de verificação (dicotômica: atende / não atende). |
 | **Evidência esperada** | `LOG\Aula01\AT05_pecas_boas.drawio` (ou `AT07_pecas_boas.drawio`); teste com os números da ficha; resposta sobre o número do líder. |
 | **Estratégia de feedback** | Oral e coletivo na E9, com a solução aberta no draw.io. Escrito e individual no início da Aula 2: um comentário por critério "não atende", dizendo o que fazer. Exemplo: "Sua caixa de calcular está antes da leitura das refugadas. Mova a leitura para cima." |
-| **Recuperação** | Contínua: na Aula 2, antes de transformar o diagrama em fluxograma, cada aluno revisa o seu com o feedback (MSEP p. 157-158). |
+| **Recuperação** | Contínua: na Aula 2, antes de transformar o diagrama em fluxograma, cada aluno revisa o seu com o feedback (MSEP p. 157). |
 
 ### Lista de verificação do diagrama das peças boas
 

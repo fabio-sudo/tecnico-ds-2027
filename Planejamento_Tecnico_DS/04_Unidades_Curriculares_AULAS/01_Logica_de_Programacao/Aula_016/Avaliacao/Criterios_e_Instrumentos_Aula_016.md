@@ -9,7 +9,7 @@ Fundamentos:
 - funções da avaliação (MSEP p. 125);
 - instrumentos: ficha de observação (MSEP p. 127), prova prática e portfólio (MSEP p. 128) e autoavaliação (MSEP p. 129);
 - critérios dicotômicos e graduais (MSEP p. 129-133);
-- mediação (MSEP p. 152), menção (MSEP p. 153-157), feedback e recuperação (MSEP p. 157-158);
+- mediação (MSEP p. 152), menção (MSEP p. 153-157), feedback e recuperação (MSEP p. 157);
 - critérios, instrumentos, evidências e recuperação da SA3 (`../../Situacoes_de_Aprendizagem/LOG-SA3.md`, seções 14 a 18).
 
 > Esta é a aula da **avaliação somativa da SA3**, como prevê o plano de ensino aprovado ("Somativa da SA3 (portfólio e prova prática) e autoavaliação"). **A conversão dos critérios em menção ou nota depende do Regimento da unidade (PEN-04)**: este material não define nota mínima nem peso.
@@ -226,7 +226,7 @@ Preencha com **A** (atende) ou **N** (não atende) nos dicotômicos e com o nív
 
 ## 8. Recuperação
 
-A LOG-SA3, seção 18, prevê para a recuperação paralela um "plano de estudos com novo conjunto de dados e entregas por etapa, negociado com o aluno" (MSEP p. 158).
+A LOG-SA3, seção 18, prevê para a recuperação paralela um "plano de estudos com novo conjunto de dados e entregas por etapa, negociado com o aluno". O texto é do nosso plano. A base é a MSEP (p. 157), que pede um plano de estudos negociado com o aluno.
 
 O caso novo é a **estufa de secagem da pintura**. Lá, o problema é o contrário: a leitura **abaixo** de 60 °C é que gera alerta. Copiar o Monitor sem pensar dá errado.
 
