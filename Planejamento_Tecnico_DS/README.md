@@ -15,7 +15,7 @@ Os documentos que sustentam as aulas: a análise do Plano de Curso, o cronograma
 | `04_Unidades_Curriculares_AULAS` | As 12 unidades curriculares. As aulas prontas estão na [Trilha de Lógica](04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md) |
 | `06_Referencias` | [Referências do Plano de Curso](06_Referencias/Referencias_Plano_de_Curso.md) · [Referências técnicas](06_Referencias/Referencias_Tecnicas.md) |
 | `07_Power_BI` | Base de dados e [painel do planejamento](07_Power_BI/Dashboard/Especificacao_e_Montagem.md) |
-| `08_Validacao_Pedagogica` | Listas de conferência e [verificação de Lógica com o Plano de Curso](08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md) |
+| `08_Validacao_Pedagogica` | Listas de conferência e [verificação de Lógica com o Plano de Curso](08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md) e [relatório de consolidação de Lógica](08_Validacao_Pedagogica/Relatorio_de_Consolidacao_LOG.md) |
 | `09_Historico_de_Alteracoes` | [Histórico de alterações](09_Historico_de_Alteracoes/Historico_de_Alteracoes.md) e o briefing do projeto |
 
 ## Situação

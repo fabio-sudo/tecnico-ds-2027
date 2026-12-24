@@ -641,6 +641,12 @@ HISTORICO = [
      'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo aula-020 foi juntado ao main, com a tag LOG-A020, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.28'],
+    ['ALT-0064', date(2026, 12, 24), 'Consolidação de LOG (Etapa 6 do briefing) v0.1',
+     'Auditoria da unidade inteira, para validação: 75 h, 18 capacidades, 53 conhecimentos, 23 critérios, 171 projetos em C#, '
+     '953 slides, citações e endereços. Cinco ajustes propostos em material já aprovado, nenhum aplicado, e a lista de testes do '
+     'laboratório. O painel do Power BI não foi aberto de novo: só a base foi atualizada',
+     'Etapa 6 do briefing: consolidação ao finalizar cada unidade curricular. O relatório ainda não foi visto pelo docente',
+     'Equipe (Claude)', 'v2.29'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

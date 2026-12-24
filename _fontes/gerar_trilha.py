@@ -255,6 +255,8 @@ def pagina_log():
           '- [Plano de ensino aprovado](Plano_de_Ensino/Plano_de_Ensino_LOG.md)',
           '- [Verificação com o Plano de Curso](../../08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md): o que já '
           'tem aula pronta, o que está previsto e o que falta ajustar',
+          '- [Relatório de consolidação](../../08_Validacao_Pedagogica/Relatorio_de_Consolidacao_LOG.md): a auditoria da '
+          'unidade inteira, os ajustes propostos e a lista de testes do laboratório',
           '- [Referências](Referencias.md)', '- [Cronograma](Cronograma.xlsx): extrato do cronograma mestre, com datas simuladas', '',
           f'**Objetivo da unidade curricular** (Plano de Curso, p. {e["pagina_objetivo"]}): {e["objetivo"]}']
     return '\n'.join(L) + '\n'
