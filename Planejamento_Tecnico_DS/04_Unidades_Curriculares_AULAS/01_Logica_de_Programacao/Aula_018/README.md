@@ -2,7 +2,7 @@
 
 [← Aula 17](../Aula_017/README.md) · [Trilha de Lógica](../README.md) · [Aula 19 →](../Aula_019/README.md)
 
-**Aguardando validação** · v0.1 · 24/12/2026 · LOG-A018 · aula 2 de 4 da [SA4](../Situacoes_de_Aprendizagem/LOG-SA4.md) (A semana perdida da equipe de manutenção)
+**Aprovada** · v0.1 · 24/12/2026 · LOG-A018 · aula 2 de 4 da [SA4](../Situacoes_de_Aprendizagem/LOG-SA4.md) (A semana perdida da equipe de manutenção)
 
 ## O que o aluno vai fazer
 

@@ -1,6 +1,6 @@
 # LOG-A018 — Branches e pull requests com revisão de código
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** aprovada pelo docente responsável em 24/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -379,7 +379,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (aguardando validação)
+### Decisões propostas na v0.1 (aprovadas em 24/12/2026)
 
 1. **A *branch* entra com um arquivo de texto.** O aluno vê a linha mudar no Bloco de Notas antes de lidar com código, Visual Studio e site ao mesmo tempo.
 2. **Um programa novo e curto para o trio**, e não o Monitor de Turno de cada um. Os três começam do mesmo ponto, e ninguém mexe no portfólio da SA3.
@@ -437,10 +437,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: a *branch* vem com um arquivo de texto antes do código; a revisão é treinada com cartas; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: o commit da Aula 5; as três regras da Aula 14; o GitHub da Aula 15; a rubrica da Aula 16; o envio recusado da Aula 17. |
 | Está registrada no cronograma? | Sim, LOG-A018 no cronograma mestre (ENC-0086, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 24/12/2026 | Primeira versão completa, enviada para validação. Feita no molde das aulas anteriores, por orientação do docente. |
+| v0.1 | 24/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

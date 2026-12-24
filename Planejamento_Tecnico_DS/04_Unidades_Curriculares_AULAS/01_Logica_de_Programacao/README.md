@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-Unidade curricular do Módulo Básico, com **75 horas em 20 aulas** de 225 minutos (Plano de Curso, p. 22 e 29 a 31). **17 de 20 aulas aprovadas** (63,75 h de 75 h).
+Unidade curricular do Módulo Básico, com **75 horas em 20 aulas** de 225 minutos (Plano de Curso, p. 22 e 29 a 31). **18 de 20 aulas aprovadas** (67,5 h de 75 h).
 
 ## Como usar a trilha
 
@@ -55,7 +55,7 @@ Aulas 17 a 20 · 15 h · Estudo de caso · [Situação de aprendizagem completa]
 | Aula | Tema | O que o aluno entrega | Situação | Atalhos |
 |---|---|---|---|---|
 | 17 | [Estudo de caso: a semana perdida](Aula_017/README.md) | Quadro de análise do caso | Aprovada | [Guia](Aula_017/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_017/Apresentacao.pptx) · [Atividades](Aula_017/Atividades/Atividades_Aula_017.pdf) |
-| 18 | [Branches e pull requests com revisão de código](Aula_018/README.md) | Pull requests revisados | Aguardando validação | [Guia](Aula_018/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_018/Apresentacao.pptx) · [Atividades](Aula_018/Atividades/Atividades_Aula_018.pdf) |
+| 18 | [Branches e pull requests com revisão de código](Aula_018/README.md) | Pull requests revisados | Aprovada | [Guia](Aula_018/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_018/Apresentacao.pptx) · [Atividades](Aula_018/Atividades/Atividades_Aula_018.pdf) |
 | 19 | [Conflitos: provocar, entender e resolver](Aula_019/README.md) | Commit de mesclagem e rascunho do parecer | A produzir | — |
 | 20 | [Parecer técnico, recuperação e fechamento da UC](Aula_020/README.md) | Parecer técnico e acordo de trabalho | A produzir | — |
 

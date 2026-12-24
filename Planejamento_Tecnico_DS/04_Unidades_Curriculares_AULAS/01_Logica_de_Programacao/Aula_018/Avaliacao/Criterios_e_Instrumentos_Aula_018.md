@@ -1,6 +1,6 @@
 # Aula 18 — Critérios e instrumentos de avaliação
 
-**LOG-A018 · LOG-SA4 (aula 2 de 4) · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A018 · LOG-SA4 (aula 2 de 4) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -46,7 +46,7 @@ Fundamentos:
 
 **Do item para o critério.** Atende o LOG-SA4-CR01 quem tem os **cinco** itens em "sim". O critério é dicotômico: não há meio atendimento.
 
-**Casos de dúvida** (proposta da v0.1):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **A descrição foi copiada do arquivo da melhoria:** P3 "ainda não", se só repete a frase "Para que serve". Peça a parte do teste com as palavras do aluno.
 - **O título é a mensagem do commit:** atende P2. A mensagem que vem no arquivo já diz o que mudou.

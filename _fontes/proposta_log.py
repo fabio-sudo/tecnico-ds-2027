@@ -1247,8 +1247,15 @@ PRODUCAO_AULAS = {
                          'aluno, e a `Ficha_de_Reserva_dos_Servicos.pdf` só é usada se faltar internet.'),
     },
     18: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (branch primeiro '
+                        'num arquivo de texto, programa novo e curto para o trio, melhorias prontas com problemas de '
+                        'propósito e a turma avisada, cada melhoria num método, revisão em anel, treino com cartas '
+                        'antes, juntar um de cada vez, um repositório privado por trio, LOG-SA4-CR01 registrado hoje, '
+                        'rubrica do LOG-SA4-CR04 nas Aulas 18 a 20, quarta melhoria para grupos de quatro, seções 30 '
+                        'a 40 do Guia do Git).')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — A jogada de treino: criar, trocar e juntar branches', ['LOG-CB14']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — O repositório do trio', ['LOG-CB14']),
