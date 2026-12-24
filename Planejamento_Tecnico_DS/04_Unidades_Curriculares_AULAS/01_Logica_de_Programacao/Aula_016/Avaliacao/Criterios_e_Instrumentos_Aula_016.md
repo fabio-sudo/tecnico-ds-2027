@@ -1,6 +1,6 @@
 # Aula 16 — Critérios e instrumentos de avaliação
 
-**LOG-A016 · LOG-SA3 (entrega e apresentação) · Status de produção: Aguardando validação (v0.1, 24/12/2026) · Só para o docente**
+**LOG-A016 · LOG-SA3 (entrega e apresentação) · Status de produção: Aprovado (v0.1, 24/12/2026) · Só para o docente**
 
 Fundamentos:
 
@@ -125,7 +125,7 @@ As doze versões abaixo foram compiladas, executadas e passaram pelo conferidor 
 
 O script aplica a bateria em poucos segundos. Depois, mostra onde há `70` ou `150` fora de uma constante, a lista dos métodos, o README e o histórico. Ele trabalha numa **cópia temporária**: não muda o repositório do aluno. **Ele não decide o critério**: serve para sobrar tempo para a conversa. O uso está no Guia do Docente, seção 5.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **O critério atendia na etapa e falhou hoje:** vale a versão entregue. Diga qual teste falhou e dê a chance de corrigir.
 - **O critério não atendia na etapa e hoje atende:** atende. O portfólio mostra o caminho; o registro é o de hoje.

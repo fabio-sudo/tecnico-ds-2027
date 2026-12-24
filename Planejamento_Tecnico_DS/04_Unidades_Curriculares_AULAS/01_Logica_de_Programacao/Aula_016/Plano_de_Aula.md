@@ -1,6 +1,6 @@
 # LOG-A016 — Entrega e apresentação do Monitor de Turno (Etapa 4)
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** aprovada pelo docente responsável em 24/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -78,9 +78,9 @@ São as capacidades da linha LOG-A016 do plano de ensino aprovado. São retomada
 | Item | Conhecimento | Fonte | Profundidade nesta aula |
 |---|---|---|---|
 | 3.5 | Laços de repetição | PC p. 29 | Avaliado |
-| 3.6 | Vetores | PC p. 29 | Avaliado |
-| 3.7 | Matrizes | PC p. 29 | Avaliado |
-| 3.8 | Técnicas de código limpo (*clean code*) | PC p. 29 | Avaliado, com a rubrica |
+| 3.6 | Vetores | PC p. 30 | Avaliado |
+| 3.7 | Matrizes | PC p. 30 | Avaliado |
+| 3.8 | Técnicas de código limpo (*clean code*) | PC p. 30 | Avaliado, com a rubrica |
 | 5 | Manipulação de arquivos | PC p. 30 | Avaliado: leitura do CSV e gravação do relatório |
 
 **Não há conhecimento novo de programação hoje.** O que a aula ensina de novo é ler uma rubrica, transformar uma tabela em uma frase útil e apresentar um produto.
@@ -334,7 +334,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para o docente validar)
+### Decisões propostas na v0.1 (aprovadas em 24/12/2026)
 
 1. **Bancas de quatro, ao mesmo tempo.** Com 7 min por pessoa, uma turma de 24 levaria 168 min apresentando para todos. Em bancas, são 28.
 2. **Cada pessoa da banca apresenta com um turno diferente.** Ninguém ouve quatro vezes a mesma coisa, e cada turno tem um achado próprio.
@@ -373,7 +373,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 
 | Item | Situação |
 |---|---|
-| Está alinhada ao Plano de Curso? | Sim. As capacidades e os conhecimentos da linha LOG-A016 do plano de ensino aprovado: LOG-CB03 e CB09 (PC p. 29); LOG-CB10, CB11 e CB14 (PC p. 30); socioemocional LOG-CS04 (PC p. 30); 3.5 a 3.8 (PC p. 29) e 5 (PC p. 30). Educação para o Trabalho e adequações (PC p. 28). |
+| Está alinhada ao Plano de Curso? | Sim. As capacidades e os conhecimentos da linha LOG-A016 do plano de ensino aprovado: LOG-CB03 e CB09 (PC p. 29); LOG-CB10, CB11 e CB14 (PC p. 30); socioemocional LOG-CS04 (PC p. 30); 3.5 (PC p. 29); 3.6 a 3.8 e 5 (PC p. 30). Educação para o Trabalho e adequações (PC p. 28). |
 | Está fundamentada na MSEP? | Sim. Projeto (p. 118), seminário (p. 122-123), gameficação (p. 123), avaliação (p. 125, 127-133), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157-158). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29-30). |
@@ -390,10 +390,12 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: a rubrica aparece num jogo antes de valer; o docente apresenta antes; a prova usa o que o aluno já fez; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: é a entrega do que foi construído nas Aulas 9 a 15. |
 | Está registrada no cronograma? | Sim, LOG-A016 no cronograma mestre (ENC-0077, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 24/12/2026 | Primeira versão completa, enviada para validação. Feita no formato da Aula 8, por orientação do docente. |
+| v0.1 | 24/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
+| v0.1 | 24/12/2026 | Correção de citação depois da aprovação: os conhecimentos 3.6, 3.7 e 3.8 estão na p. 30 do Plano de Curso, e não na p. 29. O conteúdo da aula não mudou. |

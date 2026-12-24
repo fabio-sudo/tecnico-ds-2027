@@ -1134,8 +1134,15 @@ PRODUCAO_AULAS = {
                          '`.zip`. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
     16: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (bancas de '
+                        'quatro ao mesmo tempo, um turno diferente por pessoa, oratória fora dos critérios, opinião '
+                        'dos colegas sem nota, prova sem código novo com os turnos X e Y, consulta liberada, correção '
+                        'até o fim da prova, rubrica do LOG-SA3-CR04 na AT05, LOG-SA3-CR06 com oito observações, um '
+                        'número errado é "não atende" no LOG-SA3-CR02, recuperação com a estufa de pintura, nenhuma '
+                        'menção dita em sala).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Jogo: que nível é este código? (rubrica de código limpo, com cartas)',
              ['LOG-CB11']),

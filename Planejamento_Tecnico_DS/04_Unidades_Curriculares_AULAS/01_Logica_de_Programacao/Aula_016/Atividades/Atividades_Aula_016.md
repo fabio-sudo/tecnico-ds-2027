@@ -34,7 +34,7 @@ Nome: ______________________________________ Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\
 - **Objetivo:** usar a rubrica de código limpo e provar o nível com uma linha do código.
 - **Tempo estimado:** 15 min (rubrica 4, jogo 8, conferência 3).
 - **Recursos:** as quatro cartas; Material Teórico, seção 3.
-- **Conhecimentos envolvidos:** 3.8 Técnicas de código limpo (*clean code*) (PC p. 29).
+- **Conhecimentos envolvidos:** 3.8 Técnicas de código limpo (*clean code*) (PC p. 30).
 - **Capacidades desenvolvidas:** LOG-CB11 — Aplicar técnicas de código limpo (*clean code*) (PC p. 30).
 - **Requisitos:** as três regras da Aula 14.
 - **Entregáveis:** o quadro preenchido.
@@ -67,7 +67,7 @@ Nome: ______________________________________ Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\
 - **Objetivo:** dizer o nível do próprio código, melhorar um ponto e enviar.
 - **Tempo estimado:** 15 min (explicação 2, Parte A 4, Parte B 9).
 - **Recursos:** Visual Studio; Terminal; a folha do portfólio; Material Teórico, seções 3, 4 e 10; Guia do Visual Studio, seções 21 e 23; Guia do Git, seção 23.
-- **Conhecimentos envolvidos:** 3.8 Técnicas de código limpo (PC p. 29).
+- **Conhecimentos envolvidos:** 3.8 Técnicas de código limpo (PC p. 30).
 - **Capacidades desenvolvidas:** LOG-CB11 — Aplicar técnicas de código limpo (*clean code*); LOG-CB14 — Criar repositórios Git locais e remotos para controle de versionamento (PC p. 30).
 - **Requisitos:** o Monitor de Turno aberto; o repositório no GitHub (Aula 15).
 - **Entregáveis:** o quadro da Parte A; um commit de ajuste no GitHub.
@@ -105,7 +105,7 @@ Não há nada para ajustar? Mostre ao docente a linha que prova o nível 3 ou 4 
 - **Objetivo:** executar o Monitor com um turno novo, achar o que importa e preparar a apresentação.
 - **Tempo estimado:** 13 min (Parte A 4, Parte B 4, Parte C 5).
 - **Recursos:** Visual Studio; a pasta `Arquivos_CSV` da Aula 16; Material Teórico, seções 5 a 7.
-- **Conhecimentos envolvidos:** 3.7 Matrizes (PC p. 29); 5 Manipulação de arquivos (PC p. 30).
+- **Conhecimentos envolvidos:** 3.7 Matrizes e 5 Manipulação de arquivos (PC p. 30).
 - **Capacidades desenvolvidas:** LOG-CB09 — Utilizar lógica de programação para a resolução de problemas (PC p. 29).
 - **Requisitos:** ter visto a apresentação do docente.
 - **Entregáveis:** o roteiro preenchido.
@@ -169,7 +169,7 @@ Deixe abertos: o programa, o método que você escolheu e a página do repositó
 - **Objetivo:** apresentar o Monitor em 5 minutos e responder a uma pergunta; ouvir e ajudar três colegas.
 - **Tempo estimado:** 35 min (formar as bancas 3, quatro rodadas de 7, fechamento 4).
 - **Recursos:** o seu roteiro; o programa aberto; o cronômetro na tela; a ficha da banca (página seguinte).
-- **Conhecimentos envolvidos:** 3.5 Laços de repetição, 3.7 Matrizes e 3.8 Técnicas de código limpo (PC p. 29); 5 Manipulação de arquivos (PC p. 30).
+- **Conhecimentos envolvidos:** 3.5 Laços de repetição (PC p. 29); 3.7 Matrizes, 3.8 Técnicas de código limpo e 5 Manipulação de arquivos (PC p. 30).
 - **Capacidades desenvolvidas:** LOG-CB09 — Utilizar lógica de programação para a resolução de problemas (PC p. 29).
 - **Requisitos:** o roteiro da AT03.
 - **Entregáveis:** a ficha da banca preenchida pelos colegas.
@@ -235,7 +235,7 @@ Nome: ______________________________________ Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_\
 - **Objetivo:** executar, conferir, explicar e entregar o Monitor de Turno.
 - **Tempo estimado:** 80 min (Partes A, B, C e D, 20 min cada).
 - **Recursos:** o seu projeto; o arquivo do turno da prova; Visual Studio; Terminal; calculadora.
-- **Conhecimentos envolvidos:** 3.5 Laços de repetição, 3.6 Vetores, 3.7 Matrizes e 3.8 Técnicas de código limpo (PC p. 29); 5 Manipulação de arquivos (PC p. 30).
+- **Conhecimentos envolvidos:** 3.5 Laços de repetição (PC p. 29); 3.6 Vetores, 3.7 Matrizes, 3.8 Técnicas de código limpo e 5 Manipulação de arquivos (PC p. 30).
 - **Capacidades desenvolvidas:** LOG-CB03 e LOG-CB09 (PC p. 29); LOG-CB10, LOG-CB11, LOG-CB14 e LOG-CS04 — Demonstrar autonomia (PC p. 30).
 - **Requisitos:** o Monitor de Turno com as etapas que você concluiu.
 - **Entregáveis:** as folhas da prova; o commit `Versão entregue da SA3` no GitHub; a folha do portfólio.
@@ -367,7 +367,7 @@ Por que esse trecho virou um método? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 - **Objetivo:** escrever um método que percorre a tabela e devolve quem tem a maior média.
 - **Tempo estimado:** 15 min.
 - **Recursos:** Visual Studio; `Codigo_Fonte/AT06_Cestinha`; Material Teórico da Aula 10, seção 8 (o maior valor), e da Aula 14, seção 6 (o método).
-- **Conhecimentos envolvidos:** 3.5 Laços de repetição, 3.7 Matrizes e 3.8 Técnicas de código limpo (PC p. 29).
+- **Conhecimentos envolvidos:** 3.5 Laços de repetição (PC p. 29); 3.7 Matrizes e 3.8 Técnicas de código limpo (PC p. 30).
 - **Capacidades desenvolvidas:** LOG-CB10 — Utilizar vetores e matrizes na elaboração do programa; LOG-CB11 — Aplicar técnicas de código limpo (*clean code*) (PC p. 30).
 - **Requisitos:** a AT05 terminada e conferida.
 - **Entregáveis:** o programa executando; as respostas.

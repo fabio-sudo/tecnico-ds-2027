@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-Unidade curricular do Módulo Básico, com **75 horas em 20 aulas** de 225 minutos (Plano de Curso, p. 22 e 29 a 31). **15 de 20 aulas aprovadas** (56,25 h de 75 h).
+Unidade curricular do Módulo Básico, com **75 horas em 20 aulas** de 225 minutos (Plano de Curso, p. 22 e 29 a 31). **16 de 20 aulas aprovadas** (60 h de 75 h).
 
 ## Como usar a trilha
 
@@ -46,7 +46,7 @@ Aulas 9 a 16 · 30 h · Projeto · [Situação de aprendizagem completa](Situaco
 | 13 | [Lendo o arquivo do coletor (CSV) e gerenciando dependências](Aula_013/README.md) | Leitura do CSV funcionando | Aprovada | [Guia](Aula_013/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_013/Apresentacao.pptx) · [Atividades](Aula_013/Atividades/Atividades_Aula_013.pdf) |
 | 14 | [Gerando o relatório e limpando o código — Etapa 3](Aula_014/README.md) | Etapa 3 do projeto | Aprovada | [Guia](Aula_014/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_014/Apresentacao.pptx) · [Atividades](Aula_014/Atividades/Atividades_Aula_014.pdf) |
 | 15 | [Versionamento em nuvem: publicando no GitHub](Aula_015/README.md) | Repositório publicado | Aprovada | [Guia](Aula_015/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_015/Apresentacao.pptx) · [Atividades](Aula_015/Atividades/Atividades_Aula_015.pdf) |
-| 16 | [Entrega e apresentação do Monitor de Turno — Etapa 4](Aula_016/README.md) | Produto final e apresentação | Aguardando validação | [Guia](Aula_016/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_016/Apresentacao.pptx) · [Atividades](Aula_016/Atividades/Atividades_Aula_016.pdf) |
+| 16 | [Entrega e apresentação do Monitor de Turno — Etapa 4](Aula_016/README.md) | Produto final e apresentação | Aprovada | [Guia](Aula_016/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_016/Apresentacao.pptx) · [Atividades](Aula_016/Atividades/Atividades_Aula_016.pdf) |
 
 ## SA4 — A semana perdida da equipe de manutenção
 

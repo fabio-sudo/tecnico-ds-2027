@@ -16,13 +16,13 @@ Planejamento do curso e material das aulas, passo a passo, para o docente prepar
 
 ## Situação da trilha
 
-**Lógica de Programação e Algoritmos:** 15 de 20 aulas aprovadas.
+**Lógica de Programação e Algoritmos:** 16 de 20 aulas aprovadas.
 
 | Situação de aprendizagem | Aulas |
 |---|---|
 | SA1 — Fechamento do turno na linha de estampagem | aprovadas: [1](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_001/README.md) · [2](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_002/README.md) · [3](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md) · [4](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md) |
 | SA2 — Alerta de condição da prensa P-07 | aprovadas: [5](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md) · [6](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md) · [7](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md) · [8](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) |
-| SA3 — Monitor de turno: histórico de leituras das prensas | aprovadas: [9](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md) · [10](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_010/README.md) · [11](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md) · [12](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md) · [13](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) · [14](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md) · [15](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md); em validação: [16](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) |
+| SA3 — Monitor de turno: histórico de leituras das prensas | aprovadas: [9](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md) · [10](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_010/README.md) · [11](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md) · [12](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md) · [13](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) · [14](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md) · [15](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md) · [16](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) |
 | SA4 — A semana perdida da equipe de manutenção | a produzir: [17](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) · [18](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md) · [19](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md) · [20](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) |
 
 ## O curso inteiro
@@ -31,7 +31,7 @@ Planejamento do curso e material das aulas, passo a passo, para o docente prepar
 
 | Unidade curricular | Horas | Semestre | Material |
 |---|---|---|---|
-| [Lógica de Programação e Algoritmos](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md) | 75 | 1º | 15 de 20 aulas aprovadas |
+| [Lógica de Programação e Algoritmos](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md) | 75 | 1º | 16 de 20 aulas aprovadas |
 | [Sistemas Operacionais](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/02_Sistemas_Operacionais/README.md) | 90 | 1º | A iniciar |
 | [Arquitetura de Redes com IoT](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/03_Arquitetura_de_Redes/README.md) | 75 | 1º | A iniciar |
 | [Levantamento de Requisitos](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/04_Levantamento_de_Requisitos/README.md) | 60 | 1º | A iniciar |
