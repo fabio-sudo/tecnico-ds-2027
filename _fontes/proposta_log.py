@@ -1296,8 +1296,16 @@ PRODUCAO_AULAS = {
                          '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
     },
     19: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (primeiro '
+                        'conflito num arquivo de texto, conflito preparado entre dois pedidos certos, tabela do '
+                        'README como especificação, os três do trio resolvem o mesmo conflito cada um na sua branch, '
+                        'ninguém envia antes de os três verem o conflito, palavra OBSERVAR, resolver no computador e '
+                        'não no site, Editor de Mesclagem só no guia, parecer em três arquivos sem pull request, '
+                        'LOG-SA4-CR02 registrado nesta aula com nova oportunidade na Aula 20, quarto pedido para '
+                        'grupos de quatro, seções 41 a 46 do Guia do Git).')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — Duas ideias para a mesma falta: provocar e resolver um conflito', ['LOG-CB14']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — Quem fica? Decidir sem computador (cartas)', ['LOG-CB14', 'LOG-CS03']),

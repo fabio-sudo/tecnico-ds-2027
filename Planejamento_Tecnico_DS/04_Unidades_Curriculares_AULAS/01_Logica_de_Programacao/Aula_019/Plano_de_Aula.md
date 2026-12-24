@@ -1,6 +1,6 @@
 # LOG-A019 — Conflitos: provocar, entender e resolver
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** aprovada pelo docente responsável em 24/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -369,7 +369,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (aguardando validação)
+### Decisões propostas na v0.1 (aprovadas em 24/12/2026)
 
 1. **O primeiro conflito é num arquivo de texto.** Uma linha, duas ideias do time, nenhuma chave nem ponto e vírgula para distrair.
 2. **O conflito é preparado, e não sorteado.** Os pedidos 1 e 2 mexem no mesmo lugar do método `Classificar`, como pede a LOG-SA4, seção 17.
@@ -428,10 +428,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: o conflito vem num arquivo de texto antes do código; a decisão é treinada com cartas; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a decisão encadeada da Aula 7; o Quadro da Aula 17; o repositório e os *pull requests* da Aula 18. |
 | Está registrada no cronograma? | Sim, LOG-A019 no cronograma mestre (ENC-0091, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 24/12/2026 | Primeira versão completa, enviada para validação. Feita no molde das aulas anteriores, por orientação do docente. |
+| v0.1 | 24/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

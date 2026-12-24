@@ -1,6 +1,6 @@
 # Aula 19 — Critérios e instrumentos de avaliação
 
-**LOG-A019 · LOG-SA4 (aula 3 de 4) · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A019 · LOG-SA4 (aula 3 de 4) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -46,7 +46,7 @@ Fundamentos:
 
 **Do item para o critério.** Atende o LOG-SA4-CR02 quem tem os **cinco** itens em "sim". O critério é dicotômico: não há meio atendimento.
 
-**Casos de dúvida** (proposta da v0.1, aguardando validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **Resolveu errado, percebeu no teste e corrigiu num segundo commit:** atende. Perceber é o que se quer.
 - **Copiou a resolução do colega:** peça que explique, no próprio código, o que acontece com 69,5. Se explicar, atende. Se não, refaz com outro conflito, o da cantina.

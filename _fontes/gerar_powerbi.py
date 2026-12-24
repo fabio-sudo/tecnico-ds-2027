@@ -621,6 +621,12 @@ HISTORICO = [
      'PEN-05; contas dos alunos: PEN-10',
      'Produção em sequência autorizada pelo docente em 23/12/2026; testes no repositório privado de teste autorizados em '
      '24/12/2026. A aula ainda não foi vista pelo docente e por isso não está como Aprovada', 'Equipe (Claude)', 'v2.25'],
+    ['ALT-0061', date(2026, 12, 24), 'Aula 19 de LOG (LOG-A019) v0.1',
+     'Status de produção: Aprovado. As seções 41 a 46 do Guia do Git foram aprovadas junto. A verificação com o Plano de Curso foi '
+     'atualizada',
+     'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo aula-019 foi juntado ao main, com a tag LOG-A019, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.26'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
