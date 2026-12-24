@@ -1,0 +1,18 @@
+[
+ {
+  "comando": "git log --oneline",
+  "saida": "e2bd9ce Nível máximo passa a ser 20\n7bcb30f Nível do jogo de 1 a 10"
+ },
+ {
+  "comando": "git status",
+  "saida": "On branch main\nYour branch is ahead of 'origin/main' by 1 commit.\n  (use \"git push\" to publish your local commits)\n\nnothing to commit, working tree clean"
+ },
+ {
+  "comando": "git push",
+  "saida": "To https://github.com/SEU-USUARIO/demonstracao-da-nuvem.git\n   7bcb30f..e2bd9ce  main -> main"
+ },
+ {
+  "comando": "git status",
+  "saida": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean"
+ }
+]

@@ -2,25 +2,25 @@
 
 [← Trilha de Lógica](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md) · [Início do repositório](../../README.md)
 
-Verificação de 23/12/2026, das Aulas 1 a 11 aprovadas e do plano das 20 aulas. **PC** = Plano de Curso (SENAI-SP, 2023). A validação pela coordenação está pendente (PEN-13).
+Verificação de 24/12/2026, das Aulas 1 a 15 aprovadas e do plano das 20 aulas. **PC** = Plano de Curso (SENAI-SP, 2023). A validação pela coordenação está pendente (PEN-13).
 
 ## Resultado
 
-**Nada da ementa foi pulado nas Aulas 1 a 11.** O plano das 20 aulas cobre tudo o que o Plano de Curso pede para Lógica, na carga horária oficial.
+**Nada da ementa foi pulado nas Aulas 1 a 15.** O plano das 20 aulas cobre tudo o que o Plano de Curso pede para Lógica, na carga horária oficial.
 
-| O que o Plano de Curso pede | No plano das 20 aulas | Com aula pronta (1 a 11) |
+| O que o Plano de Curso pede | No plano das 20 aulas | Com aula pronta (1 a 15) |
 |---|---|---|
-| 53 conhecimentos (p. 29 e 30) | 53 | 40 |
-| 14 capacidades básicas (p. 29 e 30) | 14 | 13 com atividade |
+| 53 conhecimentos (p. 29 e 30) | 53 | 49 |
+| 14 capacidades básicas (p. 29 e 30) | 14 | 14 com atividade |
 | 4 capacidades socioemocionais (p. 30) | 4 | 2 com avaliação |
-| 75 horas (p. 22) | 75 h (20 × 3,75 h) | 41,25 h |
+| 75 horas (p. 22) | 75 h (20 × 3,75 h) | 56,25 h |
 
 **Dois pontos do Plano ainda não estão em todas as aulas e precisam de ajuste:**
 
 1. **Acessibilidade (p. 28).** Os planos das Aulas 1 a 9 não trazem as adequações. É uma falta nossa: a análise inicial prometia esse campo em cada plano.
-2. **Educação para o Trabalho (p. 28).** Cinco dos seis temas aparecem nas aulas; nas Aulas 1 a 9, sem registro. O tema **Cidadania e Ética** ainda não aparece em nenhuma.
+2. **Educação para o Trabalho (p. 28).** Os seis temas já aparecem nas aulas, com **Cidadania e Ética** desde a Aula 13; nas Aulas 1 a 9, falta o registro no plano de aula.
 
-Os planos das Aulas 10 e 11 já trazem os dois campos.
+Os planos das Aulas 10 a 15 já trazem os dois campos.
 
 As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.
 
@@ -37,7 +37,7 @@ Cada aula tem 225 minutos letivos, sem contar o intervalo. O horário real depen
 
 ## 2. Capacidades
 
-"Pronta" quer dizer que há atividade sobre ela nas Aulas 1 a 11. Os critérios são os das situações de aprendizagem aprovadas.
+"Pronta" quer dizer que há atividade sobre ela nas Aulas 1 a 15. Os critérios são os das situações de aprendizagem aprovadas.
 
 | Capacidade | Texto oficial | PC | Aulas com atividade | Ainda volta em | Critérios | Situação |
 |---|---|---|---|---|---|---|
@@ -49,18 +49,18 @@ Cada aula tem 225 minutos letivos, sem contar o intervalo. O horário real depen
 | LOG-CB06 | Utilizar operadores aritméticos para realizar cálculos em expressões numéricas | p. 29 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [10](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_010/README.md) | — | SA1-CR04, SA3-CR02 | Pronta |
 | LOG-CB07 | Aplicar operadores lógicos para avaliar e combinar condições booleanas | p. 29 | [6](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | — | SA2-CR02 | Pronta |
 | LOG-CB08 | Utilizar estruturas condicionais para executar instruções com base em uma condição | p. 29 | [6](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | — | SA2-CR01 | Pronta |
-| LOG-CB09 | Utilizar lógica de programação para a resolução de problemas | p. 29 | [1](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_001/README.md), [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [9](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md) | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA1-CR04, SA3-CR03, SA4-CR03 | Pronta; continua |
-| LOG-CB10 | Utilizar vetores e matrizes na elaboração do programa | p. 30 | [11](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md) | [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | SA3-CR02 | Pronta; continua |
-| LOG-CB11 | Aplicar técnicas de código limpo (clean code) | p. 30 | — | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md) | SA3-CR04, SA4-CR04 | A produzir |
-| LOG-CB12 | Manipular os diferentes tipos de dados na elaboração de programas | p. 30 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md) | [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | SA1-CR03, SA3-CR03 | Pronta; continua |
-| LOG-CB13 | Utilizar o ambiente integrado de desenvolvimento (IDE) | p. 30 | [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md) | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md) | SA1-CR05, SA2-CR04, SA4-CR02 | Pronta; continua |
-| LOG-CB14 | Criar repositórios Git locais e remotos para controle de versionamento | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA2-CR05, SA3-CR05, SA4-CR01, SA4-CR02 | Pronta; continua |
+| LOG-CB09 | Utilizar lógica de programação para a resolução de problemas | p. 29 | [1](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_001/README.md), [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [9](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md) | [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA1-CR04, SA3-CR03, SA4-CR03 | Pronta; continua |
+| LOG-CB10 | Utilizar vetores e matrizes na elaboração do programa | p. 30 | [11](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md), [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md) | [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | SA3-CR02 | Pronta; continua |
+| LOG-CB11 | Aplicar técnicas de código limpo (clean code) | p. 30 | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md) | [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md) | SA3-CR04, SA4-CR04 | Pronta; continua |
+| LOG-CB12 | Manipular os diferentes tipos de dados na elaboração de programas | p. 30 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | — | SA1-CR03, SA3-CR03 | Pronta |
+| LOG-CB13 | Utilizar o ambiente integrado de desenvolvimento (IDE) | p. 30 | [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md) | SA1-CR05, SA2-CR04, SA4-CR02 | Pronta; continua |
+| LOG-CB14 | Criar repositórios Git locais e remotos para controle de versionamento | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md) | [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA2-CR05, SA3-CR05, SA4-CR01, SA4-CR02 | Pronta; continua |
 | LOG-CS01 | Demonstrar autogestão | p. 30 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md) | — | SA1-CR06 | Pronta |
 | LOG-CS02 | Demonstrar pensamento analítico | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [6](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | — | SA2-CR06 | Pronta |
 | LOG-CS03 | Demonstrar inteligência emocional | p. 30 | — | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA4-CR05 | A produzir |
 | LOG-CS04 | Demonstrar autonomia | p. 30 | — | [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | SA3-CR06 | A produzir |
 
-**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" fica para a Aula 15.
+**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" começa na Aula 15 e continua nas Aulas 16 a 20.
 
 ## 3. Conhecimentos
 
@@ -95,16 +95,16 @@ A coluna "Como aparece" vem dos planos de aula aprovados.
 | 3.5 | Laços de repetição | p. 29 | [9](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md), [10](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_010/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | Aula 9: Introduzido: as três peças do laço, a volta, o laço infinito; Aula 10: Desenvolvido: escolher o laço; um laço dentro do outro; o que nasce antes e o que nasce dentro | Pronto; volta adiante |
 | 3.5.1 | Contador (for) | p. 30 | [10](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_010/README.md) | Aula 10: Desenvolvido: a forma do `for`, a contagem para a frente e para trás, o contador e o acumulador; Aula 11: Retomado: o `for` que começa em 0 e vai até antes do tamanho | Pronto |
 | 3.5.2 | Condicional (while) | p. 30 | [9](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md) | Desenvolvido: a forma do `while`, a leitura dentro do laço, a decisão dentro do laço | Pronto |
-| 3.6 | Vetores | p. 30 | [11](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | Desenvolvido: posição, valor e tamanho; criar, guardar, mudar e percorrer; dois vetores com a mesma posição, na atividade complementar | Pronto; volta adiante |
-| 3.7 | Matrizes | p. 30 | [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | — | A produzir |
-| 3.8 | Técnicas de código limpo (clean code) | p. 30 | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md) | — | A produzir |
+| 3.6 | Vetores | p. 30 | [11](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | Aula 11: Desenvolvido: posição, valor e tamanho; criar, guardar, mudar e percorrer; dois vetores com a mesma posição, na atividade complementar; Aula 12: Retomado: os nomes das linhas e as leituras digitadas | Pronto; volta adiante |
+| 3.7 | Matrizes | p. 30 | [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | Desenvolvido: linha, coluna e valor; criar, mudar e percorrer; total por linha e por coluna | Pronto; volta adiante |
+| 3.8 | Técnicas de código limpo (clean code) | p. 30 | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md) | Desenvolvido: nomes, constante no lugar do número mágico, método curto com uma responsabilidade; revisão do código de um colega | Pronto; volta adiante |
 | 4 | Ambiente de desenvolvimento | p. 30 | [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md) | Desenvolvido: o Visual Studio como IDE | Pronto |
 | 4.1 | Instalação e configuração | p. 30 | [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md) | Carga de trabalho do .NET; escolha do .NET 10 ao criar o projeto; `dotnet --version` | Pronto |
-| 4.2 | Gerenciamento de dependências | p. 30 | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | — | A produzir |
+| 4.2 | Gerenciamento de dependências | p. 30 | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | Introduzido: o que é um pacote, a versão, a licença, o registro no `.csproj`; demonstração com um pacote simples | Pronto |
 | 4.3 | Recursos e interfaces | p. 30 | [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md) | Aula 3: Editor, Gerenciador de Soluções, Executar, indicador de problemas, Saída e Lista de Erros; terminal com `dotnet new` e `dotnet run`; Aula 7: Introduzido: o depurador do Visual Studio (ponto de interrupção, seta amarela, janela Locais, Pular método, Continuar, Parar Depuração) | Pronto |
-| 5 | Manipulação de arquivos | p. 30 | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | — | A produzir |
-| 5.1 | Escrita | p. 30 | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md) | — | A produzir |
-| 5.2 | Leitura | p. 30 | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | — | A produzir |
+| 5 | Manipulação de arquivos | p. 30 | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | Aula 13: Começa hoje, pela leitura; Aula 14: Continuação da Aula 13: a linha com defeito | Pronto; volta adiante |
+| 5.1 | Escrita | p. 30 | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md) | Desenvolvido: gravar as linhas de um vetor num arquivo de texto | Pronto |
+| 5.2 | Leitura | p. 30 | [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | Desenvolvido: ler as linhas, cortar em campos, converter, arquivo ausente | Pronto |
 | 6 | Git - Sistema de controle de versões distribuído | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md) | Introduzido: o que é um repositório, um commit e o histórico; local e distribuído | Pronto |
 | 6.1 | Evolução | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | Introduzido: cópias manuais, sistemas locais, centralizados e distribuídos; a origem do Git em 2005 (Pro Git, cap. 1) | Pronto; volta adiante |
 | 6.2 | Comandos iniciais | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | Aula 5: Desenvolvido: o ciclo pasta de trabalho → área de preparação → repositório; Aula 8: Consolidado: `status`, `add`, `commit` e `log` na entrega | Pronto |
@@ -114,20 +114,16 @@ A coluna "Como aparece" vem dos planos de aula aprovados.
 | 6.2.4 | Config | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md) | Desenvolvido: `user.name` e `user.email` **no repositório**, sem `--global`, no laboratório compartilhado | Pronto |
 | 6.2.5 | Commit | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md) | Desenvolvido: `git commit -m` com mensagem que descreve a mudança | Pronto |
 | 6.2.6 | Log | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md) | Desenvolvido: `git log` e `git log --oneline` | Pronto |
-| 7 | Versionamento em nuvem | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | — | A produzir |
-| 7.1 | Serviços | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | — | A produzir |
-| 7.1.1 | Github | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | — | A produzir |
+| 7 | Versionamento em nuvem | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | Desenvolvido: repositório remoto, envio, cópia e visibilidade | Pronto; volta adiante |
+| 7.1 | Serviços | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | Introdução: o que é um serviço de repositórios. Bitbucket e Azure Repos são só citados; a comparação é da Aula 17 | Pronto; volta adiante |
+| 7.1.1 | Github | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | Desenvolvido: criar repositório, README, histórico no site, colaborador | Pronto; volta adiante |
 | 7.1.2 | BitBucket | p. 30 | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | — | A produzir |
 | 7.1.3 | Azure Repository | p. 30 | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | — | A produzir |
 | 7.2 | Pull Requests | p. 30 | [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | — | A produzir |
 | 7.3 | Resolução de conflitos | p. 30 | [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | — | A produzir |
 
-**Os 13 itens que faltam já têm aula marcada:**
+**Os 4 itens que faltam já têm aula marcada:**
 
-- [Aula 12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md): 3.7 Matrizes.
-- [Aula 13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md): 4.2 Gerenciamento de dependências; 5 Manipulação de arquivos; 5.2 Leitura.
-- [Aula 14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md): 3.8 Técnicas de código limpo (clean code); 5.1 Escrita.
-- [Aula 15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md): 7 Versionamento em nuvem; 7.1 Serviços; 7.1.1 Github.
 - [Aula 17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md): 7.1.2 BitBucket; 7.1.3 Azure Repository.
 - [Aula 18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md): 7.2 Pull Requests.
 - [Aula 19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md): 7.3 Resolução de conflitos.
@@ -140,12 +136,12 @@ A coluna "Como aparece" vem dos planos de aula aprovados.
 | Relacionar capacidades, conhecimentos e avaliação | p. 27 | Cada plano liga capacidade, conhecimento, atividade e critério | Atendida |
 | Dizer claramente o que será avaliado | p. 27 | Critérios escritos; nas provas das Aulas 4 e 8, mostrados antes de começar | Atendida |
 | Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4 e 8 e fechamento com autoavaliação nas demais | Atendida |
-| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das Aulas 2 a 9 e da Aula 11 e correção no fechamento | Atendida |
+| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das aulas, individual ou coletiva, e correção no fechamento | Atendida |
 | Avaliar em situação de trabalho, sem separar teoria e prática | p. 27 | Provas práticas com o caso da fábrica | Atendida |
 | Ver o curso como um todo, com interdisciplinaridade | p. 26 | O plano de ensino liga Lógica às outras unidades; ainda não há atividade em comum, porque as outras não foram planejadas | Em parte |
-| Educação para o Trabalho | p. 28 | Cinco de seis temas aparecem, com registro desde a Aula 10; falta Cidadania e Ética | **Ajustar** |
+| Educação para o Trabalho | p. 28 | Os seis temas aparecem, com registro desde a Aula 10; falta o registro das Aulas 1 a 9 | **Ajustar** |
 | Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |
-| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As onze aulas usam o laboratório; coworking e biblioteca ainda não foram usados | Em parte |
+| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As quinze aulas usam o laboratório; coworking e biblioteca ainda não foram usados | Em parte |
 | Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação está planejada; a conversão em nota espera o documento | Depende da escola (PEN-04) |
 
 ## 5. O que precisa de ajuste
@@ -171,24 +167,24 @@ As adequações de grande porte, como intérprete de Libras, leitor de tela e mo
 
 | Tema (PC p. 28) | Onde já aparece | Situação |
 |---|---|---|
-| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5) | Aparece |
-| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas onze aulas | Aparece |
-| Cidadania e Ética | — | **Não aparece** |
+| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5); o relatório do turno (Aula 14); o README (Aula 15) | Aparece |
+| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas quinze aulas | Aparece |
+| Cidadania e Ética | Não mudar o registro para esconder um alerta (Aula 13); não esconder que um dado faltou (Aula 14); o que não pode ir para a nuvem e o crédito a quem fez (Aula 15) | Aparece |
 | Saúde e Segurança do Trabalho | Ordem dos passos no setup da prensa (Aula 1); intertravamento com E e OU (Aula 6); alerta da prensa P-07 (Aulas 5 a 8) | Aparece |
 | Planejamento e Organização do Trabalho | Quadro de tarefas do projeto (Aula 9); autogestão (Aulas 1 a 4) | Aparece |
 | Raciocínio Lógico e Análise de Dados | Todas as aulas; indicadores do turno (Aula 4) | Aparece |
 
-**Proposta da equipe para Cidadania e Ética**, dentro de aulas que já tratam do assunto e sem mudar a carga horária:
+**Cidadania e Ética** foi proposta em 23/12/2026 para aulas que já tratam do assunto, sem mudar a carga horária:
 
-- **Aula 13**, leitura do arquivo do coletor: que dados de pessoas não devem ir para um arquivo.
-- **Aula 15**, publicação no GitHub: o que não pode ficar público e como dar crédito ao código de outra pessoa.
-- **Aula 18**, revisão de código: criticar o código com respeito, sem criticar a pessoa.
+- **Aula 13**, leitura do arquivo do coletor: que dados de pessoas não devem ir para um arquivo. **Feita.**
+- **Aula 15**, publicação no GitHub: o que não pode ficar público e como dar crédito ao código de outra pessoa. **Feita.**
+- **Aula 18**, revisão de código: criticar o código com respeito, sem criticar a pessoa. **A produzir.**
 
 ### 5.3 Como corrigir
 
 | Onde | O que fazer | Precisa de aprovação? |
 |---|---|---|
-| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a aprovação de cada aula (as Aulas 10 e 11 já têm) |
+| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a aprovação de cada aula (as Aulas 10 a 15 já têm) |
 | Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do docente responsável** |
 
 ### 5.4 Observação
@@ -229,4 +225,4 @@ As divergências do próprio Plano de Curso estão em [Divergências e pendênci
 
 - O texto oficial das p. 22 a 31 e 69 e 70 foi relido e comparado com o plano de ensino e com os planos de aula.
 - O programa `_fontes/verificar_log.py` confere que nenhum conhecimento e nenhuma capacidade ficam sem aula, sem critério, ou previstos numa aula aprovada sem aparecer no plano dela.
-- As exigências da p. 28 foram procuradas nos textos das nove aulas.
+- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 15.

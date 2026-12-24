@@ -29,6 +29,14 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 18. Os commits da Aula 7: três faixas, recusa e fluxograma
 19. Um repositório novo para o projeto da SA3 (a partir da Aula 9)
 20. O commit que fecha uma etapa do projeto (a partir da Aula 10)
+21. O repositório no GitHub (a partir da Aula 15)
+22. Ligar e enviar pela primeira vez: `git remote` e `git push`
+23. O ciclo de todo dia, com o push
+24. Ver o projeto no site
+25. Trazer uma cópia: `git clone`
+26. Convidar uma pessoa para o repositório privado
+27. Sair da conta no computador da escola
+28. As mensagens do envio, traduzidas
 
 ---
 
@@ -539,9 +547,208 @@ A resposta `1 file changed, 52 insertions(+), 5 deletions(-)` conta as linhas qu
 | Esqueci o commit do menu na Aula 9 | Grave o menu antes de começar a Etapa 1, para o histórico ter os dois momentos. |
 | Gravei com a mensagem errada | Não apague nada. Grave o próximo commit com a mensagem certa e avise o docente. |
 
+## 21. O repositório no GitHub (a partir da Aula 15)
+
+> **Sobre as seções 21 a 28.** Os comandos e as telas do site são reais, de 24/12/2026, com um repositório **privado** de teste e a aluna fictícia Ana Souza. O nome da conta foi trocado por `SEU-USUARIO`, e as fotos, por círculos cinza. O site está em inglês e muda de aparência de tempos em tempos: procure os mesmos nomes. **Não foram capturadas:** a criação da conta, a página de autorização no navegador e a janela do convite. Elas seguem a documentação do GitHub e precisam ser conferidas antes da aula (PEN-05).
+
+### A conta
+
+Cada pessoa usa a **sua** conta. O GitHub pede idade mínima de 13 anos e um e-mail válido, e permite uma conta gratuita por pessoa. Crie em <https://github.com/signup> e **confirme o e-mail**: sem isso, algumas ações ficam bloqueadas.
+
+- O nome de usuário aparece no endereço dos seus projetos. Escolha um que você possa mostrar numa entrevista de emprego.
+- Não use a mesma senha de outro site.
+- Crie a conta **antes** da aula. Muitas contas novas ao mesmo tempo, na mesma rede, podem ser recusadas.
+
+### Criar o repositório
+
+1. Entre na sua conta e abra o formulário. Este endereço já preenche o nome e a visibilidade:
+
+```text
+https://github.com/new?name=monitor-de-turno&visibility=private
+```
+
+2. Confira os quatro lugares marcados e clique em **Create repository** (4).
+
+<img src="img/gh_01_novo_repositorio.png" alt="O formulário Create a new repository: nome (1), visibilidade Private (2), Add README desligado (3) e o botão Create repository (4)" width="430">
+
+| Marca | O que precisa estar | Por quê |
+|---|---|---|
+| 1 | O nome, em minúsculas, sem acento e com hífen | Ele vira parte do endereço |
+| 2 | `Private` | Só você e quem for convidado conseguem ver |
+| 3 | `Off`, e também `No .gitignore` e `No license` | O repositório precisa nascer **vazio**: o seu projeto já tem histórico |
+
+3. A página do repositório vazio mostra o endereço (1). O botão ao lado copia.
+
+![O repositório vazio: o endereço para copiar (1) e, embaixo, os três comandos do primeiro envio](img/gh_02_repositorio_vazio.png)
+
+O próprio GitHub mostra os três comandos do primeiro envio. São os da próxima seção.
+
+## 22. Ligar e enviar pela primeira vez: `git remote` e `git push`
+
+Abra o Terminal na pasta do repositório, a mesma em que você faz os commits. O `git status` precisa dizer `working tree clean`.
+
+### Ligar o endereço
+
+```text
+> git remote add origin https://github.com/SEU-USUARIO/monitor-de-turno.git
+> git remote -v
+origin  https://github.com/SEU-USUARIO/monitor-de-turno.git (fetch)
+origin  https://github.com/SEU-USUARIO/monitor-de-turno.git (push)
+```
+
+O `git remote add` não responde nada quando dá certo. Confira com o `git remote -v`: o nome da conta e o do repositório estão certos?
+
+### Enviar
+
+```text
+> git branch -M main
+> git push -u origin main
+branch 'main' set up to track 'origin/main'.
+To https://github.com/SEU-USUARIO/monitor-de-turno.git
+ * [new branch]      main -> main
+```
+
+- `git branch -M main` dá o nome `main` à linha principal. Os commits não mudam.
+- `git push -u origin main` envia tudo e guarda o destino. Da próxima vez, basta `git push`.
+- Aparecem também linhas de contagem (`Enumerating objects`, `Writing objects`). São normais.
+
+### A janela do login
+
+Na primeira vez em cada computador, abre esta janela:
+
+<img src="img/git_26_login_github.png" alt="A janela Connect to GitHub, com o botão Sign in with your browser e o botão Sign in with a code" width="300">
+
+1. Clique em **Sign in with your browser** (entrar pelo navegador).
+2. O navegador abre o GitHub. **Confira o endereço: `github.com`.** Entre na conta, se for preciso, e autorize.
+3. Volte ao Terminal. O envio continua sozinho.
+
+A janela pode ficar escondida atrás das outras. Se o Terminal parece parado, procure na barra de tarefas.
+
+## 23. O ciclo de todo dia, com o push
+
+Mudar, testar, `git add .`, `git commit`, `git push`. O `git status` diz em que ponto você está:
+
+```text
+> git commit -m "Etapa 4: README do Monitor de Turno"
+[main 8d97eba] Etapa 4: README do Monitor de Turno
+ 1 file changed, 42 insertions(+)
+ create mode 100644 README.md
+> git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+```
+
+`ahead ... by 1 commit` quer dizer "1 commit à frente": ele existe aqui e não está no GitHub. Envie:
+
+```text
+> git push
+To https://github.com/SEU-USUARIO/monitor-de-turno.git
+   7cc6111..8d97eba  main -> main
+> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+```
+
+**Tudo enviado** são as duas frases juntas: `up to date with 'origin/main'` e `working tree clean`.
+
+## 24. Ver o projeto no site
+
+Atualize a página do repositório (**F5**).
+
+<img src="img/gh_03_sem_readme.png" alt="O repositório depois do primeiro envio: a lista de arquivos, 7 Commits e o pedido Add a README" width="400">
+
+- Os arquivos são os do último commit. As pastas `bin` e `obj` não aparecem, por causa do `.gitignore`.
+- Clique em **7 Commits**, no alto da lista, para ver o histórico.
+- Enquanto não há README, o site oferece um botão para criar. **Não use:** o nosso README é escrito no computador e enviado com um commit. Se você criar no site, o computador fica sem esse commit, e o próximo push é recusado (seção 28).
+
+Depois do README:
+
+<img src="img/gh_04_com_readme.png" alt="O mesmo repositório com o README montado embaixo da lista de arquivos (a imagem mostra só o começo dele)" width="400">
+
+O histórico, com a mensagem de cada commit (as datas do teste são simuladas):
+
+<img src="img/gh_05_commits.png" alt="A página Commits, com as oito mensagens do Monitor de Turno, da mais nova para a mais antiga" width="330">
+
+Clique numa mensagem para ver o que mudou: em **verde**, as linhas que entraram; em **vermelho**, as que saíram.
+
+## 25. Trazer uma cópia: `git clone`
+
+1. No site, clique em **Code** (1) e copie o endereço (2).
+
+<img src="img/gh_06_botao_code.png" alt="O menu do botão Code: o botão (1), o endereço HTTPS com o botão de copiar (2) e a opção Download ZIP" width="300">
+
+2. No Terminal, vá para a pasta **onde a cópia vai ficar** e digite:
+
+```text
+> git clone https://github.com/SEU-USUARIO/monitor-de-turno.git
+Cloning into 'monitor-de-turno'...
+```
+
+3. Aparece a pasta `monitor-de-turno`, com os arquivos e o histórico. Abra o projeto nela.
+
+| Forma | O que vem | Quando usar |
+|---|---|---|
+| `git clone` | Os arquivos e o histórico, já ligados ao GitHub | Para continuar o trabalho |
+| **Download ZIP** | Só os arquivos de agora | Para executar o programa, sem Git |
+
+> Não clone dentro da pasta de outro repositório. Use uma pasta de fora, como `LOG\Aula15`.
+
+## 26. Convidar uma pessoa para o repositório privado
+
+1. No repositório, clique em **Settings** (1), em **Collaborators** (2) e em **Add people** (3).
+
+![A página Collaborators and teams: a aba Settings (1), o item Collaborators (2) e o botão Add people (3)](img/gh_07_convidar.png)
+
+2. Digite o nome de usuário da pessoa e escolha na lista. **Confira letra por letra:** existem nomes parecidos.
+3. Confirme. A pessoa recebe um e-mail e precisa aceitar.
+
+O colaborador pode ver **e enviar** commits. Convide só quem trabalha com você. Para tirar alguém, use a mesma página.
+
+O GitHub pode pedir a sua senha de novo antes de abrir essa página.
+
+## 27. Sair da conta no computador da escola
+
+O login da seção 22 fica guardado no Gerenciador de Credenciais do Windows. Num computador que outras pessoas usam, apague no fim da aula:
+
+```text
+> git credential-manager github list
+SEU-USUARIO
+> git credential-manager github logout SEU-USUARIO
+> git credential-manager github list
+```
+
+O `logout` não responde nada. O último `list` vazio mostra que a conta saiu. *(Testado com uma conta inventada, sem ligação com o site.)*
+
+No navegador, clique na sua foto, no alto da página, e em **Sign out**. Se a escola usa uma conta do Windows para cada aluno, a permissão fica separada, mas o hábito continua valendo.
+
+## 28. As mensagens do envio, traduzidas
+
+Todas apareceram em testes de 24/12/2026.
+
+| Mensagem | Quer dizer | O que fazer |
+|---|---|---|
+| `Everything up-to-date` | Não há commit novo para enviar | Se a mudança não está no site, faltou o `git commit` |
+| `remote origin already exists` | Este repositório já tem um endereço com o nome `origin` | `git remote -v`. Para trocar: `git remote set-url origin ENDERECO` |
+| `remote: Repository not found` / `repository '...' not found` | O endereço não existe, ou esta conta não pode ver | Confira o endereço. Num repositório privado, veja se entrou com a conta certa |
+| `error: src refspec main does not match any` | Não existe uma linha chamada `main` aqui | `git branch -M main`. Se ainda não há commit, faça o primeiro |
+| `fatal: 'origin' does not appear to be a git repository` | Não há endereço ligado | `git remote add origin ENDERECO` |
+| `fatal: No configured push destination` | O mesmo caso, com `git push` sozinho | O mesmo |
+| `fatal: The current branch main has no upstream branch` | O Git ainda não sabe para onde enviar | `git push -u origin main` |
+| `! [rejected] main -> main (fetch first)` | O GitHub tem um commit que falta aqui | Chame o docente. Se o repositório acabou de ser criado com README, crie outro, vazio, e troque o endereço |
+| `fatal: destination path '...' already exists and is not an empty directory` | Já há uma pasta com esse nome | Clone em outro lugar |
+| `fatal: not a git repository` | O Terminal está na pasta errada | Vá para a pasta do repositório |
+
+> **Nunca use `git push --force`** para resolver uma recusa. Ele pode apagar commits do GitHub. Juntar dois históricos é assunto das Aulas 18 e 19.
+
 ## Referências
 
 - CHACON, Scott; STRAUB, Ben. *Pro Git*. 2. ed. Apress, 2014. Versão em português, capítulos 1 e 2. Disponível em: <https://git-scm.com/book/pt-br/v2>. Acesso em: 22 dez. 2026.
 - GIT. *Reference* (documentação dos comandos `git init`, `git add`, `git status`, `git config`, `git commit`, `git log`, `git diff` e do arquivo `gitignore`). Disponível em: <https://git-scm.com/docs>. Acesso em: 22 dez. 2026.
+- GITHUB. *Criar um repositório*; *Adicionando o código localmente hospedado no GitHub*; *Convidar colaboradores para um repositório pessoal*; *Armazenando suas credenciais de GitHub em cache no Git*. Disponível em: <https://docs.github.com/pt>. Acesso em: 24 dez. 2026. Os endereços de cada página estão nas referências da Aula 15.
 - MICROSOFT LEARN. *Sobre o Git no Visual Studio*. Disponível em: <https://learn.microsoft.com/pt-br/visualstudio/version-control/git-with-visual-studio>. Acesso em: 22 dez. 2026.
 - MICROSOFT LEARN. *Modelos padrão do .NET para 'dotnet new'* (modelo `gitignore`). Disponível em: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-new-sdk-templates>. Acesso em: 22 dez. 2026.

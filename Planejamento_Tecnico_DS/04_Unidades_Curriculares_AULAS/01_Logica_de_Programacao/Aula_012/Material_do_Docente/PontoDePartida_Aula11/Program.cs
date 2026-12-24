@@ -1,0 +1,126 @@
+﻿// SA3 - Monitor de Turno (Metalúrgica Horizonte, empresa fictícia)
+// Etapa 2, em andamento: as leituras da P-07 ficam guardadas num vetor, com lista e alertas.
+
+Console.WriteLine("==============================================");
+Console.WriteLine("  METALÚRGICA HORIZONTE");
+Console.WriteLine("  Monitor de Turno - Linha de prensas");
+Console.WriteLine("==============================================");
+
+int opcao = -1;        // ainda não escolheu nenhuma opção
+int quantidade = 0;    // quantas leituras há no turno
+double[] temperaturas = new double[0];   // as leituras do turno: ainda não há nenhuma
+
+while (opcao != 0)
+{
+    Console.WriteLine();
+    Console.WriteLine("1 - Registrar leituras");
+    Console.WriteLine("2 - Ver resumo do turno");
+    Console.WriteLine("3 - Ver leituras do turno");
+    Console.WriteLine("0 - Sair");
+    Console.Write("Opção: ");
+    opcao = Convert.ToInt32(Console.ReadLine());
+
+    if (opcao == 1)
+    {
+        quantidade = 0;   // registro novo: ainda não foi digitada
+
+        while (quantidade < 1 || quantidade > 8)
+        {
+            Console.Write("Quantas leituras, de 1 a 8? ");
+            quantidade = Convert.ToInt32(Console.ReadLine());
+        }
+
+        temperaturas = new double[quantidade];
+
+        for (int i = 0; i < temperaturas.Length; i++)
+        {
+            double temperatura = -1;   // leitura nova: ainda não foi feita
+
+            while (temperatura < 0 || temperatura > 150)
+            {
+                Console.Write($"Temperatura {i + 1}, de 0 a 150 °C: ");
+                temperatura = Convert.ToDouble(Console.ReadLine());
+            }
+
+            temperaturas[i] = temperatura;
+        }
+
+        Console.WriteLine("Leituras registradas.");
+    }
+    else if (opcao == 2)
+    {
+        if (quantidade <= 0)
+        {
+            Console.WriteLine("Nenhuma leitura registrada.");
+        }
+        else
+        {
+            double soma = 0;          // acumulador
+            double maxima = 0;        // o menor valor do sensor: qualquer leitura ganha
+            double minima = 150;      // o maior valor do sensor: qualquer leitura ganha
+            int leituraDaMaxima = 1;  // até aparecer outra, a maior é a primeira
+            int alertas = 0;          // contador
+
+            for (int i = 0; i < temperaturas.Length; i++)
+            {
+                soma = soma + temperaturas[i];
+
+                if (temperaturas[i] > maxima)
+                {
+                    maxima = temperaturas[i];
+                    leituraDaMaxima = i + 1;
+                }
+
+                if (temperaturas[i] < minima)
+                {
+                    minima = temperaturas[i];
+                }
+
+                if (temperaturas[i] >= 70)
+                {
+                    alertas = alertas + 1;
+                }
+            }
+
+            double media = soma / quantidade;
+
+            Console.WriteLine("RESUMO DO TURNO - Prensa P-07");
+            Console.WriteLine($"Leituras: {quantidade}");
+            Console.WriteLine($"Média: {media:F1} °C");
+            Console.WriteLine($"Máxima: {maxima:F1} °C, na leitura {leituraDaMaxima}");
+            Console.WriteLine($"Mínima: {minima:F1} °C");
+            Console.WriteLine($"Alertas: {alertas}");
+        }
+    }
+    else if (opcao == 3)
+    {
+        if (quantidade == 0)
+        {
+            Console.WriteLine("Nenhuma leitura registrada.");
+        }
+        else
+        {
+            Console.WriteLine("LEITURAS DO TURNO - Prensa P-07");
+
+            for (int i = 0; i < temperaturas.Length; i++)
+            {
+                if (temperaturas[i] >= 70)
+                {
+                    Console.WriteLine($"Leitura {i + 1}: {temperaturas[i]:F1} °C - ALERTA");
+                }
+                else
+                {
+                    Console.WriteLine($"Leitura {i + 1}: {temperaturas[i]:F1} °C");
+                }
+            }
+        }
+    }
+    else if (opcao == 0)
+    {
+        Console.WriteLine("Turno encerrado. Até logo!");
+    }
+    else
+    {
+        Console.WriteLine("Opção inválida. Escolha 1, 2, 3 ou 0.");
+    }
+}

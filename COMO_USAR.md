@@ -52,6 +52,10 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 11 | Aula 9 v0.1 — Projeto Monitor de Turno: planejamento e laço while | `LOG-A009` | Aprovada em 22/12/2026 |
 | 12 | Aula 10 v0.1 — Laço for, contadores e acumuladores — Etapa 1 | `LOG-A010` | Aprovada em 23/12/2026 |
 | 13 | Aula 11 v0.1 — Vetores: as leituras do turno | `LOG-A011` | Aprovada em 23/12/2026 |
+| 14 | Aula 12 v0.1 — Matrizes: máquinas × horas — Etapa 2 | `LOG-A012` | Aprovada em 24/12/2026 |
+| 15 | Aula 13 v0.1 — Lendo o arquivo do coletor (CSV) e gerenciando dependências | `LOG-A013` | Aprovada em 24/12/2026 |
+| 16 | Aula 14 v0.1 — Gerando o relatório e limpando o código — Etapa 3 | `LOG-A014` | Aprovada em 24/12/2026 |
+| 17 | Aula 15 v0.1 — Versionamento em nuvem: publicando no GitHub | `LOG-A015` | Aprovada em 24/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

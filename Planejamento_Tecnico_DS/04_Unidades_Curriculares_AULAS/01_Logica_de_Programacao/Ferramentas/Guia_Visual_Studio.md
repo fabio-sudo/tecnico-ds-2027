@@ -399,6 +399,283 @@ Para saber mais:
 
 ---
 
+## 17. A linha trocada com a coluna: ler a exceção com dois números (a partir da Aula 12)
+
+Na matriz, cada lugar tem **dois** números: `gols[linha, coluna]`. A exceção é a mesma da seção 16. A diferença é que agora é preciso conferir os dois.
+
+> **Sobre a tela desta seção:** capturada em 23/12/2026, no mesmo Visual Studio 2026 Enterprise das seções anteriores, com o projeto `Exemplo_LinhaTrocada` da Aula 12. Os destaques em vermelho foram colocados por nós.
+
+### O que a tela mostra
+
+![O programa parado na linha 15, com a mensagem da exceção e a janela Locais com a matriz e as duas variáveis](img/vs_20_linha_trocada_com_coluna.png)
+
+| Número | O que é | O que procurar |
+|---|---|---|
+| (1) | A linha onde o programa parou | O que está em cada lado da vírgula: `gols[rodada, time]` |
+| (2) | O nome e a mensagem da exceção | `IndexOutOfRangeException`: um dos dois números está fora da tabela |
+| (3) | A janela **Locais** | `gols` é `{int[3, 4]}`: 3 linhas (0 a 2) e 4 colunas (0 a 3). `time` vale **0**, e `rodada` vale **3** |
+
+### Como descobrir
+
+1. Escreva num papel os números no lugar dos nomes: `gols[rodada, time]` vira `gols[3, 0]`.
+2. O primeiro número é a **linha**. Existe a linha 3? Não: elas vão de 0 a 2.
+3. O segundo é a **coluna**. Existe a coluna 0? Sim.
+4. O problema está no primeiro. A linha é o time, e o programa usou a rodada.
+5. Pare a depuração (**Shift + F5**) e corrija: `gols[time, rodada]`.
+
+| O número fora da tabela é | Causa provável |
+|---|---|
+| Igual à quantidade de linhas, e as variáveis estão trocadas | A linha trocada com a coluna |
+| Igual à quantidade de linhas ou de colunas, com as variáveis na ordem certa | `<=` na pergunta de um dos laços |
+| Maior que a tabela, ou menor que 0 | A pessoa digitou um número que não existe |
+
+> **Quando a tabela é quadrada**, como 3 × 3, a troca não para o programa. Ele mostra os valores no lugar errado, sem avisar. Confira um valor da tela com o da tabela do código.
+
+Para saber mais:
+
+- Microsoft Learn. *O tipo de referência de matriz*, parte da matriz multidimensional: <https://learn.microsoft.com/pt-br/dotnet/csharp/language-reference/builtin-types/arrays>. Acesso em: 23 dez. 2026.
+
+---
+
+## 18. Um arquivo dentro do projeto (a partir da Aula 13)
+
+O programa lê um arquivo, como `elenco.csv`. Para o Visual Studio levar esse arquivo até o programa, são dois passos: colocar no projeto e pedir a cópia.
+
+> **Sobre as telas desta seção:** capturadas em 23/12/2026, no mesmo Visual Studio 2026 Enterprise das seções anteriores, com projetos da Aula 13. A janela **Propriedades** aparece como **desenho**, com os nomes dos campos conferidos nesse Visual Studio. Os destaques em vermelho foram colocados por nós.
+
+### Colocar o arquivo no projeto
+
+1. No Explorador de Arquivos, copie o CSV para a pasta do projeto, **ao lado do `Program.cs`**.
+2. Volte ao Visual Studio. O arquivo aparece sozinho no **Gerenciador de Soluções** (1).
+3. Se não aparecer, use o menu **Projeto > Adicionar Item Existente...** e escolha o arquivo. Se a janela mostrar só arquivos de C\#, troque o filtro para todos os arquivos.
+4. Dois cliques no arquivo abrem o texto, para conferir o separador e os campos.
+
+![O arquivo elenco.csv aberto no editor e destacado no Gerenciador de Soluções, ao lado do Program.cs](img/vs_22_csv_no_projeto.png)
+
+### Pedir a cópia
+
+O programa pronto fica em outra pasta, `bin\Debug\net10.0`, e procura o arquivo **lá**.
+
+1. No Gerenciador de Soluções, clique **uma vez** no arquivo.
+2. Abra a janela **Propriedades** (**F4**).
+3. Em **Copiar para Diretório de Saída** (1), escolha **Copiar sempre**.
+
+<img src="img/desenho_vs_propriedades_copiar.png" alt="Desenho da janela Propriedades: elenco.csv, com Copiar para Diretório de Saída em Copiar sempre" width="430">
+
+| Opção | O que faz | Quando usar |
+|---|---|---|
+| Não copiar | O arquivo não vai para a pasta do programa | Um arquivo só de anotação |
+| **Copiar sempre** | Copia a cada execução | **Nas nossas aulas** |
+| Copiar se for mais novo | Copia só se a data do arquivo for mais nova que a da cópia | Arquivos grandes. Cuidado: um arquivo com data mais antiga não substitui o outro |
+
+### Conferir no arquivo do projeto
+
+A escolha fica gravada no arquivo do projeto, o `.csproj`. Para ver, clique uma vez no nome do projeto e use o menu **Projeto > Editar Arquivo do Projeto**. A linha (1) é a que pede a cópia:
+
+![O arquivo do projeto, com a linha CopyToOutputDirectory em Always](img/vs_23_copiar_sempre_no_csproj.png)
+
+Se a janela Propriedades não ajudar, dá para escrever essas linhas direto no `.csproj`, com o nome do seu arquivo, e salvar.
+
+### Quando o programa não acha o arquivo
+
+![O programa parado na linha 4, com a mensagem da FileNotFoundException e o arquivo elenco.csv no Gerenciador de Soluções](img/vs_21_arquivo_nao_encontrado.png)
+
+| Número | O que é | O que procurar |
+|---|---|---|
+| (1) | A linha onde o programa parou | O nome do arquivo escrito no código: `elenco.cvs` |
+| (2) | O nome e a mensagem da exceção | `FileNotFoundException`: arquivo não encontrado. A mensagem mostra a pasta e o nome procurados |
+| (3) | O arquivo no Gerenciador de Soluções | O nome verdadeiro: `elenco.csv` |
+
+#### Como descobrir
+
+1. **O nome da mensagem é igual ao do Gerenciador de Soluções, letra por letra?** Se não, corrija o código. Na tela, as letras estão trocadas: `.cvs` e `.csv`.
+2. **O nome está igual?** Então falta a cópia: confira o **Copiar sempre**.
+3. **A exceção é a `IOException`, com `being used by another process`?** O arquivo está aberto em outro programa, como o Excel. Feche e execute de novo.
+4. Antes de corrigir, pare a depuração (**Shift + F5**).
+
+> **O Windows pode esconder o final do nome.** Um arquivo que parece `pontos.csv` pode se chamar `pontos.csv.txt`. No Gerenciador de Soluções, o nome aparece inteiro.
+
+Para saber mais:
+
+- Microsoft Learn. *Janela Propriedades*: <https://learn.microsoft.com/pt-br/visualstudio/ide/properties-window>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Itens comuns de projeto do MSBuild*, metadado `CopyToOutputDirectory`: <https://learn.microsoft.com/pt-br/visualstudio/msbuild/common-msbuild-project-items>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Classe FileNotFoundException*: <https://learn.microsoft.com/pt-br/dotnet/api/system.io.filenotfoundexception>. Acesso em: 24 dez. 2026.
+
+---
+
+## 19. Um pacote do NuGet (a partir da Aula 13)
+
+Um **pacote** é uma peça de programa feita por outra pessoa. O **NuGet** é o serviço que guarda e entrega os pacotes do .NET. O exemplo desta seção é o `Newtonsoft.Json`, que transforma dados em texto JSON.
+
+> **Sobre esta seção:** a tela do `.csproj` foi capturada em 24/12/2026. O jeito 2 foi testado com o pacote já guardado no computador e a partir de uma pasta. Baixar da internet e a janela do NuGet (jeito 1, que segue a documentação da Microsoft) ainda precisam ser conferidos no laboratório (PEN-05).
+
+### Antes de instalar: quatro perguntas
+
+| Pergunta | Onde olhar | No exemplo |
+|---|---|---|
+| O que ele faz? Eu preciso dele? | Na descrição do pacote | Transforma dados em JSON |
+| Quem fez? | Autor | James Newton-King |
+| Qual é a versão? | Versão | 13.0.4 |
+| Qual é a licença? | Licença | MIT |
+
+**Confira o nome, letra por letra.** Existem pacotes com nomes parecidos, e nem todos são confiáveis. Na escola, instale só o que o docente indicar.
+
+### Jeito 1 — Pela janela do Visual Studio
+
+1. Clique uma vez no nome do projeto, no Gerenciador de Soluções.
+2. Menu **Projeto > Gerenciar Pacotes do NuGet...**
+3. Na guia **Procurar**, digite `Newtonsoft.Json`.
+4. Selecione o pacote. Ao lado, confira o autor, a versão e a licença. Escolha a versão **13.0.4**.
+5. Clique em **Instalar**. Se o Visual Studio pedir uma confirmação, leia e clique em **Aplicar**.
+
+Para tirar o pacote, use a guia **Instalado**, selecione o pacote e clique em **Desinstalar**.
+
+### Jeito 2 — Pelo Terminal
+
+Na pasta do projeto, onde está o `.csproj`:
+
+| O que fazer | Comando |
+|---|---|
+| Instalar | `dotnet add package Newtonsoft.Json --version 13.0.4` |
+| Ver os pacotes do projeto | `dotnet list package` |
+| Tirar | `dotnet remove package Newtonsoft.Json` |
+
+#### Sem internet
+
+O docente entrega uma pasta com o arquivo `newtonsoft.json.13.0.4.nupkg`. No comando, diga onde ela está. Por exemplo, na pasta `C:\LOG\Pacotes`:
+
+```text
+dotnet add package Newtonsoft.Json --version 13.0.4 --source C:\LOG\Pacotes
+```
+
+### Conferir no arquivo do projeto
+
+A linha (1) aparece no `.csproj`, com o nome e a versão. É por ela que outro computador sabe o que baixar:
+
+![O arquivo do projeto, com a linha PackageReference, o nome Newtonsoft.Json e a versão 13.0.4](img/vs_24_pacote_no_csproj.png)
+
+| O que aparece | Causa provável | Como resolver |
+|---|---|---|
+| `CS0246`, com o nome do pacote | O `using` está no código, mas o pacote não está no projeto | Instalar o pacote **neste** projeto |
+| `CS0103`, "O nome "JsonConvert" não existe no contexto atual" | O pacote está no projeto, mas falta o `using` | `using Newtonsoft.Json;` no começo |
+
+Para saber mais:
+
+- Microsoft Learn. *O que é o NuGet e o que ele faz?*: <https://learn.microsoft.com/pt-br/nuget/what-is-nuget>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Início Rápido: Instalar e usar um pacote NuGet em Visual Studio (somente Windows)*: <https://learn.microsoft.com/pt-br/nuget/quickstart/install-and-use-a-package-in-visual-studio>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *dotnet package add*: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-package-add>. Acesso em: 24 dez. 2026.
+
+---
+
+## 20. Onde está o arquivo que o programa gravou (a partir da Aula 14)
+
+O programa grava na pasta em que ele **roda**, e não ao lado do `Program.cs`. No projeto `Exemplo_GravarArquivo`, por exemplo, o arquivo fica aqui:
+
+```text
+Exemplo_GravarArquivo
+├── Program.cs
+└── bin
+    └── Debug
+        └── net10.0
+            └── sumula.txt      <- gravado pelo programa
+```
+
+> **Sobre esta seção e a próxima:** os passos seguem a documentação da Microsoft. Elas não têm telas capturadas e ainda precisam ser conferidas no laboratório (PEN-05).
+
+### Jeito 1 — Pelo Visual Studio
+
+1. Execute o programa pelo menos uma vez. Antes disso, o arquivo não existe.
+2. No **Gerenciador de Soluções**, clique uma vez no nome do projeto.
+3. Na barra de botões do alto dessa janela, clique em **Mostrar Todos os Arquivos**. Aparecem pastas que estavam escondidas.
+4. Abra `bin`, `Debug` e `net10.0`. Dois cliques no arquivo abrem o texto.
+5. Para esconder essas pastas de novo, clique outra vez no mesmo botão.
+
+### Jeito 2 — Pelo Explorador de Arquivos
+
+1. No Gerenciador de Soluções, clique com o botão direito no nome do projeto e escolha **Abrir Pasta no Explorador de Arquivos**.
+2. Abra `bin`, `Debug` e `net10.0`.
+
+| O que acontece | Por quê | O que fazer |
+|---|---|---|
+| O arquivo não está lá | O programa não chegou à linha que grava, ou o nome no código é outro | Execute até o fim e confira o nome |
+| O arquivo está, mas com o texto antigo | Ele ficou aberto desde a execução anterior | Feche e abra de novo |
+| O arquivo do projeto não mudou | O programa lê e grava na pasta `net10.0`. O arquivo ao lado do `Program.cs` é o original | É o esperado |
+
+> **E o Git?** A pasta `bin` fica fora dos commits, por causa do `.gitignore` (Guia do Git, seção 10). O relatório é um **resultado**: qualquer pessoa pode gerar outro, executando o programa.
+
+Para saber mais:
+
+- Microsoft Learn. *Saiba mais sobre o Gerenciador de Soluções*: <https://learn.microsoft.com/pt-br/visualstudio/ide/use-solution-explorer>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Método File.WriteAllLines*: <https://learn.microsoft.com/pt-br/dotnet/api/system.io.file.writealllines>. Acesso em: 24 dez. 2026.
+
+---
+
+## 21. Limpar o código: renomear e extrair método (a partir da Aula 14)
+
+**Refatorar** é melhorar o código sem mudar o que ele faz. O Visual Studio ajuda em duas tarefas.
+
+> **Os atalhos podem ser diferentes**, conforme o perfil de teclado escolhido na instalação. Se um deles não funcionar, use o botão direito do mouse.
+
+### Renomear em todo o programa
+
+1. Clique no nome que vai mudar, em qualquer lugar em que ele apareça. Pode ser uma variável, uma constante ou um método.
+2. Tecle **Ctrl + R** e, de novo, **Ctrl + R**. Ou clique com o botão direito e escolha **Renomear**.
+3. Digite o nome novo. Todos os lugares mudam juntos.
+4. Tecle **Enter** para confirmar.
+5. Execute. A tela precisa continuar igual.
+
+Se o nome já existir no programa, o Visual Studio avisa que há um conflito. Escolha outro.
+
+| Trocar à mão | Renomear |
+|---|---|
+| Fácil esquecer um lugar: aparece o `CS0103` | Troca todos |
+| O **Localizar e Substituir** troca também pedaços de outras palavras | Troca só aquele nome |
+
+### Extrair um método (para conhecer)
+
+O Visual Studio também transforma um pedaço de código em método.
+
+1. Selecione as linhas.
+2. Tecle **Ctrl + R** e, em seguida, **Ctrl + M**. Ou use **Ctrl + .** e escolha **Extrair Método**.
+3. Digite o nome do método e tecle **Enter**.
+
+O Visual Studio escolhe os parâmetros e o tipo da resposta. **Leia o que ele fez** antes de aceitar. Na Aula 14, você escreve os métodos à mão, para entender cada parte.
+
+### Arrumar a margem
+
+Depois de colocar ou tirar chaves, tecle **Ctrl + K** e, em seguida, **Ctrl + D**. O documento inteiro fica alinhado. Se a margem ficar estranha, falta ou sobra uma chave.
+
+Para saber mais:
+
+- Microsoft Learn. *Renomear e mover refatorações*: <https://learn.microsoft.com/pt-br/visualstudio/ide/reference/rename>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Extrair e refatorações embutidas*: <https://learn.microsoft.com/pt-br/visualstudio/ide/reference/extract-method>. Acesso em: 24 dez. 2026.
+
+---
+
+## 22. Escrever o README (a partir da Aula 15)
+
+O `README.md` é um arquivo de texto com sinais de Markdown. O Visual Studio abre, colore e mostra como a página vai ficar.
+
+> **Sobre esta seção:** a tela foi capturada em 24/12/2026, com o modelo da Aula 15. O painel que abre depois de clicar em **Versão prévia** não foi capturado e precisa ser conferido no laboratório (PEN-05).
+
+1. Copie o `README.md` da pasta `Modelo_README` para a pasta **de fora** do projeto, a mesma da pasta `.git`.
+2. No Visual Studio, use **Arquivo > Abrir > Arquivo** e escolha o `README.md`. Arrastar o arquivo para o editor também funciona.
+
+<img src="img/vs_25_readme_modelo.png" alt="O modelo do README no editor do Visual Studio, com o botão Versão prévia (1) no alto" width="430">
+
+3. Troque o texto do modelo pelo do seu projeto. Os títulos ficam coloridos.
+4. Clique em **Versão prévia** (1) para ver a página montada ao lado do texto. Clique de novo para fechar.
+5. Salve com **Ctrl + S**.
+
+| Problema | O que fazer |
+|---|---|
+| O título aparece com o `#` na frente | Falta o espaço depois do sinal: `# Placar` |
+| A lista aparece numa linha só | Falta uma linha em branco antes dela |
+| A tela do programa perdeu os espaços | Ela precisa ficar entre as duas linhas com três sinais de crase |
+| O arquivo não aparece no Gerenciador de Soluções | Está certo: ele fica fora do projeto. Abra pelo menu **Arquivo** |
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.

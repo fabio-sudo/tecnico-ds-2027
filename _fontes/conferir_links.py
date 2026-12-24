@@ -28,6 +28,11 @@ def sem_blocos(t):
     return re.sub(r'^\s*(```|~~~).*?^\s*\1[^\n]*$', '', t, flags=re.M | re.S)
 
 
+def sem_exemplos(t):
+    """O texto sem blocos e sem os exemplos de link escritos como código (`![texto](arquivo.png)`), que o GitHub não abre."""
+    return re.sub(r'`[^`\n]*`', lambda m: '' if '](' in m.group(0) else m.group(0), sem_blocos(t))
+
+
 def ancoras(t):
     visto, saida = Counter(), set()
     for m in re.finditer(r'^#{1,6} +(.+?)\s*$', sem_blocos(t), flags=re.M):
@@ -53,7 +58,7 @@ def main():
     textos = {a: (PROJ / a).read_text(encoding='utf-8-sig') for a in arquivos if a.endswith('.md')}
     erros, total = [], 0
     for a, t in sorted(textos.items()):
-        for m in re.finditer(LINK, sem_blocos(t)):
+        for m in re.finditer(LINK, sem_exemplos(t)):
             alvo = m.group(1)
             if re.match(r'[a-z]+:', alvo):
                 continue
