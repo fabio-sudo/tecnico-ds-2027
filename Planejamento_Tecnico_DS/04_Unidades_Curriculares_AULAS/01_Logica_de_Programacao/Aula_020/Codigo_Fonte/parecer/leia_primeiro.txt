@@ -1,0 +1,11 @@
+O RESTO DO PARECER TÉCNICO
+
+Cada pessoa continua na MESMA branch da Aula 19 e copia só os arquivos dela para a pasta parecer do repositório.
+
+  Pessoa 1, branch parecer-1: 4_comparacao.md           (use o Quadro de análise da Aula 17, parte 4)
+  Pessoa 2, branch parecer-2: 5_recomendacao.md         (use o Quadro, parte 5)
+  Pessoa 3, branch parecer-3: 6_fontes.md e README.md   (use o Quadro, parte 6, e o navegador)
+
+Troque as reticências e apague as linhas entre parênteses.
+
+O acordo_de_trabalho.md fica para a Atividade 5. Ele vai para a pasta principal do repositório, e não para a pasta parecer.

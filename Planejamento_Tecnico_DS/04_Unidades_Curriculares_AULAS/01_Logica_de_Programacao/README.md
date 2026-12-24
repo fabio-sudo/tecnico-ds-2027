@@ -57,7 +57,7 @@ Aulas 17 a 20 · 15 h · Estudo de caso · [Situação de aprendizagem completa]
 | 17 | [Estudo de caso: a semana perdida](Aula_017/README.md) | Quadro de análise do caso | Aprovada | [Guia](Aula_017/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_017/Apresentacao.pptx) · [Atividades](Aula_017/Atividades/Atividades_Aula_017.pdf) |
 | 18 | [Branches e pull requests com revisão de código](Aula_018/README.md) | Pull requests revisados | Aprovada | [Guia](Aula_018/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_018/Apresentacao.pptx) · [Atividades](Aula_018/Atividades/Atividades_Aula_018.pdf) |
 | 19 | [Conflitos: provocar, entender e resolver](Aula_019/README.md) | Commit de mesclagem e rascunho do parecer | Aprovada | [Guia](Aula_019/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_019/Apresentacao.pptx) · [Atividades](Aula_019/Atividades/Atividades_Aula_019.pdf) |
-| 20 | [Parecer técnico, recuperação e fechamento da UC](Aula_020/README.md) | Parecer técnico e acordo de trabalho | A produzir | — |
+| 20 | [Parecer técnico, recuperação e fechamento da UC](Aula_020/README.md) | Parecer técnico e acordo de trabalho | Aguardando validação | [Guia](Aula_020/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_020/Apresentacao.pptx) · [Atividades](Aula_020/Atividades/Atividades_Aula_020.pdf) |
 
 ## Guias das ferramentas
 

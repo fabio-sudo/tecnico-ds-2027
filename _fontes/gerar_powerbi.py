@@ -627,6 +627,14 @@ HISTORICO = [
      'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo aula-019 foi juntado ao main, com a tag LOG-A019, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.26'],
+    ['ALT-0062', date(2026, 12, 24), 'Aula 20 de LOG (LOG-A020) v0.1',
+     'Aula completa para validação, quarta da SA4 e última da UC (parecer técnico, recuperação e fechamento): plano, material '
+     'teórico, 48 slides, atividades AT01 a AT07, folhas para imprimir, autoavaliação da UC, programas, critérios, regras do '
+     'plantão de recuperação das quatro SAs, recuperação da SA4, gabarito com um parecer de exemplo e guia do docente. Não '
+     'testados: o caminho no site do GitHub nesta aula (é o mesmo testado nas Aulas 18 e 19) e aprovar com uma segunda conta. '
+     'Acesso ao GitHub no laboratório: PEN-05; conversão em menção ou nota: PEN-04',
+     'Produção em sequência autorizada pelo docente em 23/12/2026. A aula ainda não foi vista pelo docente e por isso não está '
+     'como Aprovada', 'Equipe (Claude)', 'v2.27'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

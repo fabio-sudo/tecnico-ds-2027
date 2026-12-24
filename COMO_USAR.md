@@ -60,6 +60,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 19 | Aula 17 v0.1 — Estudo de caso: a semana perdida | `LOG-A017` | Aprovada em 24/12/2026 |
 | 20 | Aula 18 v0.1 — Branches e pull requests com revisão de código | `LOG-A018` | Aprovada em 24/12/2026 |
 | 21 | Aula 19 v0.1 — Conflitos: provocar, entender e resolver | `LOG-A019` | Aprovada em 24/12/2026 |
+| 22 | Aula 20 v0.1 — Parecer técnico, recuperação e fechamento da UC | ramo `aula-020` | Aguardando validação |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

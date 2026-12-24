@@ -16,6 +16,10 @@ from gerar_trilha import PROJ, ancora
 
 LINK = r'!?\[(?:[^\[\]]|\[[^\]]*\])*\]\(<?([^)\s>]+)>?(?: "[^"]*")?\)'
 
+# Modelos que o aluno copia para uma pasta onde já estão os arquivos de outra aula: o link vale lá, e é lá que se confere.
+LOG = 'Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/'
+CONTINUA_DE = {LOG + 'Aula_020/Codigo_Fonte/parecer': LOG + 'Aula_019/Codigo_Fonte/parecer'}
+
 
 def no_repositorio():
     r = subprocess.run(['git', '-c', 'core.quotepath=false', 'ls-files', '-z', '--cached', '--others', '--exclude-standard'],
@@ -65,6 +69,9 @@ def main():
             total += 1
             rel, _, frag = alvo.partition('#')
             destino = normal(PurePosixPath(a).parent / unquote(rel)) if rel else a
+            anterior = CONTINUA_DE.get(str(PurePosixPath(a).parent))
+            if destino not in arquivos and rel and anterior:
+                destino = normal(PurePosixPath(anterior) / unquote(rel))
             if destino not in arquivos and destino.rstrip('/') not in pastas:
                 erros.append(f'{a}: não encontrei {alvo}')
             elif frag and destino in textos and unquote(frag) not in ancoras(textos[destino]):
