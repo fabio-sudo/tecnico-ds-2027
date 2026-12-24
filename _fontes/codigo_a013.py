@@ -452,6 +452,8 @@ ERROS = {   # nome: (código, arquivos, casos). Caso: (o que é digitado, arquiv
     'E22_pacote_faltando': (PACOTE_PRONTO, {}, []),
     'E23_split_com_texto': (troca(PLACAR, ("Split(';')", 'Split(";")')), P, [[]]),
     'E24_troca_ponto_por_virgula': (troca(MONITOR, ('Convert.ToDouble(campos[2], CultureInfo.InvariantCulture)', "Convert.ToDouble(campos[2].Replace('.', ','))")), M, [[4, 0]]),
+    'E26_monitor_comeca_no_zero': (troca(MONITOR, ('int i = 1;', 'int i = 0;')), M, [[4, 0]]),
+    'E27_json_sem_o_using': (troca(AT06, ('using Newtonsoft.Json;\n\n', '')), P, []),
     'E25_na_ordem_com_contador': (troca(PLACAR, (PLACAR_LEITURA, PLACAR_LER + """int proxima = 1;   // a linha 0 é o cabeçalho
 
 for (int fase = 0; fase < fases; fase++)
@@ -494,18 +496,19 @@ CASOS = {
     'Exemplo_SepararCampos': [[], ([], {'elenco.csv': ELENCO_NOVO})],
     'PontoDePartida_Etapa2': [c12.P07 + [2, 3, 4, 0]],
     'SA3_MonitorDeTurno_aula13': [[4, 0], ([4, 0], B), ([4, 0], SEM), c12.P07 + [2, 3, 4, 7, 0], [4, 4, 0]],
-    'AT05_parteB': [[4, 0]], 'AT05_parteC': [[4, 0], ([4, 0], SEM)],
+    'AT05_teste3': [[4, *c12.P07, 2, 0]], 'AT05_parteB': [[4, 0]], 'AT05_parteC': [[4, 0], ([4, 0], SEM)],
 }
 VARIANTES = {   # nome: (código, arquivos, pacote)
     'AT01_parteA': (AT01_A, {'mochila.csv': MOCHILA}, False), 'AT01_parteA_fora': (AT01_A_FORA, {'mochila.csv': MOCHILA}, False),
     'AT01_parteB': (AT01_B, {'mochila.csv': MOCHILA}, False), 'AT01_parteC': (AT01_C, {'mochila.csv': MOCHILA}, False),
     'AT03_passo2': (PLACAR_COM_P2, P, False), 'AT03_passo3': (PLACAR_COM_P3, P, False),
     'AT04_com_o_ponto': (TEMPOS_P1, T, False), 'AT04_arquivo_errado': (TEMPOS_FALTA, T, False), 'AT04_arquivo_errado_com_if': (TEMPOS_SOLUCAO_FALTA, T, False),
+    'AT05_teste3': (troca(MONITOR, (f'"{ARQ}"', '"leituras_manha.csv"')), M, False),
     'AT05_parteB': (PARTE_B, M, False), 'AT05_parteC': (PARTE_C, M, False),
     'MT_verifica': (MT_VERIFICA, {'frutas.csv': FRUTAS}, False),
 }
 for _n, (_c, _a, _v) in ERROS.items():
-    VARIANTES[_n], CASOS[_n] = (_c, _a, False), _v
+    VARIANTES[_n], CASOS[_n] = (_c, _a, _n == 'E27_json_sem_o_using'), _v
 
 MSG_COMMIT = 'Leitura do arquivo do coletor'
 SOLUCAO = c9.SOLUCAO
