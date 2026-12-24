@@ -109,7 +109,7 @@ A MSEP mostra como transformar o desempenho nos critérios em menção ou nota (
 
 **Pendência.** Os limites de aprovação dependem do **Regimento** da rede, e o Plano de Curso remete ao Regimento Comum (RE 20/22) e à Proposta Pedagógica da unidade (PC p. 69). Como esses documentos não foram recebidos, o projeto **não define nota mínima nem frequência mínima** (DIV-07 e PEN-04).
 
-**Recuperação e devolutiva (p. 157-158).** A devolutiva é contínua. A recuperação pode ser:
+**Recuperação e devolutiva (p. 157).** A devolutiva é contínua. A recuperação pode ser:
 
 - **contínua:** ao longo das aulas;
 - **paralela:** atividades específicas para quem não atingiu os critérios.

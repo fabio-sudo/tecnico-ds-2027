@@ -2,7 +2,7 @@
 
 **LOG-A008 · LOG-SA2 (entrega) · Status de produção: Aprovado (v0.1, 22/12/2026) · Só para o docente**
 
-Fundamentos: situação-problema (MSEP p. 116); funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127), prova prática (MSEP p. 128) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); menção (MSEP p. 153-157); feedback e recuperação (MSEP p. 157-158); critérios, instrumentos e evidências da SA2 (`../../Situacoes_de_Aprendizagem/LOG-SA2.md`, seções 14 a 16).
+Fundamentos: situação-problema (MSEP p. 116); funções da avaliação (MSEP p. 125); instrumentos: ficha de observação (MSEP p. 127), prova prática (MSEP p. 128) e autoavaliação (MSEP p. 129); critérios dicotômicos e graduais (MSEP p. 129-133); mediação (MSEP p. 152); menção (MSEP p. 153-157); feedback e recuperação (MSEP p. 157); critérios, instrumentos e evidências da SA2 (`../../Situacoes_de_Aprendizagem/LOG-SA2.md`, seções 14 a 16).
 
 > Esta é a aula da **avaliação somativa da SA2**, como prevê o plano de ensino aprovado ("Somativa da SA2 (prova prática) e autoavaliação"). **A conversão dos critérios em menção ou nota depende do Regimento da unidade (PEN-04)**: este material não define nota mínima nem peso.
 
@@ -136,7 +136,7 @@ Preencha com **A** (atende) ou **N** (não atende) nos dicotômicos e com o nív
 
 ## 6. Recuperação
 
-Conforme a LOG-SA2, seção 18, e o MSEP (p. 157-158):
+Conforme a LOG-SA2, seção 18, e o MSEP (p. 157):
 
 - **Contínua**, hoje: a correção comentada do teste de mesa em duplas (AT03).
 - **Paralela**: nova regra, o compressor de ar, com os mesmos critérios.

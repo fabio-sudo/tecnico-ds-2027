@@ -112,7 +112,7 @@ Ficam para a Aula 7: 3.4.3 Encadeada (`else if`) e 4.3 Recursos e interfaces (o 
 | Instrumentos: ficha de observação, lista de verificação, autoavaliação | MSEP p. 127 e 129 |
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação (devolutiva da Aula 5) | MSEP p. 157-158 |
+| Feedback e recuperação (devolutiva da Aula 5) | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -344,7 +344,7 @@ Anexos:
 | Pensamento analítico (LOG-CS02), LOG-SA2-CR06 | Formativa, **sem nível hoje** | Ficha de observação (MSEP p. 127) | AT04 e AT05, Parte A |
 | Percepção do aluno | Autoavaliação, sem nota | Semáforo (MSEP p. 129) | Página do semáforo no caderno |
 | AT02, AT03, AT04 e AT06 | Formativa por observação | Contagem no roteiro do docente | Programas e fluxogramas |
-| Devolutiva da Aula 5 | Feedback e recuperação (MSEP p. 157-158) | Fichas da AT05 devolvidas; semáforo; conferência R1 a R6 | Fichas e repositórios |
+| Devolutiva da Aula 5 | Feedback e recuperação (MSEP p. 157) | Fichas da AT05 devolvidas; semáforo; conferência R1 a R6 | Fichas e repositórios |
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
@@ -388,7 +388,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. Capacidades LOG-CB02, LOG-CB04, LOG-CB07 e LOG-CB08 (PC p. 29); socioemocional LOG-CS02 (PC p. 30); conhecimentos 1.2.2, 1.3, 3.3.3, 3.4, 3.4.1 e 3.4.2 (PC p. 29), os da linha LOG-A006 do plano de ensino aprovado. |
-| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), situação-problema (p. 116), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127, 129-133), mediação (p. 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), situação-problema (p. 116), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127, 129-133), mediação (p. 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29). Os operadores relacionais estão marcados como instrumentais (LOG-SA2, seção 17); o `Convert.ToDouble`, como recurso de apoio. O 3.4.3 fica para a Aula 7. |
 | O tempo das atividades é realista? | Em princípio sim. Risco: a AT05 tem três partes e duas ferramentas novas na mesma etapa (o `dotnet sln add` e o projeto de inicialização). A AT07, o roteiro com telas, e a conclusão no início da Aula 7 cobrem quem não terminar. Reavaliar depois da primeira aplicação. |

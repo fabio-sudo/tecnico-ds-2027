@@ -82,7 +82,7 @@ SAS = [
             'Contínua: durante as aulas 2 a 4, revisão imediata dos passos e do fluxograma em pequenos grupos a '
             'partir dos erros observados. Paralela: novo caso com os mesmos critérios (fechamento do turno do setor '
             'de embalagem), com roteiro de estudo e atendimento individual, conforme o Regimento da unidade '
-            '(MSEP p. 157-158).'),
+            '(MSEP p. 157).'),
     },
     {
         'id': 'LOG-SA2', 'titulo': 'Alerta de condição da prensa P-07', 'estrategia': 'Situação-problema',
@@ -200,7 +200,7 @@ SAS = [
         'recuperacao': (
             'Contínua: revisão da etapa entregue antes da etapa seguinte, com devolutiva por critério. Paralela: '
             'plano de estudos com novo conjunto de dados e entregas por etapa, negociado com o aluno '
-            '(MSEP p. 158).'),
+            '(MSEP p. 157).'),
     },
     {
         'id': 'LOG-SA4', 'titulo': 'A semana perdida da equipe de manutenção', 'estrategia': 'Estudo de caso',

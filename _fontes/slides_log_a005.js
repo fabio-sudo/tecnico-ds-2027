@@ -607,17 +607,17 @@ async function montar() {
 
   s = novo('CONTEUDO', 'A SA1 no Git');
   s.addText('A SA1: duas melhorias, dois commits', { placeholder: 'title' });
-  cartao(s, 0.6, 1.5, 5.5, 2.2);
-  selo(s, 1, 0.85, 1.7, 0.6, C.accent1);
-  txt(s, 'O nome de quem fez', { x: 1.6, y: 1.7, w: 4.3, h: 0.6, fontSize: 18, bold: true, color: C.text2, valign: 'middle' });
-  codigo(s, ['// Autor(a): Seu Nome - LOG, Aula 5'], 0.85, 2.45, 5.0, 0.55, 14);
-  txt(s, 'git commit -m "Acrescenta o nome do autor no cabeçalho"', { x: 0.85, y: 3.1, w: 5.1, h: 0.5, fontSize: 12, fontFace: 'Courier New', color: C.accent5 });
-  cartao(s, 0.6, 3.95, 5.5, 2.5);
-  selo(s, 2, 0.85, 4.15, 0.6, C.accent1);
-  txt(s, 'As horas efetivas na tela', { x: 1.6, y: 4.15, w: 4.3, h: 0.6, fontSize: 18, bold: true, color: C.text2, valign: 'middle' });
-  codigo(s, ['Console.WriteLine($"Horas efetivas: {horasEfetivas:F2} h");'], 0.85, 4.9, 5.0, 0.55, 11);
-  txt(s, 'Use o nome da sua variável. Caso 1 (900, 27, 45): 7,25 h.', { x: 0.85, y: 5.55, w: 5.1, h: 0.8, fontSize: 14 });
-  await imagem(s, T('git_12_sa1_historico.png'), 6.4, 1.5, 6.3, 4.95, 'O terceiro commit e o git log da SA1', { esquerda: true, topo: true });
+  cartao(s, 0.6, 1.5, 6.1, 2.35);
+  selo(s, 1, 0.85, 1.65, 0.6, C.accent1);
+  txt(s, 'O nome de quem fez', { x: 1.6, y: 1.65, w: 4.9, h: 0.6, fontSize: 18, bold: true, color: C.text2, valign: 'middle' });
+  codigo(s, ['// Autor(a): Seu Nome - LOG, Aula 5'], 0.82, 2.35, 5.66, 0.55, 16);
+  txt(s, [{ text: 'git commit -m   ' }, { text: '(tudo numa linha só)', options: { bold: false, fontFace: 'Calibri', color: C.text2, breakLine: true } }, { text: '"Acrescenta o nome do autor no cabeçalho"' }], { x: 0.85, y: 3.0, w: 5.6, h: 0.75, fontSize: 15, bold: true, fontFace: 'Courier New', color: C.text1, valign: 'middle' });
+  cartao(s, 0.6, 4.05, 6.1, 2.4);
+  selo(s, 2, 0.85, 4.2, 0.6, C.accent1);
+  txt(s, 'As horas efetivas na tela', { x: 1.6, y: 4.2, w: 4.9, h: 0.6, fontSize: 18, bold: true, color: C.text2, valign: 'middle' });
+  codigo(s, ['Console.WriteLine(', '  $"Horas efetivas: {horasEfetivas:F2} h");'], 0.82, 4.9, 5.66, 0.8, 14);
+  txt(s, 'Use o nome da sua variável. Caso 1 (900, 27, 45): 7,25 h.', { x: 0.85, y: 5.75, w: 5.6, h: 0.6, fontSize: 16, valign: 'middle' });
+  await imagem(s, T('git_12_sa1_historico.png'), 6.95, 1.5, 5.75, 4.95, 'O terceiro commit e o git log da SA1', { esquerda: true, topo: true });
   s.addNotes('Telas reais. Por que :F2? 7,25 está no meio entre 7,2 e 7,3, e o :F1 do .NET mostra 7,2 (arredonda o meio para o par, como os 92,25 da Aula 4). Saída real do caso 1 com a linha nova: Peças boas 873; refugo 3,0 %; 120,4 peças/h; Horas efetivas: 7,25 h; meta 90,9 %.');
 
   s = novo('CONTEUDO', 'A SA1 no Git');

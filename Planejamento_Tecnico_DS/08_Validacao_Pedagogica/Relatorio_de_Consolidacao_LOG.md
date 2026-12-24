@@ -2,13 +2,13 @@
 
 [← Trilha de Lógica](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md) · [Verificação com o Plano de Curso](Verificacao_LOG_x_Plano_de_Curso.md)
 
-**Status:** Aguardando validação · v0.1 · 24/12/2026 · Etapa 6 do briefing do projeto
+**Status:** Ajustes autorizados e feitos; o parecer da coordenação está pendente (PEN-13) · v0.2 · 24/12/2026 · Etapa 6 do briefing do projeto
 
 **PC** = Plano de Curso (SENAI-SP, 2023). **MSEP** = Metodologia SENAI de Educação Profissional.
 
 ## 1. Resultado
 
-**A unidade está completa: 20 aulas aprovadas, 75 horas, sem nada da ementa de fora.** A auditoria achou cinco ajustes pequenos (seção 2). Nenhum deles impede de dar a aula.
+**A unidade está completa: 20 aulas aprovadas, 75 horas, sem nada da ementa de fora.** A auditoria achou cinco ajustes pequenos, já feitos (seção 2).
 
 ### O currículo
 
@@ -19,7 +19,7 @@
 | Conhecimentos | Os 53 itens da ementa (PC p. 29 e 30) | 53 de 53 desenvolvidos em aula |
 | Critérios de avaliação | Os 23 critérios das quatro situações de aprendizagem | 23 de 23 com instrumento e registro previstos |
 | Citações do Plano de Curso | 146 linhas de tabela e 20 trechos entre aspas | Todos na página indicada |
-| Páginas da MSEP | Os 20 assuntos citados com página | 19 certos; 1 a corrigir (item 1 da seção 2) |
+| Páginas da MSEP | Os 20 assuntos citados com página | 19 certos; 1 corrigido (item 1 da seção 2) |
 
 O detalhe de cada capacidade e de cada conhecimento está na [verificação com o Plano de Curso](Verificacao_LOG_x_Plano_de_Curso.md).
 
@@ -37,17 +37,17 @@ O detalhe de cada capacidade e de cada conhecimento está na [verificação com 
 | Endereços da internet | 193 endereços | 183 abriram; 7 são exemplos com `SEU-USUARIO`; 3 precisam ser abertos à mão (seção 4) |
 | Base do Power BI | As 20 aulas, os 180 materiais e as 140 atividades | Tudo como "Aprovado", sem erro de fórmula |
 
-## 2. Ajustes propostos
+## 2. Ajustes feitos
 
-Todos mexem em material já aprovado. **Nada foi alterado:** cada um espera a decisão do docente responsável.
+Autorizados pelo docente responsável em 24/12/2026 e registrados no [histórico](../09_Historico_de_Alteracoes/Historico_de_Alteracoes.md) (ALT-0065). Atividades, tempos e critérios das aulas não mudaram.
 
-| Nº | Onde | O que está errado ou falta | Correção proposta |
+| Nº | Onde | O que a auditoria achou | O que foi feito |
 |---|---|---|---|
-| 1 | Planos e critérios das 20 aulas, plano de ensino e situações de aprendizagem | A recuperação de estudos é citada como "MSEP p. 157-158". Ela está só na **p. 157**; a p. 158 já trata de outro assunto | Trocar o número da página. Nada muda na aula |
-| 2 | Critérios da Aula 16, seção 8 | O trecho sobre o plano de estudos é nosso, da LOG-SA3, mas está com a página da MSEP ao lado, como se fosse dela | Citar só a LOG-SA3 |
-| 3 | Aula 5, slide 27 | Uma linha de código em letra 11 e um comando em cinza-claro: difícil de ler no projetor | Aumentar a letra e escurecer o comando |
-| 4 | Aula 15, `Material_Teorico.pdf`, p. 3 | Uma imagem saiu 11% esticada | Gerar o PDF de novo |
-| 5 | Aulas 1 a 9 | Os planos não trazem as adequações nem os temas de Educação para o Trabalho (PC p. 28) | Uma folha complementar única, sem mexer nas aulas |
+| 1 | Planos e critérios das 20 aulas, plano de ensino, SA1 e SA3 | A recuperação de estudos citava também a página seguinte da MSEP, que trata de outro assunto | A citação agora é só da **p. 157** |
+| 2 | Critérios da Aula 16, seção 8 | Um trecho da LOG-SA3 parecia ser citação da MSEP | O texto diz de quem é o trecho |
+| 3 | Aula 5, slide 27 | Código em letra 11 e comando em cinza-claro | Letra 14 a 16, e o comando em preto |
+| 4 | Aula 15, `Material_Teorico.pdf`, p. 3 | Uma imagem 11% esticada | PDF gerado de novo, com 14 páginas. As 396 imagens dos PDFs foram medidas: nenhuma está esticada |
+| 5 | Aulas 1 a 9 | Sem o registro das adequações nem de Educação para o Trabalho (PC p. 28) | [Folha complementar](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Folha_Complementar_Aulas_01_a_09.md) única. O texto dela aguarda a validação do docente |
 
 ## 3. O que depende da escola
 
@@ -98,3 +98,4 @@ O material foi testado num computador só, com a edição Enterprise do Visual S
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 24/12/2026 | Primeira versão, enviada para validação |
+| v0.2 | 24/12/2026 | Os cinco ajustes da seção 2, autorizados pelo docente, foram feitos |

@@ -327,7 +327,7 @@ async function montar() {
     { x: 7.15, y: 2.85, w: 5.3, h: 2.1, fontSize: 17, paraSpaceAfter: 6 });
   cartao(s, 0.6, 5.4, 12.1, 0.9, { fill: C.background2, sombra: false });
   txt(s, 'Leia o feedback do seu fechamento do turno e corrija o seu AT05_fechamento.txt: ele entra no programa de hoje.', { x: 0.9, y: 5.4, w: 11.6, h: 0.9, fontSize: 18, bold: true, color: C.text2, valign: 'middle' });
-  s.addNotes('Devolutiva (10 min): entregue o feedback escrito da AT05/AT07 da Aula 2, um comentário por critério "não atende". Se algum item do semáforo da Aula 2 teve mais de 5 vermelhos, retome-o em 3 min. Cada aluno corrige o seu AT05_fechamento.txt com o feedback (recuperação contínua, MSEP p. 157-158). Peça que criem a pasta LOG\\Aula03.');
+  s.addNotes('Devolutiva (10 min): entregue o feedback escrito da AT05/AT07 da Aula 2, um comentário por critério "não atende". Se algum item do semáforo da Aula 2 teve mais de 5 vermelhos, retome-o em 3 min. Cada aluno corrige o seu AT05_fechamento.txt com o feedback (recuperação contínua, MSEP p. 157). Peça que criem a pasta LOG\\Aula03.');
 
   // 5 — Seção linguagem
   pres.addSection({ title: 'Linguagem' });

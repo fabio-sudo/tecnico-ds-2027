@@ -791,7 +791,7 @@ async function montar() {
     txt(s, b[1], { x: 2.1, y, w: 3.4, h: 1.38, fontSize: 20, bold: true, color: C.text2, valign: 'middle' });
     txt(s, b[2], { x: 5.6, y, w: 6.9, h: 1.38, fontSize: 19, valign: 'middle' });
   });
-  s.addNotes('A data e a forma da recuperação seguem o Regimento da unidade e o calendário da escola (PEN-04): não prometa um dia. Material: Avaliacao/Recuperacao_SA2_Compressor.md, entregue só a quem precisa (LOG-SA2, seção 18; MSEP p. 157-158).');
+  s.addNotes('A data e a forma da recuperação seguem o Regimento da unidade e o calendário da escola (PEN-04): não prometa um dia. Material: Avaliacao/Recuperacao_SA2_Compressor.md, entregue só a quem precisa (LOG-SA2, seção 18; MSEP p. 157).');
 
   s = novo('ESCURO', 'Fechamento da SA2');
   s.addText('Próxima aula: o Monitor de Turno', { placeholder: 'title' });

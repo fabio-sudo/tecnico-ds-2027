@@ -8,7 +8,7 @@ Fundamentos:
 - instrumentos: ficha de observação (MSEP p. 127) e autoavaliação (MSEP p. 129);
 - critérios dicotômicos e graduais (MSEP p. 129-133);
 - mediação (MSEP p. 152);
-- feedback e recuperação (MSEP p. 157-158);
+- feedback e recuperação (MSEP p. 157);
 - critérios, instrumentos, evidências e recuperação da SA4 (`../../Situacoes_de_Aprendizagem/LOG-SA4.md`, seções 14 a 18).
 
 > A avaliação desta aula é **formativa**, como está na linha LOG-A019 do plano de ensino aprovado. O **LOG-SA4-CR02 é registrado hoje**, porque a evidência, o commit de mesclagem, nasce hoje. Quem não atingir refaz na Aula 20. **A conversão em menção ou nota depende do Regimento da unidade (PEN-04).**

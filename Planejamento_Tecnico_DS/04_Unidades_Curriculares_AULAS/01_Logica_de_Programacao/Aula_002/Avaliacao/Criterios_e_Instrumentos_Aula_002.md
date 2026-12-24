@@ -2,7 +2,7 @@
 
 **LOG-A002 · LOG-SA1 · Status de produção: Aprovado (v0.1, 18/12/2026)**
 
-Fundamentos: funções da avaliação (MSEP p. 125); mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157-158); critérios da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`).
+Fundamentos: funções da avaliação (MSEP p. 125); mediação (MSEP p. 152); feedback e recuperação (MSEP p. 157); critérios da SA1 (`../../Situacoes_de_Aprendizagem/LOG-SA1.md`).
 
 > Nesta aula **não há avaliação somativa**. A SA1 é avaliada de forma somativa na Aula 4. O critério LOG-SA1-CR02 (fluxograma com os símbolos convencionais) é treinado hoje e cobrado na Aula 4.
 
@@ -15,7 +15,7 @@ Fundamentos: funções da avaliação (MSEP p. 125); mediação (MSEP p. 152); f
 | **Instrumento** | Lista de verificação (dicotômica: atende / não atende). |
 | **Evidência esperada** | `LOG\Aula02\AT05_fechamento_fluxograma.drawio` e `AT05_fechamento.txt` (ou os da AT07); teste com os números da ficha. |
 | **Estratégia de feedback** | Oral e coletivo na E7, com a solução aberta no draw.io e no Bloco de Notas. Escrito e individual no início da Aula 3: um comentário por critério "não atende", dizendo o que fazer. Exemplo: "A leitura das refugadas está num retângulo. Troque por um paralelogramo." |
-| **Recuperação** | Contínua: na Aula 3, antes de programar, cada aluno revisa o fluxograma e o pseudocódigo com o feedback (MSEP p. 157-158). |
+| **Recuperação** | Contínua: na Aula 3, antes de programar, cada aluno revisa o fluxograma e o pseudocódigo com o feedback (MSEP p. 157). |
 
 ### Lista de verificação do fechamento do turno (versão 1)
 

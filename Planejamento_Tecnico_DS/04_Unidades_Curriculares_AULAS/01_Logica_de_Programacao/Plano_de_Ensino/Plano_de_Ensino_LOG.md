@@ -119,7 +119,7 @@ Ambiente: laboratório com um computador por aluno, coworking e biblioteca (PC p
 Os critérios são, na maioria, dicotômicos e ligados às capacidades. As capacidades socioemocionais e o código limpo usam rubricas graduais de 4 níveis (MSEP p. 129-133). Os instrumentos são prova prática, lista de verificação, ficha de observação, portfólio, relatório e autoavaliação (MSEP p. 126-129).
 O peso proposto de cada SA na menção da UC acompanha as horas: LOG-SA1 20%, LOG-SA2 20%, LOG-SA3 40%, LOG-SA4 20%. A conversão em nota ou conceito e os critérios de aprovação e recuperação dependem do Regimento Comum (RE 20/22) e da Proposta Pedagógica da unidade (PC p. 69; PEN-04).
 
-**Funções da avaliação (MSEP p. 125):** diagnóstica na aula 1, formativa em todas as aulas e somativa nas aulas 4, 8, 16 e 20. **Recuperação (MSEP p. 157-158):** contínua durante as SAs e paralela no fim de cada SA e na aula 20.
+**Funções da avaliação (MSEP p. 125):** diagnóstica na aula 1, formativa em todas as aulas e somativa nas aulas 4, 8, 16 e 20. **Recuperação (MSEP p. 157):** contínua durante as SAs e paralela no fim de cada SA e na aula 20.
 
 **Evidências de aprendizagem** (campo 16 de cada SA):
 

@@ -862,7 +862,7 @@ async function montar() {
   tabela(s, [['', 'A prensa', 'A estufa de pintura'], ['O problema', 'Esquentar demais', 'Esfriar: a tinta não seca'], ['O alerta', 'A partir de 70 °C', 'Abaixo de 60 °C'], ['A tabela', '3 prensas, 4 horas', '2 zonas, 5 horas']], 0.6, 1.5, 12.1, [2.7, 4.7, 4.7], { tam: 21, rowH: 0.72, negritoCol0: true });
   tresCartoes(s, 0.6, 12.1, 4.65, 1.0, 0.9, [['Só as partes que faltaram', 'Com um roteiro do que estudar antes e uma entrega por parte', 'FaPuzzlePiece', C.accent3]], 18);
   destaqueFinal(s, 'O resultado volta na Aula 17, em particular. A data é combinada com você.', 5.85, 0.95, 21);
-  s.addNotes('5 min. Recuperação paralela: plano de estudos com novo conjunto de dados e entregas por etapa (LOG-SA3, seção 18; MSEP p. 158). Folha: Avaliacao/Recuperacao_SA3_Estufa. Não diga nomes nem prometa data: ela depende do Regimento e do calendário (PEN-04). O alerta ao contrário impede que a cópia do Monitor sirva.');
+  s.addNotes('5 min. Recuperação paralela: plano de estudos com novo conjunto de dados e entregas por etapa (LOG-SA3, seção 18; MSEP p. 157). Folha: Avaliacao/Recuperacao_SA3_Estufa. Não diga nomes nem prometa data: ela depende do Regimento e do calendário (PEN-04). O alerta ao contrário impede que a cópia do Monitor sirva.');
 
   s = novo('ESCURO', FE);
   s.addText('Próxima aula: a semana perdida', { placeholder: 'title' });

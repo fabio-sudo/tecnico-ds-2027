@@ -138,7 +138,7 @@ Dicotômico = atende/não atende (escala de cotejo); gradual = rubrica com 4 ní
 
 ## 18. Estratégias de recuperação
 
-Contínua: durante as aulas 2 a 4, revisão imediata dos passos e do fluxograma em pequenos grupos a partir dos erros observados. Paralela: novo caso com os mesmos critérios (fechamento do turno do setor de embalagem), com roteiro de estudo e atendimento individual, conforme o Regimento da unidade (MSEP p. 157-158).
+Contínua: durante as aulas 2 a 4, revisão imediata dos passos e do fluxograma em pequenos grupos a partir dos erros observados. Paralela: novo caso com os mesmos critérios (fechamento do turno do setor de embalagem), com roteiro de estudo e atendimento individual, conforme o Regimento da unidade (MSEP p. 157).
 
 ---
 *Gerado por `_fontes/gerar_plano_log.py` em 15/12/2026. Alterações: registrar em `09_Historico_de_Alteracoes`.*

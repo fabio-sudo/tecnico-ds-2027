@@ -8,7 +8,7 @@ Fundamentos:
 - instrumentos: relatório e ficha de observação (MSEP p. 127-128) e autoavaliação (MSEP p. 129);
 - critérios dicotômicos e graduais (MSEP p. 129-133);
 - mediação (MSEP p. 152);
-- feedback e recuperação (MSEP p. 157-158);
+- feedback e recuperação (MSEP p. 157);
 - critérios, instrumentos, evidências e recuperação da SA4 (`../../Situacoes_de_Aprendizagem/LOG-SA4.md`, seções 14 a 18);
 - promoção, recuperação e retenção: Regimento Comum, Resolução RE 20/22, e Proposta Pedagógica da unidade (PC p. 69).
 

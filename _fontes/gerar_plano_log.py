@@ -169,7 +169,7 @@ def plano_md():
           'de aprovação e recuperação dependem do Regimento Comum (RE 20/22) e da Proposta Pedagógica da unidade (PC '
           'p. 69; PEN-04).', '',
           '**Funções da avaliação (MSEP p. 125):** diagnóstica na aula 1, formativa em todas as aulas e somativa nas '
-          'aulas 4, 8, 16 e 20. **Recuperação (MSEP p. 157-158):** contínua durante as SAs e paralela no fim de cada '
+          'aulas 4, 8, 16 e 20. **Recuperação (MSEP p. 157):** contínua durante as SAs e paralela no fim de cada '
           'SA e na aula 20.', '',
           '**Evidências de aprendizagem** (campo 16 de cada SA):', '']
     L += recursos_consolidados('evidencias')

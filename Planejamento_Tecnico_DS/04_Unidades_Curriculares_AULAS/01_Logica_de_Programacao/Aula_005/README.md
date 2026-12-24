@@ -59,6 +59,7 @@ Enunciados no [caderno de atividades](Atividades/Atividades_Aula_005.md).
 | [Slides com anotações (.pptx)](Apresentacao.pptx) | [Slides sem anotações (PDF)](Apresentacao.pdf) |
 | [Gabarito](Material_do_Docente/Gabaritos/Gabarito_Aula_005.md) | [Código-fonte](Codigo_Fonte) |
 | [Critérios e instrumentos](Avaliacao/Criterios_e_Instrumentos_Aula_005.md) | [Referências](Referencias.md) |
+| [Adequações e Educação para o Trabalho](../Folha_Complementar_Aulas_01_a_09.md#aula-5--git-local) ([PDF](../Folha_Complementar_Aulas_01_a_09.pdf)) |  |
 
 ## O que entregar aos alunos
 

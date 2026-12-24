@@ -108,7 +108,7 @@ A AT05 não traz conhecimento novo da ementa. Ela prepara a Aula 6, que trata os
 | Instrumentos: ficha de observação, lista de verificação, autoavaliação | MSEP p. 127 e 129 |
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação (devolutiva da SA1) | MSEP p. 157-158 |
+| Feedback e recuperação (devolutiva da SA1) | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -367,7 +367,7 @@ Anexos:
 | Pensamento analítico (LOG-CS02), LOG-SA2-CR06 | Formativa, **sem nível hoje** | Ficha de observação (MSEP p. 127), anotações por dupla | Partes C e D da AT05 |
 | Percepção do aluno | Autoavaliação, sem nota | Semáforo (MSEP p. 129) | Última página do caderno |
 | AT01, AT02, AT04 e AT06 | Formativa por observação | Contagem no roteiro do docente | Respostas e repositórios |
-| Devolutiva da SA1 | Feedback e recuperação (MSEP p. 157-158) | Lista da prova e autoavaliação comentadas; `Recuperacao_SA1_Embalagem` | Folhas entregues |
+| Devolutiva da SA1 | Feedback e recuperação (MSEP p. 157) | Lista da prova e autoavaliação comentadas; `Recuperacao_SA1_Embalagem` | Folhas entregues |
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
@@ -405,7 +405,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. Capacidades LOG-CB14 e LOG-CB12 (PC p. 30) e LOG-CB02 (PC p. 29); socioemocional LOG-CS02 (PC p. 30); conhecimentos 6, 6.1, 6.2 e 6.2.1 a 6.2.6 (PC p. 30), os da linha LOG-A005 do plano de ensino aprovado. |
-| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), situação-problema (p. 116), estratégias (p. 121), avaliação (p. 125, 127, 129-133), mediação (p. 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Plano de aula (p. 143), situação-problema (p. 116), estratégias (p. 121), avaliação (p. 125, 127, 129-133), mediação (p. 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 30). O `.gitignore`, o `git diff` e o `git log -p` estão marcados como recursos de apoio, fora da ementa. |
 | O tempo das atividades é realista? | Em princípio sim: a AT02 é feita junto com o docente, e cada aluno é conferido em cerca de 2 min na AT03. Risco: se a turma travar na AT02, a AT03 avança menos. A AT07 e a conferência no início da Aula 6 cobrem isso. Reavaliar depois da primeira aplicação. |

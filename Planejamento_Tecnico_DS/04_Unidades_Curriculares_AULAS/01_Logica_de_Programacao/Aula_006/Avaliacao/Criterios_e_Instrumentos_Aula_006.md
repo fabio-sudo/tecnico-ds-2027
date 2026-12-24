@@ -8,7 +8,7 @@ Fundamentos:
 - instrumentos: ficha de observação (MSEP p. 127) e autoavaliação (MSEP p. 129);
 - critérios dicotômicos e graduais (MSEP p. 129-133);
 - mediação (MSEP p. 152);
-- feedback e recuperação (MSEP p. 157-158);
+- feedback e recuperação (MSEP p. 157);
 - critérios e instrumentos da SA2 (`../../Situacoes_de_Aprendizagem/LOG-SA2.md`, seções 14 e 15).
 
 > Esta aula tem avaliação **formativa**. O plano de ensino aprovado traz, na linha LOG-A006, a evidência "Fluxograma com decisões" e a avaliação "Formativa". Nenhum critério da SA2 recebe registro de "atende" ou "não atende" hoje. O resultado da SA2 é registrado na Aula 8. **A conversão em menção ou nota depende do Regimento da unidade (PEN-04).**

@@ -109,7 +109,7 @@ São as capacidades da linha LOG-A008 do plano de ensino aprovado, com a socioem
 | Elementos do plano de aula | MSEP p. 143 |
 | Mediação na prática docente | MSEP p. 152 |
 | Menção (conversão pendente do Regimento, PEN-04) | MSEP p. 153-157 |
-| Feedback e recuperação | MSEP p. 157-158 |
+| Feedback e recuperação | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -344,7 +344,7 @@ Pastas `Material_do_Docente/` e `Avaliacao/` (não distribuir):
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. As capacidades e os conhecimentos da linha LOG-A008 do plano de ensino aprovado: LOG-CB02, CB07, CB08 e CB09 (PC p. 29); LOG-CB14 e CS02 (PC p. 30); 3.4 (PC p. 29) e 6.2 (PC p. 30). |
-| Está fundamentada na MSEP? | Sim. Situação-problema (p. 116), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127-133), plano de aula (p. 143), mediação (p. 152), menção (p. 153-157), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Situação-problema (p. 116), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127-133), plano de aula (p. 143), mediação (p. 152), menção (p. 153-157), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim. Não há conhecimento novo: a aula consolida 3.4 e 6.2. |
 | O tempo das atividades é realista? | Em princípio sim, para até 25 alunos. O PC prevê turmas de 16 a 40 (p. 64): acima de 25, a conversa não cabe com todos, e o Guia do Docente traz a alternativa. Reavaliar depois da primeira aplicação. |

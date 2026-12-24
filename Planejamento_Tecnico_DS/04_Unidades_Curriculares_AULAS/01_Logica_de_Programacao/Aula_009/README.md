@@ -62,7 +62,7 @@ Enunciados no [caderno de atividades](Atividades/Atividades_Aula_009.md).
 | [Slides com anotações (.pptx)](Apresentacao.pptx) | [Slides sem anotações (PDF)](Apresentacao.pdf) |
 | [Gabarito](Material_do_Docente/Gabaritos/Gabarito_Aula_009.md) | [Código-fonte](Codigo_Fonte) |
 | [Critérios e instrumentos](Avaliacao/Criterios_e_Instrumentos_Aula_009.md) | [Arquivos do draw.io](Atividades/drawio) |
-|  | [Referências](Referencias.md) |
+| [Adequações e Educação para o Trabalho](../Folha_Complementar_Aulas_01_a_09.md#aula-9--o-projeto-e-o-while) ([PDF](../Folha_Complementar_Aulas_01_a_09.pdf)) | [Referências](Referencias.md) |
 
 ## O que entregar aos alunos
 

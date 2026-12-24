@@ -147,6 +147,10 @@ def pagina_aula(a):
            link(base, 'Plano_de_Aula.md', 'Plano de aula'), link(base, 'Apresentacao.pptx', 'Slides com anotações (.pptx)'),
            link(base, f'Material_do_Docente/Gabaritos/Gabarito_Aula_{n:03d}.md', 'Gabarito'),
            link(base, crit, 'Critérios e instrumentos')]
+    if n <= 9:  # a partir da Aula 10, as adequações e os temas estão no próprio plano
+        folha = '../Folha_Complementar_Aulas_01_a_09'
+        tit9 = next(t for _, t in titulos(ler(LOG / 'Folha_Complementar_Aulas_01_a_09.md')) if t.startswith(f'Aula {n} '))
+        doc.append(f'[Adequações e Educação para o Trabalho]({folha}.md#{ancora(tit9)}) ([PDF]({folha}.pdf))')
     alu = [link(base, 'Material_Teorico.pdf', 'Material teórico (PDF)'),
            link(base, f'Atividades/Atividades_Aula_{n:03d}.pdf', 'Caderno de atividades (PDF)'),
            link(base, 'Apresentacao.pdf', 'Slides sem anotações (PDF)'),
@@ -253,10 +257,12 @@ def pagina_log():
           'Os guias podem ser entregues aos alunos.', '',
           '## Documentos da unidade curricular', '',
           '- [Plano de ensino aprovado](Plano_de_Ensino/Plano_de_Ensino_LOG.md)',
-          '- [Verificação com o Plano de Curso](../../08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md): o que já '
-          'tem aula pronta, o que está previsto e o que falta ajustar',
+          '- [Folha complementar das Aulas 1 a 9](Folha_Complementar_Aulas_01_a_09.md) '
+          '([PDF](Folha_Complementar_Aulas_01_a_09.pdf)): adequações e temas de Educação para o Trabalho',
+          '- [Verificação com o Plano de Curso](../../08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md): cada '
+          'capacidade e cada conhecimento, com a aula em que aparece',
           '- [Relatório de consolidação](../../08_Validacao_Pedagogica/Relatorio_de_Consolidacao_LOG.md): a auditoria da '
-          'unidade inteira, os ajustes propostos e a lista de testes do laboratório',
+          'unidade inteira, os ajustes feitos e a lista de testes do laboratório',
           '- [Referências](Referencias.md)', '- [Cronograma](Cronograma.xlsx): extrato do cronograma mestre, com datas simuladas', '',
           f'**Objetivo da unidade curricular** (Plano de Curso, p. {e["pagina_objetivo"]}): {e["objetivo"]}']
     return '\n'.join(L) + '\n'

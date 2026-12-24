@@ -7,7 +7,7 @@ Endereços eletrônicos conferidos em **18/12/2026** (todos responderam; as pág
 | Referência | Assunto relacionado nesta aula |
 |---|---|
 | SENAI-SP. *Plano de Curso Técnico em Desenvolvimento de Sistemas*. 2023. Documento institucional. | Função F1 (p. 13); subfunção 1.2 (p. 14); capacidades LOG-CB05, LOG-CB06, LOG-CB09 e conhecimentos 3, 3.1, 3.2, 3.3, 3.3.1 e 3.3.2 (p. 29); capacidades LOG-CB12, LOG-CB13, LOG-CS01 e conhecimento 4.3 (p. 30); ambientes (p. 30-31); referências (p. 31). |
-| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Estratégias de ensino (p. 121); funções da avaliação (p. 125); instrumentos: ficha de observação (p. 127), prova prática (p. 128) e autoavaliação (p. 129); critérios dicotômicos e graduais (p. 129-133); elementos do plano de aula (p. 143); mediação (p. 152); menção (p. 153-157); feedback e recuperação (p. 157-158). |
+| SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. Documento institucional. | Estratégias de ensino (p. 121); funções da avaliação (p. 125); instrumentos: ficha de observação (p. 127), prova prática (p. 128) e autoavaliação (p. 129); critérios dicotômicos e graduais (p. 129-133); elementos do plano de aula (p. 143); mediação (p. 152); menção (p. 153-157); feedback e recuperação (p. 157). |
 | Situação de aprendizagem LOG-SA1 desta UC. | Desafio, critérios CR01 a CR06, instrumentos e recuperação (`../Situacoes_de_Aprendizagem/LOG-SA1.md`, seções 10, 14, 15 e 18). |
 
 ## Livros indicados no Plano de Curso (PC p. 31)

@@ -403,7 +403,7 @@ async function montar() {
     txt(s, b[2], { x: 6.4, y, w: 6.1, h: 1.2, fontSize: 20, valign: 'middle' });
   });
   txt(s, 'O resultado é seu. Leia com calma e pergunte ao docente o que não entendeu.', { x: 0.6, y: 6.0, w: 12.1, h: 0.6, fontSize: 19, italic: true, color: C.accent5, align: 'center' });
-  s.addNotes('E1, 8 min. Entregue a folha Devolutiva_SA2, dobrada, com a autoavaliação comentada. Não leia resultados em voz alta nem mostre no projetor. 4 min de leitura e escrita. Passe na mesa de quem vai para a recuperação, sem prometer data (PEN-04). Diga um acerto da turma e uma ideia para melhorar, sem nomes. MSEP p. 157-158.');
+  s.addNotes('E1, 8 min. Entregue a folha Devolutiva_SA2, dobrada, com a autoavaliação comentada. Não leia resultados em voz alta nem mostre no projetor. 4 min de leitura e escrita. Passe na mesa de quem vai para a recuperação, sem prometer data (PEN-04). Diga um acerto da turma e uma ideia para melhorar, sem nomes. MSEP p. 157.');
 
   s = novo('CONTEUDO', 'Abertura');
   s.addText('Prepare a pasta da aula', { placeholder: 'title' });

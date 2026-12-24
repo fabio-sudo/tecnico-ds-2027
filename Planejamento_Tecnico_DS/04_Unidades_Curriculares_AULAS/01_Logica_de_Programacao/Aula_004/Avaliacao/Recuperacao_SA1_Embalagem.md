@@ -1,6 +1,6 @@
 # Recuperação da SA1 — Fechamento do turno do setor de embalagem
 
-**Lógica de Programação e Algoritmos (LOG) · SA1 · Recuperação paralela (MSEP p. 157-158)**
+**Lógica de Programação e Algoritmos (LOG) · SA1 · Recuperação paralela (MSEP p. 157)**
 
 > Empresa, pessoas e dados **fictícios**, criados para fins didáticos. Material entregue pelo docente só aos alunos que vão fazer a recuperação. A data e o horário seguem o Regimento da unidade e o calendário da escola.
 

@@ -111,7 +111,7 @@ São as duas capacidades da linha LOG-A009 do plano de ensino aprovado. São ret
 | Instrumentos: ficha de observação, portfólio, autoavaliação | MSEP p. 127, 128 e 129 |
 | Critérios dicotômicos e graduais | MSEP p. 129-133 |
 | Mediação na prática docente | MSEP p. 152 |
-| Feedback e recuperação (devolutiva da SA2) | MSEP p. 157-158 |
+| Feedback e recuperação (devolutiva da SA2) | MSEP p. 157 |
 
 ## C. Roteiro detalhado da aula
 
@@ -341,7 +341,7 @@ Anexos:
 | Autonomia (LOG-CS04), LOG-SA3-CR06 | Formativa, **sem nível hoje** | Ficha de observação (MSEP p. 127) | O registro de decisões da AT05 |
 | Percepção do aluno | Autoavaliação, sem nota | Semáforo (MSEP p. 129) | Página do semáforo no caderno |
 | AT01, AT03 e AT06 | Formativa por observação | Contagem no roteiro do docente | Tabelas, fluxogramas e programas |
-| Resultado da SA2 | Feedback e recuperação (MSEP p. 157-158) | Folha da devolutiva | Registro da SA2 (Critérios da Aula 8) |
+| Resultado da SA2 | Feedback e recuperação (MSEP p. 157) | Folha da devolutiva | Registro da SA2 (Critérios da Aula 8) |
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
@@ -386,7 +386,7 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Item | Situação |
 |---|---|
 | Está alinhada ao Plano de Curso? | Sim. As capacidades e os conhecimentos da linha LOG-A009 do plano de ensino aprovado: LOG-CB03 e CB09 (PC p. 29); socioemocional LOG-CS04 (PC p. 30); 1.2.3, 3.5 e 3.5.2 (PC p. 29-30). |
-| Está fundamentada na MSEP? | Sim. Projeto (p. 118), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127-133), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157-158). |
+| Está fundamentada na MSEP? | Sim. Projeto (p. 118), estratégias (p. 121), gameficação (p. 123), avaliação (p. 125, 127-133), plano de aula (p. 143), mediação (p. 152), feedback e recuperação (p. 157). |
 | Possui capacidades claramente identificadas? | Sim, seção B. |
 | Os conhecimentos estão corretos? | Sim, conferidos com a ementa (PC p. 29-30). O quadro é recurso da SA3; a Metodologia Kanban é de outra UC (PC p. 33). |
 | O tempo das atividades é realista? | Em princípio sim. Riscos: o desenho da seta que volta no draw.io e a AT05, que cria projeto e repositório. A seta reta é aceita, e a AT07 traz as telas esperadas. Reavaliar depois da primeira aplicação. |

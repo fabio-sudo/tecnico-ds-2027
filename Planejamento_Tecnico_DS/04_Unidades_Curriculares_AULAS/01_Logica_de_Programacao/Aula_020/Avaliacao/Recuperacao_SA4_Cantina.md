@@ -1,6 +1,6 @@
 # Recuperação da SA4 — A cantina do time
 
-**Lógica de Programação e Algoritmos (LOG) · SA4 · Recuperação paralela (MSEP p. 157-158)**
+**Lógica de Programação e Algoritmos (LOG) · SA4 · Recuperação paralela (MSEP p. 157)**
 
 > Empresa, times, pessoas, preços e dados **fictícios**, criados para fins didáticos. Material entregue pelo docente só aos alunos que vão fazer a recuperação. As datas são combinadas com o docente e seguem o Regimento da unidade e o calendário da escola.
 
