@@ -35,12 +35,14 @@ code { font-family: Consolas, 'Courier New', monospace; font-size: 9.5pt; backgr
 pre { background: #1B2430; color: #E6EDF3; padding: 8pt 10pt; border-radius: 6px; font-size: 9pt; white-space: pre-wrap; break-inside: avoid; }
 pre code { background: none; color: inherit; padding: 0; }
 th code { background: none; color: inherit; padding: 0; }
-img { max-width: 100%; max-height: 105mm; display: block; margin: 8pt auto; break-inside: avoid; }
+img { max-width: 100%; max-height: 105mm; object-fit: contain; display: block; margin: 8pt auto; break-inside: avoid; }
 td:empty { height: 8mm; }
 table { break-inside: avoid; }
 blockquote { break-inside: avoid; }
 img[src*='exemplo_'], img[src*='_solucao'] { max-height: 165mm; }
 img[src*='embaralhado'] { max-height: 95mm; }
+img[src*='gh_09'], img[src*='gh_12'], img[src*='gh_13'], img[src*='gh_14'], img[src*='gh_15'] { max-height: 130mm; }
+p:has(+ pre), p:has(+ table), p:has(+ ul), p:has(+ ol), p:has(+ p > img:first-child), p:has(+ img) { break-after: avoid; }
 img[src*='cartoes_at'] { max-height: 225mm; }
 hr { border: 0; border-top: 1px solid #D0D5DD; margin: 14pt 0; }
 .cartoes table { font-size: 13pt; }

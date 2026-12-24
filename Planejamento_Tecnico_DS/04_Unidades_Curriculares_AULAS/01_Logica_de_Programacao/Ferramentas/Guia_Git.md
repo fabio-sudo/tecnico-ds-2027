@@ -38,6 +38,17 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 27. Sair da conta no computador da escola
 28. As mensagens do envio, traduzidas
 29. Comparar dois arquivos quaisquer: `git diff --no-index` (a partir da Aula 17)
+30. Criar uma *branch* e trocar: `git switch` (a partir da Aula 18)
+31. Juntar e apagar no computador: `git merge` e `git branch -d`
+32. Enviar a *branch*: `git push -u origin`
+33. Abrir o *pull request*
+34. Revisar o *pull request* de um colega
+35. Responder e corrigir
+36. Sugerir a linha pronta
+37. Juntar no site
+38. Trazer o que a equipe juntou: `git pull`
+39. Executar a *branch* do colega antes de aprovar
+40. As mensagens das *branches*, traduzidas
 
 ---
 
@@ -786,10 +797,284 @@ Para arquivos em pastas diferentes, escreva a pasta: `git diff --no-index Versao
 
 *(Testado em 24/12/2026, com o Git 2.51.2.)*
 
+## 30. Criar uma *branch* e trocar: `git switch` (a partir da Aula 18)
+
+> **Sobre as seções 30 a 40.** Os comandos e as telas são reais, de 24/12/2026, com o Git 2.51.2 e um repositório **privado** de teste. O exemplo é a **cantina do time**, um programa de poucas linhas. O nome da conta foi trocado por `SEU-USUARIO`, o e-mail por `seu-email@example.com`, e as fotos, por círculos cinza. **Uma conta só fez os dois papéis**, o de quem escreve e o de quem revisa. Por isso, nas telas, quem comenta aparece como `Author`, e as opções **Approve** e **Request changes** estão apagadas: o GitHub não deixa ninguém aprovar o próprio pedido. Na sua equipe, elas ficam disponíveis. **Não foi testado:** aprovar com uma segunda conta. Esse passo segue a documentação do GitHub.
+
+A *branch* é uma linha separada para fazer uma mudança. A linha principal se chama `main`.
+
+```text
+> git switch -c melhoria-total
+Switched to a new branch 'melhoria-total'
+> git branch
+  main
+* melhoria-total
+```
+
+- `git switch -c NOME` cria a *branch* e já leva você para ela.
+- `git branch` mostra todas. O **asterisco** está na atual.
+- `git switch NOME`, sem o `-c`, vai para uma que já existe. Para voltar: `git switch main`.
+
+**O nome** diz qual é a mudança, em minúsculas, com hífen, sem espaço e sem acento: `melhoria-total`.
+
+**Os arquivos mudam.** Quando você troca de *branch*, o Git troca o conteúdo dos arquivos da pasta. Antes de trocar:
+
+1. grave a mudança com `git add .` e `git commit`;
+2. feche o arquivo no Bloco de Notas. No Visual Studio, aceite recarregar quando ele perguntar.
+
+**Comece da `main` atualizada.** A *branch* nova sai do ponto em que você está. Se já trabalhou em outra, volte antes: `git switch main` e `git pull` (seção 38).
+
+### Comecei a mudar e esqueci de criar a *branch*
+
+Ainda não fez o commit? Crie agora. A mudança vai junto:
+
+```text
+> git switch -c melhoria-leituras
+Switched to a new branch 'melhoria-leituras'
+```
+
+Já fez o commit na `main`, mas não enviou? O mesmo comando resolve: a *branch* nova nasce com o seu commit. Siga na seção 32 e, daí em diante, não trabalhe mais na `main`.
+
+## 31. Juntar e apagar no computador: `git merge` e `git branch -d`
+
+Numa equipe, quem junta é o *pull request* (seção 37). Sozinho, ou sem internet, use o `git merge`.
+
+1. Vá para a *branch* que **recebe** a mudança:
+
+```text
+> git switch main
+Switched to branch 'main'
+```
+
+2. Junte, dizendo de onde vem:
+
+```text
+> git merge treino-escanteio
+Updating fe3fcd6..bfdbfff
+Fast-forward
+ plano_de_jogo.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+```
+
+3. A *branch* já juntada pode ser apagada. Os commits continuam no histórico:
+
+```text
+> git branch -d treino-escanteio
+Deleted branch treino-escanteio (was bfdbfff).
+```
+
+Se a *branch* **não** foi juntada, o Git recusa:
+
+```text
+> git branch -d treino-lateral
+error: the branch 'treino-lateral' is not fully merged
+hint: If you are sure you want to delete it, run 'git branch -D treino-lateral'
+```
+
+O `-D` maiúsculo apaga mesmo assim. O trabalho dela vai embora: use só quando tiver certeza.
+
+## 32. Enviar a *branch*: `git push -u origin`
+
+```text
+> git push -u origin melhoria-total
+remote: Create a pull request for 'melhoria-total' on GitHub by visiting:
+remote:      https://github.com/SEU-USUARIO/cantina-do-time/pull/new/melhoria-total
+To https://github.com/SEU-USUARIO/cantina-do-time.git
+ * [new branch]      melhoria-total -> melhoria-total
+```
+
+O `-u` é só na primeira vez de cada *branch*. Nos próximos envios, basta `git push`.
+
+A `main` da nuvem não mudou. Para a mudança chegar lá, é preciso o *pull request*.
+
+## 33. Abrir o *pull request*
+
+1. No site, abra o repositório. Logo depois do envio, aparece um aviso amarelo. Clique em **Compare & pull request** (1):
+
+![O aviso amarelo: melhoria-total had recent pushes, e o botão Compare & pull request (1)](img/gh_08_aviso_pull_request.png)
+
+2. Preencha o pedido:
+
+<img src="img/gh_09_abrir_pull_request.png" alt="O formulário Open a pull request: base main e compare melhoria-total (1), o título (2), a descrição em três partes (3) e o botão Create pull request (4)" width="560">
+
+| Marca | O que é | Confira |
+|---|---|---|
+| 1 | `base`, quem recebe, e `compare`, quem traz a mudança | `base: main` e a **sua** *branch* em `compare` |
+| 2 | O título | Diz o que mudou, sem abrir o código |
+| 3 | A descrição | O que mudou, por que e como você testou |
+| 4 | **Create pull request** | Só depois de ler tudo |
+
+Os dois asteriscos (`**O que mudou**`) deixam o texto em negrito.
+
+**O aviso amarelo sumiu?** Ele só aparece por um tempo. Vá em **Pull requests**, **New pull request**, e escolha a sua *branch* em `compare`. O endereço que o `git push` mostrou leva ao mesmo lugar.
+
+**Errei o título.** Use o lápis ao lado dele. A descrição se edita nos três pontinhos, em **Edit**.
+
+## 34. Revisar o *pull request* de um colega
+
+1. Abra o repositório, a aba **Pull requests** e o pedido do colega. Leia o título e a descrição.
+2. Clique em **Files changed** (1). Verde entrou; vermelho saiu. Passe o mouse na linha que você quer comentar: aparece um **+** azul (2). Clique nele.
+
+<img src="img/gh_10_files_changed.png" alt="A aba Files changed (1) e as duas linhas novas em verde, com o botão azul de mais na linha 7 (2)" width="520">
+
+3. Escreva o comentário (1): o que você **viu**, **por quê** e uma **sugestão**. Clique em **Start a review** (2):
+
+<img src="img/gh_11_comentario_na_linha.png" alt="A caixa de comentário na linha 7, com o texto sobre o 8.40 solto (1) e o botão Start a review (2)" width="470">
+
+| Botão | O que faz |
+|---|---|
+| **Start a review** | Começa a revisão. O comentário fica `Pending`: só você vê, até enviar |
+| **Add review comment** | Aparece a partir do segundo comentário. Junta mais um à mesma revisão |
+| **Comment** | Publica só aquele comentário, na hora |
+
+4. Terminou? Clique em **Submit review**, no alto da página. Escreva o comentário geral (1), com o que está bom, escolha uma opção (2) e envie (3):
+
+<img src="img/gh_12_enviar_revisao.png" alt="O painel Finish your review: o comentário geral (1), as opções Comment, Approve e Request changes (2) e o botão Submit review (3)" width="520">
+
+| Opção | Quer dizer |
+|---|---|
+| **Comment** | "Deixei comentários." Não aprova nem barra |
+| **Approve** | "Li, e pode juntar" |
+| **Request changes** | "Precisa mudar antes de juntar" |
+
+> **Esqueci de enviar!** Enquanto aparecer `Pending`, o colega não vê nada. É o esquecimento mais comum.
+
+## 35. Responder e corrigir
+
+1. No seu *pull request*, a aba **Conversation** mostra a revisão. Cada comentário tem uma caixa de resposta (1) e o botão **Resolve conversation** (2):
+
+<img src="img/gh_13_conversa.png" alt="A conversa: o comentário geral, o comentário na linha 7, a caixa Reply (1) e o botão Resolve conversation (2)" width="540">
+
+2. No computador, confira com `git branch` se está na **sua** *branch*. Corrija, execute e envie:
+
+```text
+> git add .
+> git commit -m "Revisão: constante e nome do total"
+[melhoria-total 8e96d58] Revisão: constante e nome do total
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+> git push
+```
+
+O *pull request* se atualiza sozinho. **Não abra outro.**
+
+3. Responda no site, dizendo o que fez (1). A marca `Outdated` (2) avisa que a linha comentada já mudou. Quem comentou confere e clica em **Resolve conversation** (3):
+
+<img src="img/gh_14_resposta_e_correcao.png" alt="A resposta de quem escreveu (1), a marca Outdated (2) e o botão Resolve conversation (3). Embaixo, uma conversa já marcada como Resolved" width="520">
+
+## 36. Sugerir a linha pronta
+
+Quando a mudança é pequena, quem revisa pode escrever a linha pronta. Na caixa de comentário da linha, use este bloco:
+
+````text
+O total aparece sem a moeda. Na tela, parece que são 25 copos.
+
+```suggestion
+Console.WriteLine($"Total: R$ {t:F2}");
+```
+````
+
+O site mostra a troca, em vermelho e verde. Quem escreveu o código lê e, se concordar, clica em **Apply suggestion** (1) e em **Commit changes**:
+
+<img src="img/gh_16_sugestao.png" alt="A sugestão: a linha antiga em vermelho, a nova em verde, e o botão Apply suggestion (1)" width="520">
+
+> **Aceitou uma sugestão no site? Faça `git pull` antes de mexer no computador.** O commit nasceu na nuvem, e o seu computador ainda não tem. Sem o `git pull`, o próximo envio é recusado.
+
+## 37. Juntar no site
+
+Antes, confira: todo comentário tem resposta, o programa executa e quem revisou disse que pode.
+
+1. No fim da aba **Conversation**, clique em **Merge pull request** (1).
+2. O site mostra a mensagem do commit. Clique em **Confirm merge** (2).
+3. Clique em **Delete branch** (3). Ela já foi juntada.
+
+<img src="img/gh_15_juntar.png" alt="Três momentos: o botão Merge pull request (1), o botão Confirm merge (2) e, depois de juntar, o botão Delete branch (3)" width="520">
+
+- O segundo passo mostra o **e-mail da sua conta**. Lembre disso se estiver com a tela no projetor.
+- Se aparecer `This branch has conflicts that must be resolved`, pare. É o assunto da Aula 19.
+- **Revert**, que aparece depois, abre um pedido para desfazer. Não use sem combinar.
+
+Os pedidos já juntados continuam guardados, com a conversa, em **Pull requests**, **Closed** (1):
+
+<img src="img/gh_17_lista_fechados.png" alt="A lista de pull requests, com o filtro Closed (1) e os pedidos já juntados" width="560">
+
+## 38. Trazer o que a equipe juntou: `git pull`
+
+O site juntou na `main` da **nuvem**. No seu computador, traga:
+
+```text
+> git switch main
+> git pull
+Updating d7e3c09..90db341
+Fast-forward
+ Cantina/Program.cs | 4 ++++
+ 1 file changed, 4 insertions(+)
+```
+
+Todos da equipe fazem isso, e não só quem juntou. `Already up to date` quer dizer que não havia nada novo.
+
+Para ver o desenho das *branches*:
+
+```text
+> git log --oneline --graph
+*   90db341 Merge pull request #6 from SEU-USUARIO/melhoria-total
+|\
+| * 8e96d58 Revisão: constante e nome do total
+| * 3abcd24 Update Cantina/Program.cs
+| * cd79dfb Mostra o total do pedido
+|/
+*   d7e3c09 (...)
+```
+
+O commit `Update Cantina/Program.cs` é o da sugestão aceita no site. Aperte `q` se a lista não couber na tela.
+
+Por fim, apague no computador a *branch* que o site já juntou: `git branch -d melhoria-total`.
+
+## 39. Executar a *branch* do colega antes de aprovar
+
+Ler é bom; ler e executar é melhor. Com o seu trabalho já gravado:
+
+```text
+> git fetch
+ * [new branch]      melhoria-leituras -> origin/melhoria-leituras
+> git switch melhoria-leituras
+branch 'melhoria-leituras' set up to track 'origin/melhoria-leituras'.
+Switched to a new branch 'melhoria-leituras'
+```
+
+O `git fetch` pergunta à nuvem o que há de novo, sem mexer nos seus arquivos. Execute no Visual Studio, confira e volte para a sua: `git switch NOME-DA-SUA-BRANCH`.
+
+## 40. As mensagens das *branches*, traduzidas
+
+Todas apareceram em testes de 24/12/2026.
+
+| Mensagem | Quer dizer | O que fazer |
+|---|---|---|
+| `fatal: a branch named '...' already exists` | Já existe uma *branch* com esse nome | Vá para ela, sem o `-c` |
+| `fatal: invalid reference: mian` | Não existe uma *branch* com esse nome | Confira a grafia com `git branch` |
+| `M  Program.cs`, depois do `git switch` | A mudança não gravada veio junto para a outra *branch* | Se foi sem querer, volte e grave antes de trocar |
+| `error: Your local changes (...) would be overwritten by checkout` | A troca apagaria uma mudança que você não gravou. O Git não trocou | `git add .` e `git commit`. Depois, troque |
+| `merge: ... - not something we can merge` | O nome da *branch* está errado, ou ela já foi apagada | `git branch` |
+| `error: the branch '...' is not fully merged` | Ela tem trabalho que ainda não foi juntado | Confira. Se fez o PR, faça `git switch main` e `git pull` antes |
+| `fatal: The current branch ... has no upstream branch` | É o primeiro envio desta *branch* | `git push -u origin NOME` |
+| `! [rejected] ... (fetch first)` na sua *branch* | O site tem um commit que falta aqui, como o de uma sugestão aceita | `git pull` e depois `git push` |
+| `Your branch is behind 'origin/main' by 3 commits` | A nuvem tem 3 commits que você não tem | `git pull` |
+| `Your branch is ahead of 'origin/main' by 1 commit`, na `main` | Você gravou direto na `main` | Não envie. Veja a seção 30, "esqueci de criar a *branch*" |
+
+### Cartão de comandos da equipe
+
+| Quando | Comando |
+|---|---|
+| Começar uma mudança | `git switch main`, `git pull`, `git switch -c NOME` |
+| Gravar e enviar pela primeira vez | `git add .`, `git commit -m "..."`, `git push -u origin NOME` |
+| Corrigir depois da revisão | `git add .`, `git commit -m "Revisão: ..."`, `git push` |
+| Depois que o PR foi juntado | `git switch main`, `git pull`, `git branch -d NOME` |
+| Onde eu estou? | `git branch` e `git status` |
+
 ## Referências
 
 - CHACON, Scott; STRAUB, Ben. *Pro Git*. 2. ed. Apress, 2014. Versão em português, capítulos 1 e 2. Disponível em: <https://git-scm.com/book/pt-br/v2>. Acesso em: 22 dez. 2026.
 - GIT. *Reference* (documentação dos comandos `git init`, `git add`, `git status`, `git config`, `git commit`, `git log`, `git diff` e do arquivo `gitignore`). Disponível em: <https://git-scm.com/docs>. Acesso em: 22 dez. 2026.
 - GITHUB. *Criar um repositório*; *Adicionando o código localmente hospedado no GitHub*; *Convidar colaboradores para um repositório pessoal*; *Armazenando suas credenciais de GitHub em cache no Git*. Disponível em: <https://docs.github.com/pt>. Acesso em: 24 dez. 2026. Os endereços de cada página estão nas referências da Aula 15.
+- GITHUB. *Como criar uma solicitação de pull*; *Revisões de pull request*; *Fazer comentários em uma pull request*; *Incorporando feedback em sua pull request*; *Mesclar uma solicitação de pull*. Disponível em: <https://docs.github.com/pt/pull-requests>. Acesso em: 24 dez. 2026. Os endereços de cada página estão nas referências da Aula 18.
 - MICROSOFT LEARN. *Sobre o Git no Visual Studio*. Disponível em: <https://learn.microsoft.com/pt-br/visualstudio/version-control/git-with-visual-studio>. Acesso em: 22 dez. 2026.
 - MICROSOFT LEARN. *Modelos padrão do .NET para 'dotnet new'* (modelo `gitignore`). Disponível em: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-new-sdk-templates>. Acesso em: 22 dez. 2026.

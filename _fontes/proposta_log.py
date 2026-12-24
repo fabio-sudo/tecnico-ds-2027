@@ -1246,6 +1246,55 @@ PRODUCAO_AULAS = {
                          '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do '
                          'aluno, e a `Ficha_de_Reserva_dos_Servicos.pdf` só é usada se faltar internet.'),
     },
+    18: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (branch primeiro '
+                        'num arquivo de texto, programa novo e curto para o trio, melhorias prontas com problemas de '
+                        'propósito e a turma avisada, cada melhoria num método, revisão em anel, treino com cartas '
+                        'antes, juntar um de cada vez, um repositório privado por trio, LOG-SA4-CR01 registrado hoje, '
+                        'rubrica do LOG-SA4-CR04 nas Aulas 18 a 20, quarta melhoria para grupos de quatro, seções 30 '
+                        'a 40 do Guia do Git).')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — A jogada de treino: criar, trocar e juntar branches', ['LOG-CB14']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — O repositório do trio', ['LOG-CB14']),
+            (3, 'Atividade individual', 'AT03 — A minha melhoria e o meu pull request', ['LOG-CB14']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O VAR do código: treino de revisor (cartas)', ['LOG-CB11', 'LOG-CS03']),
+            (5, 'Desafio profissional', 'AT05 — Revisar o colega, responder e juntar', ['LOG-CB14', 'LOG-CB11', 'LOG-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A quarta melhoria', ['LOG-CB14', 'LOG-CB11']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — O caminho em passos menores', ['LOG-CB14']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a branch, a pasta que muda, o pull request, o bom pedido, a '
+                      'leitura do verde e do vermelho, o comentário com Vi, Por quê e Sugestão, a revisão do código e não da '
+                      'pessoa, juntar e trazer. Seções novas no Guia do Git (30 a 40), com telas reais do GitHub',
+            'MAT-03': '48 slides em sequência didática (abertura de cada atividade), com notas; os três montes das cartas e os '
+                      'problemas dos rascunhos ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_log_a018.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, as cartas (Cartas_O_VAR_do_Codigo.pdf, um jogo por trio), a Lista do Revisor '
+                      '(Lista_do_Revisor.pdf) e a Folha do Pull Request, para o dia sem internet',
+            'MAT-05': 'O plano de jogo (AT01), o Monitor do Trio, as três melhorias em rascunho e o modelo do pull request; 26 '
+                      'programas compilados com o .NET 10 em 24/12/2026 e as 12 ordens de junção das três melhorias, todas sem '
+                      'conflito; gerados por _fontes/codigo_a018.py',
+            'MAT-06': 'Lista P1 a P5 do pull request (LOG-SA4-CR01), rubrica da revisão com nível provisório (LOG-SA4-CR04), segunda '
+                      'observação da LOG-CS03 (sem nível) e registro vazio por aluno',
+            'MAT-07': 'Gabarito com os montes das cartas, os problemas de cada rascunho, as versões revisadas, as saídas reais e o '
+                      'grupo de quatro pessoas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, a demonstração da cantina do time com roteiro, a '
+                      'quarta melhoria para grupos de quatro e o plano sem internet. O caminho no site foi testado com uma conta '
+                      'só: Approve com uma segunda conta e o aceite do convite não foram testados; acesso ao GitHub no '
+                      'laboratório: PEN-05; contas dos alunos: PEN-10',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf` e `Atividades/Atividades_Aula_018.pdf`, a '
+                         'pasta `Codigo_Fonte` em `.zip`, `Apresentacao.pdf` (só os slides, depois da aula), `Referencias.md` e o '
+                         'Guia do Git atualizado da pasta `Ferramentas`. As cartas (`Cartas_O_VAR_do_Codigo.pdf`) e a Lista do '
+                         'Revisor (`Lista_do_Revisor.pdf`) são impressas e entregues na AT04; a `Folha_do_Pull_Request.pdf` só é '
+                         'usada se faltar internet. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do '
+                         'apresentador trazem as respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
+                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
+    },
 }
 
 

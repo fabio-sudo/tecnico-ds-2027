@@ -1,0 +1,507 @@
+{
+ "clone_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git clone https://github.com/SEU-USUARIO/monitor-do-trio.git",
+    "codigo_saida": 0,
+    "saida": "Cloning into 'monitor-do-trio'..."
+   },
+   {
+    "comando": "git config user.name \"Ana Souza\"",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git config user.email ana.souza@example.com",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "clone_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git clone https://github.com/SEU-USUARIO/monitor-do-trio.git",
+    "codigo_saida": 0,
+    "saida": "Cloning into 'monitor-do-trio'..."
+   },
+   {
+    "comando": "git config user.name \"Bruno Lima\"",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git config user.email bruno.lima@example.com",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "clone_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git clone https://github.com/SEU-USUARIO/monitor-do-trio.git",
+    "codigo_saida": 0,
+    "saida": "Cloning into 'monitor-do-trio'..."
+   },
+   {
+    "comando": "git config user.name \"Carla Dias\"",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git config user.email carla.dias@example.com",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "ramo_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c melhoria-titulo",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'melhoria-titulo'"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-titulo\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   MonitorDoTrio/Program.cs\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/MonitorDoTrio/Program.cs b/MonitorDoTrio/Program.cs\nindex c2f6e56..8c3db60 100644\n--- a/MonitorDoTrio/Program.cs\n+++ b/MonitorDoTrio/Program.cs\n@@ -17,6 +17,8 @@ void MostrarTitulo()\n {\n     Console.WriteLine(\"==========================================\");\n     Console.WriteLine(\"  MONITOR DO TRIO - Linha de prensas\");\n+    int x = linhas.Length - 1;   // sem a linha do cabeçalho\n+    Console.WriteLine($\"  Leituras recebidas: {x} de 12\");\n     Console.WriteLine(\"==========================================\");\n }\n "
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra quantas leituras chegaram\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-titulo 826f770] Mostra quantas leituras chegaram\n 1 file changed, 2 insertions(+)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 128,
+    "saida": "fatal: The current branch melhoria-titulo has no upstream branch.\nTo push the current branch and set the remote as upstream, use\n\n    git push --set-upstream origin melhoria-titulo\n\nTo have this happen automatically for branches without a tracking\nupstream, see 'push.autoSetupRemote' in 'git help config'."
+   },
+   {
+    "comando": "git push -u origin melhoria-titulo",
+    "codigo_saida": 0,
+    "saida": "branch 'melhoria-titulo' set up to track 'origin/melhoria-titulo'.\nremote: \nremote: Create a pull request for 'melhoria-titulo' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/melhoria-titulo        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      melhoria-titulo -> melhoria-titulo"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-titulo\nYour branch is up to date with 'origin/melhoria-titulo'.\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "ramo_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c melhoria-leituras",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'melhoria-leituras'"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-leituras\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   MonitorDoTrio/Program.cs\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/MonitorDoTrio/Program.cs b/MonitorDoTrio/Program.cs\nindex c2f6e56..283e84b 100644\n--- a/MonitorDoTrio/Program.cs\n+++ b/MonitorDoTrio/Program.cs\n@@ -27,6 +27,13 @@ void MostrarLeituras()\n         string[] campos = linhas[i].Split(';');   // maquina;hora;temperatura\n         double temperatura = TemperaturaDaLinha(linhas[i]);\n         string texto = $\"{campos[0]}  hora {campos[1]}  {temperatura:F1} °C  {Classificar(temperatura)}\";\n+\n+        if (temperatura < 70)\n+        {\n+            double d = 70 - temperatura;\n+            texto = texto + $\" (faltam {d:F1} °C)\";\n+        }\n+\n         Console.WriteLine(texto);\n     }\n }"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra quanto falta para o alerta\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-leituras b010fb1] Mostra quanto falta para o alerta\n 1 file changed, 7 insertions(+)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 128,
+    "saida": "fatal: The current branch melhoria-leituras has no upstream branch.\nTo push the current branch and set the remote as upstream, use\n\n    git push --set-upstream origin melhoria-leituras\n\nTo have this happen automatically for branches without a tracking\nupstream, see 'push.autoSetupRemote' in 'git help config'."
+   },
+   {
+    "comando": "git push -u origin melhoria-leituras",
+    "codigo_saida": 0,
+    "saida": "branch 'melhoria-leituras' set up to track 'origin/melhoria-leituras'.\nremote: \nremote: Create a pull request for 'melhoria-leituras' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/melhoria-leituras        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      melhoria-leituras -> melhoria-leituras"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-leituras\nYour branch is up to date with 'origin/melhoria-leituras'.\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "ramo_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c melhoria-resumo",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'melhoria-resumo'"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-resumo\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   MonitorDoTrio/Program.cs\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/MonitorDoTrio/Program.cs b/MonitorDoTrio/Program.cs\nindex c2f6e56..c78f56a 100644\n--- a/MonitorDoTrio/Program.cs\n+++ b/MonitorDoTrio/Program.cs\n@@ -44,6 +44,22 @@ void MostrarResumo()\n     }\n \n     Console.WriteLine($\"Alertas no turno: {alertas}\");\n+\n+    double m = 0;\n+    string p = \"\";\n+\n+    for (int i = 1; i < linhas.Length; i++)\n+    {\n+        string[] campos = linhas[i].Split(';');\n+\n+        if (TemperaturaDaLinha(linhas[i]) > m)\n+        {\n+            m = TemperaturaDaLinha(linhas[i]);\n+            p = campos[0];\n+        }\n+    }\n+\n+    Console.WriteLine($\"Maior do turno: {m:F1} °C, na {p}\");\n }\n \n string Classificar(double temperatura)"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra a maior temperatura do turno\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-resumo 7de4356] Mostra a maior temperatura do turno\n 1 file changed, 16 insertions(+)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 128,
+    "saida": "fatal: The current branch melhoria-resumo has no upstream branch.\nTo push the current branch and set the remote as upstream, use\n\n    git push --set-upstream origin melhoria-resumo\n\nTo have this happen automatically for branches without a tracking\nupstream, see 'push.autoSetupRemote' in 'git help config'."
+   },
+   {
+    "comando": "git push -u origin melhoria-resumo",
+    "codigo_saida": 0,
+    "saida": "branch 'melhoria-resumo' set up to track 'origin/melhoria-resumo'.\nremote: \nremote: Create a pull request for 'melhoria-resumo' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/melhoria-resumo        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      melhoria-resumo -> melhoria-resumo"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-resumo\nYour branch is up to date with 'origin/melhoria-resumo'.\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "corrigir_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git branch",
+    "codigo_saida": 0,
+    "saida": "  main\n* melhoria-titulo"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Revisão: nome e constante no título\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-titulo 951e80e] Revisão: nome e constante no título\n 1 file changed, 3 insertions(+), 2 deletions(-)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 0,
+    "saida": "To https://github.com/SEU-USUARIO/monitor-do-trio.git\n   826f770..951e80e  melhoria-titulo -> melhoria-titulo"
+   }
+  ]
+ },
+ "sugestao_sem_pull": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Revisão: usa a constante do alerta\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-leituras f0986e7] Revisão: usa a constante do alerta\n 1 file changed, 3 insertions(+), 3 deletions(-)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 1,
+    "saida": "To https://github.com/SEU-USUARIO/monitor-do-trio.git\n ! [rejected]        melhoria-leituras -> melhoria-leituras (fetch first)\nerror: failed to push some refs to 'https://github.com/SEU-USUARIO/monitor-do-trio.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details."
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Auto-merging MonitorDoTrio/Program.cs\nMerge made by the 'ort' strategy.\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   b010fb1..b40bb1f  melhoria-leituras -> origin/melhoria-leituras\n   12d08bb..ea27f43  main              -> origin/main\n * [new branch]      melhoria-resumo   -> origin/melhoria-resumo"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-leituras\nYour branch is ahead of 'origin/melhoria-leituras' by 2 commits.\n  (use \"git push\" to publish your local commits)\n\nnothing to commit, working tree clean"
+   }
+  ]
+ },
+ "sugestao_com_pull": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating b010fb1..b40bb1f\nFast-forward\n MonitorDoTrio/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   b010fb1..b40bb1f  melhoria-leituras -> origin/melhoria-leituras\n   12d08bb..ea27f43  main              -> origin/main\n * [new branch]      melhoria-resumo   -> origin/melhoria-resumo"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Revisão: usa a constante do alerta\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-leituras d417812] Revisão: usa a constante do alerta\n 1 file changed, 2 insertions(+), 2 deletions(-)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 0,
+    "saida": "To https://github.com/SEU-USUARIO/monitor-do-trio.git\n   b40bb1f..d417812  melhoria-leituras -> melhoria-leituras"
+   }
+  ]
+ },
+ "corrigir_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git branch",
+    "codigo_saida": 0,
+    "saida": "  main\n* melhoria-resumo"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Revisão: método próprio para a maior\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-resumo c21f137] Revisão: método próprio para a maior\n 1 file changed, 11 insertions(+), 6 deletions(-)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 0,
+    "saida": "To https://github.com/SEU-USUARIO/monitor-do-trio.git\n   7de4356..c21f137  melhoria-resumo -> melhoria-resumo"
+   }
+  ]
+ },
+ "trazer_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 12d08bb..66f3c1c\nFast-forward\n MonitorDoTrio/Program.cs | 31 +++++++++++++++++++++++++++++++\n 1 file changed, 31 insertions(+)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   12d08bb..66f3c1c  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   66f3c1c Merge pull request #4 from SEU-USUARIO/melhoria-resumo\n|\\  \n| * c21f137 Revisão: método próprio para a maior\n| * 7de4356 Mostra a maior temperatura do turno\n* |   10a132a Merge pull request #3 from SEU-USUARIO/melhoria-leituras\n|\\ \\  \n| * | d417812 Revisão: usa a constante do alerta\n| * | b40bb1f Update MonitorDoTrio/Program.cs\n| * | b010fb1 Mostra quanto falta para o alerta\n| |/  \n* |   ea27f43 Merge pull request #2 from SEU-USUARIO/melhoria-titulo\n|\\ \\  \n| |/  \n|/|   "
+   },
+   {
+    "comando": "git branch -d melhoria-titulo",
+    "codigo_saida": 0,
+    "saida": "Deleted branch melhoria-titulo (was 951e80e)."
+   },
+   {
+    "comando": "git branch",
+    "codigo_saida": 0,
+    "saida": "* main"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Already up to date."
+   }
+  ]
+ },
+ "trazer_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is behind 'origin/main' by 3 commits, and can be fast-forwarded.\n  (use \"git pull\" to update your local branch)\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 12d08bb..66f3c1c\nFast-forward\n MonitorDoTrio/Program.cs | 31 +++++++++++++++++++++++++++++++\n 1 file changed, 31 insertions(+)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   ea27f43..66f3c1c  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   66f3c1c Merge pull request #4 from SEU-USUARIO/melhoria-resumo\n|\\  \n| * c21f137 Revisão: método próprio para a maior\n| * 7de4356 Mostra a maior temperatura do turno\n* |   10a132a Merge pull request #3 from SEU-USUARIO/melhoria-leituras\n|\\ \\  \n| * | d417812 Revisão: usa a constante do alerta\n| * | b40bb1f Update MonitorDoTrio/Program.cs\n| * | b010fb1 Mostra quanto falta para o alerta\n| |/  \n* |   ea27f43 Merge pull request #2 from SEU-USUARIO/melhoria-titulo\n|\\ \\  \n| |/  \n|/|   "
+   },
+   {
+    "comando": "git branch -d melhoria-leituras",
+    "codigo_saida": 0,
+    "saida": "Deleted branch melhoria-leituras (was d417812)."
+   },
+   {
+    "comando": "git branch",
+    "codigo_saida": 0,
+    "saida": "* main"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Already up to date."
+   }
+  ]
+ },
+ "trazer_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 12d08bb..66f3c1c\nFast-forward\n MonitorDoTrio/Program.cs | 31 +++++++++++++++++++++++++++++++\n 1 file changed, 31 insertions(+)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   12d08bb..66f3c1c  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   66f3c1c Merge pull request #4 from SEU-USUARIO/melhoria-resumo\n|\\  \n| * c21f137 Revisão: método próprio para a maior\n| * 7de4356 Mostra a maior temperatura do turno\n* |   10a132a Merge pull request #3 from SEU-USUARIO/melhoria-leituras\n|\\ \\  \n| * | d417812 Revisão: usa a constante do alerta\n| * | b40bb1f Update MonitorDoTrio/Program.cs\n| * | b010fb1 Mostra quanto falta para o alerta\n| |/  \n* |   ea27f43 Merge pull request #2 from SEU-USUARIO/melhoria-titulo\n|\\ \\  \n| |/  \n|/|   "
+   },
+   {
+    "comando": "git branch -d melhoria-resumo",
+    "codigo_saida": 0,
+    "saida": "Deleted branch melhoria-resumo (was c21f137)."
+   },
+   {
+    "comando": "git branch",
+    "codigo_saida": 0,
+    "saida": "* main"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Already up to date."
+   }
+  ]
+ },
+ "cantina_ramo": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c melhoria-total",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'melhoria-total'"
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch melhoria-total\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   Cantina/Program.cs\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/Cantina/Program.cs b/Cantina/Program.cs\nindex 66e632f..aea7117 100644\n--- a/Cantina/Program.cs\n+++ b/Cantina/Program.cs\n@@ -4,3 +4,5 @@ int copos = 3;\n \n Console.WriteLine(\"CANTINA DO TIME\");\n Console.WriteLine($\"Copos de açaí: {copos}\");\n+double t = 8.40 * copos;\n+Console.WriteLine($\"Total: {t:F2}\");"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra o total do pedido\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-total cd79dfb] Mostra o total do pedido\n 1 file changed, 2 insertions(+)"
+   },
+   {
+    "comando": "git push -u origin melhoria-total",
+    "codigo_saida": 0,
+    "saida": "branch 'melhoria-total' set up to track 'origin/melhoria-total'.\nremote: \nremote: Create a pull request for 'melhoria-total' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/cantina-do-time/pull/new/melhoria-total        \nremote: \nTo https://github.com/SEU-USUARIO/cantina-do-time.git\n * [new branch]      melhoria-total -> melhoria-total"
+   }
+  ]
+ },
+ "cantina_corrigir": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating cd79dfb..3abcd24\nFast-forward\n Cantina/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/cantina-do-time\n   cd79dfb..3abcd24  melhoria-total -> origin/melhoria-total"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Revisão: constante e nome do total\"",
+    "codigo_saida": 0,
+    "saida": "[melhoria-total 8e96d58] Revisão: constante e nome do total\n 1 file changed, 4 insertions(+), 2 deletions(-)"
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 0,
+    "saida": "To https://github.com/SEU-USUARIO/cantina-do-time.git\n   3abcd24..8e96d58  melhoria-total -> melhoria-total"
+   }
+  ]
+ },
+ "cantina_trazer": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating d7e3c09..90db341\nFast-forward\n Cantina/Program.cs | 4 ++++\n 1 file changed, 4 insertions(+)\nFrom https://github.com/SEU-USUARIO/cantina-do-time\n   d7e3c09..90db341  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -6",
+    "codigo_saida": 0,
+    "saida": "*   90db341 Merge pull request #6 from SEU-USUARIO/melhoria-total\n|\\  \n| * 8e96d58 Revisão: constante e nome do total\n| * 3abcd24 Update Cantina/Program.cs\n| * cd79dfb Mostra o total do pedido\n|/  \n*   d7e3c09 Merge pull request #5 from SEU-USUARIO/cantina-ponto-de-partida\n|\\  \n| * 38f02fa Cantina do time: ponto de partida\n|/  "
+   },
+   {
+    "comando": "git branch -d melhoria-total",
+    "codigo_saida": 0,
+    "saida": "Deleted branch melhoria-total (was 8e96d58)."
+   }
+  ]
+ }
+}

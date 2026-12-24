@@ -1,0 +1,14 @@
+MELHORIA 1 - Mostra quantas leituras chegaram
+
+Para que serve: Quem lê precisa saber se o coletor mandou o turno inteiro.
+Branch: melhoria-titulo
+Mensagem do commit: Mostra quantas leituras chegaram
+
+Onde colar: no método MostrarTitulo, embaixo da linha que mostra "MONITOR DO TRIO"
+
+--- copie daqui para baixo ---
+    int x = linhas.Length - 1;   // sem a linha do cabeçalho
+    Console.WriteLine($"  Leituras recebidas: {x} de 12");
+--- até aqui ---
+
+Este rascunho funciona. Envie do jeito que está: a revisão existe para achar o que dá para melhorar.

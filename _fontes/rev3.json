@@ -1,0 +1,3 @@
+{"event":"COMMENT","body":"Executei: a P-07 na hora 2 mostra \"faltam 0,5 °C\". Ajuda muito quem lê. Deixei uma sugestão sobre o 70 e uma sobre o nome.",
+"comments":[{"path":"MonitorDoTrio/Program.cs","side":"RIGHT","line":31,"body":"O 70 já tem nome neste arquivo: `TemperaturaDeAlerta`. Se o limite mudar, esta linha fica para trás.\n\n```suggestion\n        if (temperatura < TemperaturaDeAlerta)\n```"},
+{"path":"MonitorDoTrio/Program.cs","side":"RIGHT","line":33,"body":"`d` não diz o que guarda, e o 70 aparece de novo. Que tal `double margem = TemperaturaDeAlerta - temperatura;`?"}]}

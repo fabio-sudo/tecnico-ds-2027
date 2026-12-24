@@ -1,0 +1,27 @@
+MELHORIA 3 - Mostra a maior temperatura do turno
+
+Para que serve: A troca de turno começa pela prensa que mais esquentou.
+Branch: melhoria-resumo
+Mensagem do commit: Mostra a maior temperatura do turno
+
+Onde colar: no método MostrarResumo, embaixo da linha que mostra "Alertas no turno"
+
+--- copie daqui para baixo ---
+    double m = 0;
+    string p = "";
+
+    for (int i = 1; i < linhas.Length; i++)
+    {
+        string[] campos = linhas[i].Split(';');
+
+        if (TemperaturaDaLinha(linhas[i]) > m)
+        {
+            m = TemperaturaDaLinha(linhas[i]);
+            p = campos[0];
+        }
+    }
+
+    Console.WriteLine($"Maior do turno: {m:F1} °C, na {p}");
+--- até aqui ---
+
+Este rascunho funciona. Envie do jeito que está: a revisão existe para achar o que dá para melhorar.

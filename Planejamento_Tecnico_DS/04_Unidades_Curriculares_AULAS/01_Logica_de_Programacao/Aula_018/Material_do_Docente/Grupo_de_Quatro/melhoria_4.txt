@@ -1,0 +1,30 @@
+MELHORIA 4 - Mostra a média do turno   (só para grupo de quatro pessoas)
+
+Para que serve: A supervisão compara um turno com o outro pela média.
+Branch: melhoria-media
+Mensagem do commit: Mostra a média do turno
+
+São dois lugares.
+
+1) No começo do arquivo, em cima da linha MostrarLeituras(); escreva:
+MostrarMedia();
+
+2) No fim do arquivo, embaixo de tudo, cole:
+
+--- copie daqui para baixo ---
+void MostrarMedia()
+{
+    double s = 0;
+
+    for (int i = 1; i < linhas.Length; i++)
+    {
+        s = s + TemperaturaDaLinha(linhas[i]);
+    }
+
+    Console.WriteLine($"Média do turno: {s / 12:F1} °C");
+}
+--- até aqui ---
+
+Na tela deve aparecer, embaixo do título: Média do turno: 67,6 °C
+
+Este rascunho funciona. Envie do jeito que está: a revisão existe para achar o que dá para melhorar.
