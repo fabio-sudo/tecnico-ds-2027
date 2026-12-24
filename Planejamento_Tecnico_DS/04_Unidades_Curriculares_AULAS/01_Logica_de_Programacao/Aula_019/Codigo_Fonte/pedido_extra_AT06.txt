@@ -1,0 +1,29 @@
+PARA A ATIVIDADE 6 - O conflito que o Git não vê
+
+Cole na branch conta-observar.
+
+1) No começo do arquivo, embaixo da última chamada (MostrarMaior();), escreva:
+MostrarObservacoes();
+
+2) No fim do arquivo, embaixo de tudo, cole:
+
+--- copie daqui para baixo ---
+void MostrarObservacoes()
+{
+    int observar = 0;   // contador
+
+    for (int i = 1; i < linhas.Length; i++)
+    {
+        double temperatura = TemperaturaDaLinha(linhas[i]);
+
+        if (temperatura >= TemperaturaDeObservacao && temperatura < TemperaturaDeAlerta)
+        {
+            observar = observar + 1;
+        }
+    }
+
+    Console.WriteLine($"Leituras para observar: {observar}");
+}
+--- até aqui ---
+
+Na tela deve aparecer, no fim: Leituras para observar: 4

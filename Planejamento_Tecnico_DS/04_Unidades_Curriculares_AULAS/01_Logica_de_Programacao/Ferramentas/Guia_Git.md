@@ -49,6 +49,12 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 38. Trazer o que a equipe juntou: `git pull`
 39. Executar a *branch* do colega antes de aprovar
 40. As mensagens das *branches*, traduzidas
+41. O conflito: provocar e ler as três marcas (a partir da Aula 19)
+42. Resolver no computador, em quatro passos
+43. O conflito no Visual Studio
+44. O conflito no site
+45. Desistir: `git merge --abort`
+46. As mensagens do conflito, traduzidas
 
 ---
 
@@ -1070,11 +1076,183 @@ Todas apareceram em testes de 24/12/2026.
 | Depois que o PR foi juntado | `git switch main`, `git pull`, `git branch -d NOME` |
 | Onde eu estou? | `git branch` e `git status` |
 
+<div style="break-before: page"></div>
+
+## 41. O conflito: provocar e ler as três marcas
+
+*(A partir da Aula 19. Respostas e telas reais de 24/12/2026.)*
+
+O exemplo é a cantina do time. Duas *branches* mudaram a **mesma linha**: `tamanho-do-copo` já foi juntada na `main`, e `copo-com-granola` ainda não. Na *branch* que falta, traga a `main`:
+
+```text
+> git switch main
+> git pull
+> git switch copo-com-granola
+> git merge main
+Auto-merging Cantina/Program.cs
+CONFLICT (content): Merge conflict in Cantina/Program.cs
+Automatic merge failed; fix conflicts and then commit the result.
+```
+
+`CONFLICT` quer dizer: "duas mudanças no mesmo lugar, e eu não sei escolher". O `git status` mostra em que arquivo:
+
+```text
+> git status
+On branch copo-com-granola
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+        both modified:   Cantina/Program.cs
+```
+
+`both modified` é "os dois lados mudaram". Dentro do arquivo, o Git deixou três marcas:
+
+```text
+Console.WriteLine("CANTINA DO TIME");
+<<<<<<< HEAD
+Console.WriteLine($"Copos de açaí com granola: {copos}");
+=======
+Console.WriteLine($"Copos de açaí de 300 ml: {copos}");
+>>>>>>> main
+double total = PrecoDoAcai * copos;
+```
+
+| Marca | Quer dizer |
+|---|---|
+| `<<<<<<< HEAD` | Começa aqui o que está na **sua** *branch* |
+| `=======` | A divisória |
+| `>>>>>>> main` | Termina aqui o que **está chegando**, da `main` |
+
+## 42. Resolver no computador, em quatro passos
+
+1. **Leia.** O que cada lado queria? Se não souber, pergunte a quem escreveu.
+2. **Escreva** a versão que atende aos dois. Apague as três marcas e salve:
+
+```csharp
+Console.WriteLine("CANTINA DO TIME");
+Console.WriteLine($"Copos de açaí de 300 ml com granola: {copos}");
+double total = PrecoDoAcai * copos;
+```
+
+3. **Execute** e confira os casos de teste. Compilar não basta: um lado pode ter sumido sem aviso.
+4. **Grave e envie:**
+
+```text
+> git add .
+> git status
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+> git commit -m "Junta a main: tamanho e granola"
+[copo-com-granola 1317485] Junta a main: tamanho e granola
+> git push
+```
+
+- O `git add` avisa ao Git que o arquivo está resolvido. O `git commit` termina a junção.
+- **O Git não procura marcas esquecidas.** Se sobrar uma, ele grava assim mesmo. Antes do `git add`, procure por `<<<<` no arquivo (Ctrl + F).
+- Digite sempre a mensagem com `-m`. Um `git commit` sozinho, aqui, abre um editor de texto dentro do Terminal.
+
+No desenho, o commit de mesclagem é o ponto em que as duas linhas se encontram:
+
+```text
+> git log --oneline --graph -4
+*   1317485 Junta a main: tamanho e granola
+|\
+| *   964b629 Merge pull request #7 from SEU-USUARIO/tamanho-do-copo
+| |\
+| | * 874dc19 Mostra o tamanho do copo
+| |/
+* / dc29644 Mostra que vem com granola
+|/
+```
+
+## 43. O conflito no Visual Studio
+
+Ao abrir o arquivo, o Visual Studio avisa no alto que há conflito e sublinha as três marcas em vermelho. Enquanto elas estiverem ali, o programa não compila: é um erro `CS8300` para cada marca.
+
+<img src="img/vs_git_03_conflito.png" alt="O arquivo Program.cs no Visual Studio, com o aviso O arquivo contém conflitos de mesclagem e as três marcas sublinhadas" width="600">
+
+**O jeito desta UC é editar o texto aqui mesmo:** apague as marcas, escreva a versão que fica, salve e execute.
+
+A janela **Alterações do Git** (menu **Exibir**) mostra o arquivo em **Alterações Não Mescladas**. O botão **Anular** desiste da junção, como o `git merge --abort`:
+
+<img src="img/vs_git_04_nao_mescladas.png" alt="A janela Alterações do Git: Mesclagem em andamento com conflitos, o botão Anular e, em Alterações Não Mescladas, o arquivo Program.cs" width="230">
+
+**Para conhecer: o Editor de Mesclagem.** O link **Abrir o Editor de Mesclagem** mostra os dois lados em cima e o resultado embaixo. A caixa ao lado de cada linha escolhe aquele lado, e **Aceitar Mesclagem** termina:
+
+<img src="img/vs_git_05_editor_de_mesclagem.png" alt="O Editor de Mesclagem: em cima, à esquerda, a linha da main; à direita, a da copo-com-granola; embaixo, o resultado" width="620">
+
+> As caixas escolhem um dos lados. Quando a resposta é uma linha nova, como a da cantina, é preciso digitar na janela do resultado.
+>
+> *Esta tela foi aberta em 24/12/2026. O uso das caixas segue a documentação da Microsoft: resolver um conflito por aqui não foi testado, e as aulas não dependem desta tela.*
+
+## 44. O conflito no site
+
+O *pull request* avisa que não dá para juntar (1), e o botão **Merge pull request** fica desligado (2):
+
+<img src="img/gh_18_conflito_no_pedido.png" alt="O aviso This branch has conflicts that must be resolved (1), o arquivo Cantina/Program.cs e o botão Merge pull request desligado (2)" width="560">
+
+O aviso pode demorar alguns segundos. Se a página estava aberta, aperte F5.
+
+O botão **Resolve conflicts** abre um editor no próprio site, com as mesmas três marcas:
+
+<img src="img/gh_19_editor_do_site.png" alt="O editor do site, com as três marcas, os botões Accept current change, Accept incoming change e Accept both changes, e Mark as resolved desligado" width="560">
+
+> **Para código, resolva no computador.** O site não executa o programa. Guarde o editor do site para um texto, como o README.
+
+Depois do `git push` com a resolução, o commit aparece no pedido (1), o aviso muda (2) e o botão liga (3):
+
+<img src="img/gh_20_conflito_resolvido.png" alt="O commit Junta a main: tamanho e granola (1), o aviso No conflicts with base branch (2) e o botão Merge pull request ligado (3)" width="560">
+
+## 45. Desistir: `git merge --abort`
+
+Não sabe quem tem razão, ou abriu na *branch* errada? Desista. O arquivo volta ao que era antes do `git merge`:
+
+```text
+> git merge --abort
+> git status
+On branch main
+nothing to commit, working tree clean
+```
+
+- Só funciona **antes** do `git commit` que termina a junção.
+- O que você digitou para resolver é apagado. O que já estava gravado, nas duas *branches*, continua lá.
+
+## 46. As mensagens do conflito, traduzidas
+
+Todas apareceram em testes de 24/12/2026.
+
+| Mensagem | Quer dizer | O que fazer |
+|---|---|---|
+| `CONFLICT (content): Merge conflict in ...` | Duas mudanças no mesmo lugar desse arquivo | Os quatro passos da seção 42 |
+| `both modified: ...` | Os dois lados mudaram esse arquivo | Abra e procure `<<<<` |
+| `All conflicts fixed but you are still merging` | Tudo resolvido, mas falta terminar | `git commit -m "Junta ..."` |
+| `error: Committing is not possible because you have unmerged files` | Você tentou gravar sem o `git add` | Confira o arquivo e faça `git add .` |
+| `fatal: cannot switch branch while merging` | Há uma junção aberta | Termine com `git commit`, ou desista com `git merge --abort` |
+| `error: Merging is not possible because you have unmerged files` | Você pediu outra junção com uma aberta | Igual à anterior |
+| `fatal: There is no merge to abort` | Não há junção aberta, ou ela já foi gravada | Veja o `git status` |
+| `Already up to date` no `git merge main` | A sua *branch* já tem tudo da `main` | Confira se fez `git pull` na `main`. Num trio, veja se o conflito já não foi resolvido por alguém |
+| `error CS8300: Marcador de conflito de mesclagem encontrado` | Sobrou uma marca no código | Procure `<<<<`, `====` e `>>>>` |
+| `This branch has conflicts that must be resolved`, no site | O pedido não pode ser juntado ainda | Traga a `main` para a sua *branch* e resolva (seção 41) |
+
+### Cartão do conflito
+
+| Quando | Comando |
+|---|---|
+| Trazer a `main` para a minha *branch* | `git switch main`, `git pull`, `git switch NOME`, `git merge main` |
+| Ver o que falta resolver | `git status` |
+| Gravar a resolução | `git add .`, `git commit -m "Junta ..."`, `git push` |
+| Desistir | `git merge --abort` |
+
 ## Referências
 
 - CHACON, Scott; STRAUB, Ben. *Pro Git*. 2. ed. Apress, 2014. Versão em português, capítulos 1 e 2. Disponível em: <https://git-scm.com/book/pt-br/v2>. Acesso em: 22 dez. 2026.
 - GIT. *Reference* (documentação dos comandos `git init`, `git add`, `git status`, `git config`, `git commit`, `git log`, `git diff` e do arquivo `gitignore`). Disponível em: <https://git-scm.com/docs>. Acesso em: 22 dez. 2026.
 - GITHUB. *Criar um repositório*; *Adicionando o código localmente hospedado no GitHub*; *Convidar colaboradores para um repositório pessoal*; *Armazenando suas credenciais de GitHub em cache no Git*. Disponível em: <https://docs.github.com/pt>. Acesso em: 24 dez. 2026. Os endereços de cada página estão nas referências da Aula 15.
 - GITHUB. *Como criar uma solicitação de pull*; *Revisões de pull request*; *Fazer comentários em uma pull request*; *Incorporando feedback em sua pull request*; *Mesclar uma solicitação de pull*. Disponível em: <https://docs.github.com/pt/pull-requests>. Acesso em: 24 dez. 2026. Os endereços de cada página estão nas referências da Aula 18.
+- GITHUB. *Conflitos de mesclagem*; *Resolver um conflito de merge usando a linha de comando*; *Resolvendo um conflito de mesclagem no GitHub*. Disponível em: <https://docs.github.com/pt/pull-requests>. Acesso em: 24 dez. 2026. Os endereços de cada página estão nas referências da Aula 19.
+- MICROSOFT LEARN. *Resolver conflitos de mesclagem no Visual Studio*. Disponível em: <https://learn.microsoft.com/pt-br/visualstudio/version-control/git-resolve-conflicts>. Acesso em: 24 dez. 2026.
 - MICROSOFT LEARN. *Sobre o Git no Visual Studio*. Disponível em: <https://learn.microsoft.com/pt-br/visualstudio/version-control/git-with-visual-studio>. Acesso em: 22 dez. 2026.
 - MICROSOFT LEARN. *Modelos padrão do .NET para 'dotnet new'* (modelo `gitignore`). Disponível em: <https://learn.microsoft.com/pt-br/dotnet/core/tools/dotnet-new-sdk-templates>. Acesso em: 22 dez. 2026.

@@ -1,0 +1,12 @@
+PEDIDO 4 - Mostra o nome da linha no título   (quem pediu: a supervisão)
+
+Por que: A fábrica vai ter uma segunda linha de prensas. O título precisa dizer de qual linha é.
+Branch: nome-da-linha
+Mensagem do commit: Mostra o nome da linha no título
+
+Arquivo: Program.cs. É uma linha só, no método MostrarTitulo.
+
+Troque     MONITOR DO TRIO - Linha de prensas
+por        MONITOR DO TRIO - Linha de prensas 1
+
+Para conferir: o título mostra "Linha de prensas 1".

@@ -1295,6 +1295,55 @@ PRODUCAO_AULAS = {
                          'apresentador trazem as respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
                          '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
     },
+    19: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (primeiro '
+                        'conflito num arquivo de texto, conflito preparado entre dois pedidos certos, tabela do '
+                        'README como especificação, os três do trio resolvem o mesmo conflito cada um na sua branch, '
+                        'ninguém envia antes de os três verem o conflito, palavra OBSERVAR, resolver no computador e '
+                        'não no site, Editor de Mesclagem só no guia, parecer em três arquivos sem pull request, '
+                        'LOG-SA4-CR02 registrado nesta aula com nova oportunidade na Aula 20, quarto pedido para '
+                        'grupos de quatro, seções 41 a 46 do Guia do Git).')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — Duas ideias para a mesma falta: provocar e resolver um conflito', ['LOG-CB14']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Quem fica? Decidir sem computador (cartas)', ['LOG-CB14', 'LOG-CS03']),
+            (3, 'Atividade em dupla ou equipe', 'AT03 — Três pedidos, e um conflito marcado', ['LOG-CB14']),
+            (4, 'Desafio profissional', 'AT04 — Resolver o conflito do trio', ['LOG-CB14', 'LOG-CB13']),
+            (5, 'Atividade individual', 'AT05 — O rascunho do parecer técnico', ['LOG-CB14']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O conflito que o Git não vê', ['LOG-CB14', 'LOG-CB13']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — A AT04 em passos menores', ['LOG-CB14', 'LOG-CB13']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o conflito, as três marcas, os quatro passos, um conflito '
+                      'resolvido do começo ao fim, o commit com dois pais, como decidir, como desistir e a conversa sem culpa. '
+                      'Seções novas no Guia do Git (41 a 46), com telas reais do Visual Studio e do GitHub',
+            'MAT-03': '50 slides em sequência didática (abertura de cada atividade), com notas; os montes das cartas, a resolução do '
+                      'conflito do trio e os casos de teste preenchidos ficam só nas anotações e no gabarito; Apresentacao.pdf para '
+                      'os alunos; gerado por _fontes/slides_log_a019.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, as cartas (Cartas_Quem_Fica.pdf, um jogo por trio) e a Lista da Mesclagem '
+                      '(Lista_da_Mesclagem.pdf, uma por aluno)',
+            'MAT-05': 'O plano de jogo (AT01), os três pedidos da AT03, os modelos do parecer e o texto da AT06; 19 programas '
+                      'compilados com o .NET 10 em 24/12/2026, 42 ordens de junção dos pedidos e o plano sem internet '
+                      'executados; gerados por _fontes/codigo_a019.py',
+            'MAT-06': 'Lista M1 a M5 da mesclagem (LOG-SA4-CR02), nova oportunidade do LOG-SA4-CR01, terceira observação da LOG-CS03 '
+                      '(sem nível) e registro vazio por trio e por aluno',
+            'MAT-07': 'Gabarito com os montes das cartas, a resolução do conflito, o que cada resolução errada mostra na tela, um '
+                      'exemplo de cada parte do parecer e o grupo de quatro pessoas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, a demonstração da cantina em conflito com roteiro, o '
+                      'ponto de partida para o trio que precisar, o quarto pedido para grupos de quatro e o plano sem internet. '
+                      'Não testados: Approve com uma segunda conta e resolver só pelo Editor de Mesclagem do Visual Studio; '
+                      'acesso ao GitHub no laboratório: PEN-05; contas dos alunos: PEN-10',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf` e `Atividades/Atividades_Aula_019.pdf`, a '
+                         'pasta `Codigo_Fonte` em `.zip`, `Apresentacao.pdf` (só os slides, depois da aula), `Referencias.md` e o '
+                         'Guia do Git atualizado da pasta `Ferramentas`. As cartas (`Cartas_Quem_Fica.pdf`) e a Lista da Mesclagem '
+                         '(`Lista_da_Mesclagem.pdf`) são impressas. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as '
+                         'anotações do apresentador trazem as respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
+                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
+    },
 }
 
 

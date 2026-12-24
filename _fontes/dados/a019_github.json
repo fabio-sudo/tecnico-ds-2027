@@ -1,0 +1,462 @@
+{
+ "cantina_ramo_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c tamanho-do-copo",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'tamanho-do-copo'"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/Cantina/Program.cs b/Cantina/Program.cs\nindex 59faf6c..c37341c 100644\n--- a/Cantina/Program.cs\n+++ b/Cantina/Program.cs\n@@ -5,6 +5,6 @@ const double PrecoDoAcai = 8.40;\n int copos = 3;\n \n Console.WriteLine(\"CANTINA DO TIME\");\n-Console.WriteLine($\"Copos de açaí: {copos}\");\n+Console.WriteLine($\"Copos de açaí de 300 ml: {copos}\");\n double total = PrecoDoAcai * copos;\n Console.WriteLine($\"Total: R$ {total:F2}\");"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra o tamanho do copo\"",
+    "codigo_saida": 0,
+    "saida": "[tamanho-do-copo 874dc19] Mostra o tamanho do copo\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+   },
+   {
+    "comando": "git push -u origin tamanho-do-copo",
+    "codigo_saida": 0,
+    "saida": "branch 'tamanho-do-copo' set up to track 'origin/tamanho-do-copo'.\nremote: \nremote: Create a pull request for 'tamanho-do-copo' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/cantina-do-time/pull/new/tamanho-do-copo        \nremote: \nTo https://github.com/SEU-USUARIO/cantina-do-time.git\n * [new branch]      tamanho-do-copo -> tamanho-do-copo"
+   }
+  ]
+ },
+ "cantina_ramo_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c copo-com-granola",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'copo-com-granola'"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/Cantina/Program.cs b/Cantina/Program.cs\nindex 59faf6c..3096398 100644\n--- a/Cantina/Program.cs\n+++ b/Cantina/Program.cs\n@@ -5,6 +5,6 @@ const double PrecoDoAcai = 8.40;\n int copos = 3;\n \n Console.WriteLine(\"CANTINA DO TIME\");\n-Console.WriteLine($\"Copos de açaí: {copos}\");\n+Console.WriteLine($\"Copos de açaí com granola: {copos}\");\n double total = PrecoDoAcai * copos;\n Console.WriteLine($\"Total: R$ {total:F2}\");"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra que vem com granola\"",
+    "codigo_saida": 0,
+    "saida": "[copo-com-granola dc29644] Mostra que vem com granola\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+   },
+   {
+    "comando": "git push -u origin copo-com-granola",
+    "codigo_saida": 0,
+    "saida": "branch 'copo-com-granola' set up to track 'origin/copo-com-granola'.\nremote: \nremote: Create a pull request for 'copo-com-granola' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/cantina-do-time/pull/new/copo-com-granola        \nremote: \nTo https://github.com/SEU-USUARIO/cantina-do-time.git\n * [new branch]      copo-com-granola -> copo-com-granola"
+   }
+  ]
+ },
+ "cantina_conflito": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 90db341..964b629\nFast-forward\n Cantina/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/cantina-do-time\n   90db341..964b629  main       -> origin/main"
+   },
+   {
+    "comando": "git switch copo-com-granola",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/copo-com-granola'.\nSwitched to branch 'copo-com-granola'"
+   },
+   {
+    "comando": "git merge main",
+    "codigo_saida": 1,
+    "saida": "Auto-merging Cantina/Program.cs\nCONFLICT (content): Merge conflict in Cantina/Program.cs\nAutomatic merge failed; fix conflicts and then commit the result."
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch copo-com-granola\nYour branch is up to date with 'origin/copo-com-granola'.\n\nYou have unmerged paths.\n  (fix conflicts and run \"git commit\")\n  (use \"git merge --abort\" to abort the merge)\n\nUnmerged paths:\n  (use \"git add <file>...\" to mark resolution)\n\tboth modified:   Cantina/Program.cs\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")"
+   }
+  ]
+ },
+ "cantina_resolver": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch copo-com-granola\nYour branch is up to date with 'origin/copo-com-granola'.\n\nAll conflicts fixed but you are still merging.\n  (use \"git commit\" to conclude merge)\n\nChanges to be committed:\n\tmodified:   Cantina/Program.cs"
+   },
+   {
+    "comando": "git commit -m \"Junta a main: tamanho e granola\"",
+    "codigo_saida": 0,
+    "saida": "[copo-com-granola 1317485] Junta a main: tamanho e granola"
+   },
+   {
+    "comando": "git log --oneline --graph -4",
+    "codigo_saida": 0,
+    "saida": "*   1317485 Junta a main: tamanho e granola\n|\\  \n| *   964b629 Merge pull request #7 from SEU-USUARIO/tamanho-do-copo\n| |\\  \n| | * 874dc19 Mostra o tamanho do copo\n| |/  \n* / dc29644 Mostra que vem com granola\n|/  "
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 0,
+    "saida": "To https://github.com/SEU-USUARIO/cantina-do-time.git\n   dc29644..1317485  copo-com-granola -> copo-com-granola"
+   }
+  ]
+ },
+ "cantina_trazer_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 90db341..922f94a\nFast-forward\n Cantina/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/cantina-do-time\n   90db341..922f94a  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   922f94a Merge pull request #8 from SEU-USUARIO/copo-com-granola\n|\\  \n| *   1317485 Junta a main: tamanho e granola\n| |\\  \n| |/  \n|/|   \n* |   964b629 Merge pull request #7 from SEU-USUARIO/tamanho-do-copo\n|\\ \\  \n| * | 874dc19 Mostra o tamanho do copo\n|/ /  \n| * dc29644 Mostra que vem com granola\n|/  \n*   90db341 Merge pull request #6 from SEU-USUARIO/melhoria-total\n|\\  \n| * 8e96d58 Revisão: constante e nome do total\n| * 3abcd24 Update Cantina/Program.cs"
+   }
+  ]
+ },
+ "cantina_trazer_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 964b629..922f94a\nFast-forward\n Cantina/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/cantina-do-time\n   964b629..922f94a  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   922f94a Merge pull request #8 from SEU-USUARIO/copo-com-granola\n|\\  \n| *   1317485 Junta a main: tamanho e granola\n| |\\  \n| |/  \n|/|   \n* |   964b629 Merge pull request #7 from SEU-USUARIO/tamanho-do-copo\n|\\ \\  \n| * | 874dc19 Mostra o tamanho do copo\n|/ /  \n| * dc29644 Mostra que vem com granola\n|/  \n*   90db341 Merge pull request #6 from SEU-USUARIO/melhoria-total\n|\\  \n| * 8e96d58 Revisão: constante e nome do total\n| * 3abcd24 Update Cantina/Program.cs"
+   }
+  ]
+ },
+ "trio_ramo_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c faixa-observar",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'faixa-observar'"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/MonitorDoTrio/Program.cs b/MonitorDoTrio/Program.cs\nindex a4bdd38..1885099 100644\n--- a/MonitorDoTrio/Program.cs\n+++ b/MonitorDoTrio/Program.cs\n@@ -4,6 +4,7 @@\n using System.Globalization;\n \n const double TemperaturaDeAlerta = 70;   // em °C\n+const double TemperaturaDeObservacao = 66;   // 4 °C antes do alerta\n const int LeiturasDoTurno = 12;   // 3 prensas, 4 horas\n \n string[] linhas = File.ReadAllLines(\"leituras_turno.csv\");   // a linha 0 é o cabeçalho\n@@ -84,6 +85,11 @@ string Classificar(double temperatura)\n         return \"ALERTA\";\n     }\n \n+    if (temperatura >= TemperaturaDeObservacao)\n+    {\n+        return \"OBSERVAR\";\n+    }\n+\n     return \"normal\";\n }\n "
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Avisa antes do alerta\"",
+    "codigo_saida": 0,
+    "saida": "[faixa-observar bfe8126] Avisa antes do alerta\n 1 file changed, 6 insertions(+)"
+   },
+   {
+    "comando": "git push -u origin faixa-observar",
+    "codigo_saida": 0,
+    "saida": "branch 'faixa-observar' set up to track 'origin/faixa-observar'.\nremote: \nremote: Create a pull request for 'faixa-observar' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/faixa-observar        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      faixa-observar -> faixa-observar"
+   }
+  ]
+ },
+ "trio_ramo_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c palavra-ok",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'palavra-ok'"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/MonitorDoTrio/Program.cs b/MonitorDoTrio/Program.cs\nindex a4bdd38..c6f9baf 100644\n--- a/MonitorDoTrio/Program.cs\n+++ b/MonitorDoTrio/Program.cs\n@@ -84,7 +84,7 @@ string Classificar(double temperatura)\n         return \"ALERTA\";\n     }\n \n-    return \"normal\";\n+    return \"OK\";\n }\n \n double TemperaturaDaLinha(string linha)"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Mostra OK no lugar de normal\"",
+    "codigo_saida": 0,
+    "saida": "[palavra-ok d6cf7db] Mostra OK no lugar de normal\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+   },
+   {
+    "comando": "git push -u origin palavra-ok",
+    "codigo_saida": 0,
+    "saida": "branch 'palavra-ok' set up to track 'origin/palavra-ok'.\nremote: \nremote: Create a pull request for 'palavra-ok' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/palavra-ok        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      palavra-ok -> palavra-ok"
+   }
+  ]
+ },
+ "trio_ramo_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch -c tabela-no-readme",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'tabela-no-readme'"
+   },
+   {
+    "comando": "git diff",
+    "codigo_saida": 0,
+    "saida": "diff --git a/README.md b/README.md\nindex 67ccfdd..aec4bc0 100644\n--- a/README.md\n+++ b/README.md\n@@ -11,8 +11,16 @@ O programa lê o arquivo `leituras_turno.csv`, que já está no projeto.\n \n ## Combinados do trio\n \n-- Ninguém grava direto na `main`: cada mudança tem o seu *branch*.\n+- Ninguém grava direto na `main`: cada mudança tem a sua *branch*.\n - Toda mudança passa por um *pull request*.\n - Outra pessoa do trio revisa antes de juntar.\n \n Empresa e dados **fictícios**.\n+\n+## O que cada palavra quer dizer\n+\n+| Palavra | Quando aparece |\n+|---|---|\n+| OK | abaixo de 66 °C |\n+| OBSERVAR | de 66 °C até menos de 70 °C |\n+| ALERTA | de 70 °C para cima |"
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Explica as palavras no README\"",
+    "codigo_saida": 0,
+    "saida": "[tabela-no-readme 7b9a563] Explica as palavras no README\n 1 file changed, 9 insertions(+), 1 deletion(-)"
+   },
+   {
+    "comando": "git push -u origin tabela-no-readme",
+    "codigo_saida": 0,
+    "saida": "branch 'tabela-no-readme' set up to track 'origin/tabela-no-readme'.\nremote: \nremote: Create a pull request for 'tabela-no-readme' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/tabela-no-readme        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      tabela-no-readme -> tabela-no-readme"
+   }
+  ]
+ },
+ "trio_conflito": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 90db341..0b0e316\nFast-forward\n Cantina/Program.cs       |  2 +-\n MonitorDoTrio/Program.cs |  6 ++++++\n README.md                | 10 +++++++++-\n 3 files changed, 16 insertions(+), 2 deletions(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   90db341..0b0e316  main       -> origin/main"
+   },
+   {
+    "comando": "git switch palavra-ok",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/palavra-ok'.\nSwitched to branch 'palavra-ok'"
+   },
+   {
+    "comando": "git merge main",
+    "codigo_saida": 1,
+    "saida": "Auto-merging MonitorDoTrio/Program.cs\nCONFLICT (content): Merge conflict in MonitorDoTrio/Program.cs\nAutomatic merge failed; fix conflicts and then commit the result."
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch palavra-ok\nYour branch is up to date with 'origin/palavra-ok'.\n\nYou have unmerged paths.\n  (fix conflicts and run \"git commit\")\n  (use \"git merge --abort\" to abort the merge)\n\nChanges to be committed:\n\tmodified:   Cantina/Program.cs\n\tmodified:   README.md\n\nUnmerged paths:\n  (use \"git add <file>...\" to mark resolution)\n\tboth modified:   MonitorDoTrio/Program.cs"
+   }
+  ]
+ },
+ "trio_treinar_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 90db341..0b0e316\nFast-forward\n Cantina/Program.cs       |  2 +-\n MonitorDoTrio/Program.cs |  6 ++++++\n README.md                | 10 +++++++++-\n 3 files changed, 16 insertions(+), 2 deletions(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   90db341..0b0e316  main       -> origin/main\n * [new branch]      palavra-ok -> origin/palavra-ok"
+   },
+   {
+    "comando": "git switch palavra-ok",
+    "codigo_saida": 0,
+    "saida": "branch 'palavra-ok' set up to track 'origin/palavra-ok'.\nSwitched to a new branch 'palavra-ok'"
+   },
+   {
+    "comando": "git switch -c resolucao-1",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'resolucao-1'"
+   },
+   {
+    "comando": "git merge main",
+    "codigo_saida": 1,
+    "saida": "Auto-merging MonitorDoTrio/Program.cs\nCONFLICT (content): Merge conflict in MonitorDoTrio/Program.cs\nAutomatic merge failed; fix conflicts and then commit the result."
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Junta a main: OBSERVAR e OK\"",
+    "codigo_saida": 0,
+    "saida": "[resolucao-1 89cf72d] Junta a main: OBSERVAR e OK"
+   },
+   {
+    "comando": "git push -u origin resolucao-1",
+    "codigo_saida": 0,
+    "saida": "branch 'resolucao-1' set up to track 'origin/resolucao-1'.\nremote: \nremote: Create a pull request for 'resolucao-1' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/resolucao-1        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      resolucao-1 -> resolucao-1"
+   }
+  ]
+ },
+ "trio_treinar_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 90db341..0b0e316\nFast-forward\n Cantina/Program.cs       |  2 +-\n MonitorDoTrio/Program.cs |  6 ++++++\n README.md                | 10 +++++++++-\n 3 files changed, 16 insertions(+), 2 deletions(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   90db341..0b0e316  main        -> origin/main\n * [new branch]      palavra-ok  -> origin/palavra-ok\n * [new branch]      resolucao-1 -> origin/resolucao-1"
+   },
+   {
+    "comando": "git switch palavra-ok",
+    "codigo_saida": 0,
+    "saida": "branch 'palavra-ok' set up to track 'origin/palavra-ok'.\nSwitched to a new branch 'palavra-ok'"
+   },
+   {
+    "comando": "git switch -c resolucao-3",
+    "codigo_saida": 0,
+    "saida": "Switched to a new branch 'resolucao-3'"
+   },
+   {
+    "comando": "git merge main",
+    "codigo_saida": 1,
+    "saida": "Auto-merging MonitorDoTrio/Program.cs\nCONFLICT (content): Merge conflict in MonitorDoTrio/Program.cs\nAutomatic merge failed; fix conflicts and then commit the result."
+   },
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git commit -m \"Junta a main: OBSERVAR e OK\"",
+    "codigo_saida": 0,
+    "saida": "[resolucao-3 af9f62b] Junta a main: OBSERVAR e OK"
+   },
+   {
+    "comando": "git push -u origin resolucao-3",
+    "codigo_saida": 0,
+    "saida": "branch 'resolucao-3' set up to track 'origin/resolucao-3'.\nremote: \nremote: Create a pull request for 'resolucao-3' on GitHub by visiting:        \nremote:      https://github.com/SEU-USUARIO/monitor-do-trio/pull/new/resolucao-3        \nremote: \nTo https://github.com/SEU-USUARIO/monitor-do-trio.git\n * [new branch]      resolucao-3 -> resolucao-3"
+   }
+  ]
+ },
+ "trio_resolver": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git add .",
+    "codigo_saida": 0,
+    "saida": ""
+   },
+   {
+    "comando": "git status",
+    "codigo_saida": 0,
+    "saida": "On branch palavra-ok\nYour branch is up to date with 'origin/palavra-ok'.\n\nAll conflicts fixed but you are still merging.\n  (use \"git commit\" to conclude merge)\n\nChanges to be committed:\n\tmodified:   Cantina/Program.cs\n\tmodified:   MonitorDoTrio/Program.cs\n\tmodified:   README.md"
+   },
+   {
+    "comando": "git commit -m \"Junta a main: OBSERVAR e OK\"",
+    "codigo_saida": 0,
+    "saida": "[palavra-ok 6ebb327] Junta a main: OBSERVAR e OK"
+   },
+   {
+    "comando": "git log --oneline --graph -4",
+    "codigo_saida": 0,
+    "saida": "*   6ebb327 Junta a main: OBSERVAR e OK\n|\\  \n| *   0b0e316 Merge pull request #11 from SEU-USUARIO/tabela-no-readme\n| |\\  \n| | * 7b9a563 Explica as palavras no README\n| * |   d100df4 Merge pull request #9 from SEU-USUARIO/faixa-observar\n| |\\ \\  "
+   },
+   {
+    "comando": "git push",
+    "codigo_saida": 0,
+    "saida": "To https://github.com/SEU-USUARIO/monitor-do-trio.git\n   d6cf7db..6ebb327  palavra-ok -> palavra-ok"
+   }
+  ]
+ },
+ "trio_trazer_1": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 0b0e316..186a926\nFast-forward\n MonitorDoTrio/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   0b0e316..186a926  main        -> origin/main\n * [new branch]      resolucao-3 -> origin/resolucao-3"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   186a926 Merge pull request #10 from SEU-USUARIO/palavra-ok\n|\\  \n| *   6ebb327 Junta a main: OBSERVAR e OK\n| |\\  \n| |/  \n|/|   \n* |   0b0e316 Merge pull request #11 from SEU-USUARIO/tabela-no-readme\n|\\ \\  \n| * | 7b9a563 Explica as palavras no README\n* | |   d100df4 Merge pull request #9 from SEU-USUARIO/faixa-observar\n|\\ \\ \\  \n| * | | bfe8126 Avisa antes do alerta\n| |/ /  \n* | |   922f94a Merge pull request #8 from SEU-USUARIO/copo-com-granola\n|\\ \\ \\  \n| * \\ \\   1317485 Junta a main: tamanho e granola\n| |\\ \\ \\  \n| |/ / /  \n|/| | |   "
+   }
+  ]
+ },
+ "trio_trazer_2": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 0b0e316..186a926\nFast-forward\n MonitorDoTrio/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   0b0e316..186a926  main        -> origin/main\n * [new branch]      resolucao-1 -> origin/resolucao-1\n * [new branch]      resolucao-3 -> origin/resolucao-3"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   186a926 Merge pull request #10 from SEU-USUARIO/palavra-ok\n|\\  \n| *   6ebb327 Junta a main: OBSERVAR e OK\n| |\\  \n| |/  \n|/|   \n* |   0b0e316 Merge pull request #11 from SEU-USUARIO/tabela-no-readme\n|\\ \\  \n| * | 7b9a563 Explica as palavras no README\n* | |   d100df4 Merge pull request #9 from SEU-USUARIO/faixa-observar\n|\\ \\ \\  \n| * | | bfe8126 Avisa antes do alerta\n| |/ /  \n* | |   922f94a Merge pull request #8 from SEU-USUARIO/copo-com-granola\n|\\ \\ \\  \n| * \\ \\   1317485 Junta a main: tamanho e granola\n| |\\ \\ \\  \n| |/ / /  \n|/| | |   "
+   }
+  ]
+ },
+ "trio_trazer_3": {
+  "data": "24/12/2026",
+  "passos": [
+   {
+    "comando": "git switch main",
+    "codigo_saida": 0,
+    "saida": "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'"
+   },
+   {
+    "comando": "git pull",
+    "codigo_saida": 0,
+    "saida": "Updating 0b0e316..186a926\nFast-forward\n MonitorDoTrio/Program.cs | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\nFrom https://github.com/SEU-USUARIO/monitor-do-trio\n   0b0e316..186a926  main       -> origin/main"
+   },
+   {
+    "comando": "git log --oneline --graph -8",
+    "codigo_saida": 0,
+    "saida": "*   186a926 Merge pull request #10 from SEU-USUARIO/palavra-ok\n|\\  \n| *   6ebb327 Junta a main: OBSERVAR e OK\n| |\\  \n| |/  \n|/|   \n* |   0b0e316 Merge pull request #11 from SEU-USUARIO/tabela-no-readme\n|\\ \\  \n| * | 7b9a563 Explica as palavras no README\n* | |   d100df4 Merge pull request #9 from SEU-USUARIO/faixa-observar\n|\\ \\ \\  \n| * | | bfe8126 Avisa antes do alerta\n| |/ /  \n* | |   922f94a Merge pull request #8 from SEU-USUARIO/copo-com-granola\n|\\ \\ \\  \n| * \\ \\   1317485 Junta a main: tamanho e granola\n| |\\ \\ \\  \n| |/ / /  \n|/| | |   "
+   }
+  ]
+ }
+}

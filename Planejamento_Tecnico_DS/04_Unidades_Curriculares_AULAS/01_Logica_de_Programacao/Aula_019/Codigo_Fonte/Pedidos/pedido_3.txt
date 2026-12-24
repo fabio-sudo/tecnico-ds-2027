@@ -1,0 +1,21 @@
+PEDIDO 3 - Explica as palavras no README   (quem pediu: a supervisão)
+
+Por que: Quem chega ao turno precisa saber o que cada palavra quer dizer, sem abrir o código.
+Branch: tabela-no-readme
+Mensagem do commit: Explica as palavras no README
+
+Arquivo: README.md, na pasta do repositório. Abra no Bloco de Notas.
+
+No fim do arquivo, embaixo de tudo, cole:
+
+--- copie daqui para baixo ---
+## O que cada palavra quer dizer
+
+| Palavra | Quando aparece |
+|---|---|
+| OK | abaixo de 66 °C |
+| OBSERVAR | de 66 °C até menos de 70 °C |
+| ALERTA | de 70 °C para cima |
+--- até aqui ---
+
+Para conferir: no site, na sua branch, a tabela aparece montada embaixo dos arquivos.
