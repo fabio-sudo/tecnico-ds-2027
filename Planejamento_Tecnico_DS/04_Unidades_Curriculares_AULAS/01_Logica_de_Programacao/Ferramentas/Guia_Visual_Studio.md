@@ -652,6 +652,30 @@ Para saber mais:
 
 ---
 
+## 22. Escrever o README (a partir da Aula 15)
+
+O `README.md` é um arquivo de texto com sinais de Markdown. O Visual Studio abre, colore e mostra como a página vai ficar.
+
+> **Sobre esta seção:** a tela foi capturada em 24/12/2026, com o modelo da Aula 15. O painel que abre depois de clicar em **Versão prévia** não foi capturado e precisa ser conferido no laboratório (PEN-05).
+
+1. Copie o `README.md` da pasta `Modelo_README` para a pasta **de fora** do projeto, a mesma da pasta `.git`.
+2. No Visual Studio, use **Arquivo > Abrir > Arquivo** e escolha o `README.md`. Arrastar o arquivo para o editor também funciona.
+
+<img src="img/vs_25_readme_modelo.png" alt="O modelo do README no editor do Visual Studio, com o botão Versão prévia (1) no alto" width="430">
+
+3. Troque o texto do modelo pelo do seu projeto. Os títulos ficam coloridos.
+4. Clique em **Versão prévia** (1) para ver a página montada ao lado do texto. Clique de novo para fechar.
+5. Salve com **Ctrl + S**.
+
+| Problema | O que fazer |
+|---|---|
+| O título aparece com o `#` na frente | Falta o espaço depois do sinal: `# Placar` |
+| A lista aparece numa linha só | Falta uma linha em branco antes dela |
+| A tela do programa perdeu os espaços | Ela precisa ficar entre as duas linhas com três sinais de crase |
+| O arquivo não aparece no Gerenciador de Soluções | Está certo: ele fica fora do projeto. Abra pelo menu **Arquivo** |
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.
