@@ -38,7 +38,7 @@ O meu trio: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 - **Capacidades desenvolvidas:** LOG-CB14 — Criar repositórios Git locais e remotos para controle de versionamento (PC p. 30).
 - **Requisitos:** pasta `AT01_ArquivoDoTime` copiada para `LOG\Aula17`.
 - **Entregáveis:** as respostas das três partes.
-- **Critérios de avaliação:** formativa, sem nota. O trio explica por que duas mudanças sumiram.
+- **Critérios de avaliação:** formativa, sem nota. O trio explica o que aconteceu com cada mudança.
 - **Evidências esperadas:** o arquivo `oficial` no fim da atividade e as respostas.
 
 #### Parte A — Três mudanças ao mesmo tempo (10 min)
@@ -256,18 +256,18 @@ Dividam os serviços: um para cada pessoa. Num grupo de quatro, duas pessoas div
 2. Escreva com as **suas** palavras. Número, copie como está.
 3. Anote o título, o endereço e a data. Preço e plano mudam.
 
+Onde fica a resposta da pergunta 1:
+
+<img src="../img/onde_procurar.png" alt="O título do trecho em cada página: GitHub Free para contas pessoais; Free, nos preços do Bitbucket; Posso usar o Azure DevOps gratuitamente?" width="620">
+
 O meu serviço: ( ) GitHub ( ) Bitbucket ( ) Azure Repos
 
 | Pergunta | O que a página diz |
 |---|---|
-| **1. Pessoas.** No plano gratuito, quantas pessoas podem trabalhar num repositório privado? Quantos repositórios privados? | <br><br><br>&nbsp; |
+| **1. Pessoas.** No plano gratuito, quantas pessoas podem trabalhar num repositório privado? Quantos repositórios privados? | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br><br><br>&nbsp; |
 | **2. Revisão.** Como a página chama o pedido para juntar uma mudança? O que quem revisa pode fazer? | <br><br><br>&nbsp; |
 | **3. Combina com.** Que outras ferramentas o serviço oferece, ou com quais ele trabalha junto? | <br><br><br>&nbsp; |
 | **Fonte.** Título da página, endereço e data de acesso | <br><br><br>&nbsp; |
-
-Onde fica a resposta da pergunta 1:
-
-<img src="../img/onde_procurar.png" alt="O título do trecho em cada página: GitHub Free para contas pessoais; Free, nos preços do Bitbucket; Posso usar o Azure DevOps gratuitamente?" width="620">
 
 #### Parte B — Ensine o seu serviço (12 min · em trio, no Quadro, partes 4 e 6)
 
@@ -346,7 +346,7 @@ Na página, aperte **Ctrl + F**, digite uma palavra e aperte Enter. A página va
 | Serviço | Pergunta 1: procure | Pergunta 2: procure | Pergunta 3: procure |
 |---|---|---|---|
 | **GitHub** | `Free para contas pessoais` | `discuta` | `Acompanhe seu trabalho` |
-| **Bitbucket** | `até 5` | `Pull request reviewers` | `Jira` |
+| **Bitbucket** | `Gratuito para sempre` | `Pull request reviewers` | `Jira` |
 | **Azure Repos** | `gratuitamente` | `votar` | `Serviços principais` |
 
 #### As frases

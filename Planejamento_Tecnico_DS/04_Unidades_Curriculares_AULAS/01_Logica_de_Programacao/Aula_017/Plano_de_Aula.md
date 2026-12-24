@@ -276,11 +276,11 @@ A demonstração, com as respostas reais. No `computador_1`, depois de mudar o h
 ```text
 > git add .
 > git commit -m "Horário: 10h"
-[main 6f1d3b6] Horário: 10h
+[main b5660a5] Horário: 10h
  1 file changed, 1 insertion(+), 1 deletion(-)
 > git push
 To C:\LOG\Demonstracao17\nuvem.git
-   522a347..6f1d3b6  main -> main
+   d07adbb..b5660a5  main -> main
 ```
 
 No `computador_2`, depois de mudar o local para o ginásio municipal:
@@ -288,7 +288,7 @@ No `computador_2`, depois de mudar o local para o ginásio municipal:
 ```text
 > git add .
 > git commit -m "Local: ginásio municipal"
-[main 9cee26e] Local: ginásio municipal
+[main 503e646] Local: ginásio municipal
  1 file changed, 1 insertion(+), 1 deletion(-)
 > git push
 To C:\LOG\Demonstracao17\nuvem.git

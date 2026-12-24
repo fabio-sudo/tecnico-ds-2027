@@ -253,9 +253,7 @@ O que aparece em cada página, para a pergunta 1 (a resposta está coberta):
 
 <img src="../img/onde_procurar.png" alt="O título do trecho em cada página, com a resposta coberta" width="560">
 
-As cartas do cenário:
-
-<img src="../Atividades/img/cartas_cenarios.png" alt="As três cartas do cenário: a equipe vai crescer, as tarefas já estão no Jira e a revisão é obrigatória" width="520">
+<div style="break-inside: avoid">As cartas do cenário:<br><img src="../Atividades/img/cartas_cenarios.png" alt="As três cartas do cenário: a equipe vai crescer, as tarefas já estão no Jira e a revisão é obrigatória" width="520"></div>
 
 **Aviso de cookies.** O site da Atlassian mostra um. Oriente a escolher **Rejeitar todos**. Se pedir para criar conta, é a página errada: volte ao endereço da lista.
 

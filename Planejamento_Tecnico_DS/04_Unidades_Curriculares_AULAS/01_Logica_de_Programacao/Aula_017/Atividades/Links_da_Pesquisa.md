@@ -16,6 +16,8 @@
 | | 2. Revisão | Sobre solicitações de pull e permissões | <https://learn.microsoft.com/pt-br/azure/devops/repos/git/about-pull-requests?view=azure-devops> | O começo da página |
 | | 3. Combina com | O que é o Azure DevOps? | <https://learn.microsoft.com/pt-br/azure/devops/user-guide/what-is-azure-devops?view=azure-devops> | "Serviços principais" |
 
+<div style="break-before: page"></div>
+
 **Para o critério do grupo na carta 3** (o site pode impedir uma mudança sem aprovação?):
 
 | Serviço | Página | Endereço | Onde olhar |

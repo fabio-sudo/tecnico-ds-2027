@@ -27,6 +27,8 @@ Na quinta, a área de TI encontrou uma cópia do computador da linha, feita na n
 
 Foi sorte. A cópia fazia parte de um teste e seria apagada no dia seguinte.
 
+<div style="break-before: page"></div>
+
 ## 4. O que a empresa fez
 
 A empresa tomou três medidas:
