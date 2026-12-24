@@ -1345,8 +1345,16 @@ PRODUCAO_AULAS = {
                          '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
     },
     20: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (exemplo de '
+                        'parecer do time com dois problemas plantados, parecer nas branches da Aula 19 com um arquivo '
+                        'por pessoa, LOG-SA4-CR03 com quatro itens do trio e um individual, qualidade da recomendação '
+                        'fora do critério, painel temático sem critério de oratória, acordo assinado no pull request, '
+                        'plantão com até dois critérios por aluno e plano de estudos, Folha do Aluno individual, '
+                        'desafio complementar com uma fase por situação de aprendizagem, rubrica do LOG-SA4-CR05, '
+                        'revisão do parecer fora do CR04, níveis 1 e 2 na recuperação).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Onde o time treina? Ler um parecer e achar os dois problemas', ['LOG-CB09']),
             (2, 'Atividade prática guiada', 'AT02 — A minha segunda parte do parecer', ['LOG-CB09', 'LOG-CB14']),

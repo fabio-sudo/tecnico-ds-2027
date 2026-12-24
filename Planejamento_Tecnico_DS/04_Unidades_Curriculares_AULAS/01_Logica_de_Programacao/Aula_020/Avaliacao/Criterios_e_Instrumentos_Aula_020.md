@@ -1,6 +1,6 @@
 # Aula 20 — Critérios e instrumentos de avaliação
 
-**LOG-A020 · LOG-SA4 (aula 4 de 4) · Fechamento da UC · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A020 · LOG-SA4 (aula 4 de 4) · Fechamento da UC · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -56,7 +56,7 @@ Fundamentos:
 - "O que a revisão mudou na sua parte?"
 - "O que faria vocês mudarem de ideia?"
 
-**Casos de dúvida** (propostas desta v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 24/12/2026):
 
 - **O dado mudou desde a Aula 17:** vale o de hoje, com a data de hoje. É por isso que a data existe.
 - **O dado está errado, mas a fonte está certa:** D3 e D4 "sim". Peça que abram a fonte e corrijam. A correção é parte da aula.

@@ -635,6 +635,12 @@ HISTORICO = [
      'Acesso ao GitHub no laboratório: PEN-05; conversão em menção ou nota: PEN-04',
      'Produção em sequência autorizada pelo docente em 23/12/2026. A aula ainda não foi vista pelo docente e por isso não está '
      'como Aprovada', 'Equipe (Claude)', 'v2.27'],
+    ['ALT-0063', date(2026, 12, 24), 'Aula 20 de LOG (LOG-A020) v0.1',
+     'Status de produção: Aprovado. Com ela, as 20 aulas de Lógica de Programação (75 h) estão aprovadas. A verificação com o '
+     'Plano de Curso foi atualizada',
+     'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo aula-020 foi juntado ao main, com a tag LOG-A020, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.28'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

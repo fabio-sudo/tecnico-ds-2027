@@ -89,7 +89,7 @@ def relatorio():
          'prometia esse campo em cada plano.',
          '2. **Educação para o Trabalho (p. 28).** Os seis temas já aparecem nas aulas, com **Cidadania e Ética** desde a Aula 13; '
          'nas Aulas 1 a 9, falta o registro no plano de aula.', '',
-         'Os planos das Aulas 10 a 19 já trazem os dois campos.', '',
+         'Os planos das Aulas 10 a 20 já trazem os dois campos.', '',
          'As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.', '',
          '> Esta verificação compara documentos. Ela não mede se a turma aprendeu, nem substitui o parecer da coordenação.', '',
          '## 1. Carga horária', '',
@@ -107,8 +107,8 @@ def relatorio():
         sit = 'A produzir' if not ativ[c] else 'Pronta' if not prox else 'Pronta; continua'
         L.append(f'| {c} | {CAP[c]["texto"]} | p. {CAP[c]["pagina"]} | {aulas(ativ[c])} | {aulas(prox)} | '
                  f'{", ".join(crit[c])} | {sit} |')
-    L += ['', '**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" está nas Aulas 15 a 19 e '
-          'continua na Aula 20.', '',
+    L += ['', '**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" está nas Aulas 15 '
+          'a 20.', '',
           '## 3. Conhecimentos', '',
           'A coluna "Como aparece" vem dos planos de aula aprovados.', '',
           '| Item | Texto oficial | PC | Aulas | Como aparece | Situação |', '|---|---|---|---|---|---|']
@@ -129,7 +129,7 @@ def relatorio():
           'critério | Atendida |',
           '| Dizer claramente o que será avaliado | p. 27 | Critérios escritos; nas provas das Aulas 4, 8 e 16, mostrados antes de '
           'começar | Atendida |',
-          '| Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4, 8 e 16 e fechamento com autoavaliação nas demais | '
+          '| Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4, 8, 16 e 20 e fechamento com autoavaliação nas demais | '
           'Atendida |',
           '| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das aulas, individual ou coletiva, e correção no fechamento | '
           'Atendida |',
@@ -140,9 +140,10 @@ def relatorio():
           '| Educação para o Trabalho | p. 28 | Os seis temas aparecem, com registro desde a Aula 10; falta o registro das Aulas 1 a 9 | '
           '**Ajustar** |',
           '| Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |',
-          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As dezenove aulas usam o laboratório; coworking e '
+          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As vinte aulas usam o laboratório; coworking e '
           'biblioteca ainda não foram usados | Em parte |',
-          '| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação está planejada; a conversão em nota '
+          '| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação das quatro situações tem material e tempo na '
+          'Aula 20; a conversão em nota '
           'espera o documento | Depende da escola (PEN-04) |', '',
           '## 5. O que precisa de ajuste', '',
           '### 5.1 Acessibilidade', '',
@@ -171,26 +172,31 @@ def relatorio():
           '| Receber críticas por escrito ao próprio código | 18 | Ansiedade | Combinar antes quem revisa; ler os comentários '
           'primeiro com o docente |',
           '| Conflito no Git, com marcas parecidas e muitos passos | 19 | Ansiedade, dislexia ou memória de trabalho | Avisar '
-          'antes que o conflito é o objetivo; marcar as três marcas com caneta colorida; usar a AT07 |', '',
+          'antes que o conflito é o objetivo; marcar as três marcas com caneta colorida; usar a AT07 |',
+          '| Escrever o parecer e falar no painel | 20 | Dificuldade com a escrita, dislexia ou ansiedade | Frases começadas '
+          '(AT07); ditar para um colega; ler o roteiro ou entregar o cartão no lugar da fala |',
+          '| Folha do Aluno e plantão de recuperação | 20 | Vergonha diante da turma; mobilidade reduzida | Entregar a folha '
+          'virada, em mão, e conversar em particular; o docente vai até o aluno |', '',
           'As adequações de grande porte, como intérprete de Libras, leitor de tela e mobiliário, dependem da escola.', '',
           '### 5.2 Educação para o Trabalho', '',
           '| Tema (PC p. 28) | Onde já aparece | Situação |', '|---|---|---|',
           '| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5); o relatório do turno (Aula 14); '
           'o README (Aula 15); a apresentação do produto (Aula 16); a leitura de '
           'páginas técnicas (Aula 17); o título e a descrição do pull request (Aula 18); o rascunho do '
-          'parecer, com fatos (Aula 19) | Aparece |',
-          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas dezenove aulas; dizer o fato sem acusar o '
+          'parecer, com fatos (Aula 19); o parecer completo e o painel (Aula 20) | Aparece |',
+          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas vinte aulas; dizer o fato sem acusar o '
           'colega (Aula 17); dar e receber revisão (Aula 18); conversar sobre um conflito '
-          'sem procurar culpado (Aula 19) | Aparece |',
+          'sem procurar culpado (Aula 19); o acordo de trabalho da equipe (Aula 20) | Aparece |',
           '| Cidadania e Ética | Não mudar o registro para esconder um alerta (Aula 13); não esconder que um dado faltou (Aula 14); o que '
           'não pode ir para a nuvem e o crédito a quem fez (Aula 15); citar a fonte (Aula 17); '
           'criticar o código com respeito, sem criticar a pessoa (Aula 18); não apagar o trabalho do '
-          'colega sem avisar (Aula 19) | Aparece |',
+          'colega sem avisar (Aula 19); não inventar o dado que falta e dizer o que se perde (Aula 20) | Aparece |',
           '| Saúde e Segurança do Trabalho | Ordem dos passos no setup da prensa (Aula 1); intertravamento com E e OU (Aula 6); '
           'alerta da prensa P-07 (Aulas 5 a 8) | Aparece |',
           '| Planejamento e Organização do Trabalho | Quadro de tarefas do projeto (Aula 9); autogestão (Aulas 1 a 4) | '
           'Aparece |',
-          '| Raciocínio Lógico e Análise de Dados | Todas as aulas; indicadores do turno (Aula 4); da tabela para a decisão (Aula 16) | Aparece |', '',
+          '| Raciocínio Lógico e Análise de Dados | Todas as aulas; indicadores do turno (Aula 4); da tabela para a decisão (Aula 16); do dado à '
+          'recomendação (Aula 20) | Aparece |', '',
           '**Cidadania e Ética** foi proposta em 23/12/2026 para aulas que já tratam do assunto, sem mudar a carga horária:',
           '', '- **Aula 13**, leitura do arquivo do coletor: que dados de pessoas não devem ir para um arquivo. **Feita.**',
           '- **Aula 15**, publicação no GitHub: o que não pode ficar público e como dar crédito ao código de outra pessoa. '
@@ -198,8 +204,8 @@ def relatorio():
           '- **Aula 18**, revisão de código: criticar o código com respeito, sem criticar a pessoa. **Feita.**', '',
           '### 5.3 Como corrigir', '',
           '| Onde | O que fazer | Precisa de aprovação? |', '|---|---|---|',
-          '| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a '
-          'aprovação de cada aula (as Aulas 10 a 19 já têm) |',
+          '| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | **Feito**, '
+          'junto com a aprovação de cada aula |',
           '| Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do '
           'docente responsável** |', '',
           '### 5.4 Observação', '',
@@ -228,7 +234,7 @@ def relatorio():
           '- O texto oficial das p. 22 a 31 e 69 e 70 foi relido e comparado com o plano de ensino e com os planos de aula.',
           '- O programa `_fontes/verificar_log.py` confere que nenhum conhecimento e nenhuma capacidade ficam sem aula, sem '
           'critério, ou previstos numa aula aprovada sem aparecer no plano dela.',
-          '- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 19.']
+          '- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 20.']
     return '\n'.join(L) + '\n'
 
 
