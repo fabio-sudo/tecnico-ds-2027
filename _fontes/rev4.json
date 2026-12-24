@@ -1,0 +1,3 @@
+{"event":"COMMENT","body":"Conferi no arquivo: a maior é mesmo 74,5, da P-07. Deixei duas sugestões.",
+"comments":[{"path":"MonitorDoTrio/Program.cs","side":"RIGHT","line":48,"body":"`m` e `p` não dizem o que guardam. Que tal `maior` e `prensa`?"},
+{"path":"MonitorDoTrio/Program.cs","side":"RIGHT","line":51,"body":"O MostrarResumo agora conta os alertas e também procura a maior: são duas tarefas. Que tal um método `MostrarMaior()` só para isto?"}]}

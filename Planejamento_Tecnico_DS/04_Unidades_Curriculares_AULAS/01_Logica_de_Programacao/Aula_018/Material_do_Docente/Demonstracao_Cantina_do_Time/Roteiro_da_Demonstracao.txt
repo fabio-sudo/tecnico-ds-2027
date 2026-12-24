@@ -1,0 +1,34 @@
+A MUDANÇA DA DEMONSTRAÇÃO
+
+Branch: melhoria-total
+Mensagem do commit: Mostra o total do pedido
+
+1) Antes do pull request: cole no fim do Program.cs
+
+double t = 8.40 * copos;
+Console.WriteLine($"Total: {t:F2}");
+
+2) O texto do pull request
+
+Título: Mostra o total do pedido
+
+**O que mudou**
+A tela mostra o total do pedido de açaí.
+
+**Por que**
+Quem está no caixa não precisa fazer a conta.
+
+**Como testei**
+Executei com 3 copos: apareceu "Total: 25,20".
+
+3) A revisão (na E6)
+
+Na linha do 8.40:
+O `8.40` está solto na conta. É o preço do açaí: quando mudar, alguém vai esquecer de trocar aqui. Que tal `const double PrecoDoAcai = 8.40;` no começo do arquivo?
+
+Comentário geral:
+Executei com 3 copos, e a conta está certa. Deixei uma sugestão sobre o preço e outra sobre a tela.
+
+4) A resposta de quem escreveu, depois de corrigir e enviar
+
+Concordo. Criei a constante `PrecoDoAcai` e já enviei.

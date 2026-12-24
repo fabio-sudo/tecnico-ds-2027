@@ -1,0 +1,17 @@
+MELHORIA 2 - Mostra quanto falta para o alerta
+
+Para que serve: A manutenção quer ver, antes do alerta, quem está chegando perto.
+Branch: melhoria-leituras
+Mensagem do commit: Mostra quanto falta para o alerta
+
+Onde colar: no método MostrarLeituras, acima de Console.WriteLine(texto);
+
+--- copie daqui para baixo ---
+        if (temperatura < 70)
+        {
+            double d = 70 - temperatura;
+            texto = texto + $" (faltam {d:F1} °C)";
+        }
+--- até aqui ---
+
+Este rascunho funciona. Envie do jeito que está: a revisão existe para achar o que dá para melhorar.
