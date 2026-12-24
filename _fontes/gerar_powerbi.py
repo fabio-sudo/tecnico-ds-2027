@@ -537,6 +537,14 @@ HISTORICO = [
      'Produção em sequência autorizada pelo docente em 23/12/2026 ("pode continuar sem precisar da minha aprovação"), no '
      'mesmo formato das aulas aprovadas. A aula ainda não foi vista pelo docente e por isso não está como Aprovada',
      'Equipe (Claude)', 'v2.14'],
+    ['ALT-0050', date(2026, 12, 24), 'Aula 13 de LOG (LOG-A013) v0.1',
+     'Aula completa para validação, início da Etapa 3 da SA3: plano, material teórico, 58 slides, atividades AT01 a AT07, '
+     'cartelas do bingo do CSV, código testado com os arquivos do coletor, critérios formativos (V1 a V6), gabarito e guia do '
+     'docente. Seções novas no Guia do Visual Studio (18 e 19), só com acréscimo. A linha com defeito, o relatório e os '
+     'métodos ficam para a Aula 14, com o critério LOG-SA3-CR03',
+     'Produção em sequência autorizada pelo docente em 23/12/2026 ("pode continuar sem precisar da minha aprovação"), no '
+     'mesmo formato das aulas aprovadas. A aula ainda não foi vista pelo docente e por isso não está como Aprovada',
+     'Equipe (Claude)', 'v2.15'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

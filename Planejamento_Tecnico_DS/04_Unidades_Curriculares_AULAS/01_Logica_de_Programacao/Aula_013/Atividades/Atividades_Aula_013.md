@@ -230,7 +230,7 @@ int[,] pontos = new int[jogadores, fases];   // vazia: os valores vêm do arquiv
 
 ## AT04 — O ponto, o arquivo que falta e o pacote
 
-- **Contextualização:** o cronômetro da pista grava os tempos dos 100 metros rasos num arquivo. O programa mostra que a Nina correu em 134 segundos. Alguma coisa está errada.
+- **Contextualização:** o cronômetro da pista grava os tempos dos 100 metros rasos num arquivo. O programa mostra os tempos e a média, mas alguma coisa está errada.
 - **Objetivo:** converter um número com ponto, avisar quando o arquivo falta e saber o que é uma dependência.
 - **Tempo estimado:** 35 min, junto com o docente (Parte A 5, Parte B 6, Parte C 5, Parte D 9, Parte E 10).
 - **Recursos:** Visual Studio; projeto `AT04_TemposDaCorrida`; Material Teórico, seções 7, 9 e 12; Guia do Visual Studio, seções 18 e 19.
@@ -290,12 +290,12 @@ O docente usa num programa uma peça feita por outra pessoa. Preencha enquanto a
 
 | Pergunta | Resposta |
 |---|---|
-| Nome do pacote | |
-| Para que serve | |
-| Quem fez | |
-| Versão | |
-| Licença | |
-| Em qual arquivo do projeto ele fica registrado? | |
+| Nome do pacote | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Para que serve | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Quem fez | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Versão | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Licença | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Em qual arquivo do projeto ele fica registrado? | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
 
 Se a mesma tarefa puder ser feita com três linhas suas, vale a pena depender de um pacote? Por quê? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

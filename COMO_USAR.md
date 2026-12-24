@@ -53,6 +53,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 12 | Aula 10 v0.1 — Laço for, contadores e acumuladores — Etapa 1 | `LOG-A010` | Aprovada em 23/12/2026 |
 | 13 | Aula 11 v0.1 — Vetores: as leituras do turno | `LOG-A011` | Aprovada em 23/12/2026 |
 | 14 | Aula 12 v0.1 — Matrizes: máquinas × horas — Etapa 2 | ramo `aula-012` | Aguardando validação |
+| 15 | Aula 13 v0.1 — Lendo o arquivo do coletor (CSV) e gerenciando dependências | ramo `aula-013` | Aguardando validação |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

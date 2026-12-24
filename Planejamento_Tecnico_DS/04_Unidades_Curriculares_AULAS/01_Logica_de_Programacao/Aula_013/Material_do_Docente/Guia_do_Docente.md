@@ -7,7 +7,8 @@
 > - roteiro com tempos: `../Plano_de_Aula.md`;
 > - respostas: `Gabaritos/Gabarito_Aula_013.md`;
 > - lista V1 a V6, portfólio e registro: `../Avaliacao/Criterios_e_Instrumentos_Aula_013.md`;
-> - guias das ferramentas: Visual Studio, seções 10, 16, 18 e 19; Git, seção 20.
+> - guias das ferramentas: Visual Studio, seções 10, 16, 18 e 19; Git, seção 20;
+> - referências: `../Referencias.md`.
 >
 > Os números de slide são os de `../Apresentacao.pptx` (58 slides).
 >
@@ -381,9 +382,3 @@ Os códigos e os números de linhas mudam em cada computador. O `.csproj` entra 
 - Anote as observações da autonomia. Sem nível.
 - Anote os tempos reais do passo 2 da AT03 e das partes C e D da AT05: são os que mais podem variar.
 - Anote se o NuGet funcionou no laboratório.
-
----
-
-## 6. Referências
-
-`../Referencias.md`.

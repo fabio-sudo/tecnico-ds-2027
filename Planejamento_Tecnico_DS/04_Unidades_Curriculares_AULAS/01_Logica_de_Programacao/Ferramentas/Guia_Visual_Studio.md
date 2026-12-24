@@ -507,7 +507,7 @@ Para saber mais:
 
 Um **pacote** é uma peça de programa feita por outra pessoa. O **NuGet** é o serviço que guarda e entrega os pacotes do .NET. O exemplo desta seção é o `Newtonsoft.Json`, que transforma dados em texto JSON.
 
-> **Sobre esta seção:** a tela do `.csproj` foi capturada em 24/12/2026. O jeito 2 foi testado no computador da captura, com e sem internet. O jeito 1 segue a documentação da Microsoft; a janela do NuGet ainda precisa ser conferida no laboratório (PEN-05).
+> **Sobre esta seção:** a tela do `.csproj` foi capturada em 24/12/2026. O jeito 2 foi testado com o pacote já guardado no computador e a partir de uma pasta. Baixar da internet e a janela do NuGet (jeito 1, que segue a documentação da Microsoft) ainda precisam ser conferidos no laboratório (PEN-05).
 
 ### Antes de instalar: quatro perguntas
 

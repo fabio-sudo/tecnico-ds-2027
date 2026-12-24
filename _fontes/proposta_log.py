@@ -961,6 +961,53 @@ PRODUCAO_AULAS = {
                          'acompanham o material do aluno. A folha `Folha_BatalhaNaval_AT02.pdf` é impressa, uma por '
                          'dupla. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
+    13: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — A mochila do jogo: linhas, campos e conversão (papel)', ['LOG-CB12']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: bingo do CSV, em dupla (cartelas impressas)', ['LOG-CB12']),
+            (3, 'Atividade prática guiada', 'AT03 — O placar que vem do arquivo: ler, cortar, converter e guardar na matriz '
+             '(Visual Studio)', ['LOG-CB12', 'LOG-CB09', 'LOG-CB13']),
+            (4, 'Atividade prática guiada', 'AT04 — O ponto, o arquivo que falta e o pacote (Visual Studio)',
+             ['LOG-CB12', 'LOG-CB13']),
+            (5, 'Desafio profissional', 'AT05 — O Monitor de Turno lê o arquivo do coletor, com quatro testes e commit',
+             ['LOG-CB12', 'LOG-CB09', 'LOG-CB13']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O placar em JSON, com um pacote do NuGet', ['LOG-CB13']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB12', 'LOG-CB09', 'LOG-CB13']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o arquivo CSV por dentro, ler as linhas, cortar os '
+                      'campos, converter o número com ponto, perguntar se o arquivo existe e o que é uma dependência. Seções '
+                      'novas no Guia do Visual Studio (18 e 19), com telas reais e um desenho identificado',
+            'MAT-03': '58 slides em sequência didática (abertura de cada atividade; as 16 chamadas do bingo aparecem uma por '
+                      'clique), com notas; as respostas das atividades e o código pronto da AT05 ficam só nas anotações e no '
+                      'gabarito; Apresentacao.pdf para os alunos; gerado por _fontes/slides_log_a013.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; as 16 cartelas do jogo da AT02 '
+                      '(Cartelas_Bingo_AT02.pdf) e 1 fluxograma pronto do draw.io em Atividades/drawio',
+            'MAT-05': '8 projetos para o aluno (6 exemplos resolvidos e os pontos de partida da AT03 e da AT04) e a pasta '
+                      'Arquivos_CSV, com o placar e os turnos A e B (dados fictícios); 56 programas testados com o .NET 10 em '
+                      '23 e 24/12/2026: 47 compilam, 15 deles param de propósito com exceção em algum teste, e 9 não compilam '
+                      'de propósito (CS0029, CS0103, CS0117, CS0246, CS1009 e CS1529); gerados por _fontes/codigo_a013.py',
+            'MAT-06': 'Critérios formativos (lista V1 a V6 com casos de dúvida, observação da autonomia sem nível, registro '
+                      'vazio); o critério LOG-SA3-CR03 é conferido na Aula 14, com a entrega da Etapa 3',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03, da AT04, da AT05 e da '
+                      'AT06, 1 fluxograma no draw.io e as versões com erro testadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com os projetos Demonstracao_Elenco e '
+                      'Demonstracao_Pacote para escrever ao vivo, o PontoDePartida_Etapa2 para quem não terminou a Etapa 2, o '
+                      'plano B do pacote sem internet, perguntas para ajudar sem dar a resposta e a tabela de problemas comuns. '
+                      'A janela do NuGet e a janela Propriedades não foram capturadas: conferir no laboratório (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs de `Material_Teorico` e `Atividades/`, as pastas '
+                         '`Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), '
+                         '`Referencias.md` e o Guia do Visual Studio atualizado da pasta `Ferramentas`. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                         'acompanham o material do aluno. As cartelas `Cartelas_Bingo_AT02.pdf` são impressas, uma por '
+                         'dupla. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
+    },
 }
 
 
