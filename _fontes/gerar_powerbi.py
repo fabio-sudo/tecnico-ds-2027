@@ -597,6 +597,15 @@ HISTORICO = [
      'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo aula-017 foi juntado ao main, com a tag LOG-A017, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.22'],
+    ['ALT-0058', date(2026, 12, 24), 'Aula 18 de LOG (LOG-A018) v0.1',
+     'Aula completa para validação, segunda da SA4 (branches e pull requests com revisão de código): plano, material teórico, 48 '
+     'slides, atividades AT01 a AT07, cartas, Lista do Revisor, Folha do Pull Request, programas, critérios, gabarito, '
+     'demonstração da cantina do time, melhoria extra para grupos de quatro e guia do docente. Onze seções novas no Guia do Git '
+     '(30 a 40), usado também pelas aulas já aprovadas: só acréscimo de texto, nenhuma seção anterior mudou. No PDF desse guia, '
+     'as telas altas que saíam esticadas voltaram à proporção certa. Não testados: aprovar com uma segunda conta e aceitar o '
+     'convite. Acesso ao GitHub no laboratório: PEN-05; contas dos alunos: PEN-10',
+     'Produção em sequência autorizada pelo docente em 23/12/2026; testes no repositório privado de teste autorizados em '
+     '24/12/2026. A aula ainda não foi vista pelo docente e por isso não está como Aprovada', 'Equipe (Claude)', 'v2.23'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

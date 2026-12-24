@@ -199,6 +199,27 @@ MEDIA = """void MostrarMedia()
 }
 
 """
+# Só para um grupo de quatro pessoas (o docente entrega). Fica longe das outras três: a chamada em cima de MostrarLeituras e o método no fim
+_CHA = 'MostrarTitulo();\nMostrarLeituras();\n'
+_FIM = '    return Convert.ToDouble(campos[2], CultureInfo.InvariantCulture);\n}\n'
+R4 = """
+void MostrarMedia()
+{
+    double s = 0;
+
+    for (int i = 1; i < linhas.Length; i++)
+    {
+        s = s + TemperaturaDaLinha(linhas[i]);
+    }
+
+    Console.WriteLine($"Média do turno: {s / 12:F1} °C");
+}
+"""
+R4_OK = troca(R4, ('double s = 0;', 'double soma = 0;   // acumulador\n    int leituras = linhas.Length - 1;   // sem a linha do cabeçalho'),
+              ('s = s + Temp', 'soma = soma + Temp'), ('{s / 12:F1}', '{soma / leituras:F1}'))
+RASCUNHO_4 = [(_CHA, 'MostrarTitulo();\nMostrarMedia();\nMostrarLeituras();\n'), (_FIM, _FIM + R4)]
+REVISADA_4 = [RASCUNHO_4[0], (_FIM, _FIM + R4_OK)]
+RAMO_4, MSG_4, MSG_REV_4 = 'melhoria-media', 'Mostra a média do turno', 'Revisão: nome e quantidade na média'
 QUARTA = troca(FINAL, ('MostrarMaior();\n\n', 'MostrarMaior();\nMostrarMedia();\n\n'), ('string Classificar(', MEDIA + 'string Classificar('))
 
 # ---------------------------------------------------------------- AT04 — os dois códigos do treino de revisor
@@ -288,7 +309,10 @@ VARIANTES = {
     # Por que o 70 solto importa: o limite muda na constante, e o rascunho 2 continua contando até 70
     'Limite_65_no_rascunho_2': (troca(versao(RASCUNHO[2]), ('Alerta = 70;', 'Alerta = 65;')), {ARQ: CSV}),
     'Limite_65_na_revisada_2': (troca(versao(REVISADA[2]), ('Alerta = 70;', 'Alerta = 65;')), {ARQ: CSV}),
-    'Uma_leitura_a_menos': (versao(REVISADA[1]), {ARQ: _SEM_ULTIMA})}
+    'Uma_leitura_a_menos': (versao(REVISADA[1]), {ARQ: _SEM_ULTIMA}),
+    # Por que o 12 solto importa na média: com 11 leituras, o rascunho divide pelo número errado
+    'Quatro_rascunho': (versao(RASCUNHO_4), {ARQ: CSV}), 'Quatro_rascunho_11': (versao(RASCUNHO_4), {ARQ: _SEM_ULTIMA}),
+    'Quatro_revisada_11': (versao(REVISADA_4), {ARQ: _SEM_ULTIMA}), 'Quatro_juntas': (versao(*REVISADA.values(), REVISADA_4), {ARQ: CSV})}
 
 README = """# Monitor do Trio
 
@@ -327,10 +351,34 @@ def texto_melhoria(n):
             'Este rascunho funciona. Envie do jeito que está: a revisão existe para achar o que dá para melhorar.\n')
 
 
+TEXTO_4 = f"""MELHORIA 4 - {MSG_4}   (só para grupo de quatro pessoas)
+
+Para que serve: A supervisão compara um turno com o outro pela média.
+Branch: {RAMO_4}
+Mensagem do commit: {MSG_4}
+
+São dois lugares.
+
+1) No começo do arquivo, em cima da linha MostrarLeituras(); escreva:
+MostrarMedia();
+
+2) No fim do arquivo, embaixo de tudo, cole:
+
+--- copie daqui para baixo ---
+{R4.strip(chr(10))}
+--- até aqui ---
+
+Na tela deve aparecer, embaixo do título: Média do turno: 67,6 °C
+
+Este rascunho funciona. Envie do jeito que está: a revisão existe para achar o que dá para melhorar.
+"""
+
+
 def soltos():
     d = {ALUNO / 'AT01_JogadaDeTreino' / 'plano_de_jogo.txt': PLANO, ALUNO / 'Monitor_do_Trio' / 'README.md': README, ALUNO / 'modelo_pull_request.txt': MODELO_PR,
          ALUNO / 'Monitor_do_Trio' / f'{SOL}.slnx': f'<Solution>\n  <Project Path="{SOL}/{SOL}.csproj" />\n</Solution>\n'}
     d[DEMO / 'Roteiro_da_Demonstracao.txt'] = MUDANCA_DEMO
+    d[DOC / 'Grupo_de_Quatro' / 'melhoria_4.txt'] = TEXTO_4
     d.update({ALUNO / 'Melhorias' / f'melhoria_{n}.txt': texto_melhoria(n) for n in RAMOS})
     return d
 
@@ -432,22 +480,24 @@ def _repositorio(pasta):
     return r
 
 
-def todas_as_ordens():
-    """As três melhorias juntam sem conflito em qualquer ordem, com o rascunho e com a versão revisada."""
-    p = BUILD / 'ordens' / REPO
+def todas_as_ordens(quatro=False):
+    """As melhorias (três, ou quatro) juntam sem conflito em qualquer ordem, com o rascunho e com a versão revisada."""
+    p = BUILD / ('ordens4' if quatro else 'ordens') / REPO
     r = _repositorio(p)
-    for n, ramo in RAMOS.items():
+    ras, rev = {**RASCUNHO, 4: RASCUNHO_4}, {**REVISADA, 4: REVISADA_4}
+    ramos = {**RAMOS, **({4: RAMO_4} if quatro else {})}
+    for n, ramo in ramos.items():
         r.git('switch', '-c', ramo, 'main')
-        _gravar(p, versao(RASCUNHO[n]))
-        r.git('commit', '-am', MSG[n])
+        _gravar(p, versao(ras[n]))
+        r.git('commit', '-am', {**MSG, 4: MSG_4}[n])
         r.git('tag', f'rascunho-{n}')
-        _gravar(p, versao(REVISADA[n]))
-        r.git('commit', '-am', MSG_REV[n])
+        _gravar(p, versao(rev[n]))
+        r.git('commit', '-am', {**MSG_REV, 4: MSG_REV_4}[n])
     def lido():
         return (p / SOL / 'Program.cs').read_text(encoding='utf-8-sig')
     juntas = 0
-    for final, nome in ((FINAL, lambda n: RAMOS[n]), (RASCUNHOS_JUNTOS, lambda n: f'rascunho-{n}')):
-        for ordem in itertools.permutations(RAMOS):
+    for final, nome in ((versao(*[rev[n] for n in ramos]), lambda n: ramos[n]), (versao(*[ras[n] for n in ramos]), lambda n: f'rascunho-{n}')):
+        for ordem in itertools.permutations(ramos):
             r.git('switch', '--detach', 'main')
             for n in ordem:
                 r.git('merge', '--no-ff', '-m', f'junta {n}', nome(n))
@@ -537,7 +587,7 @@ def testar():
     dados = {'git_versao': c5.git(BUILD, '--version'), 'data': time.strftime('%d/%m/%Y'), 'programas': {},
              'dotnet_versao': subprocess.run(['dotnet', '--version'], capture_output=True, text=True).stdout.strip()}
     with ThreadPoolExecutor(8) as ex:
-        provas = {k: ex.submit(f) for k, f in (('at01', jogada_de_treino), ('ordens', todas_as_ordens), ('um_computador', um_computador), ('dois_computadores', dois_computadores))}
+        provas = {k: ex.submit(f) for k, f in (('at01', jogada_de_treino), ('ordens', todas_as_ordens), ('ordens_4', lambda: todas_as_ordens(True)), ('um_computador', um_computador), ('dois_computadores', dois_computadores))}
         for n, r in ex.map(c14.um_programa, codigos.items()):
             dados['programas'][n] = r
             assert r['build_ok'] and not r['avisos_erros'], (n, r)
@@ -546,6 +596,7 @@ def testar():
     (BUILD / 'execucoes.json').write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding='utf-8')
     tela = lambda n: dados['programas'][n]['execucoes'][0]['tela']
     assert tela('Rascunhos_juntos') == tela('MonitorDoTrio_revisado')     # a revisão não muda o que o programa mostra
+    assert 'Média do turno: 67,6 °C' in tela('Quatro_juntas') and tela('Quatro_rascunho_11') != tela('Quatro_revisada_11')
     for k in ('at01', 'dois_computadores'):
         for parte, passos in dados[k].items():
             print(f'##### {k} {parte}')
@@ -554,7 +605,7 @@ def testar():
     print('##### um computador')
     for p in dados['um_computador']:
         print('>', p['comando'], f'[{p["codigo_saida"]}]\n' + p['saida'])
-    print(f'{len(codigos)} programas; {dados["ordens"]} ordens de junção sem conflito; {time.time() - t0:.0f} s')
+    print(f'{len(codigos)} programas; {dados["ordens"]} ordens de junção com três e {dados["ordens_4"]} com quatro, sem conflito; {time.time() - t0:.0f} s')
 
 
 if __name__ == '__main__':
