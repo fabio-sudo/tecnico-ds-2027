@@ -1133,6 +1133,64 @@ PRODUCAO_AULAS = {
                          'aluno. As cartas `Cartas_Caca_ao_README_AT02.pdf` são impressas, um jogo por dupla, e não vão no '
                          '`.zip`. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
+    16: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (bancas de '
+                        'quatro ao mesmo tempo, um turno diferente por pessoa, oratória fora dos critérios, opinião '
+                        'dos colegas sem nota, prova sem código novo com os turnos X e Y, consulta liberada, correção '
+                        'até o fim da prova, rubrica do LOG-SA3-CR04 na AT05, LOG-SA3-CR06 com oito observações, um '
+                        'número errado é "não atende" no LOG-SA3-CR02, recuperação com a estufa de pintura, nenhuma '
+                        'menção dita em sala).')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Jogo: que nível é este código? (rubrica de código limpo, com cartas)',
+             ['LOG-CB11']),
+            (2, 'Atividade individual', 'AT02 — O meu código na rubrica e o último ajuste (Visual Studio e Terminal)',
+             ['LOG-CB11', 'LOG-CB14']),
+            (3, 'Atividade individual', 'AT03 — O meu roteiro de 5 minutos, com um turno novo', ['LOG-CB09']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Seminário: a apresentação do Monitor de Turno, em bancas de quatro',
+             ['LOG-CB09']),
+            (5, 'Desafio profissional', 'AT05 — Prova prática da SA3: o turno novo, os casos difíceis, a explicação do código e '
+             'a versão entregue (fim da Etapa 4)',
+             ['LOG-CB03', 'LOG-CB09', 'LOG-CB10', 'LOG-CB11', 'LOG-CB14', 'LOG-CS04']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Quem é o cestinha?', ['LOG-CB10', 'LOG-CB11']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 em passos menores',
+             ['LOG-CB03', 'LOG-CB09', 'LOG-CB10', 'LOG-CB11', 'LOG-CB14', 'LOG-CS04']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o caminho das oito aulas, as três perguntas da entrega, as '
+                      'rubricas de código limpo e de autonomia comentadas, o achado (dado, informação e decisão), o roteiro de 5 '
+                      'minutos, a prova por dentro e o commit de entrega. Seção nova no Guia do Visual Studio (23)',
+            'MAT-03': '45 slides em sequência didática (abertura de cada atividade), com notas; os níveis das cartas, os achados '
+                      'dos turnos e as respostas da prova ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; '
+                      'gerado por _fontes/slides_log_a016.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = prova prática da SA3, em quatro partes e em folhas próprias), a ficha da '
+                      'banca, a folha de autoavaliação da SA3 e as 4 cartas da AT01 (Cartas_da_Rubrica_AT01.pdf, um jogo por '
+                      'equipe)',
+            'MAT-05': '2 projetos para o aluno (o exemplo apresentado pelo docente e o ponto de partida da AT06) e 4 turnos em CSV '
+                      'para as bancas; 25 programas compilados e executados com o .NET 10 em 24/12/2026, sem avisos: 13 prontos e '
+                      '12 versões do Monitor com um erro cada; gerados por _fontes/codigo_a016.py',
+            'MAT-06': 'Critérios e instrumentos da SA3 (bateria com 10 casos para dois turnos, X e Y, tabela de erros, lista de '
+                      'verificação, rubricas do CR04 e do CR06 com 4 níveis, registro vazio), os arquivos da prova, o conferidor '
+                      'opcional Conferir_SA3.ps1 e a recuperação paralela (estufa de pintura), em .md e .pdf',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais dos turnos, as quatro cartas, as soluções da '
+                      'AT06, da SA3 e da recuperação e os 12 erros testados, com o que o conferidor aponta em cada um',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com a fala da apresentação de exemplo, a rota da '
+                      'prova, a conversa de 3 minutos com cada aluno, o uso do conferidor e a tabela de problemas comuns. Os '
+                      'tempos das bancas e da prova são estimativas; o conferidor precisa ser testado no laboratório (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf`, `Atividades/Atividades_Aula_016.pdf` e '
+                         '`Atividades/Autoavaliacao_SA3.pdf`, a pasta `Codigo_Fonte` em `.zip`, `Apresentacao.pdf` (só os '
+                         'slides), `Referencias.md` e o Guia do Visual Studio atualizado da pasta `Ferramentas`. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` (bateria, arquivos da prova, conferidor, rubricas, registro e recuperação) e '
+                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do '
+                         'aluno. As cartas `Cartas_da_Rubrica_AT01.pdf` são impressas, um jogo por equipe. Os turnos da prova '
+                         '(`Avaliacao/Arquivos_da_Prova`) são entregues só na hora da AT05, e a folha da recuperação, só a quem '
+                         'precisa dela.'),
+    },
 }
 
 

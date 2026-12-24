@@ -56,6 +56,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 15 | Aula 13 v0.1 — Lendo o arquivo do coletor (CSV) e gerenciando dependências | `LOG-A013` | Aprovada em 24/12/2026 |
 | 16 | Aula 14 v0.1 — Gerando o relatório e limpando o código — Etapa 3 | `LOG-A014` | Aprovada em 24/12/2026 |
 | 17 | Aula 15 v0.1 — Versionamento em nuvem: publicando no GitHub | `LOG-A015` | Aprovada em 24/12/2026 |
+| 18 | Aula 16 v0.1 — Entrega e apresentação do Monitor de Turno — Etapa 4 | `LOG-A016` | Aprovada em 24/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

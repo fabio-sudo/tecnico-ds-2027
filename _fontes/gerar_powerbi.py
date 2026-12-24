@@ -568,6 +568,21 @@ HISTORICO = [
      'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo as quatro"), com as decisões propostas na seção G de '
      'cada plano de aula. Os ramos aula-012 a aula-015 foram juntados ao main, com as tags LOG-A012 a LOG-A015, e enviados ao '
      'repositório privado no GitHub', 'Docente responsável', 'v2.18'],
+    ['ALT-0054', date(2026, 12, 24), 'Aula 16 de LOG (LOG-A016) v0.1',
+     'Aula completa para validação, entrega e apresentação da SA3 (fim da Etapa 4), com a avaliação somativa: plano, material '
+     'teórico, 45 slides, atividades AT01 a AT07, cartas da rubrica, quatro turnos para as bancas, prova prática com dois '
+     'turnos, critérios com as rubricas do CR04 e do CR06, conferidor opcional, autoavaliação, recuperação paralela (estufa de '
+     'pintura), gabarito e guia do docente. Seção nova no Guia do Visual Studio (23), só com acréscimo. Conferência no '
+     'laboratório: PEN-05; menção e data da recuperação: PEN-04',
+     'Produção em sequência autorizada pelo docente em 23/12/2026. A aula ainda não foi vista pelo docente e por isso não está '
+     'como Aprovada', 'Equipe (Claude)', 'v2.19'],
+    ['ALT-0055', date(2026, 12, 24), 'Aula 16 de LOG (LOG-A016) v0.1',
+     'Status de produção: Aprovado. Com ela, as aulas da SA3 (9 a 16) estão todas aprovadas. A verificação com o Plano de Curso foi '
+     'atualizada. Depois da aprovação, foi corrigida só uma citação: os conhecimentos 3.6 a 3.8 estão na p. 30 do Plano de Curso, e '
+     'não na p. 29 (plano, caderno e referências)',
+     'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo aula-016 foi juntado ao main, com a tag LOG-A016, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.20'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

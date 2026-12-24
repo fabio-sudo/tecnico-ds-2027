@@ -676,6 +676,40 @@ O `README.md` é um arquivo de texto com sinais de Markdown. O Visual Studio abr
 
 ---
 
+## 23. Localizar um valor no código (a partir da Aula 16)
+
+Serve para achar números mágicos: um valor solto, repetido em vários lugares.
+
+> **Sobre esta seção:** a busca no projeto inteiro foi executada no Visual Studio 2026 em 24/12/2026. As janelas não foram fotografadas: a posição dos botões precisa ser conferida no laboratório (PEN-05).
+
+### No arquivo aberto
+
+1. Tecle **Ctrl + F**. Uma caixa pequena abre no canto do editor.
+2. Digite o valor. Exemplo: `70`.
+3. O Visual Studio marca todos os lugares. **Enter** vai para o próximo; **Esc** fecha a caixa.
+
+### No projeto inteiro
+
+1. Tecle **Ctrl + Shift + F** (**Localizar nos Arquivos**).
+2. Digite o valor e clique em **Localizar Tudo**.
+3. A lista mostra o arquivo e a linha de cada lugar. Um clique duplo leva até lá.
+
+### Como ler o resultado
+
+| O que você achou | O que quer dizer |
+|---|---|
+| Só a linha da constante, como `const int TemperaturaDeAlerta = 70;` | Está certo: o valor tem nome e mora num lugar só |
+| O valor também numa conta ou num `if` | É um número mágico: troque pelo nome da constante |
+| O valor dentro de outro número, como o `70` de `700` | Não é o que você procura: ignore |
+
+**Não use Substituir Tudo** para trocar o número pela constante: ele troca também a própria linha da constante. Troque um por um e execute.
+
+Para saber mais:
+
+- Microsoft Learn. *Localizar e substituir texto*: <https://learn.microsoft.com/pt-br/visualstudio/ide/finding-and-replacing-text>. Acesso em: 24 dez. 2026.
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.
