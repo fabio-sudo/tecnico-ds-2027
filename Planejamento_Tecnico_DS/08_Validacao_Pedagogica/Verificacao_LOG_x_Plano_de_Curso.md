@@ -2,25 +2,25 @@
 
 [← Trilha de Lógica](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/README.md) · [Início do repositório](../../README.md)
 
-Verificação de 24/12/2026, das Aulas 1 a 19 aprovadas e do plano das 20 aulas. **PC** = Plano de Curso (SENAI-SP, 2023). A validação pela coordenação está pendente (PEN-13).
+Verificação de 24/12/2026, das Aulas 1 a 20 aprovadas e do plano das 20 aulas. **PC** = Plano de Curso (SENAI-SP, 2023). A validação pela coordenação está pendente (PEN-13).
 
 ## Resultado
 
-**Nada da ementa foi pulado nas Aulas 1 a 19.** O plano das 20 aulas cobre tudo o que o Plano de Curso pede para Lógica, na carga horária oficial.
+**Nada da ementa foi pulado nas Aulas 1 a 20.** O plano das 20 aulas cobre tudo o que o Plano de Curso pede para Lógica, na carga horária oficial.
 
-| O que o Plano de Curso pede | No plano das 20 aulas | Com aula pronta (1 a 19) |
+| O que o Plano de Curso pede | No plano das 20 aulas | Com aula pronta (1 a 20) |
 |---|---|---|
 | 53 conhecimentos (p. 29 e 30) | 53 | 53 |
 | 14 capacidades básicas (p. 29 e 30) | 14 | 14 com atividade |
 | 4 capacidades socioemocionais (p. 30) | 4 | 4 com avaliação |
-| 75 horas (p. 22) | 75 h (20 × 3,75 h) | 71,25 h |
+| 75 horas (p. 22) | 75 h (20 × 3,75 h) | 75 h |
 
 **Dois pontos do Plano ainda não estão em todas as aulas e precisam de ajuste:**
 
 1. **Acessibilidade (p. 28).** Os planos das Aulas 1 a 9 não trazem as adequações. É uma falta nossa: a análise inicial prometia esse campo em cada plano.
 2. **Educação para o Trabalho (p. 28).** Os seis temas já aparecem nas aulas, com **Cidadania e Ética** desde a Aula 13; nas Aulas 1 a 9, falta o registro no plano de aula.
 
-Os planos das Aulas 10 a 19 já trazem os dois campos.
+Os planos das Aulas 10 a 20 já trazem os dois campos.
 
 As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.
 
@@ -37,7 +37,7 @@ Cada aula tem 225 minutos letivos, sem contar o intervalo. O horário real depen
 
 ## 2. Capacidades
 
-"Pronta" quer dizer que há atividade sobre ela nas Aulas 1 a 19. Os critérios são os das situações de aprendizagem aprovadas.
+"Pronta" quer dizer que há atividade sobre ela nas Aulas 1 a 20. Os critérios são os das situações de aprendizagem aprovadas.
 
 | Capacidade | Texto oficial | PC | Aulas com atividade | Ainda volta em | Critérios | Situação |
 |---|---|---|---|---|---|---|
@@ -49,18 +49,18 @@ Cada aula tem 225 minutos letivos, sem contar o intervalo. O horário real depen
 | LOG-CB06 | Utilizar operadores aritméticos para realizar cálculos em expressões numéricas | p. 29 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [10](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_010/README.md) | — | SA1-CR04, SA3-CR02 | Pronta |
 | LOG-CB07 | Aplicar operadores lógicos para avaliar e combinar condições booleanas | p. 29 | [6](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | — | SA2-CR02 | Pronta |
 | LOG-CB08 | Utilizar estruturas condicionais para executar instruções com base em uma condição | p. 29 | [6](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | — | SA2-CR01 | Pronta |
-| LOG-CB09 | Utilizar lógica de programação para a resolução de problemas | p. 29 | [1](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_001/README.md), [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [9](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA1-CR04, SA3-CR03, SA4-CR03 | Pronta; continua |
+| LOG-CB09 | Utilizar lógica de programação para a resolução de problemas | p. 29 | [1](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_001/README.md), [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [9](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_009/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | — | SA1-CR04, SA3-CR03, SA4-CR03 | Pronta |
 | LOG-CB10 | Utilizar vetores e matrizes na elaboração do programa | p. 30 | [11](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_011/README.md), [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | — | SA3-CR02 | Pronta |
 | LOG-CB11 | Aplicar técnicas de código limpo (clean code) | p. 30 | [14](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_014/README.md), [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md) | — | SA3-CR04, SA4-CR04 | Pronta |
 | LOG-CB12 | Manipular os diferentes tipos de dados na elaboração de programas | p. 30 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [12](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_012/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md) | — | SA1-CR03, SA3-CR03 | Pronta |
 | LOG-CB13 | Utilizar o ambiente integrado de desenvolvimento (IDE) | p. 30 | [3](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_003/README.md), [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [13](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_013/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md) | — | SA1-CR05, SA2-CR04, SA4-CR02 | Pronta |
-| LOG-CB14 | Criar repositórios Git locais e remotos para controle de versionamento | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md) | [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA2-CR05, SA3-CR05, SA4-CR01, SA4-CR02 | Pronta; continua |
+| LOG-CB14 | Criar repositórios Git locais e remotos para controle de versionamento | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md), [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | — | SA2-CR05, SA3-CR05, SA4-CR01, SA4-CR02 | Pronta |
 | LOG-CS01 | Demonstrar autogestão | p. 30 | [4](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_004/README.md) | — | SA1-CR06 | Pronta |
 | LOG-CS02 | Demonstrar pensamento analítico | p. 30 | [5](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_005/README.md), [6](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_006/README.md), [7](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_007/README.md), [8](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_008/README.md) | — | SA2-CR06 | Pronta |
-| LOG-CS03 | Demonstrar inteligência emocional | p. 30 | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md) | [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | SA4-CR05 | Pronta; continua |
+| LOG-CS03 | Demonstrar inteligência emocional | p. 30 | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md), [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | — | SA4-CR05 | Pronta |
 | LOG-CS04 | Demonstrar autonomia | p. 30 | [16](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_016/README.md) | — | SA3-CR06 | Pronta |
 
-**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" está nas Aulas 15 a 19 e continua na Aula 20.
+**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" está nas Aulas 15 a 20.
 
 ## 3. Conhecimentos
 
@@ -119,8 +119,8 @@ A coluna "Como aparece" vem dos planos de aula aprovados.
 | 7.1.1 | Github | p. 30 | [15](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_015/README.md), [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | Aula 15: Desenvolvido: criar repositório, README, histórico no site, colaborador; Aula 17: Desenvolvido na comparação (o uso foi visto na Aula 15) | Pronto |
 | 7.1.2 | BitBucket | p. 30 | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | **Desenvolvido na comparação**, sem criar conta | Pronto |
 | 7.1.3 | Azure Repository | p. 30 | [17](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_017/README.md) | **Desenvolvido na comparação**, sem criar conta. O nome atual do serviço é Azure Repos | Pronto |
-| 7.2 | Pull Requests | p. 30 | [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | **Desenvolvido:** abrir, revisar, responder, juntar e trazer | Pronto; volta adiante |
-| 7.3 | Resolução de conflitos | p. 30 | [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | **Desenvolvido:** provocar, ler, decidir, resolver, testar, gravar e desistir | Pronto; volta adiante |
+| 7.2 | Pull Requests | p. 30 | [18](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_018/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | Aula 18: **Desenvolvido:** abrir, revisar, responder, juntar e trazer; Aula 20: **Aplicado:** revisar um texto, responder, juntar e assinar o acordo | Pronto |
+| 7.3 | Resolução de conflitos | p. 30 | [19](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_019/README.md), [20](../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_020/README.md) | Aula 19: **Desenvolvido:** provocar, ler, decidir, resolver, testar, gravar e desistir; Aula 20: **Aplicado:** o combinado da equipe para o conflito (AT05) e o conflito do estoque, na recuperação | Pronto |
 
 **Nenhum item falta.**
 
@@ -132,14 +132,14 @@ A coluna "Como aparece" vem dos planos de aula aprovados.
 | Situações de aprendizagem desafiadoras como fio condutor | p. 27 | Quatro situações: duas situações-problema, um projeto e um estudo de caso | Atendida |
 | Relacionar capacidades, conhecimentos e avaliação | p. 27 | Cada plano liga capacidade, conhecimento, atividade e critério | Atendida |
 | Dizer claramente o que será avaliado | p. 27 | Critérios escritos; nas provas das Aulas 4, 8 e 16, mostrados antes de começar | Atendida |
-| Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4, 8 e 16 e fechamento com autoavaliação nas demais | Atendida |
+| Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4, 8, 16 e 20 e fechamento com autoavaliação nas demais | Atendida |
 | Discutir os resultados com os alunos | p. 27 | Devolutiva no início das aulas, individual ou coletiva, e correção no fechamento | Atendida |
 | Avaliar em situação de trabalho, sem separar teoria e prática | p. 27 | Provas práticas com o caso da fábrica | Atendida |
 | Ver o curso como um todo, com interdisciplinaridade | p. 26 | O plano de ensino liga Lógica às outras unidades; ainda não há atividade em comum, porque as outras não foram planejadas | Em parte |
 | Educação para o Trabalho | p. 28 | Os seis temas aparecem, com registro desde a Aula 10; falta o registro das Aulas 1 a 9 | **Ajustar** |
 | Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |
-| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As dezenove aulas usam o laboratório; coworking e biblioteca ainda não foram usados | Em parte |
-| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação está planejada; a conversão em nota espera o documento | Depende da escola (PEN-04) |
+| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As vinte aulas usam o laboratório; coworking e biblioteca ainda não foram usados | Em parte |
+| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação das quatro situações tem material e tempo na Aula 20; a conversão em nota espera o documento | Depende da escola (PEN-04) |
 
 ## 5. O que precisa de ajuste
 
@@ -162,6 +162,8 @@ O Plano assegura as adequações de grande e pequeno porte e manda indicar as co
 | Terminal, Visual Studio e site na mesma tarefa, com botões em inglês | 18 | Atenção, leitura ou inglês | Usar a AT07, com um comando por vez, e os botões numerados do Guia do Git; traduzir a página no navegador |
 | Receber críticas por escrito ao próprio código | 18 | Ansiedade | Combinar antes quem revisa; ler os comentários primeiro com o docente |
 | Conflito no Git, com marcas parecidas e muitos passos | 19 | Ansiedade, dislexia ou memória de trabalho | Avisar antes que o conflito é o objetivo; marcar as três marcas com caneta colorida; usar a AT07 |
+| Escrever o parecer e falar no painel | 20 | Dificuldade com a escrita, dislexia ou ansiedade | Frases começadas (AT07); ditar para um colega; ler o roteiro ou entregar o cartão no lugar da fala |
+| Folha do Aluno e plantão de recuperação | 20 | Vergonha diante da turma; mobilidade reduzida | Entregar a folha virada, em mão, e conversar em particular; o docente vai até o aluno |
 
 As adequações de grande porte, como intérprete de Libras, leitor de tela e mobiliário, dependem da escola.
 
@@ -169,12 +171,12 @@ As adequações de grande porte, como intérprete de Libras, leitor de tela e mo
 
 | Tema (PC p. 28) | Onde já aparece | Situação |
 |---|---|---|
-| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5); o relatório do turno (Aula 14); o README (Aula 15); a apresentação do produto (Aula 16); a leitura de páginas técnicas (Aula 17); o título e a descrição do pull request (Aula 18); o rascunho do parecer, com fatos (Aula 19) | Aparece |
-| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas dezenove aulas; dizer o fato sem acusar o colega (Aula 17); dar e receber revisão (Aula 18); conversar sobre um conflito sem procurar culpado (Aula 19) | Aparece |
-| Cidadania e Ética | Não mudar o registro para esconder um alerta (Aula 13); não esconder que um dado faltou (Aula 14); o que não pode ir para a nuvem e o crédito a quem fez (Aula 15); citar a fonte (Aula 17); criticar o código com respeito, sem criticar a pessoa (Aula 18); não apagar o trabalho do colega sem avisar (Aula 19) | Aparece |
+| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5); o relatório do turno (Aula 14); o README (Aula 15); a apresentação do produto (Aula 16); a leitura de páginas técnicas (Aula 17); o título e a descrição do pull request (Aula 18); o rascunho do parecer, com fatos (Aula 19); o parecer completo e o painel (Aula 20) | Aparece |
+| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas vinte aulas; dizer o fato sem acusar o colega (Aula 17); dar e receber revisão (Aula 18); conversar sobre um conflito sem procurar culpado (Aula 19); o acordo de trabalho da equipe (Aula 20) | Aparece |
+| Cidadania e Ética | Não mudar o registro para esconder um alerta (Aula 13); não esconder que um dado faltou (Aula 14); o que não pode ir para a nuvem e o crédito a quem fez (Aula 15); citar a fonte (Aula 17); criticar o código com respeito, sem criticar a pessoa (Aula 18); não apagar o trabalho do colega sem avisar (Aula 19); não inventar o dado que falta e dizer o que se perde (Aula 20) | Aparece |
 | Saúde e Segurança do Trabalho | Ordem dos passos no setup da prensa (Aula 1); intertravamento com E e OU (Aula 6); alerta da prensa P-07 (Aulas 5 a 8) | Aparece |
 | Planejamento e Organização do Trabalho | Quadro de tarefas do projeto (Aula 9); autogestão (Aulas 1 a 4) | Aparece |
-| Raciocínio Lógico e Análise de Dados | Todas as aulas; indicadores do turno (Aula 4); da tabela para a decisão (Aula 16) | Aparece |
+| Raciocínio Lógico e Análise de Dados | Todas as aulas; indicadores do turno (Aula 4); da tabela para a decisão (Aula 16); do dado à recomendação (Aula 20) | Aparece |
 
 **Cidadania e Ética** foi proposta em 23/12/2026 para aulas que já tratam do assunto, sem mudar a carga horária:
 
@@ -186,7 +188,7 @@ As adequações de grande porte, como intérprete de Libras, leitor de tela e mo
 
 | Onde | O que fazer | Precisa de aprovação? |
 |---|---|---|
-| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a aprovação de cada aula (as Aulas 10 a 19 já têm) |
+| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | **Feito**, junto com a aprovação de cada aula |
 | Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do docente responsável** |
 
 ### 5.4 Observação
@@ -227,4 +229,4 @@ As divergências do próprio Plano de Curso estão em [Divergências e pendênci
 
 - O texto oficial das p. 22 a 31 e 69 e 70 foi relido e comparado com o plano de ensino e com os planos de aula.
 - O programa `_fontes/verificar_log.py` confere que nenhum conhecimento e nenhuma capacidade ficam sem aula, sem critério, ou previstos numa aula aprovada sem aparecer no plano dela.
-- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 19.
+- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 20.

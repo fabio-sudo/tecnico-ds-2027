@@ -1344,6 +1344,56 @@ PRODUCAO_AULAS = {
                          'anotações do apresentador trazem as respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
                          '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
     },
+    20: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (exemplo de '
+                        'parecer do time com dois problemas plantados, parecer nas branches da Aula 19 com um arquivo '
+                        'por pessoa, LOG-SA4-CR03 com quatro itens do trio e um individual, qualidade da recomendação '
+                        'fora do critério, painel temático sem critério de oratória, acordo assinado no pull request, '
+                        'plantão com até dois critérios por aluno e plano de estudos, Folha do Aluno individual, '
+                        'desafio complementar com uma fase por situação de aprendizagem, rubrica do LOG-SA4-CR05, '
+                        'revisão do parecer fora do CR04, níveis 1 e 2 na recuperação).')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Onde o time treina? Ler um parecer e achar os dois problemas', ['LOG-CB09']),
+            (2, 'Atividade prática guiada', 'AT02 — A minha segunda parte do parecer', ['LOG-CB09', 'LOG-CB14']),
+            (3, 'Desafio profissional', 'AT03 — Revisar e juntar o parecer', ['LOG-CB14', 'LOG-CS03']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O painel: três serviços, um cenário por trio', ['LOG-CB09', 'LOG-CS03']),
+            (5, 'Atividade em dupla ou equipe', 'AT05 — O acordo de trabalho da equipe', ['LOG-CB14', 'LOG-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O Campeonato da escola, em quatro fases', ['LOG-CB09', 'LOG-CB14']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — A minha parte, frase por frase', ['LOG-CB09']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com as cinco peças do parecer, a comparação com critérios iguais, '
+                      'o caminho do dado à recomendação, as fontes, a revisão de texto, o painel, o acordo de trabalho, a unidade em '
+                      'uma página e onde cada assunto continua no curso',
+            'MAT-03': '48 slides em sequência didática (abertura de cada atividade), com notas; os dois problemas do exemplo, um '
+                      'parecer pronto e a solução do desafio ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; '
+                      'gerado por _fontes/slides_log_a020.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, o Exemplo de Parecer, a Lista do Parecer, os Cartões do Painel, o Acordo de Trabalho '
+                      'e a Autoavaliação da UC (todos em PDF, para imprimir)',
+            'MAT-05': 'Os modelos do parecer, o acordo de trabalho e o Campeonato da escola (quatro fases, uma por SA); 19 programas '
+                      'compilados com o .NET 10 em 24/12/2026, o caminho das branches com três cópias do repositório e a '
+                      'recuperação da SA4 executados; gerados por _fontes/codigo_a020.py',
+            'MAT-06': 'Lista D1 a D5 do parecer (LOG-SA4-CR03), nova oportunidade do LOG-SA4-CR01 e do CR02, nível final do CR04 e do '
+                      'CR05, regras do plantão de recuperação das quatro SAs, Folha do Aluno, recuperação da SA4 (estoque da '
+                      'cantina) e registro final da UC, vazio',
+            'MAT-07': 'Gabarito com as respostas, um parecer inteiro de exemplo, a solução do campeonato, o que cada erro mostra na '
+                      'tela e as respostas da recuperação da SA4',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com a mediação do painel, o plantão em paralelo com o '
+                      'desafio e o plano sem internet. Não testados: o caminho no site do GitHub nesta aula (é o mesmo testado nas '
+                      'Aulas 18 e 19) e Approve com uma segunda conta; acesso no laboratório: PEN-05; menção ou nota: PEN-04',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf` e `Atividades/Atividades_Aula_020.pdf`, a '
+                         'pasta `Codigo_Fonte` em `.zip`, `Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. O '
+                         'Exemplo de Parecer, a Lista do Parecer, os Cartões do Painel e a Autoavaliação da UC são impressos. A '
+                         'Folha do Aluno (`Avaliacao/Folha_do_Aluno.pdf`) é individual: o docente preenche e entrega na mão de cada '
+                         'um. A recuperação da SA4 vai só para quem precisa. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` '
+                         '(as anotações do apresentador trazem as respostas), o restante de `Avaliacao/` e `Material_do_Docente/`; os '
+                         'gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.'),
+    },
 }
 
 
