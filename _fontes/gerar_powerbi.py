@@ -656,6 +656,12 @@ HISTORICO = [
      'mudaram',
      'Autorizado pelo docente responsável em 24/12/2026 ("Pode fazer e enviar"). O texto da folha complementar ainda aguarda a '
      'validação dele', 'Equipe (Claude)', 'v2.30'],
+    ['ALT-0066', date(2026, 12, 24), 'Plano de ensino de Programação Back-End v0.1',
+     'Proposta com 6 situações de aprendizagem, 52 aulas (195 h) e 6 atividades não presenciais (30 h), distribuídas como no '
+     'quadro do Plano (PC p. 23). As 18 capacidades e os 98 conhecimentos têm aula, e cada capacidade tem critério. Documentos: '
+     'plano em md, PDF e xlsx, SAs com os 18 campos, referências e página da unidade. O cronograma, a matriz e as tabelas de '
+     'aulas do painel não mudaram: recebem os dados depois da aprovação',
+     'Continuidade autorizada pelo docente responsável ("Pode começar"). Status: aguardando validação', 'Equipe (Claude)', 'v2.31'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

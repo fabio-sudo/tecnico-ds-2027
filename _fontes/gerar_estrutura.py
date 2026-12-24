@@ -14,6 +14,7 @@ import divergencias as dv
 import gerar_powerbi as gp
 import gerar_trilha
 import plano_oficial as po
+import proposta_be as pb
 import proposta_log as pl
 import tecnologias as tc
 import verificar_log
@@ -67,7 +68,7 @@ def uc_readmes():
         ns = len(e['capacidades']) - nb
         sem3 = ', '.join(f'S{k}: {p} h' + (f' + {n} h NP' if n else '') for k, (p, n) in po.QUADRO_3S[s].items())
         sem4 = ', '.join(f'S{k}: {h} h' for k, h in po.QUADRO_4S[s].items())
-        if s == 'LOG':   # a página de LOG é a trilha (gerar_trilha.py)
+        if s in ('LOG', 'BE'):   # a página de LOG é a trilha (gerar_trilha.py); a de BE vem de gerar_plano_be.py
             continue
         escrever(f'04_Unidades_Curriculares_AULAS/{pasta}/README.md', [
             f'# {nome}', '', '[← Início do repositório](../../../README.md)', '',
@@ -264,6 +265,12 @@ def indice_planos():
             ap = pl.APROVACAO_PLANO
             L.append(f'| {o} | {nome} | {ch} | Aprovado ({ap["versao_plano"]}, {date(*ap["data"]):%d/%m/%Y}) | '
                      f'`04_Unidades_Curriculares_AULAS/{pasta}/Plano_de_Ensino/Plano_de_Ensino_LOG.md` |')
+        elif s == 'BE':
+            ap = pb.APROVACAO_PLANO
+            sit = (f'Aprovado ({ap["versao_plano"]}, {date(*ap["data"]):%d/%m/%Y})' if ap
+                   else 'Aguardando validação (v0.1, 24/12/2026)')
+            L.append(f'| {o} | {nome} | {ch} | {sit} | '
+                     f'`04_Unidades_Curriculares_AULAS/{pasta}/Plano_de_Ensino/Plano_de_Ensino_BE.md` |')
         else:
             L.append(f'| {o} | {nome} | {ch} | Não iniciado | — |')
     escrever('03_Planos_de_Ensino/Indice_Planos_de_Ensino.md', L)

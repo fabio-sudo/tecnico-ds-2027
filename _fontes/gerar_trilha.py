@@ -12,6 +12,7 @@ import zipfile
 from datetime import date
 
 import plano_oficial as po
+import proposta_be as pb
 import proposta_log as pl
 from estilo import RAIZ
 
@@ -299,7 +300,9 @@ def pagina_inicial():
           '| Unidade curricular | Horas | Semestre | Material |', '|---|---|---|---|']
     for sig, _, nome, _, ch, pasta in sorted(po.UCS, key=lambda u: (min(po.QUADRO_3S[u[0]]), u[1])):
         sem = ' e '.join(f'{k}º' for k in po.QUADRO_3S[sig])
-        sit = f'{n} de {len(pl.AULAS)} aulas aprovadas' if sig == 'LOG' else 'A iniciar'
+        sit = (f'{n} de {len(pl.AULAS)} aulas aprovadas' if sig == 'LOG' else
+               ('Plano de ensino aprovado' if pb.APROVACAO_PLANO else 'Plano de ensino em validação') if sig == 'BE' else
+               'A iniciar')
         L.append(f'| [{nome}]({P}/{U}/{pasta}/README.md) | {ch} | {sem} | {sit} |')
     L += ['', '## Como uma aula é organizada', '', '```text',
           'Aula_009',

@@ -36,7 +36,7 @@ Planejamento do curso e material das aulas, passo a passo, para o docente prepar
 | [Arquitetura de Redes com IoT](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/03_Arquitetura_de_Redes/README.md) | 75 | 1º | A iniciar |
 | [Levantamento de Requisitos](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/04_Levantamento_de_Requisitos/README.md) | 60 | 1º | A iniciar |
 | [Linguagem de Marcação](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/06_Linguagem_de_Marcacao/README.md) | 75 | 1º e 2º | A iniciar |
-| [Programação Back-End](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/07_Programacao_Backend/README.md) | 225 | 1º e 2º | A iniciar |
+| [Programação Back-End](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/07_Programacao_Backend/README.md) | 225 | 1º e 2º | Plano de ensino em validação |
 | [Banco de Dados](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/05_Banco_de_Dados/README.md) | 75 | 2º | A iniciar |
 | [Programação Front-End](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/08_Programacao_Frontend/README.md) | 150 | 2º e 3º | A iniciar |
 | [Projetos de Software](Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/12_Projetos_de_Software/README.md) | 135 | 2º e 3º | A iniciar |
