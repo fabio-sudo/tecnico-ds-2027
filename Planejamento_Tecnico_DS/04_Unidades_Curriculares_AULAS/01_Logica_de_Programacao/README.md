@@ -45,7 +45,7 @@ Aulas 9 a 16 · 30 h · Projeto · [Situação de aprendizagem completa](Situaco
 | 12 | [Matrizes: máquinas × horas — Etapa 2](Aula_012/README.md) | Etapa 2 do projeto | Aguardando validação | [Guia](Aula_012/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_012/Apresentacao.pptx) · [Atividades](Aula_012/Atividades/Atividades_Aula_012.pdf) |
 | 13 | [Lendo o arquivo do coletor (CSV) e gerenciando dependências](Aula_013/README.md) | Leitura do CSV funcionando | Aguardando validação | [Guia](Aula_013/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_013/Apresentacao.pptx) · [Atividades](Aula_013/Atividades/Atividades_Aula_013.pdf) |
 | 14 | [Gerando o relatório e limpando o código — Etapa 3](Aula_014/README.md) | Etapa 3 do projeto | Aguardando validação | [Guia](Aula_014/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_014/Apresentacao.pptx) · [Atividades](Aula_014/Atividades/Atividades_Aula_014.pdf) |
-| 15 | [Versionamento em nuvem: publicando no GitHub](Aula_015/README.md) | Repositório publicado | A produzir | — |
+| 15 | [Versionamento em nuvem: publicando no GitHub](Aula_015/README.md) | Repositório publicado | Aguardando validação | [Guia](Aula_015/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_015/Apresentacao.pptx) · [Atividades](Aula_015/Atividades/Atividades_Aula_015.pdf) |
 | 16 | [Entrega e apresentação do Monitor de Turno — Etapa 4](Aula_016/README.md) | Produto final e apresentação | A produzir | — |
 
 ## SA4 — A semana perdida da equipe de manutenção

@@ -55,6 +55,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 14 | Aula 12 v0.1 — Matrizes: máquinas × horas — Etapa 2 | ramo `aula-012` | Aguardando validação |
 | 15 | Aula 13 v0.1 — Lendo o arquivo do coletor (CSV) e gerenciando dependências | ramo `aula-013` | Aguardando validação |
 | 16 | Aula 14 v0.1 — Gerando o relatório e limpando o código — Etapa 3 | ramo `aula-014` | Aguardando validação |
+| 17 | Aula 15 v0.1 — Versionamento em nuvem: publicando no GitHub | ramo `aula-015` | Aguardando validação |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

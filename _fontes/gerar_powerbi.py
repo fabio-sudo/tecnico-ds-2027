@@ -553,6 +553,15 @@ HISTORICO = [
      'Produção em sequência autorizada pelo docente em 23/12/2026 ("pode continuar sem precisar da minha aprovação"), no '
      'mesmo formato das aulas aprovadas. A aula ainda não foi vista pelo docente e por isso não está como Aprovada',
      'Equipe (Claude)', 'v2.16'],
+    ['ALT-0052', date(2026, 12, 24), 'Aula 15 de LOG (LOG-A015) v0.1',
+     'Aula completa para validação, primeira parte da Etapa 4 da SA3: plano, material teórico, 56 slides, atividades AT01 a '
+     'AT07, cartas da caça ao README, código testado (leituras que não param com letras), dois README de exemplo, critérios '
+     'formativos (V1 a V6), gabarito e guia do docente. Seções novas no Guia do Git (21 a 28) e no Guia do Visual Studio (22), '
+     'só com acréscimo. O critério LOG-SA3-CR05 tem a primeira conferência nesta aula e o registro na Aula 16. Contas dos '
+     'alunos no GitHub: PEN-10; telas não capturadas: PEN-05',
+     'Produção em sequência autorizada pelo docente em 23/12/2026. Os envios foram testados num repositório privado de teste, '
+     'autorizado pelo docente em 24/12/2026. A aula ainda não foi vista pelo docente e por isso não está como Aprovada',
+     'Equipe (Claude)', 'v2.17'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

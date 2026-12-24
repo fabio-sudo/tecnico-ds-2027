@@ -1059,6 +1059,56 @@ PRODUCAO_AULAS = {
                          'para cada quatro alunos, e não vão no `.zip`: elas mostram o código das caixas. A folha '
                          '`Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
+    15: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — O save do jogo: o que está no computador e o que está na nuvem (papel)',
+             ['LOG-CB14']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: caça ao README, em duplas (cartas impressas)', ['LOG-CB14']),
+            (3, 'Atividade prática guiada', 'AT03 — O placar de vôlei vai para o GitHub (GitHub, Terminal e Visual Studio)',
+             ['LOG-CB14']),
+            (4, 'Atividade prática guiada', 'AT04 — Uma melhoria e mais um envio; o que pode ir para a nuvem',
+             ['LOG-CB14', 'LOG-CB11']),
+            (5, 'Desafio profissional', 'AT05 — O Monitor de Turno publicado, com README e o histórico das quatro etapas '
+             '(primeira parte da Etapa 4)', ['LOG-CB14', 'LOG-CB11']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A tela do programa no README', ['LOG-CB14']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB14', 'LOG-CB11']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com repositório local e remoto, commit e push, clone, README, '
+                      'Markdown, o método que pergunta até valer, o que não vai para a nuvem e o código dos outros. Seções novas '
+                      'no Guia do Git (21 a 28) e no Guia do Visual Studio (22)',
+            'MAT-03': '56 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades e o '
+                      'README pronto do Monitor ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_log_a015.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula, e as 4 cartas do jogo da AT02 '
+                      '(Cartas_Caca_ao_README_AT02.pdf, um jogo por dupla)',
+            'MAT-05': '2 projetos para o aluno (o exemplo do método que pergunta até valer e o ponto de partida da AT03) e o '
+                      'modelo de README; 15 programas testados com o .NET 10 em 24/12/2026: 5 prontos e 10 versões com erro, das '
+                      'quais 5 não compilam de propósito; envio, clone e endereço errado testados no GitHub, num repositório '
+                      'privado de teste; gerados por _fontes/codigo_a015.py e publicar_a015.py',
+            'MAT-06': 'Critérios formativos (lista V1 a V6 com casos de dúvida, observação da autonomia sem nível, registro '
+                      'vazio). O critério LOG-SA3-CR05 tem a primeira conferência nesta aula, com V3 e V4, e o registro na Aula '
+                      '16; o LOG-SA3-CR04 e o LOG-SA3-CR06 ficam sem nível até a Aula 16',
+            'MAT-07': 'Gabarito com as respostas das atividades, as respostas reais do Git e do GitHub, as soluções da AT04 e da '
+                      'AT05, os dois README de exemplo e 21 situações de erro testadas (10 no programa e 11 no Git)',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com o preparo do repositório da demonstração, o '
+                      'PontoDePartida_Aula14 para quem não terminou a Aula 14, o plano para a falta de internet ou de conta '
+                      '(testado), perguntas para ajudar sem dar a resposta e a tabela de problemas comuns. Não foram vistas a '
+                      'criação da conta, a autorização no navegador e a janela do convite: conferir no laboratório (PEN-05). O '
+                      'uso de contas pessoais pelos alunos depende da coordenação (PEN-10)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf` e `Atividades/Atividades_Aula_015.pdf`, a '
+                         'pasta `Codigo_Fonte` em `.zip`, `Apresentacao.pdf` (só os slides), `Referencias.md` e os guias do Git e '
+                         'do Visual Studio atualizados da pasta `Ferramentas`. São do docente: `Plano_de_Aula.md`, '
+                         '`Apresentacao.pptx` (as anotações do apresentador trazem as respostas), `Avaliacao/` e '
+                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do '
+                         'aluno. As cartas `Cartas_Caca_ao_README_AT02.pdf` são impressas, um jogo por dupla, e não vão no '
+                         '`.zip`. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
+    },
 }
 
 
