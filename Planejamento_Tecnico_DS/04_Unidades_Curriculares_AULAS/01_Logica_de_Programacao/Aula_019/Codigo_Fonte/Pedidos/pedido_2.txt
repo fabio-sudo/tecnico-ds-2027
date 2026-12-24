@@ -1,0 +1,12 @@
+PEDIDO 2 - Mostra OK no lugar de normal   (quem pediu: a operação)
+
+Por que: O painel das prensas já usa OK. Com a mesma palavra na tela, o operador não precisa traduzir.
+Branch: palavra-ok
+Mensagem do commit: Mostra OK no lugar de normal
+
+Arquivo: Program.cs. É uma linha só, no método Classificar.
+
+Troque     return "normal";
+por        return "OK";
+
+Para conferir: a P-03 na hora 1 (62,0 °C) deve mostrar OK.

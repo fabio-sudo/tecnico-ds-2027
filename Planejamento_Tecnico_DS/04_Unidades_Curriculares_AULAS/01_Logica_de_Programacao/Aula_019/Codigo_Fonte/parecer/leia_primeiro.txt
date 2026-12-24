@@ -1,0 +1,11 @@
+RASCUNHO DO PARECER TÉCNICO
+
+Hoje (Aula 19): cada pessoa do trio escreve uma parte, num arquivo só dela. Arquivos diferentes não dão conflito.
+
+  Pessoa 1: 1_o_que_aconteceu.md         (use o Quadro de análise da Aula 17, partes 1 e 2)
+  Pessoa 2: 2_o_que_a_empresa_mudou.md   (use o Quadro, parte 3, e o caso, seções 4 e 5)
+  Pessoa 3: 3_o_que_nos_vivemos.md       (use o repositório do trio e este caderno)
+
+Na Aula 20: a comparação dos três serviços, a recomendação e as fontes (partes 4 a 6), a revisão e o acordo de trabalho.
+
+Apague as linhas entre parênteses quando terminar.

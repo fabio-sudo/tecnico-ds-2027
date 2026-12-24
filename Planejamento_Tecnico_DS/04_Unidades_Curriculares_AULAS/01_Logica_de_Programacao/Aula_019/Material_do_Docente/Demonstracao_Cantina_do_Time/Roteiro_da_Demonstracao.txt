@@ -1,0 +1,26 @@
+A DEMONSTRAÇÃO DO CONFLITO - CANTINA DO TIME
+
+Prepare ANTES da aula (Guia do Docente, seção 2): duas branches, dois pull requests, e só o primeiro juntado.
+
+A linha das duas mudanças, na main:
+Console.WriteLine($"Copos de açaí: {copos}");
+
+1) Branch tamanho-do-copo   (mensagem: Mostra o tamanho do copo)
+Console.WriteLine($"Copos de açaí de 300 ml: {copos}");
+
+2) Branch copo-com-granola   (mensagem: Mostra que vem com granola)
+Console.WriteLine($"Copos de açaí com granola: {copos}");
+
+NA AULA (E5), na branch copo-com-granola:
+
+git switch main
+git pull
+git switch copo-com-granola
+git merge main
+
+A linha resolvida, com as duas informações:
+Console.WriteLine($"Copos de açaí de 300 ml com granola: {copos}");
+
+git add .
+git commit -m "Junta a main: tamanho e granola"
+git push

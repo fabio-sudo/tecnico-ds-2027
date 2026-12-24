@@ -1,0 +1,20 @@
+PEDIDO 1 - Avisa antes do alerta   (quem pediu: a manutenção)
+
+Por que: A manutenção quer tempo para chegar antes do alerta. De 66 °C até menos de 70 °C, a palavra deve ser OBSERVAR.
+Branch: faixa-observar
+Mensagem do commit: Avisa antes do alerta
+
+Arquivo: Program.cs. São dois lugares.
+
+1) No começo do arquivo, embaixo da linha da TemperaturaDeAlerta, cole:
+
+const double TemperaturaDeObservacao = 66;   // 4 °C antes do alerta
+
+2) No método Classificar, em cima da linha   return "normal";   cole:
+
+    if (temperatura >= TemperaturaDeObservacao)
+    {
+        return "OBSERVAR";
+    }
+
+Para conferir: a P-07 na hora 2 (69,5 °C) deve mostrar OBSERVAR.
