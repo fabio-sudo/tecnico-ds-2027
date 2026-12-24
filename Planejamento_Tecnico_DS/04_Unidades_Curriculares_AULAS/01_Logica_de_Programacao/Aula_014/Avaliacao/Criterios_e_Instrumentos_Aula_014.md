@@ -1,6 +1,6 @@
 # Aula 14 — Critérios e instrumentos de avaliação
 
-**LOG-A014 · LOG-SA3 (entrega da Etapa 3) · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A014 · LOG-SA3 (entrega da Etapa 3) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -73,7 +73,7 @@ O texto do LOG-SA3-CR03 é: "Lê o CSV fornecido e grava o relatório; trata arq
 - **V2** não muda o CR03, que não fala da conta. Mas uma média errada no relatório engana quem lê: é o **primeiro** ajuste a pedir. Se continuar errada, conta para o LOG-SA3-CR02 na entrega final (Aula 16).
 - **V5** prepara o LOG-SA3-CR04, e **V6**, o LOG-SA3-CR05.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **O programa avisa a linha, mas não conta as ignoradas no relatório:** V1 atende, se há o aviso na tela. V3 "ainda não": o relatório precisa dizer que faltou uma leitura.
 - **O aluno usou `try/catch` em vez do `TryParse`:** funciona e atende V1, se o programa avisa a linha certa e segue. Peça que explique o que o `catch` faz.

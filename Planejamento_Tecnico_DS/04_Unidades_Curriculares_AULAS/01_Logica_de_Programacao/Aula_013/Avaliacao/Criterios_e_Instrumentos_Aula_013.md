@@ -1,6 +1,6 @@
 # Aula 13 — Critérios e instrumentos de avaliação
 
-**LOG-A013 · LOG-SA3 (começo da Etapa 3) · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A013 · LOG-SA3 (começo da Etapa 3) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -70,7 +70,7 @@ Por isso, hoje **não** se marca "atende" no CR03. A folha do portfólio só rec
 
 **Do item para o critério.** V2, V3 e V4 são a primeira metade do LOG-SA3-CR03. V1 mostra o uso do ambiente (LOG-CB13). V5 mostra se o aluno entendeu o que escreveu e entra na devolutiva. V6 prepara o LOG-SA3-CR05.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **O aluno guardou os valores contando as linhas, e não procurando o nome:** a tabela sai certa nos dois turnos, porque os dois arquivos estão em ordem. Atende V3 hoje. Peça que troque duas linhas do arquivo de lugar e olhe a tela: é o ajuste para a Aula 14.
 - **O aluno usou `Replace` para trocar o ponto por vírgula:** funciona no Windows em português (teste real). Atende V3. Explique que, num computador com outro idioma, daria errado.

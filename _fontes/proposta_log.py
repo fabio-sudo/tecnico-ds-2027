@@ -916,8 +916,14 @@ PRODUCAO_AULAS = {
                          'equipe. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
     12: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 23), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 23), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo as quatro", para as Aulas 12 a 15), com as decisões da seção G '
+                        'do plano (dados das três prensas escritos no código, totais são os alertas, linha é prensa e '
+                        'coluna é hora, tamanho em variáveis, opções 1 a 3 sem mudança, alerta a partir de 70 °C nas '
+                        'três prensas, foreach e métodos prontos não ensinados, LOG-SA3-CR02 conferido na folha do '
+                        'portfólio, LOG-CS04 sem nível, placar sem nota).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — O mapa do jogo: linha, coluna e valor (papel)', ['LOG-CB10']),
             (2, 'Atividade de fixação', 'AT02 — Jogo: batalha naval, dupla contra dupla (folha impressa)', ['LOG-CB10']),
@@ -962,8 +968,14 @@ PRODUCAO_AULAS = {
                          'dupla. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
     13: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo as quatro", para as Aulas 12 a 15), com as decisões da seção G '
+                        'do plano (linha inválida só na Aula 14, File.Exists no lugar de try/catch, ponto e vírgula e '
+                        'ponto decimal, copiar sempre, prensa achada pelo nome, vibração ainda sem uso, pacote só '
+                        'como demonstração, portfólio sem etapa nova, LOG-CS04 sem nível, resultado do bingo sem '
+                        'nota).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — A mochila do jogo: linhas, campos e conversão (papel)', ['LOG-CB12']),
             (2, 'Atividade de fixação', 'AT02 — Jogo: bingo do CSV, em dupla (cartelas impressas)', ['LOG-CB12']),
@@ -1009,8 +1021,14 @@ PRODUCAO_AULAS = {
                          'dupla. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
     14: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo as quatro", para as Aulas 12 a 15), com as decisões da seção G '
+                        'do plano (TryParse no lugar de try/catch, métodos no fim do Program.cs, três regras de '
+                        'código limpo, leitura que falta aparece como 0,0, relatório gravado por cima na pasta do '
+                        'programa, LOG-SA3-CR03 com V1, V3 e V4, LOG-SA3-CR04 sem nível até a Aula 16, revisão em '
+                        'pares e jogo sem nota, LOG-CS04 sem nível).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — A súmula do jogo: o que vai parar no arquivo (papel)', ['LOG-CB09']),
             (2, 'Atividade de fixação', 'AT02 — Jogo: a caixa misteriosa, em duplas (cartas impressas)',
@@ -1060,8 +1078,14 @@ PRODUCAO_AULAS = {
                          '`Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
     15: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo as quatro", para as Aulas 12 a 15), com as decisões da seção G '
+                        'do plano (repositórios privados com o docente convidado, conta própria criada antes da aula, '
+                        'README escrito no computador, HTTPS com a janela do Git, dois métodos que perguntam até '
+                        'valer, clone como prova final, sair da conta no fim da aula, LOG-SA3-CR05 registrado na Aula '
+                        '16, nada publicado como aplicação ou site, LOG-CS04 sem nível, resultado do jogo sem nota).')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — O save do jogo: o que está no computador e o que está na nuvem (papel)',
              ['LOG-CB14']),

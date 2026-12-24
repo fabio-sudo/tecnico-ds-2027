@@ -2,7 +2,7 @@
 """Compara a UC de Lógica com o Plano de Curso e grava 08_Validacao_Pedagogica/Verificacao_LOG_x_Plano_de_Curso.md.
 
 As tabelas saem das ementas extraídas do PDF oficial, do plano de ensino e dos planos de aula; elas se atualizam a cada
-aula aprovada. Os textos das seções 4 a 7 são a leitura feita em 23/12/2026. Uso: python verificar_log.py
+aula aprovada. Os textos das seções 4 a 7 são a leitura feita em 24/12/2026. Uso: python verificar_log.py
 """
 import re
 
@@ -11,7 +11,7 @@ import proposta_log as pl
 from estilo import RAIZ
 from gerar_trilha import CAP, CON, EM, LOG, ler, numero, progresso, situacao
 
-VERIFICADO = '23/12/2026'
+VERIFICADO = '24/12/2026'
 TRILHA = '../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao'
 APROVADAS = [a[0] for a in pl.AULAS if situacao(a[0]) == 'Aprovada']
 
@@ -87,9 +87,9 @@ def relatorio():
          '**Dois pontos do Plano ainda não estão em todas as aulas e precisam de ajuste:**', '',
          '1. **Acessibilidade (p. 28).** Os planos das Aulas 1 a 9 não trazem as adequações. É uma falta nossa: a análise inicial '
          'prometia esse campo em cada plano.',
-         '2. **Educação para o Trabalho (p. 28).** Cinco dos seis temas aparecem nas aulas; nas Aulas 1 a 9, sem registro. O tema '
-         '**Cidadania e Ética** ainda não aparece em nenhuma.', '',
-         'Os planos das Aulas 10 e 11 já trazem os dois campos.', '',
+         '2. **Educação para o Trabalho (p. 28).** Os seis temas já aparecem nas aulas, com **Cidadania e Ética** desde a Aula 13; '
+         'nas Aulas 1 a 9, falta o registro no plano de aula.', '',
+         'Os planos das Aulas 10 a 15 já trazem os dois campos.', '',
          'As propostas estão na [seção 5](#5-o-que-precisa-de-ajuste). As aulas aprovadas não foram alteradas.', '',
          '> Esta verificação compara documentos. Ela não mede se a turma aprendeu, nem substitui o parecer da coordenação.', '',
          '## 1. Carga horária', '',
@@ -107,7 +107,8 @@ def relatorio():
         sit = 'A produzir' if not ativ[c] else 'Pronta' if not prox else 'Pronta; continua'
         L.append(f'| {c} | {CAP[c]["texto"]} | p. {CAP[c]["pagina"]} | {aulas(ativ[c])} | {aulas(prox)} | '
                  f'{", ".join(crit[c])} | {sit} |')
-    L += ['', '**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" fica para a Aula 15.', '',
+    L += ['', '**Atenção à LOG-CB14:** os repositórios locais estão nas Aulas 5 e 8. A parte "remotos" começa na Aula 15 e '
+          'continua nas Aulas 16 a 20.', '',
           '## 3. Conhecimentos', '',
           'A coluna "Como aparece" vem dos planos de aula aprovados.', '',
           '| Item | Texto oficial | PC | Aulas | Como aparece | Situação |', '|---|---|---|---|---|---|']
@@ -129,16 +130,16 @@ def relatorio():
           'começar | Atendida |',
           '| Autoavaliação do aluno | p. 27 | Folha própria nas Aulas 4 e 8 e fechamento com autoavaliação nas demais | '
           'Atendida |',
-          '| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das Aulas 2 a 9 e da Aula 11 e correção no fechamento | '
+          '| Discutir os resultados com os alunos | p. 27 | Devolutiva no início das aulas, individual ou coletiva, e correção no fechamento | '
           'Atendida |',
           '| Avaliar em situação de trabalho, sem separar teoria e prática | p. 27 | Provas práticas com o caso da fábrica | '
           'Atendida |',
           '| Ver o curso como um todo, com interdisciplinaridade | p. 26 | O plano de ensino liga Lógica às outras unidades; '
           'ainda não há atividade em comum, porque as outras não foram planejadas | Em parte |',
-          '| Educação para o Trabalho | p. 28 | Cinco de seis temas aparecem, com registro desde a Aula 10; falta Cidadania e Ética | '
+          '| Educação para o Trabalho | p. 28 | Os seis temas aparecem, com registro desde a Aula 10; falta o registro das Aulas 1 a 9 | '
           '**Ajustar** |',
           '| Acessibilidade e adequações | p. 28 | Com registro desde a Aula 10; faltam as Aulas 1 a 9 | **Ajustar** |',
-          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As onze aulas usam o laboratório; coworking e '
+          '| Ambientes: laboratório, coworking e biblioteca | p. 30 e 31 | As quinze aulas usam o laboratório; coworking e '
           'biblioteca ainda não foram usados | Em parte |',
           '| Promoção, recuperação e retenção pelo Regimento Comum | p. 69 | A recuperação está planejada; a conversão em nota '
           'espera o documento | Depende da escola (PEN-04) |', '',
@@ -163,22 +164,25 @@ def relatorio():
           'As adequações de grande porte, como intérprete de Libras, leitor de tela e mobiliário, dependem da escola.', '',
           '### 5.2 Educação para o Trabalho', '',
           '| Tema (PC p. 28) | Onde já aparece | Situação |', '|---|---|---|',
-          '| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5) | Aparece |',
-          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas onze aulas | Aparece |',
-          '| Cidadania e Ética | — | **Não aparece** |',
+          '| Leitura e Comunicação | Instruções precisas (Aula 1); boas mensagens de commit (Aula 5); o relatório do turno (Aula 14); '
+          'o README (Aula 15) | Aparece |',
+          '| Relações Socioprofissionais | Trabalho em dupla ou em equipe, nas quinze aulas | Aparece |',
+          '| Cidadania e Ética | Não mudar o registro para esconder um alerta (Aula 13); não esconder que um dado faltou (Aula 14); o que '
+          'não pode ir para a nuvem e o crédito a quem fez (Aula 15) | Aparece |',
           '| Saúde e Segurança do Trabalho | Ordem dos passos no setup da prensa (Aula 1); intertravamento com E e OU (Aula 6); '
           'alerta da prensa P-07 (Aulas 5 a 8) | Aparece |',
           '| Planejamento e Organização do Trabalho | Quadro de tarefas do projeto (Aula 9); autogestão (Aulas 1 a 4) | '
           'Aparece |',
           '| Raciocínio Lógico e Análise de Dados | Todas as aulas; indicadores do turno (Aula 4) | Aparece |', '',
-          '**Proposta da equipe para Cidadania e Ética**, dentro de aulas que já tratam do assunto e sem mudar a carga horária:',
-          '', '- **Aula 13**, leitura do arquivo do coletor: que dados de pessoas não devem ir para um arquivo.',
-          '- **Aula 15**, publicação no GitHub: o que não pode ficar público e como dar crédito ao código de outra pessoa.',
-          '- **Aula 18**, revisão de código: criticar o código com respeito, sem criticar a pessoa.', '',
+          '**Cidadania e Ética** foi proposta em 23/12/2026 para aulas que já tratam do assunto, sem mudar a carga horária:',
+          '', '- **Aula 13**, leitura do arquivo do coletor: que dados de pessoas não devem ir para um arquivo. **Feita.**',
+          '- **Aula 15**, publicação no GitHub: o que não pode ficar público e como dar crédito ao código de outra pessoa. '
+          '**Feita.**',
+          '- **Aula 18**, revisão de código: criticar o código com respeito, sem criticar a pessoa. **A produzir.**', '',
           '### 5.3 Como corrigir', '',
           '| Onde | O que fazer | Precisa de aprovação? |', '|---|---|---|',
           '| Aulas 10 a 20 | Incluir no plano de aula os campos "Adequações" e "Educação para o Trabalho" | Vai junto com a '
-          'aprovação de cada aula (as Aulas 10 e 11 já têm) |',
+          'aprovação de cada aula (as Aulas 10 a 15 já têm) |',
           '| Aulas 1 a 9 | Uma folha complementar única com as adequações e os temas, sem mexer nas aulas aprovadas | **Sim, do '
           'docente responsável** |', '',
           '### 5.4 Observação', '',
@@ -207,7 +211,7 @@ def relatorio():
           '- O texto oficial das p. 22 a 31 e 69 e 70 foi relido e comparado com o plano de ensino e com os planos de aula.',
           '- O programa `_fontes/verificar_log.py` confere que nenhum conhecimento e nenhuma capacidade ficam sem aula, sem '
           'critério, ou previstos numa aula aprovada sem aparecer no plano dela.',
-          '- As exigências da p. 28 foram procuradas nos textos das nove aulas.']
+          '- As exigências da p. 28 foram procuradas nos textos das Aulas 1 a 9 e nos planos das Aulas 10 a 15.']
     return '\n'.join(L) + '\n'
 
 

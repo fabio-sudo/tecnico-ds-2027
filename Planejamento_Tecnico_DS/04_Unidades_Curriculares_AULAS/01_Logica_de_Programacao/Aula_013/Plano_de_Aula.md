@@ -1,12 +1,12 @@
 # LOG-A013 — Lendo o arquivo do coletor (CSV) e gerenciando dependências
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** aprovada pelo docente responsável em 24/12/2026 ("Aprovo as quatro"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
 > - Plano de ensino de LOG v0.2, aprovado em 15/12/2026.
 > - LOG-SA3, aprovada em 15/12/2026.
-> - Aulas 1 a 11 aprovadas (de 17/12 a 23/12/2026). A Aula 12, v0.1, aguarda validação: um ajuste nela pode pedir ajuste aqui.
+> - Aulas 1 a 12 aprovadas (de 17/12 a 24/12/2026).
 >
 > **Formato:** o mesmo molde das aulas anteriores, por orientação do docente em 23/12/2026 ("pode continuar sem precisar da minha aprovação, faça o melhor possivel pensando na didatica e organização para o professor trabalhor com os exemplos como esta montado"):
 >
@@ -383,7 +383,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para validação)
+### Decisões propostas na v0.1 (aprovadas em 24/12/2026)
 
 1. **A linha inválida fica para a Aula 14.** O critério CR03 pede as duas coisas: arquivo ausente e linha inválida. Hoje entra só o arquivo ausente. Assim, a aula tem um cuidado de cada vez.
 2. **O arquivo ausente é tratado com `File.Exists`**, e não com `try/catch`. É um `if`, que o aluno já conhece.
@@ -441,10 +441,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: um assunto principal, a leitura do arquivo; papel e jogo antes do código; um exemplo resolvido com a mesma forma do desafio; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a conversão da Aula 4; o vetor e a exceção da Aula 11; a tabela das prensas da Aula 12, com os mesmos números. |
 | Está registrada no cronograma? | Sim, LOG-A013 no cronograma mestre (ENC-0062, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 24/12/2026 | Primeira versão completa, enviada para validação. Feita no molde das aulas anteriores, por orientação do docente. |
+| v0.1 | 24/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo as quatro", para as Aulas 12 a 15), com as decisões da seção G. |

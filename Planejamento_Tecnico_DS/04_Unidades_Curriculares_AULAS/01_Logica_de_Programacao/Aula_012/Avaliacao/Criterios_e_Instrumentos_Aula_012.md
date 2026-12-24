@@ -1,6 +1,6 @@
 # Aula 12 — Critérios e instrumentos de avaliação
 
-**LOG-A012 · LOG-SA3 (entrega da Etapa 2) · Status de produção: Aguardando validação (v0.1, 23/12/2026)**
+**LOG-A012 · LOG-SA3 (entrega da Etapa 2) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -70,7 +70,7 @@ O texto do LOG-SA3-CR02 é: "Armazena as leituras em vetor e a tabela máquina �
 
 **Do item para o critério.** O LOG-SA3-CR02 fica como **"atende"** quando **V1, V2, V3 e V4** estão em "sim". Se um deles faltar, fica "ainda não", e o que falta é o ajuste pedido na folha. V5 mostra se o aluno entendeu o que escreveu: não muda o CR02, mas entra na devolutiva. V6 prepara o LOG-SA3-CR05.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **As contas estão certas, mas a tabela sai desalinhada:** atende V2, se cada prensa está na sua linha e dá para ler. Peça o ajuste do `,8`.
 - **O aluno usou três vetores e três laços, e a tela está certa:** V2 "ainda não". O critério pede a matriz.

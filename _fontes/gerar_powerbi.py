@@ -562,6 +562,12 @@ HISTORICO = [
      'Produção em sequência autorizada pelo docente em 23/12/2026. Os envios foram testados num repositório privado de teste, '
      'autorizado pelo docente em 24/12/2026. A aula ainda não foi vista pelo docente e por isso não está como Aprovada',
      'Equipe (Claude)', 'v2.17'],
+    ['ALT-0053', date(2026, 12, 24), 'Aulas 12, 13, 14 e 15 de LOG (LOG-A012 a LOG-A015) v0.1',
+     'Status de produção: Aprovado, nas quatro aulas. A verificação com o Plano de Curso foi atualizada: Cidadania e Ética, que '
+     'não aparecia, está nas Aulas 13, 14 e 15',
+     'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo as quatro"), com as decisões propostas na seção G de '
+     'cada plano de aula. Os ramos aula-012 a aula-015 foram juntados ao main, com as tags LOG-A012 a LOG-A015, e enviados ao '
+     'repositório privado no GitHub', 'Docente responsável', 'v2.18'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

@@ -1,6 +1,6 @@
 # Aula 15 — Critérios e instrumentos de avaliação
 
-**LOG-A015 · LOG-SA3 (primeira parte da Etapa 4) · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A015 · LOG-SA3 (primeira parte da Etapa 4) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -71,7 +71,7 @@ O texto do LOG-SA3-CR05 é: "O repositório remoto no GitHub tem README e commit
 - **V1 e V2** preparam o LOG-SA3-CR04. **V5** garante que o que foi conferido é o projeto inteiro.
 - **V6** não muda o CR05. Um dado pessoal publicado é o **primeiro** ajuste a pedir, na hora e em particular.
 
-**Casos de dúvida** (proposta da v0.1, para validação):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **O repositório tem menos de 8 commits, mas as quatro etapas estão nas mensagens:** V4 atende. O critério fala das etapas, e não de uma quantidade.
 - **O aluno usou o ponto de partida e tem só um commit até a Etapa 3:** V4 "ainda não" para as etapas que faltam no histórico. O aluno não inventa commits antigos: ele escreve no README o que foi feito em cada etapa, e o docente decide o registro com a folha do portfólio, que tem as etapas anteriores.

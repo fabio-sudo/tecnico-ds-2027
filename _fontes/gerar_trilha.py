@@ -356,7 +356,7 @@ def como_usar():
         tema = next(a[2] for a in pl.AULAS if a[0] == n)
         ok = p['status'] == 'Aprovado'
         L.append(f'| {k} | Aula {n} {p["versao"]} — {tema} | ' + (f'`LOG-A{n:03d}`' if ok else f'ramo `aula-{n:03d}`') + ' | ' +
-                 (f'Aprovada em {date(*p["data"]):%d/%m/%Y}' if ok else situacao(n)) + ' |')
+                 (f'Aprovada em {date(*p["validacoes"][-1][1]):%d/%m/%Y}' if ok else situacao(n)) + ' |')
     L += ['', 'As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na '
           'mensagem do commit.', '',
           '## Quem pode entrar', '',

@@ -2,7 +2,7 @@
 
 [← Aula 11](../Aula_011/README.md) · [Trilha de Lógica](../README.md) · [Aula 13 →](../Aula_013/README.md)
 
-**Aguardando validação** · v0.1 · 23/12/2026 · LOG-A012 · aula 4 de 8 da [SA3](../Situacoes_de_Aprendizagem/LOG-SA3.md) (Monitor de turno: histórico de leituras das prensas)
+**Aprovada** · v0.1 · 24/12/2026 · LOG-A012 · aula 4 de 8 da [SA3](../Situacoes_de_Aprendizagem/LOG-SA3.md) (Monitor de turno: histórico de leituras das prensas)
 
 ## O que o aluno vai fazer
 
