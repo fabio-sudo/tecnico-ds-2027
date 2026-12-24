@@ -1008,6 +1008,57 @@ PRODUCAO_AULAS = {
                          'acompanham o material do aluno. As cartelas `Cartelas_Bingo_AT02.pdf` são impressas, uma por '
                          'dupla. A folha `Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
     },
+    14: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — A súmula do jogo: o que vai parar no arquivo (papel)', ['LOG-CB09']),
+            (2, 'Atividade de fixação', 'AT02 — Jogo: a caixa misteriosa, em duplas (cartas impressas)',
+             ['LOG-CB11', 'LOG-CB09']),
+            (3, 'Atividade prática guiada', 'AT03 — O placar sujo fica limpo: nomes, constante, método e gravação '
+             '(Visual Studio)', ['LOG-CB11', 'LOG-CB09']),
+            (4, 'Atividade prática guiada', 'AT04 — A largada queimada: a linha com defeito, a média certa e a letra no menu '
+             '(Visual Studio)', ['LOG-CB09']),
+            (5, 'Desafio profissional', 'AT05 — O relatório do turno, com cinco testes, revisão em pares e commit (entrega da '
+             'Etapa 3)', ['LOG-CB11', 'LOG-CB09']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A linha passa na inspeção? Um método que responde sim ou '
+             'não', ['LOG-CB11', 'LOG-CB09']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['LOG-CB11', 'LOG-CB09']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com gravar um vetor num arquivo, o texto que cresce, o '
+                      'método que devolve e o que só faz, três regras de código limpo, a linha com defeito, a média que mente e '
+                      'a letra no menu. Seções novas no Guia do Visual Studio (20 e 21), sem telas capturadas',
+            'MAT-03': '54 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades e o '
+                      'código pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_log_a014.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com a ficha da revisão em pares e o semáforo da aula; as 8 cartas do jogo da '
+                      'AT02 (Cartas_Caixa_Misteriosa_AT02.pdf) e 1 fluxograma pronto do draw.io em Atividades/drawio',
+            'MAT-05': '8 projetos para o aluno (6 exemplos resolvidos e os pontos de partida da AT03 e da AT04) e a pasta '
+                      'Arquivos_CSV, com quatro arquivos do coletor: turnos A e B, turno com defeito e vários defeitos (dados '
+                      'fictícios); 69 programas testados com o .NET 10 em 24/12/2026: 56 compilam, 9 deles param de propósito '
+                      'com exceção em algum teste, e 13 não compilam de propósito; gerados por _fontes/codigo_a014.py',
+            'MAT-06': 'Critérios formativos (lista V1 a V6 com casos de dúvida, observação da autonomia sem nível, registro '
+                      'vazio). O critério LOG-SA3-CR03 é conferido nesta aula, com V1, V3 e V4; o LOG-SA3-CR04 fica sem nível '
+                      'até a Aula 16; a revisão em pares não vira nota',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03, da AT04, da AT05 e da '
+                      'AT06, 1 fluxograma no draw.io e 26 situações de erro testadas, cada uma com uma pergunta para o aluno',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, com os projetos Demonstracao_Sumula e '
+                      'Demonstracao_LetraNoMenu para escrever ao vivo, o PontoDePartida_Aula13 para quem não terminou a Aula 13, '
+                      'perguntas para ajudar sem dar a resposta e a tabela de problemas comuns. As janelas das seções 20 e 21 do '
+                      'Guia do Visual Studio não foram capturadas: conferir no laboratório (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf` e `Atividades/Atividades_Aula_014.pdf`, as '
+                         'pastas `Codigo_Fonte` e `Atividades/drawio` em `.zip`, `Apresentacao.pdf` (só os slides), '
+                         '`Referencias.md` e o Guia do Visual Studio atualizado da pasta `Ferramentas`. São do docente: '
+                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações do apresentador trazem as respostas), '
+                         '`Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                         'acompanham o material do aluno. As cartas `Cartas_Caixa_Misteriosa_AT02.pdf` são impressas, um jogo '
+                         'para cada quatro alunos, e não vão no `.zip`: elas mostram o código das caixas. A folha '
+                         '`Portfolio_SA3`, da Aula 10, continua com o docente entre as etapas.'),
+    },
 }
 
 

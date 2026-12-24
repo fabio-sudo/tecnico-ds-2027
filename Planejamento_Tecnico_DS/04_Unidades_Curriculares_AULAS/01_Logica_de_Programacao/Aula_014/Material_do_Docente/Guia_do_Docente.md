@@ -196,11 +196,11 @@ O projeto `Demonstracao_Sumula` mostra a súmula na tela, com `Write` e `WriteLi
 
 | O que aparece | Causa | Pergunta |
 |---|---|---|
-| `CS0103`, no nome do método | Letra diferente: `Somarpontos` | "Compare a chamada com o método, letra por letra." |
+| `CS0103`, no nome do método | Letra diferente: `Somarpontos`. Ou o método ficou dentro do laço | "Compare a chamada com o método, letra por letra." |
 | `CS0161` | Falta o `return` | "O método calculou. Ele devolveu?" |
 | `CS1503` | `SomarPontos(jogador, pontos)` | "Qual é a ordem dos parênteses?" |
 | Os totais dão 0 | Chamou sem guardar: `SomarPontos(pontos, jogador);` | "Onde ficou a resposta?" |
-| `CS1513` ou margem torta | O método ficou dentro do laço, ou sobrou uma chave | "**Ctrl + K, Ctrl + D**. Onde termina o programa principal?" |
+| `CS1513` ou `CS1022` | Falta uma chave (`CS1513`) ou sobrou uma (`CS1022`): é fácil acontecer ao apagar os três blocos | "**Ctrl + K, Ctrl + D**. Qual é o par desta chave?" |
 | O arquivo tem só a última linha | A gravação ficou dentro do laço, uma linha por vez | "Quantas vezes o programa grava? E o que cada gravação faz com a anterior?" |
 
 > **Por que o método recebe `pontos`, se ele já enxerga a variável?** É uma boa pergunta, e alguém pode fazer. Com o método no fim do `Program.cs`, o C\# deixa usar as variáveis do programa principal. Mas, recebendo pelos parênteses, o método serve para **qualquer** tabela, e quem lê a chamada sabe do que ele precisa. A regra da aula: **valor fixo fica no começo; dado que muda entra pelos parênteses.**
