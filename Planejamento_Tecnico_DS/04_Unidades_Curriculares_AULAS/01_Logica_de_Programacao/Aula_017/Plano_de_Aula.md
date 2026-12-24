@@ -1,6 +1,6 @@
 # LOG-A017 — Estudo de caso: a semana perdida
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** pendente, com o docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 24/12/2026 · **Validação:** aprovada pelo docente responsável em 24/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro em `09_Historico_de_Alteracoes`.
 >
 > **Base:**
 >
@@ -354,7 +354,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1
+### Decisões propostas na v0.1 (aprovadas em 24/12/2026)
 
 1. **Trios fixos até a Aula 20.** O caso tem três técnicos, são três serviços para pesquisar, e na Aula 18 cada trio terá um repositório. Se sobrar gente, um grupo de quatro.
 2. **O problema é vivido antes do caso.** A turma perde duas mudanças com as próprias mãos, num arquivo de texto, sem computador complicado no meio.
@@ -413,10 +413,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: o problema vem com um arquivo de texto antes do código; a comparação vem com quadras antes dos serviços; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a evolução e o `git diff` da Aula 5; a leitura do arquivo da Aula 13; o `git push` e o GitHub da Aula 15; a devolutiva da Aula 16. |
 | Está registrada no cronograma? | Sim, LOG-A017 no cronograma mestre (ENC-0081, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 24/12/2026 | Primeira versão completa, enviada para validação. Feita no molde das aulas anteriores, por orientação do docente. |
+| v0.1 | 24/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

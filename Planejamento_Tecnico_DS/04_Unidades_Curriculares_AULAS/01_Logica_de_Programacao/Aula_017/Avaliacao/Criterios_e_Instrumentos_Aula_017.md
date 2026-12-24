@@ -1,6 +1,6 @@
 # Aula 17 — Critérios e instrumentos de avaliação
 
-**LOG-A017 · LOG-SA4 (etapas 1 e 2) · Status de produção: Aguardando validação (v0.1, 24/12/2026)**
+**LOG-A017 · LOG-SA4 (etapas 1 e 2) · Status de produção: Aprovado (v0.1, 24/12/2026)**
 
 Fundamentos:
 
@@ -58,7 +58,7 @@ O "parecer" do critério é escrito na Aula 20. O Quadro é o rascunho: o que fa
 
 **Do item para o critério.** Com **Q4 e Q5** em "sim", o trio já tem o que o LOG-SA4-CR03 vai pedir no parecer. Isso é uma previsão, e não um registro.
 
-**Casos de dúvida** (proposta da v0.1):
+**Casos de dúvida** (proposta da v0.1, aprovada em 24/12/2026):
 
 - **O trio recomendou um serviço diferente do gabarito:** atende Q6, se os argumentos usam os dados e respondem ao cenário. Não existe um serviço certo.
 - **O trio recomendou um serviço que não cumpre a exigência do cenário** (por exemplo, pago, com dinheiro zero): Q6 "ainda não". Pergunte: "o que a carta diz sobre o dinheiro?".

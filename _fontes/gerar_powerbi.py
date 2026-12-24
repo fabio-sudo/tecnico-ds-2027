@@ -591,6 +591,12 @@ HISTORICO = [
      'Acesso aos sites no laboratório: PEN-05; recuperação da SA3: PEN-04',
      'Produção em sequência autorizada pelo docente em 23/12/2026. A aula ainda não foi vista pelo docente e por isso não está '
      'como Aprovada', 'Equipe (Claude)', 'v2.21'],
+    ['ALT-0057', date(2026, 12, 24), 'Aula 17 de LOG (LOG-A017) v0.1',
+     'Status de produção: Aprovado. É a primeira aula aprovada da SA4. A seção 29 do Guia do Git foi aprovada junto. A verificação '
+     'com o Plano de Curso foi atualizada',
+     'Aprovação do docente responsável em 24/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo aula-017 foi juntado ao main, com a tag LOG-A017, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.22'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

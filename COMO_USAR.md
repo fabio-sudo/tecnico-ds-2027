@@ -57,7 +57,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 16 | Aula 14 v0.1 — Gerando o relatório e limpando o código — Etapa 3 | `LOG-A014` | Aprovada em 24/12/2026 |
 | 17 | Aula 15 v0.1 — Versionamento em nuvem: publicando no GitHub | `LOG-A015` | Aprovada em 24/12/2026 |
 | 18 | Aula 16 v0.1 — Entrega e apresentação do Monitor de Turno — Etapa 4 | `LOG-A016` | Aprovada em 24/12/2026 |
-| 19 | Aula 17 v0.1 — Estudo de caso: a semana perdida | ramo `aula-017` | Aguardando validação |
+| 19 | Aula 17 v0.1 — Estudo de caso: a semana perdida | `LOG-A017` | Aprovada em 24/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

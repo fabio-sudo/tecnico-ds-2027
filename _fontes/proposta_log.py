@@ -1192,8 +1192,15 @@ PRODUCAO_AULAS = {
                          'precisa dela.'),
     },
     17: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (trios fixos até '
+                        'a Aula 20, o problema vivido antes do caso, as pistas antes do texto, o caso sem dizer o '
+                        'serviço escolhido, git diff --no-index, só páginas dos próprios serviços e sem cadastro, um '
+                        'serviço por pessoa, três cenários sem resposta única, gabarito dos serviços com data, '
+                        'devolutiva da SA3 em particular, usuário do GitHub recolhido para a Aula 18, LOG-CS03 sem '
+                        'nível).')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — O arquivo do time: quem salva por último ganha', ['LOG-CB14']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — As pistas e o caso (cartas e leitura)', ['LOG-CB09', 'LOG-CS03']),
