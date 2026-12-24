@@ -1191,6 +1191,61 @@ PRODUCAO_AULAS = {
                          '(`Avaliacao/Arquivos_da_Prova`) são entregues só na hora da AT05, e a folha da recuperação, só a quem '
                          'precisa dela.'),
     },
+    17: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 24), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 24), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 24), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (trios fixos até '
+                        'a Aula 20, o problema vivido antes do caso, as pistas antes do texto, o caso sem dizer o '
+                        'serviço escolhido, git diff --no-index, só páginas dos próprios serviços e sem cadastro, um '
+                        'serviço por pessoa, três cenários sem resposta única, gabarito dos serviços com data, '
+                        'devolutiva da SA3 em particular, usuário do GitHub recolhido para a Aula 18, LOG-CS03 sem '
+                        'nível).')],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — O arquivo do time: quem salva por último ganha', ['LOG-CB14']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — As pistas e o caso (cartas e leitura)', ['LOG-CB09', 'LOG-CS03']),
+            (3, 'Atividade prática guiada', 'AT03 — O que a linha deixou de ver (Visual Studio e git diff --no-index)', ['LOG-CB09']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Por que aconteceu, e a solução da empresa (Quadro de análise)',
+             ['LOG-CS03', 'LOG-CB14']),
+            (5, 'Desafio profissional', 'AT05 — Que serviço esta empresa deve usar? (GitHub, Bitbucket ou Azure Repos)',
+             ['LOG-CB14', 'LOG-CB09', 'LOG-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O painel que diz o que está fazendo', ['LOG-CB09']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — A pesquisa passo a passo', ['LOG-CB14']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o arquivo de várias pessoas, a recusa do push, os quatro '
+                      'jeitos de guardar versões, o programa que executa e está errado, causa técnica e de comportamento, de '
+                      'acusação para fato, os três serviços e a comparação com critérios. Seção nova no Guia do Git (29)',
+            'MAT-03': '53 slides em sequência didática (abertura de cada atividade), com notas; a ordem das pistas, o número de '
+                      'alertas, as linhas perdidas e os dados dos três serviços ficam só nas anotações e no gabarito; '
+                      'Apresentacao.pdf para os alunos; gerado por _fontes/slides_log_a017.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, o texto do caso (Caso_A_Semana_Perdida), as 8 cartas de pistas e as 3 cartas de '
+                      'cenário (Cartas_A_Semana_Perdida.pdf, um jogo por trio), o Quadro de análise do caso (a entrega do trio) '
+                      'e os Links da pesquisa',
+            'MAT-05': 'A pasta do arquivo do time (AT01) e 2 versões do Painel de Alertas (AT03); 16 programas compilados e '
+                      'executados com o .NET 10 em 24/12/2026: as duas versões, a corrigida, a da AT06 e 12 variações; gerados '
+                      'por _fontes/codigo_a017.py',
+            'MAT-06': 'Lista Q1 a Q6 do Quadro de análise, casos de dúvida, primeira observação da LOG-CS03 (sem nível), registro '
+                      'vazio por trio e por aluno e orientação para a devolutiva da SA3',
+            'MAT-07': 'Gabarito com a ordem das pistas, as saídas reais dos programas e do Git, um Quadro preenchido de exemplo e '
+                      'os dados dos três serviços lidos nas páginas oficiais em 24/12/2026 (reabrir na véspera: preço e plano '
+                      'mudam)',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo, o preparador da demonstração (dois computadores e '
+                      'uma nuvem, sem internet), também com os comandos à mão, e a Ficha de Reserva dos Serviços para a aula '
+                      'sem internet. Ninguém criou conta no Bitbucket nem no Azure Repos; acesso aos sites no laboratório: '
+                      'PEN-05',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': ('**Distribuição aos alunos:** os PDFs `Material_Teorico.pdf`, `Atividades/Atividades_Aula_017.pdf` e '
+                         '`Atividades/Links_da_Pesquisa.pdf`, a pasta `Codigo_Fonte` em `.zip`, `Apresentacao.pdf` (só os '
+                         'slides, depois da aula), `Referencias.md` e o Guia do Git atualizado da pasta `Ferramentas`. As '
+                         'cartas (`Cartas_A_Semana_Perdida.pdf`), o caso (`Caso_A_Semana_Perdida.pdf`) e o Quadro '
+                         '(`Quadro_de_Analise_do_Caso.pdf`) são impressos, um por trio, e entregues na hora de cada atividade: '
+                         'antes disso, contam a resposta da investigação. São do docente: `Plano_de_Aula.md`, '
+                         '`Apresentacao.pptx` (as anotações do apresentador trazem as respostas), `Avaliacao/` e '
+                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do '
+                         'aluno, e a `Ficha_de_Reserva_dos_Servicos.pdf` só é usada se faltar internet.'),
+    },
 }
 
 

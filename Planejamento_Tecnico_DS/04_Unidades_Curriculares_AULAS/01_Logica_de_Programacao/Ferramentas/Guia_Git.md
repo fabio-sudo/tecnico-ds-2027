@@ -37,6 +37,7 @@ Usado a partir da Aula 5 (LOG-A005). Capacidade LOG-CB14 e conhecimentos 6 a 6.2
 26. Convidar uma pessoa para o repositório privado
 27. Sair da conta no computador da escola
 28. As mensagens do envio, traduzidas
+29. Comparar dois arquivos quaisquer: `git diff --no-index` (a partir da Aula 17)
 
 ---
 
@@ -744,6 +745,46 @@ Todas apareceram em testes de 24/12/2026.
 | `fatal: not a git repository` | O Terminal está na pasta errada | Vá para a pasta do repositório |
 
 > **Nunca use `git push --force`** para resolver uma recusa. Ele pode apagar commits do GitHub. Juntar dois históricos é assunto das Aulas 18 e 19.
+
+## 29. Comparar dois arquivos quaisquer: `git diff --no-index`
+
+O `git diff` da seção 11 compara o arquivo com o último commit. Com `--no-index`, ele compara **dois arquivos**, um com o outro, mesmo que não estejam em nenhum repositório. Serve para descobrir o que mudou entre duas cópias.
+
+1. Abra o Terminal na pasta que contém os dois arquivos, ou as duas pastas.
+2. Digite o comando e os dois caminhos. O **primeiro** é o antigo; o **segundo**, o novo:
+
+```text
+git diff --no-index lista_antes.txt lista_depois.txt
+```
+
+3. Leia a resposta:
+
+```text
+diff --git a/lista_antes.txt b/lista_depois.txt
+index 1c7c260..da0e211 100644
+--- a/lista_antes.txt
++++ b/lista_depois.txt
+@@ -1,4 +1,4 @@
+ CHURRASCO DO TIME
+ Quando: domingo, 12h
+-Refrigerante: 4 garrafas
++Refrigerante: 6 garrafas
+ Quem leva o gelo: Leo
+```
+
+- A linha com `-` está só no primeiro arquivo. A linha com `+` está só no segundo.
+- `@@ -1,4 +1,4 @@` diz em que parte do arquivo você está: a partir da linha 1, quatro linhas.
+- Se a resposta não couber na tela, aperte a **barra de espaço** para descer e **q** para sair.
+
+Para arquivos em pastas diferentes, escreva a pasta: `git diff --no-index Versao1\Program.cs Versao2\Program.cs`. A tecla **Tab** completa os nomes.
+
+| O que aparece | Quer dizer |
+|---|---|
+| Nada | Os dois arquivos são iguais |
+| `error: Could not access '...'` | O nome ou a pasta está errado |
+| Nada, mas você sabe que são diferentes | Faltou o `--no-index`, e a pasta está dentro de um repositório: o Git comparou cada arquivo com o próprio histórico |
+
+*(Testado em 24/12/2026, com o Git 2.51.2.)*
 
 ## Referências
 

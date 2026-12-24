@@ -1,0 +1,10 @@
+PESSOA 2
+
+O que mudou: a quadra do bairro está em obras.
+
+No arquivo jogo_de_sabado.txt, troque a linha
+    Local: quadra do bairro
+por
+    Local: ginásio municipal
+
+Não mexa nas outras linhas.
