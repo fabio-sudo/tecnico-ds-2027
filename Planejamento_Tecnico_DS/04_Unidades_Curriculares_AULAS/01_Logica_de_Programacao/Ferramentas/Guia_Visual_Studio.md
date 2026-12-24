@@ -567,6 +567,91 @@ Para saber mais:
 
 ---
 
+## 20. Onde está o arquivo que o programa gravou (a partir da Aula 14)
+
+O programa grava na pasta em que ele **roda**, e não ao lado do `Program.cs`. No projeto `Exemplo_GravarArquivo`, por exemplo, o arquivo fica aqui:
+
+```text
+Exemplo_GravarArquivo
+├── Program.cs
+└── bin
+    └── Debug
+        └── net10.0
+            └── sumula.txt      <- gravado pelo programa
+```
+
+> **Sobre esta seção e a próxima:** os passos seguem a documentação da Microsoft. Elas não têm telas capturadas e ainda precisam ser conferidas no laboratório (PEN-05).
+
+### Jeito 1 — Pelo Visual Studio
+
+1. Execute o programa pelo menos uma vez. Antes disso, o arquivo não existe.
+2. No **Gerenciador de Soluções**, clique uma vez no nome do projeto.
+3. Na barra de botões do alto dessa janela, clique em **Mostrar Todos os Arquivos**. Aparecem pastas que estavam escondidas.
+4. Abra `bin`, `Debug` e `net10.0`. Dois cliques no arquivo abrem o texto.
+5. Para esconder essas pastas de novo, clique outra vez no mesmo botão.
+
+### Jeito 2 — Pelo Explorador de Arquivos
+
+1. No Gerenciador de Soluções, clique com o botão direito no nome do projeto e escolha **Abrir Pasta no Explorador de Arquivos**.
+2. Abra `bin`, `Debug` e `net10.0`.
+
+| O que acontece | Por quê | O que fazer |
+|---|---|---|
+| O arquivo não está lá | O programa não chegou à linha que grava, ou o nome no código é outro | Execute até o fim e confira o nome |
+| O arquivo está, mas com o texto antigo | Ele ficou aberto desde a execução anterior | Feche e abra de novo |
+| O arquivo do projeto não mudou | O programa lê e grava na pasta `net10.0`. O arquivo ao lado do `Program.cs` é o original | É o esperado |
+
+> **E o Git?** A pasta `bin` fica fora dos commits, por causa do `.gitignore` (Guia do Git, seção 10). O relatório é um **resultado**: qualquer pessoa pode gerar outro, executando o programa.
+
+Para saber mais:
+
+- Microsoft Learn. *Saiba mais sobre o Gerenciador de Soluções*: <https://learn.microsoft.com/pt-br/visualstudio/ide/use-solution-explorer>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Método File.WriteAllLines*: <https://learn.microsoft.com/pt-br/dotnet/api/system.io.file.writealllines>. Acesso em: 24 dez. 2026.
+
+---
+
+## 21. Limpar o código: renomear e extrair método (a partir da Aula 14)
+
+**Refatorar** é melhorar o código sem mudar o que ele faz. O Visual Studio ajuda em duas tarefas.
+
+> **Os atalhos podem ser diferentes**, conforme o perfil de teclado escolhido na instalação. Se um deles não funcionar, use o botão direito do mouse.
+
+### Renomear em todo o programa
+
+1. Clique no nome que vai mudar, em qualquer lugar em que ele apareça. Pode ser uma variável, uma constante ou um método.
+2. Tecle **Ctrl + R** e, de novo, **Ctrl + R**. Ou clique com o botão direito e escolha **Renomear**.
+3. Digite o nome novo. Todos os lugares mudam juntos.
+4. Tecle **Enter** para confirmar.
+5. Execute. A tela precisa continuar igual.
+
+Se o nome já existir no programa, o Visual Studio avisa que há um conflito. Escolha outro.
+
+| Trocar à mão | Renomear |
+|---|---|
+| Fácil esquecer um lugar: aparece o `CS0103` | Troca todos |
+| O **Localizar e Substituir** troca também pedaços de outras palavras | Troca só aquele nome |
+
+### Extrair um método (para conhecer)
+
+O Visual Studio também transforma um pedaço de código em método.
+
+1. Selecione as linhas.
+2. Tecle **Ctrl + R** e, em seguida, **Ctrl + M**. Ou use **Ctrl + .** e escolha **Extrair Método**.
+3. Digite o nome do método e tecle **Enter**.
+
+O Visual Studio escolhe os parâmetros e o tipo da resposta. **Leia o que ele fez** antes de aceitar. Na Aula 14, você escreve os métodos à mão, para entender cada parte.
+
+### Arrumar a margem
+
+Depois de colocar ou tirar chaves, tecle **Ctrl + K** e, em seguida, **Ctrl + D**. O documento inteiro fica alinhado. Se a margem ficar estranha, falta ou sobra uma chave.
+
+Para saber mais:
+
+- Microsoft Learn. *Renomear e mover refatorações*: <https://learn.microsoft.com/pt-br/visualstudio/ide/reference/rename>. Acesso em: 24 dez. 2026.
+- Microsoft Learn. *Extrair e refatorações embutidas*: <https://learn.microsoft.com/pt-br/visualstudio/ide/reference/extract-method>. Acesso em: 24 dez. 2026.
+
+---
+
 ## Para saber mais
 
 - Microsoft Learn. *Tutorial: Criar um aplicativo de console em C# simples no Visual Studio (parte 1 de 2)*: <https://learn.microsoft.com/pt-br/visualstudio/get-started/csharp/tutorial-console>. Acesso em: 18 dez. 2026.
