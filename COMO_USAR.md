@@ -35,7 +35,7 @@ Extraia numa pasta de caminho curto, como `C:\Aulas`. Há arquivos com caminho d
 
 ## O que é aprovado e o que está em produção
 
-O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo próprio (`aula-010`, `aula-011`...). Na aprovação, o ramo é juntado ao `main` e a versão recebe uma marca, a tag. Assim, uma aula aprovada não muda sem aparecer no histórico.
+O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo próprio (`aula-010`, `back-end-aula-001`...). Na aprovação, o ramo é juntado ao `main` e a versão recebe uma marca, a tag. Assim, uma aula aprovada não muda sem aparecer no histórico.
 
 | Ordem | Etapa | Tag | Situação |
 |---|---|---|---|
@@ -62,6 +62,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 21 | Aula 19 v0.1 — Conflitos: provocar, entender e resolver | `LOG-A019` | Aprovada em 24/12/2026 |
 | 22 | Aula 20 v0.1 — Parecer técnico, recuperação e fechamento da UC | `LOG-A020` | Aprovada em 24/12/2026 |
 | 23 | Plano de ensino de Programação Back-End v0.1 e as 6 situações de aprendizagem | `plano-BE` | Aprovado em 24/12/2026 |
+| 24 | Back-End, Aula 1 v0.1 — Classes e objetos: dos vetores soltos à ficha da máquina | `BE-A001` | Aprovada em 25/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 
