@@ -14,9 +14,12 @@ import codigo_a005 as c5
 
 
 def escrever(pasta, codigo):
+    """Grava o projeto. O código é o texto do Program.cs ou, a partir da Aula 4, um dicionário {'Pasta/Arquivo.cs': texto}."""
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / f'{pasta.name}.csproj').write_text(c5.CSPROJ, encoding='utf-8')
-    (pasta / 'Program.cs').write_text(codigo, encoding='utf-8-sig')  # com BOM, como o Visual Studio grava
+    for arq, texto in (codigo if isinstance(codigo, dict) else {'Program.cs': codigo}).items():
+        (pasta / arq).parent.mkdir(parents=True, exist_ok=True)
+        (pasta / arq).write_text(texto, encoding='utf-8-sig')  # com BOM, como o Visual Studio grava
 
 
 def gerar(aula, programas):
@@ -30,7 +33,7 @@ def um_programa(build, nome, codigo):
     escrever(destino, codigo)
     b = subprocess.run(['dotnet', 'build', '-nologo', '-v', 'q', '-clp:NoSummary'], cwd=destino, capture_output=True,
                        text=True, encoding='utf-8', errors='replace')
-    avisos = sorted({re.sub(r'^.*Program\.cs', 'Program.cs', l).split(' [C:')[0].strip() for l in b.stdout.splitlines()
+    avisos = sorted({re.sub(r'^.*[\\/](\w+\.cs)\(', r'\1(', l).split(' [C:')[0].strip() for l in b.stdout.splitlines()
                      if ': warning ' in l or ': error ' in l})
     res = {'build_ok': b.returncode == 0, 'avisos_erros': avisos, 'execucoes': []}
     if res['build_ok']:
@@ -39,7 +42,7 @@ def um_programa(build, nome, codigo):
         r = subprocess.run([str(saida / f'{nome}.exe')], cwd=saida, capture_output=True, timeout=30, creationflags=subprocess.CREATE_NO_WINDOW)
         erro = [l.replace(str(saida), '...') for l in r.stderr.decode(pagina).strip().splitlines()]
         res['execucoes'].append({'caso': 'nada digitado', 'codigo_saida': r.returncode, 'tela': r.stdout.decode(pagina).replace('\r\n', '\n'),
-                                 'erro': erro[:2], 'linha_do_erro': next((l.split('Program.cs:')[1] for l in reversed(erro) if 'Program.cs:' in l), '')})
+                                 'erro': erro[:2], 'linha_do_erro': next((m[1] for l in reversed(erro) if (m := re.search(r'\.cs:(.*)$', l))), '')})
     return nome, res
 
 
