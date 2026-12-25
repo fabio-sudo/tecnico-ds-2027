@@ -712,6 +712,11 @@ HISTORICO = [
      'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 1 ("Aprovo a v0.1", 25/12/2026). '
      'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
      'Equipe (Claude)', 'v2.35'],
+    ['ALT-0071', date(2026, 12, 25), 'Aula 2 de Programação Back-End (BE-A002) v0.1',
+     'Status de produção: Aprovado. Segunda das 52 aulas da unidade',
+     'Aprovação do docente responsável em 25/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-002 foi juntado ao main, com a tag BE-A002, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.36'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

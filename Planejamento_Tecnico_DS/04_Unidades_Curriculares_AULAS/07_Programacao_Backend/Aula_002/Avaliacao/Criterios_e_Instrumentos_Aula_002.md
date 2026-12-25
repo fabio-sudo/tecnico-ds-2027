@@ -1,6 +1,6 @@
 # Aula 2 — Critérios e instrumentos de avaliação
 
-**BE-A002 · BE-SA1 (Etapa 2) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A002 · BE-SA1 (Etapa 2) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -75,7 +75,7 @@ O texto do BE-SA1-CR01 é: "As classes Maquina e OrdemDeServico reúnem os dados
 | V5 | O aluno explica a diferença entre o método que faz e o que responde, com um exemplo do programa dele. | | |
 | V6 | O `git log --oneline` mostra os dois commits de hoje, com mensagens que dizem o que foi feito, e o `git status` mostra `working tree clean`. | | |
 
-**Casos de dúvida** (propostas da v0.1, para validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **O método de voltar tem outro nome**, como `Liberar` ou `VoltarAoTrabalho`: atende. O nome foi escolha do aluno e precisa ter um verbo.
 - **`CalcularSituacao` recebe o limite ou a temperatura pelos parênteses:** V1 "ainda não". Pergunte: "a máquina já não sabe isso?".

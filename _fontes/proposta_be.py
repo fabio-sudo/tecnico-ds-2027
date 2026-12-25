@@ -668,8 +668,12 @@ PRODUCAO_AULAS = {
                         'aluno.',
     },
     2: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (métodos antes do '
+                        'construtor, "faz ou responde", situação calculada e status guardado, dados públicos até a Aula 3, this '
+                        'só no depurador, repositório local e nenhum critério da SA1 fechado nesta aula)')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Retomada: o método longe da ficha (papel e Visual Studio)', ['BE-CT01']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: a ficha que responde, em grupos de quatro (fichas e chamadas '
