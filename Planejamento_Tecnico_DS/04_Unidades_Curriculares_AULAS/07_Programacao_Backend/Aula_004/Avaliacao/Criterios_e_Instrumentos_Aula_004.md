@@ -1,6 +1,6 @@
 # Aula 4 — Critérios e instrumentos de avaliação
 
-**BE-A004 · BE-SA1 (Etapa 3) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A004 · BE-SA1 (Etapa 3) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -75,7 +75,7 @@ O texto do BE-SA1-CR01 é: "As classes Maquina e OrdemDeServico reúnem os dados
 | V5 | O projeto tem as pastas `Maquinas` e `Ordens`, com um arquivo para cada classe e cada lista. O `Program.cs` só tem o programa. | | |
 | V6 | O `git log --oneline` mostra os três commits de hoje, e o projeto foi enviado ao repositório **privado**. Sem internet, o envio foi combinado e os commits existem. | | |
 
-**Casos de dúvida** (propostas da v0.1, para validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **O aluno usou o mesmo tipo de aviso para tudo,** `ArgumentException` no lugar de `InvalidOperationException`: V3 atende, porque recusa e explica. Pergunte: "o valor não servia ou a hora estava errada?".
 - **Conferiu o técnico antes da hora:** V3 atende. A ordem 101, com técnico em branco, recebe outra mensagem, mas é recusada do mesmo jeito.

@@ -1,6 +1,6 @@
 # BE-A004 — Enumerações e organização em pacotes: a ordem de serviço
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 25/12/2026
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 25/12/2026 · **Validação:** aprovada pelo docente responsável em 25/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -341,7 +341,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para validação)
+### Decisões propostas na v0.1 (aprovadas em 25/12/2026)
 
 1. **`enum` com um método `DescreverStatus`** para o texto com acento. Os valores ficam sem acento e sem espaço, e a tela fica em português correto. É só `if` e `else`, que a turma já usa.
 2. **`InvalidOperationException` para a hora errada,** ao lado da `ArgumentException` para o valor que não serve. São os dois avisos indicados na documentação do C\#. Quem usar a mesma para tudo também atende.
@@ -398,10 +398,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: a ideia aparece em papel antes do código; dois treinos com a mesma forma do desafio; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: resolve o problema que ficou no fim da Aula 3 (o status ainda era texto) e continua o mesmo projeto. |
 | Está registrada no cronograma? | Sim, BE-A004 no cronograma mestre (ENC-0080, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 25/12/2026 | Primeira versão completa, enviada para validação. Feita no molde das aulas aprovadas, por orientação do docente. |
+| v0.1 | 25/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
