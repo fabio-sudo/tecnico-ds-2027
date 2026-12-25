@@ -66,6 +66,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 25 | Back-End, Aula 2 v0.1 — Métodos e construtor: o objeto que sabe fazer | `BE-A002` | Aprovada em 25/12/2026 |
 | 26 | Back-End, Aula 3 v0.1 — Encapsulamento: o dado protegido | `BE-A003` | Aprovada em 25/12/2026 |
 | 27 | Back-End, Aula 4 v0.1 — Enumerações e organização em pacotes: a ordem de serviço | `BE-A004` | Aprovada em 25/12/2026 |
+| 28 | Back-End, Aula 5 v0.1 — Diagrama de classes no draw.io | `BE-A005` | Aprovada em 25/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 
