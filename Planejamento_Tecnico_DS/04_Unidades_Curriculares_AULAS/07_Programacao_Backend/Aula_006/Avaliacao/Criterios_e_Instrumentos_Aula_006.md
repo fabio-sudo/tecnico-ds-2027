@@ -1,6 +1,6 @@
 # Aula 6 — Critérios e instrumentos de avaliação
 
-**BE-A006 · BE-SA1 (Etapa 5: testar e entregar) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A006 · BE-SA1 (Etapa 5: testar e entregar) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 > **Uso exclusivo do docente. Não distribuir:** este arquivo tem as respostas da prova.
 
@@ -137,7 +137,7 @@ Em poucos segundos, o script:
 
 Ele trabalha numa **cópia temporária**: não muda o projeto. **Ele não decide o critério.** Serve para sobrar tempo para a conversa. O uso está no Guia do Docente, seção 5.
 
-**Casos de dúvida** (propostas da v0.1, para validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **O critério atendia numa aula e falhou hoje:** vale a versão entregue. Diga qual teste falhou e dê a chance de corrigir.
 - **O critério não atendia e hoje atende:** atende. O registro é o de hoje.

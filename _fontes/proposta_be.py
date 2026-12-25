@@ -867,8 +867,13 @@ PRODUCAO_AULAS = {
                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     6: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (prova sem '
+                        'classe nova, cartões X e Y, consulta liberada, correção até o fim do tempo, tabela inteira no BE-SA1-CR02, '
+                        'BE-SA1-CR03 pelos itens D1 a D5, envio ao GitHub sem decidir critério, VAR fora do registro, recuperação com a '
+                        'loja de jogos e nenhuma menção dita em sala)')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Jogo: que nível é este código? (rubrica de código limpo com classes, em cartas)',
              ['BE-CT03']),

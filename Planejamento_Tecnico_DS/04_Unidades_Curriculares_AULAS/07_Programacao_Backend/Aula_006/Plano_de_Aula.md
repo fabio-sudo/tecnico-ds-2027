@@ -1,6 +1,6 @@
 # BE-A006 — Entrega da SA1: cadastro da oficina
 
-> **Status de produção:** Aguardando validação · **Versão:** v0.1 · **Elaborado em:** 25/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 25/12/2026 · **Validação:** aprovada pelo docente responsável em 25/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -319,7 +319,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para validação)
+### Decisões propostas na v0.1 (aprovadas em 25/12/2026)
 
 1. **A prova não pede classe nem método novo.** Chegam uma máquina e uma ordem: quem fez os objetos nas Aulas 1 a 4 acrescenta cada um em três lugares, sem mexer nas classes.
 2. **O ensaio (E3) vem antes da prova.** O docente mostra as três situações com o controle sem fio, o aluno confere o próprio programa e um colega confere de novo.
@@ -378,10 +378,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: a rubrica aparece num jogo antes de valer; há ensaio e ajuda de um colega antes da prova; a prova usa o que o aluno já fez; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: é a entrega do que foi construído nas Aulas 1 a 5. |
 | Está registrada no cronograma? | Sim, BE-A006 no cronograma mestre (ENC-0085, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 25/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 25/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
