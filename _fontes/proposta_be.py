@@ -973,8 +973,13 @@ PRODUCAO_AULAS = {
                         'material do aluno.',
     },
     8: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (a herança que nasce de um '
+                        'defeito de copiar e colar, a frase todo ___ é um ___, o base() que nasce de um erro planejado, Maquina que '
+                        'vira Prensa com o Renomear, papéis invertidos, blocos prontos da tela, CalcularSituacao repetido até a '
+                        'Aula 9, diagrama até a Aula 9, tornos e limites fictícios e nenhum critério da SA2 fechado na aula')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — O guerreiro e o mago: achar o que está escrito duas vezes (papel e Visual Studio)',
              ['BE-CT01']),

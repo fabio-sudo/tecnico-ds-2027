@@ -1,6 +1,6 @@
 # Aula 8 — Critérios e instrumentos de avaliação
 
-**BE-A008 · BE-SA2 (Etapa 2) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A008 · BE-SA2 (Etapa 2) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -106,7 +106,7 @@ A dinâmica de grupo serve para introduzir um assunto e precisa ter objetivo cla
 | V7 | No diagrama, os dois triângulos encostam na `Equipamento`, que tem `{abstract}`; as caixas correspondem ao código. | | |
 | V8 | O histórico mostra os três commits de hoje, com commits das **duas** pessoas. | | |
 
-**Casos de dúvida** (propostas da v0.1, para validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **A tela da Parte A mudou:** peça para comparar com a do começo, linha por linha. Se só o título mudou, a dupla adiantou a Parte B: atende.
 - **`CalcularSituacao` está repetido na `Prensa` e na `Torno`:** atende. As duas comparam dados diferentes. É o assunto da Aula 9.
