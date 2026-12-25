@@ -866,6 +866,60 @@ PRODUCAO_AULAS = {
                         '`Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    6: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (prova sem '
+                        'classe nova, cartões X e Y, consulta liberada, correção até o fim do tempo, tabela inteira no BE-SA1-CR02, '
+                        'BE-SA1-CR03 pelos itens D1 a D5, envio ao GitHub sem decidir critério, VAR fora do registro, recuperação com a '
+                        'loja de jogos e nenhuma menção dita em sala)')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Jogo: que nível é este código? (rubrica de código limpo com classes, em cartas)',
+             ['BE-CT03']),
+            (2, 'Atividade individual', 'AT02 — O meu código na rubrica e o último ajuste (Visual Studio e Terminal)',
+             ['BE-CT03']),
+            (3, 'Atividade individual', 'AT03 — A minha conferência: os 14 casos de teste e o diagrama comparado com o código',
+             ['BE-CT01', 'BE-CT02']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O VAR: um colega confere quatro casos e uma classe do diagrama',
+             ['BE-CT01', 'BE-CT02']),
+            (5, 'Desafio profissional', 'AT05 — Prova prática da SA1: a máquina e a ordem novas, os testes, a explicação e a versão '
+             'entregue', ['BE-CT01', 'BE-CT02', 'BE-CT03', 'BE-CS02']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A música pulada: um status e um método novos',
+             ['BE-CT01', 'BE-CT02']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 em passos menores',
+             ['BE-CT01', 'BE-CT02', 'BE-CT03', 'BE-CS02']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a oficina em seis aulas, a rubrica de código limpo com '
+                      'classes, o objeto novo em três lugares, o teste com a tabela, a comparação do diagrama com o código, a '
+                      'conferência de um colega e a pergunta "de quem é este dado?"',
+            'MAT-03': '44 slides em sequência didática (abertura de cada atividade), com notas; os níveis das cartas e as respostas da '
+                      'prova ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a006.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = prova prática da SA1, em quatro partes e em folhas próprias), a folha de '
+                      'autoavaliação da SA1 e as 4 cartas da AT01 (Cartas_da_Rubrica_AT01.pdf, um jogo por equipe)',
+            'MAT-05': '2 projetos para o aluno (o exemplo do controle sem fio e o ponto de partida da AT06), com os diagramas; 82 '
+                      'programas testados com o .NET 10 em 25/12/2026: 71 compilam e 11 não compilam de propósito; gerados por '
+                      '_fontes/codigo_be_a006.py. Os diagramas saem do mesmo código, por _fontes/drawio_be_a006.py',
+            'MAT-06': 'Critérios e instrumentos da SA1 (cartões X e Y, seis testes, lista de verificação, casos de dúvida, rubricas do '
+                      'CR04 e do CR05 com 4 níveis, registro vazio), os cartões da prova em .pdf, o conferidor opcional '
+                      'Conferir_SA1.ps1 e a recuperação paralela (loja de jogos), em .md e .pdf, com os projetos de partida',
+            'MAT-07': 'Gabarito com as respostas das atividades, as telas reais dos cartões X e Y, as quatro cartas, as mensagens dos '
+                      '14 casos, as soluções da AT06 e da recuperação e os erros testados, com o que cada um mostra na tela',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com as três cenas da demonstração, a rota da '
+                      'prova, os 3 minutos com cada aluno, o uso do conferidor e a tabela de problemas comuns. Os tempos do VAR e da '
+                      'prova são estimativas; o conferidor precisa ser testado no laboratório (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_006.pdf` (o treino, páginas 1 a 8, no começo; a prova, '
+                        'páginas 9 a 13, só na hora dela), as cartas da AT01, `Material_Teorico.pdf` (depois da AT01), '
+                        '`Atividades/Autoavaliacao_SA1.pdf`, a pasta `Codigo_Fonte`, `Apresentacao.pdf` (só os slides, depois da aula) e '
+                        '`Referencias.md`. Os cartões da prova são entregues em papel, um por aluno. O ponto de partida da Aula 5 é '
+                        'entregue só a quem está sem o projeto, e a recuperação, só a quem vai fazê-la. São do docente: '
+                        '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 
