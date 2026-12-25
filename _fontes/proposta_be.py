@@ -716,8 +716,12 @@ PRODUCAO_AULAS = {
                         'material do aluno.',
     },
     3: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano ({ get; private set; }, '
+                        'recusa com exceção, try/catch só lidos, faixa fictícia de 0 a 150 °C, status ainda em texto, nove casos de '
+                        'teste, projeto no repositório privado do aluno e nenhum critério da SA1 fechado nesta aula)')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Retomada: o placar maluco (papel e Visual Studio)', ['BE-CT01']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: o porteiro da ficha, em grupos de quatro (ficha, regras e '

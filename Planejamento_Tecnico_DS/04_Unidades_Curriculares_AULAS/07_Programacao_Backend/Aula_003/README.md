@@ -2,7 +2,7 @@
 
 [← Aula 2](../Aula_002/README.md) · [Programação Back-End](../README.md)
 
-**Aguardando validação** · v0.1 · 25/12/2026 · BE-A003 · aula 3 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
+**Aprovada** · v0.1 · 25/12/2026 · BE-A003 · aula 3 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
 
 ## O que o aluno vai fazer
 

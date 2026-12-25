@@ -1,6 +1,6 @@
 # Aula 3 — Critérios e instrumentos de avaliação
 
-**BE-A003 · BE-SA1 (Etapa 2) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A003 · BE-SA1 (Etapa 2) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -74,7 +74,7 @@ O texto do BE-SA1-CR02 é: "Os dados estão protegidos: a tentativa de gravar va
 | V5 | O aluno explica a diferença entre a porta que não existe (não compila) e o porteiro que recusou (exceção), com um exemplo dele. | | |
 | V6 | O `git log --oneline` mostra os dois commits de hoje, e o projeto está num repositório **privado**. Sem internet, o envio foi combinado e os commits existem. | | |
 
-**Casos de dúvida** (propostas da v0.1, para validação do docente):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **O aluno recusou também o ano fora de uma faixa ou o nome vazio:** atende, e vai além do pedido. Pergunte: "que documento diz qual é a faixa do ano?".
 - **O construtor chama um método que confere o limite,** como no `Exemplo_TimeProtegido`: V3 atende. Se o método for `public`, pergunte: "alguém de fora pode mudar o limite de uma prensa pronta?".

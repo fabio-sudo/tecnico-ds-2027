@@ -1,6 +1,6 @@
 # BE-A003 — Encapsulamento: o dado protegido
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 25/12/2026 · **Validação:** pendente, com o docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 25/12/2026 · **Validação:** aprovada pelo docente responsável em 25/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -344,7 +344,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (para validação do docente)
+### Decisões propostas na v0.1 (aprovadas em 25/12/2026)
 
 1. **`{ get; private set; }` no lugar do campo `private` com métodos `Obter`.** É uma linha por dado, a leitura continua igual (`ana.Gols`) e é a forma usual em C\#. O campo `private` aparece no baú, para o aluno conhecer.
 2. **O `set` com código dentro não aparece.** A conferência fica no método e no construtor, que a turma já escreve. É um conceito a menos.
@@ -401,10 +401,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: a ideia aparece em papel antes do código; dois treinos com a mesma forma do desafio; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: resolve o problema que ficou no fim da Aula 2 e continua o mesmo projeto; usa a exceção, a constante e o GitHub, de Lógica. |
 | Está registrada no cronograma? | Sim, BE-A003 no cronograma mestre (ENC-0076, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 25/12/2026 | Primeira versão completa, enviada para validação. Feita no molde das aulas aprovadas, por orientação do docente. |
+| v0.1 | 25/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
