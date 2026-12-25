@@ -334,15 +334,39 @@ def plano_xlsx():
 
 def readme_md():
     """Página da unidade curricular (o gerar_estrutura.py não mexe nela)."""
-    sit = (f'**Plano de ensino aprovado em {date(*AP["data"]):%d/%m/%Y}.**' if AP else
+    prod = pb.PRODUCAO_AULAS
+    aprov = sum(p['status'] == 'Aprovado' for p in prod.values())
+    sit = (f'**Plano de ensino aprovado em {date(*AP["data"]):%d/%m/%Y}.** {aprov} de {len(pb.AULAS)} aulas aprovadas.' if AP else
            f'**Plano de ensino {VERSAO} aguardando validação.** Nenhuma aula foi produzida ainda.')
     L = ['# Programação Back-End', '', '[← Início do repositório](../../../README.md)', '', f'> {sit}', '',
-         '## Por onde começar', '',
-         '1. [Plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)): começa por '
-         'um resumo e pelas ' + ('decisões aprovadas.' if AP else 'decisões para validar.'),
-         '2. As situações de aprendizagem, na tabela abaixo.', '3. [Referências](Referencias.md) do Plano de Curso e documentação '
-         'oficial.', '',
-         '## Situações de aprendizagem', '', '| SA | Título | Estratégia | Aulas | Horas | Peso |', '|---|---|---|---|---|---|']
+         '## Por onde começar', '']
+    if prod:
+        L += ['1. **Para dar uma aula**, abra a página dela na tabela "Aulas". Ela traz os quatro passos: preparar, entregar aos '
+              'alunos, dar a aula e registrar.', '2. Para ver o caminho da unidade, abra o '
+              '[plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)).',
+              '3. Os guias das ferramentas são os mesmos de Lógica: '
+              '[Visual Studio](../01_Logica_de_Programacao/Ferramentas/Guia_Visual_Studio.md), '
+              '[Git](../01_Logica_de_Programacao/Ferramentas/Guia_Git.md) e '
+              '[draw.io](../01_Logica_de_Programacao/Ferramentas/Guia_drawio.md).',
+              '4. [Referências](Referencias.md) do Plano de Curso e documentação oficial.', '',
+              '## Aulas', '', '| Aula | SA | Tema | O que o aluno entrega | Situação | Atalhos |', '|---|---|---|---|---|---|']
+        for a in pb.AULAS:
+            if a[0] not in prod:
+                continue
+            d = f'Aula_{a[0]:03d}'
+            nome = {'Aprovado': 'Aprovada'}.get(prod[a[0]]['status'], prod[a[0]]['status'])
+            L.append(f'| {a[0]} | [{a[1].replace("BE-", "")}](Situacoes_de_Aprendizagem/{a[1]}.md) | [{a[2]}]({d}/README.md) | {a[7]} | '
+                     f'{nome} | [Guia]({d}/Material_do_Docente/Guia_do_Docente.md) · [Slides]({d}/Apresentacao.pptx) · '
+                     f'[Atividades]({d}/Atividades/Atividades_Aula_{a[0]:03d}.pdf) |')
+        falta = len(pb.AULAS) - len(prod)
+        L += ['', f'As outras {falta} aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de '
+              'ensino.', '']
+    else:
+        L += ['1. [Plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)): começa por '
+              'um resumo e pelas ' + ('decisões aprovadas.' if AP else 'decisões para validar.'),
+              '2. As situações de aprendizagem, na tabela abaixo.', '3. [Referências](Referencias.md) do Plano de Curso e documentação '
+              'oficial.', '']
+    L += ['## Situações de aprendizagem', '', '| SA | Título | Estratégia | Aulas | Horas | Peso |', '|---|---|---|---|---|---|']
     for s in pb.SAS:
         L.append(f"| [{s['id']}](Situacoes_de_Aprendizagem/{s['id']}.md) | {s['titulo']} | {s['estrategia']} | {faixa(s)} | "
                  f"{h(sum(pb.horas(s)))} | {s['peso']}% |")

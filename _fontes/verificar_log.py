@@ -13,6 +13,8 @@ from gerar_trilha import CAP, CON, EM, LOG, ler, numero, progresso, situacao
 
 VERIFICADO = '24/12/2026'
 TRILHA = '../04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao'
+CAP = {c: v for c, v in CAP.items() if c.startswith('LOG-')}   # a trilha também tem as capacidades de BE
+CON = CON['LOG']
 APROVADAS = [a[0] for a in pl.AULAS if situacao(a[0]) == 'Aprovada']
 
 

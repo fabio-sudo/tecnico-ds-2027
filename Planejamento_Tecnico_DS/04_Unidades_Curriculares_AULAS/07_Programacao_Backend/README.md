@@ -2,13 +2,22 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.**
+> **Plano de ensino aprovado em 24/12/2026.** 0 de 52 aulas aprovadas.
 
 ## Por onde começar
 
-1. [Plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)): começa por um resumo e pelas decisões aprovadas.
-2. As situações de aprendizagem, na tabela abaixo.
-3. [Referências](Referencias.md) do Plano de Curso e documentação oficial.
+1. **Para dar uma aula**, abra a página dela na tabela "Aulas". Ela traz os quatro passos: preparar, entregar aos alunos, dar a aula e registrar.
+2. Para ver o caminho da unidade, abra o [plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)).
+3. Os guias das ferramentas são os mesmos de Lógica: [Visual Studio](../01_Logica_de_Programacao/Ferramentas/Guia_Visual_Studio.md), [Git](../01_Logica_de_Programacao/Ferramentas/Guia_Git.md) e [draw.io](../01_Logica_de_Programacao/Ferramentas/Guia_drawio.md).
+4. [Referências](Referencias.md) do Plano de Curso e documentação oficial.
+
+## Aulas
+
+| Aula | SA | Tema | O que o aluno entrega | Situação | Atalhos |
+|---|---|---|---|---|---|
+| 1 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Classes e objetos: dos vetores soltos à ficha da máquina](Aula_001/README.md) | Projeto da oficina com a classe Maquina | Aguardando validação | [Guia](Aula_001/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_001/Apresentacao.pptx) · [Atividades](Aula_001/Atividades/Atividades_Aula_001.pdf) |
+
+As outras 51 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 

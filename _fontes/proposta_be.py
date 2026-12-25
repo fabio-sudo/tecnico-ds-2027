@@ -619,7 +619,51 @@ APROVACAO_PLANO = {
 }
 
 # Produção das aulas (Etapa 5 do briefing), no mesmo formato de proposta_log.py. As demais seguem "Não iniciado".
-PRODUCAO_AULAS = {}
+PRODUCAO_AULAS = {
+    1: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Diagnóstico: o elenco em três vetores (papel e Visual Studio)', ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: soltos ou em ficha?, em grupos de quatro (cartas impressas)',
+             ['BE-CT01', 'BE-CS02']),
+            (3, 'Atividade prática guiada', 'AT03 — A ficha do jogador: a classe, o new e o ponto (Visual Studio)', ['BE-CT01']),
+            (4, 'Atividade prática guiada', 'AT04 — Os personagens do jogo: um vetor de fichas (Visual Studio)', ['BE-CT01']),
+            (5, 'Desafio profissional', 'AT05 — O cadastro da oficina: o defeito da planilha, a classe Maquina e dois commits',
+             ['BE-CT01', 'BE-CS02']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Duas variáveis, uma ficha só', ['BE-CT01']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['BE-CT01', 'BE-CS02']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a ficha, a classe, o new, o ponto, a ficha em branco, o '
+                      'vetor de fichas, a ficha por dentro no depurador, de quem é cada dado e guardar só o dado necessário (LGPD)',
+            'MAT-03': '50 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades e o '
+                      'código pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a001.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; as cartas e as fichas da AT02 '
+                      '(Cartas_Soltos_ou_em_Ficha_AT02.pdf) e a Planilha_da_Oficina.xlsx (dados fictícios)',
+            'MAT-05': '10 projetos para o aluno (6 exemplos e os pontos de partida da AT01, da AT04, da AT05 e da AT06); 54 '
+                      'programas testados com o .NET 10 em 25/12/2026: 37 compilam, 2 deles param de propósito com exceção, e 17 '
+                      'não compilam de propósito; gerados por _fontes/codigo_be_a001.py',
+            'MAT-06': 'Diagnóstico de entrada com tabela de decisão, sem nota; critérios formativos (lista V1 a V6 com casos de '
+                      'dúvida); primeira observação do pensamento analítico, sem nível; registro vazio. Nenhum critério da SA1 é '
+                      'fechado nesta aula',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03 à AT06, a demonstração '
+                      'pronta e 27 situações de erro testadas, cada uma com uma pergunta para o aluno',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o projeto '
+                      'Demonstracao_TrocaDeLugar para escrever ao vivo, as telas reais do Visual Studio, perguntas para ajudar '
+                      'sem dar a resposta e a tabela de problemas de laboratório',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Material_Teorico.pdf`, `Atividades/Atividades_Aula_001.pdf`, '
+                        '`Atividades/Planilha_da_Oficina.xlsx`, a pasta `Codigo_Fonte`, `Apresentacao.pdf` (só os slides) e '
+                        '`Referencias.md`. As cartas da AT02 são entregues em papel, na hora da dinâmica. São do docente: '
+                        '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do '
+                        'aluno.',
+    },
+}
 
 
 def aulas_da(sa_id):

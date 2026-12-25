@@ -694,6 +694,13 @@ HISTORICO = [
      'as cargas horárias e os dados de LOG não mudaram. Painel conferido em uma cópia no Power BI Desktop: atualizou sem erro',
      'Aprovação do docente responsável em 24/12/2026 ("Aprovo a v0.1"). Ciência das coordenações pendente (PEN-13)',
      'Docente responsável', 'v2.32'],
+    ['ALT-0068', date(2026, 12, 25), 'Aula 1 de Programação Back-End v0.1: material completo para validação',
+     'Primeira aula da unidade: classes e objetos, da planilha com a coluna trocada à ficha da máquina. Plano de aula, material '
+     'teórico, 50 slides, 7 atividades, cartas da dinâmica, planilha da oficina, 10 projetos para o aluno, critérios, gabarito e Guia '
+     'do Docente. 54 programas testados com o .NET 10. A trilha do repositório passou a ter a página das aulas de Back-End. Nenhuma '
+     'aula de Lógica mudou',
+     'Aprovação do plano de ensino em 24/12/2026 ("Aprovo a v0.1"), com o início da Aula 1. Status: aguardando validação',
+     'Equipe (Claude)', 'v2.33'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

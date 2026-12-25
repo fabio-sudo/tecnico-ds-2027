@@ -29,7 +29,9 @@ Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AU
 | Programas em C# testados | `codigo_a003.py` a `codigo_a009.py` |
 | Diagramas do draw.io | `drawio_a001.py` e os seguintes, com `drawio_fluxo.py` |
 | Telas reais das ferramentas | `capturas_*.py`, `telas_*.py` e `capturar_janela.ps1` |
-| Slides | `slides_log_a001.js` a `slides_log_a009.js` (Node com pptxgenjs; `npm install` na primeira vez) |
+| Slides de Lógica | `slides_log_a001.js` a `slides_log_a020.js` (Node com pptxgenjs; `npm install` na primeira vez) |
+| Slides de Back-End | `slides_be_a001.js`, com a base comum `slides_base.js` |
+| Programas, planilha, figuras e telas da Aula 1 de Back-End | `codigo_be_a001.py`, `planilha_be_a001.py`, `figuras_be_a001.py` e `telas_be_a001.py` |
 | PDF dos slides sem anotações | `exportar_pptx_pdf.ps1` (usa o PowerPoint) |
 | PDF dos textos | `gerar_pdfs_aula.py <pasta da aula> <arquivos .md>` (usa o Microsoft Edge) |
 

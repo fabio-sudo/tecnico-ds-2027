@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Gera a trilha do docente no GitHub: a página inicial do repositório, a página da UC de Lógica e a página de cada aula.
+Em Back-End, gera a página das aulas já produzidas; a página da UC vem de gerar_plano_be.py.
 
 O GitHub mostra sozinho o README.md de cada pasta. Tudo aqui sai do material já aprovado (Plano_de_Aula.md,
 Guia_do_Docente.md, proposta_log.py e o Plano de Curso): estas páginas só indicam o caminho; não trazem conteúdo novo.
@@ -18,10 +19,15 @@ from estilo import RAIZ
 
 PROJ = RAIZ.parent
 LOG = RAIZ / '04_Unidades_Curriculares_AULAS' / '01_Logica_de_Programacao'
+BE = RAIZ / '04_Unidades_Curriculares_AULAS' / '07_Programacao_Backend'
 EM = po.carregar_ementas()
-CAP = {f'LOG-C{"S" if c["tipo"] == "Socioemocional" else "B"}{int(c["numero"]):02d}': c for c in EM['LOG']['capacidades']}
-CON = {k['codigo']: k for k in EM['LOG']['conhecimentos']}
-SA = {s['id']: s for s in pl.SAS}
+PLANO = {'LOG': pl, 'BE': pb}
+PASTA = {'LOG': LOG, 'BE': BE}
+TRILHA = {'LOG': 'Trilha de Lógica', 'BE': 'Programação Back-End'}
+RAMO = {'LOG': 'aula-', 'BE': 'back-end-aula-'}
+CAP = {f'{uc}-C{c["tipo"][0]}{int(c["numero"]):02d}': c for uc in PLANO for c in EM[uc]['capacidades']}   # CB, CT ou CS
+CON = {uc: {k['codigo']: k for k in EM[uc]['conhecimentos']} for uc in PLANO}
+SA = {s['id']: s for m in PLANO.values() for s in m.SAS}
 SITUACAO = {'Aprovado': 'Aprovada', 'Aguardando validação': 'Aguardando validação'}
 
 
@@ -31,8 +37,8 @@ def ancora(titulo):
     return re.sub(r'[^\w\- ]', '', t).replace(' ', '-')
 
 
-def situacao(n):
-    p = pl.PRODUCAO_AULAS.get(n)
+def situacao(n, uc='LOG'):
+    p = PLANO[uc].PRODUCAO_AULAS.get(n)
     return SITUACAO.get(p['status'], p['status']) if p else 'A produzir'
 
 
@@ -71,20 +77,22 @@ def numero(x):
     return f'{x:.2f}'.rstrip('0').rstrip('.').replace('.', ',')
 
 
-def navegacao(n):
+def navegacao(n, uc='LOG'):
+    """As aulas vizinhas (em Back-End, só as já produzidas) e a página da UC."""
+    existe = lambda k: uc == 'LOG' or k in PLANO[uc].PRODUCAO_AULAS
     partes = []
-    if n > 1:
+    if n > 1 and existe(n - 1):
         partes.append(f'[← Aula {n - 1}](../Aula_{n - 1:03d}/README.md)')
-    partes.append('[Trilha de Lógica](../README.md)')
-    if n < len(pl.AULAS):
+    partes.append(f'[{TRILHA[uc]}](../README.md)')
+    if n < len(PLANO[uc].AULAS) and existe(n + 1):
         partes.append(f'[Aula {n + 1} →](../Aula_{n + 1:03d}/README.md)')
     return ' · '.join(partes)
 
 
-def base_curricular(a):
+def base_curricular(a, uc='LOG'):
     L = ['## Base no Plano de Curso', '', '| Capacidade | Texto oficial | Página |', '|---|---|---|']
     L += [f'| {c} | {CAP[c]["texto"]} | p. {CAP[c]["pagina"]} |' for c in a[3]]
-    L += ['', '**Conhecimentos:** ' + '; '.join(f'{k} {CON[k]["texto"]}' for k in a[4]) + '.']
+    L += ['', '**Conhecimentos:** ' + '; '.join(f'{k} {CON[uc][k]["texto"]}' for k in a[4]) + '.']
     return L
 
 
@@ -92,20 +100,20 @@ def link(base, rel, nome):
     return f'[{nome}]({rel})' if (base / rel).exists() else None
 
 
-def pagina_aula(a):
+def pagina_aula(a, uc='LOG'):
     n, sa, tema = a[:3]
-    base = LOG / f'Aula_{n:03d}'
-    p = pl.PRODUCAO_AULAS.get(n)
-    aulas_sa = [x[0] for x in pl.AULAS if x[1] == sa]
-    L = [f'# Aula {n} — {tema}', '', navegacao(n), '',
-         f'**{situacao(n)}**' + (f' · {p["versao"]} · {date(*p["data"]):%d/%m/%Y}' if p else '') +
-         f' · LOG-A{n:03d} · aula {aulas_sa.index(n) + 1} de {len(aulas_sa)} da '
-         f'[{sa.replace("LOG-", "")}](../Situacoes_de_Aprendizagem/{sa}.md) ({SA[sa]["titulo"]})', '']
+    base = PASTA[uc] / f'Aula_{n:03d}'
+    p = PLANO[uc].PRODUCAO_AULAS.get(n)
+    aulas_sa = [x[0] for x in PLANO[uc].AULAS if x[1] == sa]
+    L = [f'# Aula {n} — {tema}', '', navegacao(n, uc), '',
+         f'**{situacao(n, uc)}**' + (f' · {p["versao"]} · {date(*p["data"]):%d/%m/%Y}' if p else '') +
+         f' · {uc}-A{n:03d} · aula {aulas_sa.index(n) + 1} de {len(aulas_sa)} da '
+         f'[{sa.replace(uc + "-", "")}](../Situacoes_de_Aprendizagem/{sa}.md) ({SA[sa]["titulo"]})', '']
     if not p:
         L += ['> Esta aula ainda não foi produzida. Abaixo está o que o plano de ensino aprovado prevê para ela.', '',
               '| O que está previsto | |', '|---|---|',
               f'| Atividade principal | {a[6]} |', f'| Como se ensina | {a[5]} |', f'| O que o aluno entrega | {a[7]} |',
-              f'| Avaliação | {a[8]} |', f'| Complexidade | {a[9]} |', ''] + base_curricular(a)
+              f'| Avaliação | {a[8]} |', f'| Complexidade | {a[9]} |', ''] + base_curricular(a, uc)
         return '\n'.join(L) + '\n'
     plano, guia = ler(base / 'Plano_de_Aula.md'), ler(base / 'Material_do_Docente/Guia_do_Docente.md')
     G = 'Material_do_Docente/Guia_do_Docente.md'
@@ -138,7 +146,7 @@ def pagina_aula(a):
             L.append(f'| {cod} | {minutos} | {conteudo} | ' + (f'[{texto}]({G}#{ancora(alvo)})' if alvo else '—') + ' |')
         else:
             L.append(f'| — | {minutos} | Intervalo, fora da carga horária | |')
-    assert soma == pl.DURACAO_MIN, (n, soma)
+    assert soma == PLANO[uc].DURACAO_MIN, (uc, n, soma)
     L += ['', f'Soma: **{soma} minutos letivos**. O horário real da turma ainda depende da escola.', '',
           '## Atividades', '', f'Enunciados no [caderno de atividades](Atividades/Atividades_Aula_{n:03d}.md).', '',
           '| Atividade | Tipo |', '|---|---|'] + [f'| {x[2]} | {x[1]} |' for x in p['atividades']]
@@ -148,7 +156,7 @@ def pagina_aula(a):
            link(base, 'Plano_de_Aula.md', 'Plano de aula'), link(base, 'Apresentacao.pptx', 'Slides com anotações (.pptx)'),
            link(base, f'Material_do_Docente/Gabaritos/Gabarito_Aula_{n:03d}.md', 'Gabarito'),
            link(base, crit, 'Critérios e instrumentos')]
-    if n <= 9:  # a partir da Aula 10, as adequações e os temas estão no próprio plano
+    if uc == 'LOG' and n <= 9:  # a partir da Aula 10, as adequações e os temas estão no próprio plano
         folha = '../Folha_Complementar_Aulas_01_a_09'
         tit9 = next(t for _, t in titulos(ler(LOG / 'Folha_Complementar_Aulas_01_a_09.md')) if t.startswith(f'Aula {n} '))
         doc.append(f'[Adequações e Educação para o Trabalho]({folha}.md#{ancora(tit9)}) ([PDF]({folha}.pdf))')
@@ -161,9 +169,9 @@ def pagina_aula(a):
     for k in range(max(len(doc), len(alu))):
         L.append(f'| {doc[k] if k < len(doc) else ""} | {alu[k] if k < len(alu) else ""} |')
     L += ['', '## O que entregar aos alunos', '', p.get('distribuicao', pl_distribuicao_padrao()), '']
-    if n == 5:
+    if uc == 'LOG' and n == 5:
         L += aviso_zip(base)
-    L += base_curricular(a)
+    L += base_curricular(a, uc)
     L += ['', '<details>', '<summary>Todos os arquivos desta aula</summary>', '']
     return '\n'.join(L + lista_arquivos(base) + ['', '</details>']) + '\n'
 
@@ -279,6 +287,7 @@ def pagina_inicial():
          'convide alunos e não o torne público.', '',
          '## Comece aqui', '', '| Quero | Abra |', '|---|---|',
          f'| **Dar uma aula de Lógica** | [Trilha de Lógica]({P}/{U}/01_Logica_de_Programacao/README.md) |',
+         f'| **Dar uma aula de Back-End** | [Programação Back-End]({P}/{U}/07_Programacao_Backend/README.md) |',
          '| Aprender a baixar, atualizar e enviar arquivos | [Como usar este repositório](COMO_USAR.md) |',
          f'| Ver se as aulas cumprem o Plano de Curso | [Verificação de Lógica]({P}/08_Validacao_Pedagogica/'
          'Verificacao_LOG_x_Plano_de_Curso.md) |',
@@ -359,7 +368,7 @@ def como_usar():
          '4. **Depois:** faça o registro. As anotações com nome de aluno ficam nos sistemas da escola, **não neste '
          'repositório**.', '',
          '## O que é aprovado e o que está em produção', '',
-         'O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo próprio (`aula-010`, `aula-011`...). Na '
+         'O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo próprio (`aula-010`, `back-end-aula-001`...). Na '
          'aprovação, o ramo é juntado ao `main` e a versão recebe uma marca, a tag. Assim, uma aula aprovada não muda sem '
          'aparecer no histórico.', '',
          '| Ordem | Etapa | Tag | Situação |', '|---|---|---|---|',
@@ -368,12 +377,18 @@ def como_usar():
     for k, (n, p) in enumerate(sorted(pl.PRODUCAO_AULAS.items()), 3):
         tema = next(a[2] for a in pl.AULAS if a[0] == n)
         ok = p['status'] == 'Aprovado'
-        L.append(f'| {k} | Aula {n} {p["versao"]} — {tema} | ' + (f'`LOG-A{n:03d}`' if ok else f'ramo `aula-{n:03d}`') + ' | ' +
+        L.append(f'| {k} | Aula {n} {p["versao"]} — {tema} | ' + (f'`LOG-A{n:03d}`' if ok else f'ramo `{RAMO["LOG"]}{n:03d}`') + ' | ' +
                  (f'Aprovada em {date(*p["validacoes"][-1][1]):%d/%m/%Y}' if ok else situacao(n)) + ' |')
     if pb.APROVACAO_PLANO:
         k = len(pl.PRODUCAO_AULAS) + 3
         L.append(f'| {k} | Plano de ensino de Programação Back-End {pb.APROVACAO_PLANO["versao_plano"]} e as {len(pb.SAS)} situações '
                  f'de aprendizagem | `plano-BE` | Aprovado em {date(*pb.APROVACAO_PLANO["data"]):%d/%m/%Y} |')
+        for k, (n, p) in enumerate(sorted(pb.PRODUCAO_AULAS.items()), k + 1):
+            tema = next(a[2] for a in pb.AULAS if a[0] == n)
+            ok = p['status'] == 'Aprovado'
+            L.append(f'| {k} | Back-End, Aula {n} {p["versao"]} — {tema} | ' +
+                     (f'`BE-A{n:03d}`' if ok else f'ramo `{RAMO["BE"]}{n:03d}`') + ' | ' +
+                     (f'Aprovada em {date(*p["validacoes"][-1][1]):%d/%m/%Y}' if ok else situacao(n, 'BE')) + ' |')
     L += ['', 'As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na '
           'mensagem do commit.', '',
           '## Quem pode entrar', '',
@@ -399,10 +414,13 @@ def gerar():
     zipar_repositorios()
     for a in pl.AULAS:
         (LOG / f'Aula_{a[0]:03d}' / 'README.md').write_text(pagina_aula(a), encoding='utf-8')
+    for a in pb.AULAS:
+        if a[0] in pb.PRODUCAO_AULAS:
+            (BE / f'Aula_{a[0]:03d}' / 'README.md').write_text(pagina_aula(a, 'BE'), encoding='utf-8')
     (LOG / 'README.md').write_text(pagina_log(), encoding='utf-8')
     (PROJ / 'README.md').write_text(pagina_inicial(), encoding='utf-8')
     (PROJ / 'COMO_USAR.md').write_text(como_usar(), encoding='utf-8')
-    print(f'trilha: {len(pl.AULAS)} páginas de aula, a página de LOG e a página inicial')
+    print(f'trilha: {len(pl.AULAS)} páginas de aula de LOG, {len(pb.PRODUCAO_AULAS)} de BE, a página de LOG e a página inicial')
 
 
 if __name__ == '__main__':
