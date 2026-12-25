@@ -1,6 +1,6 @@
 # Aula 2 — Métodos e construtor: o objeto que sabe fazer
 
-[← Aula 1](../Aula_001/README.md) · [Programação Back-End](../README.md)
+[← Aula 1](../Aula_001/README.md) · [Programação Back-End](../README.md) · [Aula 3 →](../Aula_003/README.md)
 
 **Aprovada** · v0.1 · 25/12/2026 · BE-A002 · aula 2 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
 

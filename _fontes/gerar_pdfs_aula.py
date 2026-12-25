@@ -4,6 +4,7 @@
 Uso: python gerar_pdfs_aula.py <pasta da aula> <arquivo.md> [<arquivo.md> ...]
 Os caminhos dos .md são relativos à pasta da aula. O PDF é gravado ao lado do .md, com o mesmo nome.
 """
+import html
 import re
 import subprocess
 import sys
@@ -54,6 +55,16 @@ hr { border: 0; border-top: 1px solid #D0D5DD; margin: 14pt 0; }
 .cartoes th { display: none; }
 """
 
+COLUNAS = 88   # caracteres que cabem numa linha de código com a letra de 9,5 pt
+
+
+def letra_que_cabe(m):
+    linhas = html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).split('\n')
+    maior = max(len(l) for l in linhas)
+    if maior <= COLUNAS:
+        return m.group(0)
+    return f'<pre>{m.group(1)}</pre>'.replace('<code', f'<code style="font-size: {max(7, 9.5 * COLUNAS / maior):.2f}pt"', 1)
+
 
 def para_html(md_path: Path) -> str:
     texto = md_path.read_text(encoding='utf-8')
@@ -63,6 +74,8 @@ def para_html(md_path: Path) -> str:
     corpo = markdown.markdown(texto, extensions=ext)
     # Numa tabela, o | de um código (ex.: `\|\|`) vem escapado no .md, como no GitHub; aqui o \ sobraria no texto.
     corpo = corpo.replace('\\|', '|')
+    # Linha de código que não cabe na página: a letra do bloco diminui, até 7 pt, em vez de a linha quebrar no meio.
+    corpo = re.sub(r'<pre>(<code.*?</code>)</pre>', letra_que_cabe, corpo, flags=re.S)
     classe = 'cartoes' if 'Cartoes' in md_path.name else ''
     if md_path.name.startswith(('Plano_de_Ensino', 'BE-SA')):   # tabelas longas podem continuar na página seguinte
         classe = 'plano'
@@ -81,12 +94,12 @@ def main():
     BUILD.mkdir(parents=True, exist_ok=True)
     for rel in sys.argv[2:]:
         md = pasta / rel
-        html = BUILD / (md.stem + '.html')
-        html.write_text(para_html(md), encoding='utf-8')
+        pagina = BUILD / (md.stem + '.html')
+        pagina.write_text(para_html(md), encoding='utf-8')
         pdf = md.with_suffix('.pdf')
         antes = pdf.stat().st_mtime_ns if pdf.exists() else 0
         subprocess.run([EDGE, '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
-                        f'--print-to-pdf={pdf}', html.as_uri()], check=True, capture_output=True, timeout=120)
+                        f'--print-to-pdf={pdf}', pagina.as_uri()], check=True, capture_output=True, timeout=120)
         # O Edge pode devolver o controle antes de gravar o arquivo: espera o PDF novo ficar completo.
         for _ in range(120):
             if pdf.exists() and pdf.stat().st_mtime_ns != antes and pdf.read_bytes().rstrip().endswith(b'%%EOF'):
