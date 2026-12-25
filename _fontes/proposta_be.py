@@ -815,6 +815,53 @@ PRODUCAO_AULAS = {
                         'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
                         'acompanham o material do aluno.',
     },
+    5: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Retomada: no código ou na página? (Visual Studio e diagrama impresso, em duplas)',
+             ['BE-CT02']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: monte o diagrama, em grupos de quatro (diagrama vazio, código e '
+             'tiras impressos)', ['BE-CT02']),
+            (3, 'Atividade prática guiada', 'AT03 — O quadro de missões no draw.io: as caixas, a lista e a seta',
+             ['BE-CT02', 'BE-CT01']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Ache os seis erros: conferir um diagrama com o código (draw.io e Visual Studio)',
+             ['BE-CT02']),
+            (5, 'Desafio profissional', 'AT05 — O diagrama da oficina, versão 1: desenho, revisão de um colega, imagem e commit',
+             ['BE-CT02', 'BE-CT01']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A reserva da quadra: do diagrama para o código',
+             ['BE-CT01', 'BE-CT02']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — A oficina para completar, com as caixas começadas',
+             ['BE-CT02', 'BE-CT01']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com as três partes da caixa, os sinais + e -, a tradução de cada '
+                      'linha do código, a lista fechada, a seta e os números das pontas, os gestos do draw.io e o cuidado de mudar o '
+                      'diagrama junto com o código',
+            'MAT-03': '48 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades e o '
+                      'diagrama pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a005.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com a lista D1 a D7 e o semáforo da aula; 7 arquivos do draw.io para o aluno, com as '
+                      'peças prontas; o diagrama vazio, o código e as tiras da AT02 (Pecas_Monte_o_Diagrama_AT02.pdf)',
+            'MAT-05': '5 projetos para o aluno (1 exemplo e os da AT01, da AT03, da AT04 e da AT06); 18 programas testados com o .NET '
+                      '10 em 25/12/2026: 10 compilam e 8 não compilam de propósito; gerados por _fontes/codigo_be_a005.py. Os '
+                      'diagramas saem do mesmo código, por _fontes/drawio_be_a005.py',
+            'MAT-06': 'Retomada com tabela de decisão, sem nota; critérios formativos (lista D1 a D7 com casos de dúvida), primeira '
+                      'verificação do BE-SA1-CR03; devolutiva da BE-NP1a; registro vazio. Nenhum critério da SA1 é fechado nesta aula',
+            'MAT-07': 'Gabarito com as respostas das atividades, os diagramas prontos da AT02 à AT05 em .drawio, o código da AT06 e o '
+                      'que costuma dar errado no draw.io, com situações reproduzidas na tela',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o ponto de partida para quem está sem o '
+                      'projeto da Aula 4, as telas reais do draw.io, perguntas para ajudar sem dar a resposta e a tabela de problemas '
+                      'de laboratório',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Material_Teorico.pdf` (depois da AT02), `Atividades/Atividades_Aula_005.pdf`, a '
+                        'pasta `Atividades/drawio`, a pasta `Codigo_Fonte`, `Apresentacao.pdf` (só os slides, depois da aula) e '
+                        '`Referencias.md`. O diagrama vazio, o código e as tiras da AT02 são entregues em papel, na hora da dinâmica. O '
+                        'ponto de partida da Aula 4 é entregue só a quem está sem o projeto. São do docente: `Plano_de_Aula.md`, '
+                        '`Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
+                        '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 

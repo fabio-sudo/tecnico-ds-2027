@@ -742,6 +742,13 @@ HISTORICO = [
      'Aprovação do docente responsável em 25/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-004 foi juntado ao main, com a tag BE-A004, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.40'],
+    ['ALT-0076', date(2026, 12, 25), 'Aula 5 de Programação Back-End (BE-A005) v0.1',
+     'Pacote completo da Aula 5 (Diagrama de classes no draw.io: o mapa do cadastro da oficina): plano, material teórico, 7 '
+     'atividades, 48 slides, arquivos do draw.io, programas, gabarito, critérios e guia do docente. Status de produção: Aguardando '
+     'validação. Os guias das ferramentas já aprovados não foram alterados: os gestos novos do draw.io estão no material teórico',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 4 ("Aprovo a v0.1", 25/12/2026). '
+     'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.41'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
