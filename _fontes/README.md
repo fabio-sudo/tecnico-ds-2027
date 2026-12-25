@@ -30,9 +30,10 @@ Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AU
 | Diagramas do draw.io | `drawio_a001.py` e os seguintes, com `drawio_fluxo.py` |
 | Telas reais das ferramentas | `capturas_*.py`, `telas_*.py` e `capturar_janela.ps1` |
 | Slides de Lógica | `slides_log_a001.js` a `slides_log_a020.js` (Node com pptxgenjs; `npm install` na primeira vez) |
-| Slides de Back-End | `slides_be_a001.js` e `slides_be_a002.js`, com a base comum `slides_base.js` |
+| Slides de Back-End | `slides_be_a001.js` a `slides_be_a003.js`, com a base comum `slides_base.js` |
 | Programas, planilha, figuras e telas da Aula 1 de Back-End | `codigo_be_a001.py`, `planilha_be_a001.py`, `figuras_be_a001.py` e `telas_be_a001.py` |
 | Programas, figuras e telas da Aula 2 de Back-End | `codigo_be_a002.py`, com a base comum `codigo_be_base.py`; `figuras_be_a002.py` e `telas_be_a002.py` |
+| Programas, figuras e telas da Aula 3 de Back-End | `codigo_be_a003.py`, com a base comum `codigo_be_base.py`; `figuras_be_a003.py` e `telas_be_a003.py` |
 | Conferência das telas citadas nos textos de Back-End com as execuções reais | `confere_textos_be.py` |
 | PDF dos slides sem anotações | `exportar_pptx_pdf.ps1` (usa o PowerPoint) |
 | PDF dos textos | `gerar_pdfs_aula.py <pasta da aula> <arquivos .md>` (usa o Microsoft Edge) |
