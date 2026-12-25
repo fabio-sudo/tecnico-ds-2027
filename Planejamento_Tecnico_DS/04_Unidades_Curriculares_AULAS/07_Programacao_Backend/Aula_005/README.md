@@ -1,6 +1,6 @@
 # Aula 5 — Diagrama de classes no draw.io
 
-[← Aula 4](../Aula_004/README.md) · [Programação Back-End](../README.md)
+[← Aula 4](../Aula_004/README.md) · [Programação Back-End](../README.md) · [Aula 6 →](../Aula_006/README.md)
 
 **Aprovada** · v0.1 · 25/12/2026 · BE-A005 · aula 5 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
 

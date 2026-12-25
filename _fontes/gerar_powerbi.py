@@ -754,6 +754,13 @@ HISTORICO = [
      'Aprovação do docente responsável em 25/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-005 foi juntado ao main, com a tag BE-A005, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.42'],
+    ['ALT-0078', date(2026, 12, 25), 'Aula 6 de Programação Back-End (BE-A006) v0.1',
+     'Pacote completo da Aula 6 (Entrega da SA1: cadastro da oficina): plano, material teórico, 7 atividades com a prova prática em '
+     'dois cartões, autoavaliação, 44 slides, programas, gabarito, critérios com as duas rubricas, conferidor opcional, recuperação e '
+     'guia do docente. Status de produção: Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 5 ("Aprovo a v0.1", 25/12/2026). '
+     'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.43'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
