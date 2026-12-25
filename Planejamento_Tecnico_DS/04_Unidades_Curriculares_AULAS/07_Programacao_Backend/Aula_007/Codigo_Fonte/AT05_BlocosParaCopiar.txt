@@ -1,0 +1,45 @@
+﻿AULA 7 - BLOCOS PARA COPIAR (AT05)
+Copie só o bloco que o passo pede e cole no Program.cs. Não copie os títulos.
+
+========== BLOCO 1 - o laço das máquinas (Parte A) ==========
+
+foreach (Maquina maquina in maquinas)
+{
+    Console.WriteLine($"{maquina.Nome,-10}{maquina.LimiteDeTemperatura,6} °C{maquina.Ano,7}{maquina.UltimaLeitura,7} °C   {maquina.CalcularSituacao(),-16}   {maquina.DescreverStatus()}");
+
+    if (maquina.Status == StatusDaMaquina.EmManutencao)
+    {
+        emManutencao = emManutencao + 1;
+    }
+}
+
+========== BLOCO 2 - o relatório das ordens (Parte B) ==========
+
+Console.WriteLine();
+Console.WriteLine("ORDENS DE SERVIÇO");
+Console.WriteLine("Ordem  Máquina     Status         Técnico       Tempo");
+
+foreach (OrdemDeServico ordem in ordens)
+{
+    Console.WriteLine($"{ordem.Numero,-7}{ordem.Maquina.Nome,-12}{ordem.DescreverStatus(),-15}{ordem.Tecnico,-14}{ordem.CalcularMinutos()} min");
+
+    foreach (Servico servico in ordem.Servicos)
+    {
+        Console.WriteLine($"       - {servico.Descricao} ({servico.Minutos} min)");
+    }
+}
+
+========== BLOCO 3 - o relatório das equipes (Parte C) ==========
+
+Console.WriteLine();
+Console.WriteLine("EQUIPES");
+
+foreach (Equipe equipe in equipes)
+{
+    Console.WriteLine($"{equipe.Nome}: {equipe.Tecnicos.Count} técnico(s)");
+
+    foreach (Tecnico tecnico in equipe.Tecnicos)
+    {
+        Console.WriteLine($"- {tecnico.Nome}, {tecnico.Telefone}");
+    }
+}

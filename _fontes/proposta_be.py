@@ -920,6 +920,53 @@ PRODUCAO_AULAS = {
                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    7: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — A mochila cheia: do vetor de tamanho fixo para a lista que cresce (papel e Visual Studio)',
+             ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — E se o todo sumir? Nove cartas e um tabuleiro, em grupos de quatro',
+             ['BE-CT02']),
+            (3, 'Atividade prática guiada', 'AT03 — O time e o elenco: a classe que guarda uma lista de fichas prontas (agregação)',
+             ['BE-CT01']),
+            (4, 'Atividade prática guiada', 'AT04 — A partida e os gols: a classe que cria as suas partes (composição) e as três ligações '
+             'no draw.io', ['BE-CT01', 'BE-CT02']),
+            (5, 'Desafio profissional', 'AT05 — A ordem com serviços e a equipe com técnicos, em dupla, num repositório só',
+             ['BE-CT01', 'BE-CT02', 'BE-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — As séries para assistir: do diagrama com losangos para o código',
+             ['BE-CT01', 'BE-CT02']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com o código para completar',
+             ['BE-CT01', 'BE-CT02', 'BE-CS03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a lista, o foreach, as três peças da classe que guarda vários, a '
+                      'agregação e a composição no código e no diagrama, o ciclo da dupla no Git e 2 telas do Visual Studio e 3 do draw.io, '
+                      'capturadas em 25/12/2026',
+            'MAT-03': '53 slides em sequência didática (abertura de cada atividade), com notas; as respostas das cartas e o código da AT05 '
+                      'ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por _fontes/slides_be_a007.js, com a '
+                      'base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2, em dupla), o semáforo da aula e da dupla, e as nove cartas com o '
+                      'tabuleiro da AT02 (Cartas_e_Tabuleiro_AT02.pdf, 2 páginas por grupo)',
+            'MAT-05': '5 projetos para o aluno, os três blocos de código da AT05 e 4 arquivos do draw.io; 42 programas testados com o .NET '
+                      '10 em 25/12/2026: 33 compilam e 9 não compilam de propósito; o roteiro de Git com duas pessoas foi executado; gerados '
+                      'por _fontes/codigo_be_a007.py e _fontes/drawio_be_a007.py',
+            'MAT-06': 'Critérios e instrumentos: como entregar a devolutiva da SA1, a leitura da AT01, a lista de verificação V1 a V8, os '
+                      'casos de dúvida, a ficha de observação da dupla (BE-CS03, sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas, as telas reais dos cartões X e Y, os testes T1 a T4, os diagramas da AT04 e da AT05, a '
+                      'solução da AT06, os erros testados e as perguntas que podem surgir',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com a dinâmica das cartas, os gestos do draw.io, a '
+                      'rota da AT05, o plano B sem internet ou sem conta e a tabela de problemas comuns. O convite entre duas contas do '
+                      'GitHub precisa ser ensaiado (PEN-10), e os tempos da AT05 são estimativas',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_007.pdf`, as cartas e o tabuleiro da AT02 (um jogo por '
+                        'grupo), `Material_Teorico.pdf` (depois da AT02), a pasta `Codigo_Fonte`, a pasta `Atividades/drawio`, '
+                        '`Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. O ponto de partida da Aula 6 é entregue só à '
+                        'dupla que está sem o projeto. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem '
+                        'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
+                        'material do aluno.',
+    },
 }
 
 

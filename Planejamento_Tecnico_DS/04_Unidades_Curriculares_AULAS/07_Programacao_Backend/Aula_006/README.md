@@ -1,6 +1,6 @@
 # Aula 6 — Entrega da SA1: cadastro da oficina
 
-[← Aula 5](../Aula_005/README.md) · [Programação Back-End](../README.md)
+[← Aula 5](../Aula_005/README.md) · [Programação Back-End](../README.md) · [Aula 7 →](../Aula_007/README.md)
 
 **Aprovada** · v0.1 · 25/12/2026 · BE-A006 · aula 6 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
 
