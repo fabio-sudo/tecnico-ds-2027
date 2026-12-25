@@ -1,6 +1,6 @@
 # Aula 1 — Classes e objetos: dos vetores soltos à ficha da máquina
 
-[Programação Back-End](../README.md)
+[Programação Back-End](../README.md) · [Aula 2 →](../Aula_002/README.md)
 
 **Aprovada** · v0.1 · 25/12/2026 · BE-A001 · aula 1 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
 
