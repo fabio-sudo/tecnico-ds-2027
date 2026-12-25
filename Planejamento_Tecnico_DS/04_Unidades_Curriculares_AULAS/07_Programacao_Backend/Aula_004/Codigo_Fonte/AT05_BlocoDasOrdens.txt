@@ -1,0 +1,19 @@
+﻿OrdemDeServico ordem101 = new OrdemDeServico(101, prensa02, "Trocar o sensor de temperatura");
+OrdemDeServico ordem102 = new OrdemDeServico(102, prensa05, "Trocar a correia do motor");
+OrdemDeServico ordem103 = new OrdemDeServico(103, prensa08, "Lubrificar as guias");
+
+ordem101.Iniciar("Carla Dias");
+ordem101.Concluir();
+ordem102.Iniciar("Davi Reis");
+
+OrdemDeServico[] ordens = { ordem101, ordem102, ordem103 };
+
+Console.WriteLine();
+Console.WriteLine("ORDENS DE SERVIÇO");
+Console.WriteLine("Ordem  Máquina     Serviço                          Status         Técnico");
+
+for (int i = 0; i < ordens.Length; i++)
+{
+    Console.Write($"{ordens[i].Numero,-7}{ordens[i].Maquina.Nome,-12}{ordens[i].Servico,-33}");
+    Console.WriteLine($"{ordens[i].DescreverStatus(),-15}{ordens[i].Tecnico}");
+}

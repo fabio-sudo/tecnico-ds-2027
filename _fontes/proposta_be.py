@@ -765,6 +765,56 @@ PRODUCAO_AULAS = {
                         '`Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    4: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (enum com o método '
+                        'DescreverStatus, InvalidOperationException para a hora errada, caminho Aberta, Em andamento e Concluída com '
+                        'o técnico obrigatório, pastas com namespace, bloco das ordens entregue pronto e nenhum critério da SA1 '
+                        'fechado nesta aula)')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Retomada: quem joga no gol? (papel e Visual Studio)', ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: o quadro de missões, em grupos de quatro (quadro, cartões, '
+             'regras e pedidos impressos)', ['BE-CT01']),
+            (3, 'Atividade prática guiada', 'AT03 — A lista fechada: trocar o texto por uma enumeração (Visual Studio)',
+             ['BE-CT01', 'BE-CT03']),
+            (4, 'Atividade prática guiada', 'AT04 — O quadro de missões, no código e nas gavetas: a recusa fora de hora e as '
+             'classes em pastas (Visual Studio)', ['BE-CT01', 'BE-CT03']),
+            (5, 'Desafio profissional', 'AT05 — A ordem de serviço: a segunda classe do cadastro, cinco casos de teste e o projeto '
+             'em pastas', ['BE-CT01', 'BE-CT03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A Lia em dois lugares', ['BE-CT01', 'BE-CT03']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['BE-CT01', 'BE-CT03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a lista aberta e a lista fechada, as partes da enumeração, o '
+                      'nome no código e o texto na tela, uma ficha dentro da outra, a recusa fora de hora, um arquivo para cada '
+                      'classe, o namespace, o using e o public',
+            'MAT-03': '52 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades e o '
+                      'código pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a004.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; o quadro, os cartões, as regras e os pedidos da AT02 '
+                      '(Cartas_O_Quadro_de_Missoes_AT02.pdf)',
+            'MAT-05': '6 projetos para o aluno (2 exemplos e os pontos de partida da AT01, da AT03, da AT04 e da AT06) e o bloco das '
+                      'ordens em texto, para copiar e colar; 81 programas testados com o .NET 10 em 25/12/2026: 51 compilam, 14 '
+                      'deles param de propósito com exceção, e 30 não compilam de propósito; gerados por _fontes/codigo_be_a004.py',
+            'MAT-06': 'Retomada com tabela de decisão, sem nota; critérios formativos (lista V1 a V6 com casos de dúvida); a tabela de '
+                      'testes da Aula 3 continua, com os casos 10 a 14; registro vazio. Nenhum critério da SA1 é fechado nesta aula',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03 à AT06 e 32 situações de erro '
+                      'testadas, cada uma com uma pergunta para o aluno',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o projeto '
+                      'Demonstracao_ShowNumArquivoSo, o ponto de partida para quem está sem o projeto da Aula 3, as telas reais do '
+                      'Visual Studio, perguntas para ajudar sem dar a resposta e a tabela de problemas de laboratório',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Material_Teorico.pdf`, `Atividades/Atividades_Aula_004.pdf`, a pasta '
+                        '`Codigo_Fonte`, `Apresentacao.pdf` (só os slides) e `Referencias.md`. O quadro, os cartões, as regras e os '
+                        'pedidos da AT02 são entregues em papel, na hora da dinâmica. O ponto de partida da Aula 3 é entregue só a '
+                        'quem está sem o projeto. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem '
+                        'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                        'acompanham o material do aluno.',
+    },
 }
 
 
