@@ -921,8 +921,13 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     7: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (lista antes dos '
+                        'relacionamentos, foreach, uma pergunta só, quem faz o new, o combinado do Add, um repositório por dupla, uma '
+                        'troca de quem digita, técnico da ordem como texto, blocos prontos da tela, diagrama até a Aula 8, dados '
+                        'fictícios e nenhum critério da SA2 fechado na aula')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — A mochila cheia: do vetor de tamanho fixo para a lista que cresce (papel e Visual Studio)',
              ['BE-CT01']),

@@ -1,6 +1,6 @@
 # Aula 7 — Critérios e instrumentos de avaliação
 
-**BE-A007 · BE-SA2 (Etapa 1) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A007 · BE-SA2 (Etapa 1) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -101,7 +101,7 @@ A dinâmica de grupo serve para introduzir um assunto e precisa ter objetivo cla
 | V7 | No diagrama, o losango cheio está na `OrdemDeServico` e o vazio, na `Equipe`; as sete caixas correspondem ao código. | | |
 | V8 | O histórico mostra commits das **duas** pessoas, e o repositório é **privado**. | | |
 
-**Casos de dúvida** (propostas da v0.1, para validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **O serviço chega pronto,** com `AdicionarServico(Servico servico)`: funciona, mas é agregação no código e composição na conversa. V2 atende; V7 "ainda não", porque o desenho e o código não combinam. Pergunte: "quem criou o serviço antes de ele chegar aqui?".
 - **O losango está do lado errado:** V7 "ainda não". Pergunte: "em que caixa está escrito `List`?".
