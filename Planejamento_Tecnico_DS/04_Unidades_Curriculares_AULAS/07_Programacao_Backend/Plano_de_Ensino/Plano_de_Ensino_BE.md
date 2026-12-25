@@ -1,6 +1,6 @@
 # Plano de Ensino — Programação Back-End (BE)
 
-> **PROPOSTA v0.1, de 24/12/2026 — aguardando validação do docente responsável** (MSEP 3.2.1.5, Etapa 3, p. 144). Nenhuma aula foi produzida: as aulas começam depois da aprovação deste plano.
+> **APROVADO v0.1** pelo docente responsável em 24/12/2026 (MSEP 3.2.1.5, Etapa 3, p. 144). Ciência das coordenações: pendente (PEN-13).
 
 | Campo | Valor | Fonte |
 |---|---|---|
@@ -36,13 +36,13 @@ Em cada situação de aprendizagem, o assunto novo aparece primeiro em um treino
 - **SA5:** painel do campeonato, com tabela, foto do time e aviso de gol.
 - **SA6:** conta de jogo invadida por causa de senha fraca ou repetida.
 
-### Decisões para validar
+### Decisões aprovadas
 
 | N.º | Decisão | Proposta |
 |---|---|---|
 | 1 | As seis situações de aprendizagem e as estratégias | Duas situações-problema no 1º semestre; pesquisa aplicada, dois projetos e um estudo de caso no 2º |
 | 2 | Um sistema só, do começo ao fim | A oficina de manutenção da Metalúrgica Horizonte começa em console, vira API, ganha painel e termina protegida e publicada |
-| 3 | Tecnologias | C# e .NET 10, ASP.NET Core (API e MVC), Entity Framework Core 10 com SQL Server, SignalR, Swagger, Postman e Insomnia, no Visual Studio 2026 Community. SignalR, Swagger UI e Insomnia ainda não estão na sequência tecnológica e entram nela com a aprovação |
+| 3 | Tecnologias | C# e .NET 10, ASP.NET Core (API e MVC), Entity Framework Core 10 com SQL Server, SignalR, Swagger, Postman e Insomnia, no Visual Studio 2026 Community. SignalR, Swagger UI e Insomnia entraram na sequência tecnológica com a aprovação |
 | 4 | Pesos | 12/12/12/32/22/10, acompanhando as horas, como em Lógica |
 | 5 | Horas não presenciais | Seis atividades de 5 h, cada uma com roteiro, evidência e devolutiva em aula. A plataforma e o registro dependem da coordenação (PEN-09) |
 | 6 | Publicação da aplicação | Só na rede local do laboratório, com dados fictícios. Nada vai para a internet nem para a nuvem |
@@ -318,7 +318,7 @@ As capacidades e os conhecimentos usam os códigos da ementa. As horas abaixo do
 | **A51**<br>191,25 h | Publicar uma versão nova sem perder os dados<br>*Nível: alta* | Publicar uma correção com migration, conferir os dados e escrever o roteiro de publicação | Segunda versão publicada e roteiro | CT14, CT13<br>9, 8.8 | Atividade prática; trabalho em grupo<br>**Avaliação:** formativa |
 | **A52**<br>195 h | Parecer do caso, recuperação e fechamento da UC<br>*Nível: média* | Defender o parecer, demonstrar o sistema protegido e recuperar os critérios em aberto | Parecer técnico e sistema publicado na rede local | CT05, CT12, CT13, CT14, CS02<br>9, 3.4.8 | Painel temático; avaliação prática; recuperação<br>**Avaliação:** somativa da SA6; recuperação paralela; autoavaliação da UC |
 
-Cada aula terá o próprio plano (seções A a I do briefing), **depois da aprovação deste plano de ensino**.
+Cada aula tem o próprio plano (seções A a I do briefing) e é aprovada uma a uma.
 
 ### Atividades não presenciais (30 h)
 
@@ -346,7 +346,7 @@ Feita pelo programa `proposta_be.py`, que compara a proposta com a ementa e com 
 
 | Item | Responsável | Data | Parecer | Status |
 |---|---|---|---|---|
-| Plano de ensino de BE v0.1 | Docente responsável | | | Aguardando validação |
+| Plano de ensino de BE v0.1 | Docente responsável | 24/12/2026 | Aprovado sem ajustes: 6 SAs e estratégias; um sistema só, da oficina, do console à publicação; ASP.NET Core, Entity Framework Core com SQL Server, SignalR, Swagger, Postman e Insomnia; pesos 12/12/12/32/22/10; seis atividades não presenciais de 5 h; publicação só na rede do laboratório. Ciência das coordenações pendente (PEN-13). | Aprovado |
 | Plano de ensino de BE v0.1 | (coordenação técnica) | | | Ciência pendente (PEN-13) |
 | Plano de ensino de BE v0.1 | (coordenação pedagógica) | | | Ciência pendente (PEN-13) |
 
@@ -372,7 +372,7 @@ Documentação técnica oficial: ver `../Referencias.md`.
 
 ## Histórico do plano
 
-- **v0.1 (24/12/2026):** proposta inicial, para validação.
+- **v0.1 (24/12/2026):** proposta inicial, para validação. Aprovada em 24/12/2026, sem ajustes.
 
 ---
 *Gerado por `_fontes/gerar_plano_be.py` a partir de `_fontes/proposta_be.py`. Alterações: registrar em `09_Historico_de_Alteracoes`.*

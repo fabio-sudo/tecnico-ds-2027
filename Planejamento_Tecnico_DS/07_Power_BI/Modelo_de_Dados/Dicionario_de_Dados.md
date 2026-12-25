@@ -97,7 +97,7 @@ Gerado de `_fontes/gerar_powerbi.py`. Granularidade, chave e origem de cada tabe
 | IdUC | Texto | UC |
 | Titulo | Texto | Título |
 | Estrategia | Texto | Estratégia desafiadora (MSEP p. 114-120) |
-| CargaHoraria | Decimal | Horas |
+| CargaHoraria | Decimal | Horas da SA, com as não presenciais |
 | AulaInicial | Inteiro | Primeira aula |
 | AulaFinal | Inteiro | Última aula |
 | StatusProducao | Texto | Status de produção |
@@ -249,7 +249,7 @@ Gerado de `_fontes/gerar_powerbi.py`. Granularidade, chave e origem de cada tabe
 
 - **Granularidade:** Uma capacidade trabalhada em uma aula
 - **Chave:** CodigoAula + IdCapacidade
-- **Origem:** Planos de aula / proposta de LOG
+- **Origem:** Planos de aula e planos de ensino aprovados
 
 | Coluna | Tipo | Descrição |
 |---|---|---|
@@ -261,7 +261,7 @@ Gerado de `_fontes/gerar_powerbi.py`. Granularidade, chave e origem de cada tabe
 
 - **Granularidade:** Um conhecimento tratado em uma aula
 - **Chave:** CodigoAula + IdConhecimento
-- **Origem:** Planos de aula / proposta de LOG
+- **Origem:** Planos de aula e planos de ensino aprovados
 
 | Coluna | Tipo | Descrição |
 |---|---|---|

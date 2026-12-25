@@ -2,11 +2,11 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino v0.1 aguardando validação.** Nenhuma aula foi produzida ainda.
+> **Plano de ensino aprovado em 24/12/2026.**
 
 ## Por onde começar
 
-1. [Plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)): começa por um resumo e pelas decisões para validar.
+1. [Plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)): começa por um resumo e pelas decisões aprovadas.
 2. As situações de aprendizagem, na tabela abaixo.
 3. [Referências](Referencias.md) do Plano de Curso e documentação oficial.
 
@@ -38,7 +38,7 @@ As horas incluem as atividades não presenciais.
 
 - `Plano_de_Ensino/`: o plano em Markdown e PDF e a planilha com a cobertura de capacidades e conhecimentos.
 - `Situacoes_de_Aprendizagem/`: um arquivo por situação, com os 18 campos do briefing.
-- `Cronograma.xlsx`: extrato do cronograma mestre, com datas simuladas (não editar aqui). Os temas das aulas entram nele depois da aprovação do plano.
+- `Cronograma.xlsx`: extrato do cronograma mestre, com datas simuladas (não editar aqui).
 - `Aula_nnn/`: criada quando a aula for produzida.
 
 Ordem de produção (briefing, seção 16): plano de ensino aprovado → aulas uma a uma, cada uma aprovada antes da próxima.

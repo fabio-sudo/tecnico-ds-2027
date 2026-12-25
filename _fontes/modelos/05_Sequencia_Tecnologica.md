@@ -1,6 +1,6 @@
 # Proposta de sequência tecnológica
 
-**Situação:** proposta, aguardando validação. As versões, licenças e políticas de suporte foram consultadas nas páginas oficiais em 15/12/2026, e a coluna "Verificação" diz como cada uma foi conferida. Para tecnologias que serão usadas só em 2028, a versão será confirmada perto do início da UC.
+**Situação:** proposta, aguardando validação. As versões, licenças e políticas de suporte foram consultadas nas páginas oficiais em 15/12/2026 (Swagger UI, Insomnia e SignalR, em 24/12/2026, com a aprovação do plano de ensino de Back-End), e a coluna "Verificação" diz como cada uma foi conferida. Para tecnologias que serão usadas só em 2028, a versão será confirmada perto do início da UC.
 
 ## 1. Critérios usados
 
@@ -26,7 +26,7 @@
 | 1º | MAR | HTML5 semântico → CSS3 (box model, flexbox, grid) → VS Code → do protótipo no Figma para a página |
 | 1º (fim) | BE | C# orientado a objetos: classes, encapsulamento, herança, coleções, JSON, diagrama de classes (draw.io) |
 | 2º | BD | Modelagem conceitual e lógica → normalização → SQL Server 2025 Developer e SSMS 22 → DDL, DML e consultas → visões, procedimentos e permissões → comparação com banco não relacional (emulador do Cosmos DB, enriquecimento) |
-| 2º | BE | HTTP e REST → ASP.NET Core 10 Web API → Postman e OpenAPI → Entity Framework Core 10 com SQL Server, depois de BD ter tratado SQL → MVC → autenticação, autorização e OWASP Top 10 |
+| 2º | BE | HTTP e REST, com Postman e Insomnia → ASP.NET Core 10 Web API → Swagger e OpenAPI → xUnit → Entity Framework Core 10 com SQL Server, depois de BD ter tratado SQL → MVC → envio de arquivos e avisos com SignalR → autenticação, autorização e OWASP Top 10 → publicação na rede do laboratório |
 | 2º | FE | JavaScript moderno → DOM e eventos → fetch consumindo a API de BE → TypeScript → React com Vite (início) |
 | 2º | MAR | Responsividade e acessibilidade |
 | 2º | PRJ | Scrum aplicado ao projeto integrador, GitHub Projects e documentação |

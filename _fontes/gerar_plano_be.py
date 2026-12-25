@@ -127,8 +127,8 @@ DECISOES = [
     ('Um sistema só, do começo ao fim', 'A oficina de manutenção da Metalúrgica Horizonte começa em console, vira API, ganha '
      'painel e termina protegida e publicada'),
     ('Tecnologias', 'C# e .NET 10, ASP.NET Core (API e MVC), Entity Framework Core 10 com SQL Server, SignalR, Swagger, Postman '
-     'e Insomnia, no Visual Studio 2026 Community. SignalR, Swagger UI e Insomnia ainda não estão na sequência tecnológica e '
-     'entram nela com a aprovação'),
+     'e Insomnia, no Visual Studio 2026 Community. SignalR, Swagger UI e Insomnia entraram na sequência tecnológica '
+     'com a aprovação'),
     ('Pesos', '12/12/12/32/22/10, acompanhando as horas, como em Lógica'),
     ('Horas não presenciais', 'Seis atividades de 5 h, cada uma com roteiro, evidência e devolutiva em aula. A plataforma e o '
      'registro dependem da coordenação (PEN-09)'),
@@ -159,7 +159,7 @@ def plano_md():
          '', 'Em cada situação de aprendizagem, o assunto novo aparece primeiro em um treino com exemplo do cotidiano e só depois '
              'no desafio da oficina:', '']
     L += [f"- **{curta(s['id'])}:** {minus(s['treino'])}." for s in pb.SAS]
-    L += ['', '### Decisões para validar', '', '| N.º | Decisão | Proposta |', '|---|---|---|']
+    L += ['', '### Decisões aprovadas' if AP else '### Decisões para validar', '', '| N.º | Decisão | Proposta |', '|---|---|---|']
     L += [f'| {i} | {a} | {b} |' for i, (a, b) in enumerate(DECISOES, 1)]
 
     L += ['', '## Etapa 1 — Análise prévia (MSEP p. 136)', '', '### a) Análise do Plano de Curso', '',
@@ -245,7 +245,8 @@ def plano_md():
                      f"{a[6].replace('List<T>', '`List<T>`')} | {a[7]} | "
                      f"{', '.join(curta(c) for c in a[3])}<br>{', '.join(a[4])} | {a[5]}<br>**Avaliação:** {minus(a[8])} |")
         L.append('')
-    L += ['Cada aula terá o próprio plano (seções A a I do briefing), **depois da aprovação deste plano de ensino**.', '',
+    L += ['Cada aula tem o próprio plano (seções A a I do briefing) e é aprovada uma a uma.' if AP else
+          'Cada aula terá o próprio plano (seções A a I do briefing), **depois da aprovação deste plano de ensino**.', '',
           '### Atividades não presenciais (30 h)', '',
           'O quadro do Plano prevê 10 h no 1º semestre e 20 h no 2º (PC p. 23), mas não diz como cumpri-las (DIV-02). A proposta é '
           'dividir em seis atividades de 5 h, com roteiro impresso ou em PDF. Quem não tiver computador fora da escola usa o '
@@ -276,7 +277,8 @@ def plano_md():
     L += [f"- {r['texto']}" for r in EM['ref_basicas']] + ['', '**Complementares**', '']
     L += [f"- {r['texto']}" for r in EM['ref_complementares']]
     L += ['', 'Documentação técnica oficial: ver `../Referencias.md`.', '', '## Histórico do plano', '',
-          f'- **{VERSAO} ({DATA:%d/%m/%Y}):** proposta inicial, para validação.', '', '---', RODAPE]
+          f'- **{VERSAO} ({DATA:%d/%m/%Y}):** proposta inicial, para validação.' + (
+              f' Aprovada em {date(*AP["data"]):%d/%m/%Y}, sem ajustes.' if AP else ''), '', '---', RODAPE]
     return '\n'.join(L) + '\n'
 
 
@@ -337,7 +339,7 @@ def readme_md():
     L = ['# Programação Back-End', '', '[← Início do repositório](../../../README.md)', '', f'> {sit}', '',
          '## Por onde começar', '',
          '1. [Plano de ensino](Plano_de_Ensino/Plano_de_Ensino_BE.md) ([PDF](Plano_de_Ensino/Plano_de_Ensino_BE.pdf)): começa por '
-         'um resumo e pelas decisões para validar.',
+         'um resumo e pelas ' + ('decisões aprovadas.' if AP else 'decisões para validar.'),
          '2. As situações de aprendizagem, na tabela abaixo.', '3. [Referências](Referencias.md) do Plano de Curso e documentação '
          'oficial.', '',
          '## Situações de aprendizagem', '', '| SA | Título | Estratégia | Aulas | Horas | Peso |', '|---|---|---|---|---|---|']
@@ -352,8 +354,7 @@ def readme_md():
           f'| Conhecimentos | {len(CON)} itens |', '', '## O que tem na pasta', '',
           '- `Plano_de_Ensino/`: o plano em Markdown e PDF e a planilha com a cobertura de capacidades e conhecimentos.',
           '- `Situacoes_de_Aprendizagem/`: um arquivo por situação, com os 18 campos do briefing.',
-          '- `Cronograma.xlsx`: extrato do cronograma mestre, com datas simuladas (não editar aqui). Os temas das aulas entram '
-          'nele depois da aprovação do plano.', '- `Aula_nnn/`: criada quando a aula for produzida.', '',
+          '- `Cronograma.xlsx`: extrato do cronograma mestre, com datas simuladas (não editar aqui).', '- `Aula_nnn/`: criada quando a aula for produzida.', '',
           'Ordem de produção (briefing, seção 16): plano de ensino aprovado → aulas uma a uma, cada uma aprovada antes da próxima.']
     return '\n'.join(L) + '\n'
 

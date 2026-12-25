@@ -156,7 +156,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Só aparecem capacidades e aulas com vínculo planejado (hoje, LOG)'"
+                  "Value": "'Só aparecem capacidades e aulas das UCs com plano de ensino aprovado'"
                 }
               }
             }

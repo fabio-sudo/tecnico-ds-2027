@@ -110,4 +110,4 @@ O Plano relaciona apenas módulos a funções (p. 25-26). A relação abaixo é 
 
 ## Mapeamento de capacidades e conhecimentos
 
-A lista completa (164 capacidades e 700 conhecimentos, com página) está nas abas `Capacidades` e `Conhecimentos` da planilha. Na proposta de LOG, as 18 capacidades e os 53 conhecimentos estão cobertos (aba `Rastreabilidade_LOG`). As demais UCs aguardam os seus planos de ensino.
+A lista completa (164 capacidades e 700 conhecimentos, com página) está nas abas `Capacidades` e `Conhecimentos` da planilha. Unidades com plano de ensino aprovado, em que tudo está coberto: **LOG**, 18 capacidades e 53 conhecimentos (aba `Rastreabilidade_LOG`); **BE**, 18 capacidades e 98 conhecimentos (aba `Rastreabilidade_BE`). As demais UCs aguardam os seus planos de ensino.

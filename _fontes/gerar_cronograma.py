@@ -12,7 +12,7 @@ from openpyxl.utils import get_column_letter
 
 import calendario as cal
 import plano_oficial as po
-import proposta_log as pl
+import propostas as pr
 from estilo import (FILL_ENTRADA, FMT_DATA, FMT_HORAS, FMT_INT, F_NEGRITO, F_NORMAL, RAIZ, novo_wb, salvar,
                     tabela, texto)
 
@@ -56,15 +56,15 @@ def presenciais(variante):
     return {sem: {s: d[s] for s in [u[0] for u in po.UCS] if s in d} for sem, d in out.items()}
 
 
-def sa_log(numero, variante):
-    """SA e dados da aula de LOG. Na 3S vêm da proposta; na 4S só a SA (pela carga horária)."""
+def dados_aula(uc, numero, variante):
+    """SA e dados da aula de uma UC com plano aprovado. Na 3S vêm da proposta; na 4S só a SA (pela carga horária)."""
     if variante['codigo'] == '3S':
-        a = next(x for x in pl.AULAS if x[0] == numero)
+        a = pr.aula(uc, numero)
         return a[1], a[2], a[6], a[7], a[8]
     limites, acum = [], 0
-    for s in pl.SAS:
-        acum += s['horas'] * 60 // variante['duracao_min']
-        limites.append((acum, s['id']))
+    for s in pr.sas(uc):
+        acum += s['horas_totais'] * 60
+        limites.append((round(acum / variante['duracao_min']), s['id']))
     sa = next(i for lim, i in limites if numero <= lim)
     return sa, 'Conversão da proposta para encontros de 180 min pendente', None, None, None
 
@@ -72,7 +72,7 @@ def sa_log(numero, variante):
 def montar(variante):
     dur_h = variante['duracao_min'] / 60
     alocacao = cal.alocar(variante, presenciais(variante))
-    q = quadro(variante)
+    q, planos = quadro(variante), pr.aprovados()
     linhas, enc, num_uc, seq_uc, acum_uc, acum_curso = [], 0, {}, {}, {}, 0.0
     for sem in sorted(alocacao):
         inicio = variante['semestres'][sem]['inicio']
@@ -86,8 +86,8 @@ def montar(variante):
             ult_data[s] = d
             n = num_uc[s]
             tema, sa, ativ, entreg, aval = 'A definir no plano de ensino da UC', None, None, None, None
-            if s == 'LOG':
-                sa, tema, ativ, entreg, aval = sa_log(n, variante)
+            if s in planos:
+                sa, tema, ativ, entreg, aval = dados_aula(s, n, variante)
             obs = 'Encontro realocado: o dia da semana já completou a cota da grade.' if realocado else None
             linhas.append([f'ENC-{enc:04d}', f'{s}-A{n:03d}', seq_uc[s], n, variante['codigo'], sem,
                            cal.semana_letiva(inicio, d), cal.DIAS[d.weekday()], None, d, 'Pendente de confirmação',
@@ -103,11 +103,17 @@ def montar(variante):
             seq_uc[s] = seq_uc.get(s, 0) + 1
             acum_uc[s] = acum_uc.get(s, 0) + h_np
             acum_curso += h_np
+            nps = pr.nao_presenciais(s, sem) if s in planos and variante['codigo'] == '3S' else []
+            assert not nps or sum(x['horas'] for x in nps) == h_np, (s, sem)
+            tema_np = ('; '.join(f"{x['id']}: {x['titulo']} ({x['horas']} h)" for x in nps) or
+                       'Atividades não presenciais (a definir no plano de ensino)')
             linhas.append([f'ENP-S{sem}-{s}', f'{s}-NP{np_n[s]}', seq_uc[s], None, variante['codigo'], sem, None,
                            None, None, ult_data[s], 'Pendente de confirmação', s, UC[s][2], UC[s][3],
-                           'Não presencial', 'Atividades não presenciais (a definir no plano de ensino)', float(h_np),
+                           'Não presencial', tema_np, float(h_np),
                            acum_uc[s], acum_curso, None, None, None, None, 'Quadro do Plano (p. 23)', 'Prevista',
-                           'Data simulada = prazo no último encontro presencial da UC no semestre.',
+                           'Data simulada = prazo no último encontro presencial da UC no semestre.' + (
+                               ' Prazo de cada atividade: ' + '; '.join(
+                                   f"{x['id']}, {x['quando'][0].lower() + x['quando'][1:]}" for x in nps) + '.' if nps else ''),
                            f'04_Unidades_Curriculares_AULAS/{UC[s][5]}/Nao_Presencial'])
     return linhas, alocacao
 
@@ -166,7 +172,7 @@ def gerar(variante):
         '',
         ('s', 'Fontes'),
         'Plano de Curso Técnico em Desenvolvimento de Sistemas (SENAI-SP, 2023): p. 4, 22, 23, 24.',
-        'Proposta do plano de ensino de LOG (03_Planos_de_Ensino) — temas e SAs das aulas de LOG.',
+        'Planos de ensino aprovados (03_Planos_de_Ensino) — temas e SAs das aulas de ' + ' e '.join(pr.aprovados()) + '.',
         ('n', f'Gerado por _fontes/gerar_cronograma.py em {date.today():%d/%m/%Y}.'),
     ])
 

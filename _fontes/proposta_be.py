@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Proposta do plano de ensino de Programação Back-End (BE, 225 h = 195 h presenciais + 30 h não presenciais).
 
-STATUS: PROPOSTA v0.1 — aguardando validação do docente responsável (MSEP 3.2.1.5, Etapa 3, p. 144).
+STATUS: v0.1 aprovada pelo docente responsável em 24/12/2026 (MSEP 3.2.1.5, Etapa 3, p. 144).
 Tudo o que está aqui é proposta pedagógica do projeto. As capacidades e os conhecimentos são citados pelos
 identificadores oficiais da ementa (PC p. 48-51) e não são alterados.
 
@@ -608,8 +608,18 @@ DEPENDENCIAS = [
      'PRJ começa por volta da A31. Combinar o uso no plano de PRJ'),
 ]
 
-# Preencher quando o docente responsável aprovar o plano. Enquanto for None, os documentos saem como proposta.
-APROVACAO_PLANO = None
+# Aprovação do docente responsável: resposta "Aprovo a v0.1", em 24/12/2026, ao plano apresentado com as seis decisões
+# abaixo. A ciência das coordenações técnica e pedagógica segue pendente (PEN-13).
+APROVACAO_PLANO = {
+    'data': (2026, 12, 24), 'responsavel': 'Docente responsável', 'versao_plano': 'v0.1', 'versao_sas': 'v0.1',
+    'parecer': ('Aprovado sem ajustes: 6 SAs e estratégias; um sistema só, da oficina, do console à publicação; '
+                'ASP.NET Core, Entity Framework Core com SQL Server, SignalR, Swagger, Postman e Insomnia; pesos '
+                '12/12/12/32/22/10; seis atividades não presenciais de 5 h; publicação só na rede do laboratório. '
+                'Ciência das coordenações pendente (PEN-13).'),
+}
+
+# Produção das aulas (Etapa 5 do briefing), no mesmo formato de proposta_log.py. As demais seguem "Não iniciado".
+PRODUCAO_AULAS = {}
 
 
 def aulas_da(sa_id):

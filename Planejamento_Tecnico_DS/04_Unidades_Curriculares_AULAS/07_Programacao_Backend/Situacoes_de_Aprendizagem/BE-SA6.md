@@ -1,6 +1,6 @@
 # BE-SA6 — O sistema que qualquer um abria
 
-> **Status de produção:** Proposta aguardando validação do docente responsável · **Versão:** v0.1 · **Categoria:** proposta da equipe. Empresas, pessoas e dados fictícios, criados para fins didáticos.
+> **Status de produção:** Aprovado pelo docente responsável em 24/12/2026 · **Versão:** v0.1 · **Categoria:** proposta da equipe. Empresas, pessoas e dados fictícios, criados para fins didáticos.
 
 ## 1. Identificação
 

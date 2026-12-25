@@ -9,7 +9,7 @@ from openpyxl.styles import PatternFill
 
 import divergencias as dv
 import plano_oficial as po
-import proposta_log as pl
+import propostas as pr
 from estilo import F_NEGRITO, F_NORMAL, FMT_HORAS, RAIZ, novo_wb, salvar, tabela, texto
 
 EM = po.carregar_ementas()
@@ -36,24 +36,23 @@ PAG_REC = pagina_recomendacoes()
 VERDE, VERM = PatternFill('solid', fgColor='D1FADF'), PatternFill('solid', fgColor='FEE4E2')
 
 
-def uso_log():
-    """Para cada capacidade e conhecimento de LOG: SAs e aulas da proposta em que aparece."""
-    cap, con = {}, {}
-    for s in pl.SAS:
-        for c in s['capacidades'] + s['socio']:
-            cap.setdefault(c, [set(), set()])[0].add(s['id'])
-        for k in s['conhecimentos']:
-            con.setdefault(k, [set(), set()])[0].add(s['id'])
-    for a in pl.AULAS:
-        for c in a[3]:
-            cap.setdefault(c, [set(), set()])[1].add(a[0])
-        for k in a[4]:
-            con.setdefault(k, [set(), set()])[1].add(a[0])
-    criterios = {}
-    for s in pl.SAS:
-        for i, (_, caps, _) in enumerate(s['criterios'], start=1):
-            for c in caps:
-                criterios.setdefault(c, []).append(f"{s['id']}-CR{i:02d}")
+def uso():
+    """Para cada capacidade (id) e conhecimento (UC, código) das UCs com plano aprovado: SAs e aulas em que aparece."""
+    cap, con, criterios = {}, {}, {}
+    for uc in pr.aprovados():
+        for s in pr.sas(uc):
+            for c in s['todas_capacidades']:
+                cap.setdefault(c, [set(), set()])[0].add(s['id'])
+            for k in s['todos_conhecimentos']:
+                con.setdefault((uc, k), [set(), set()])[0].add(s['id'])
+            for i, (_, caps, _) in enumerate(s['criterios'], start=1):
+                for c in caps:
+                    criterios.setdefault(c, []).append(f"{s['id']}-CR{i:02d}")
+        for a in pr.aulas(uc):
+            for c in a[3]:
+                cap.setdefault(c, [set(), set()])[1].add(a[0])
+            for k in a[4]:
+                con.setdefault((uc, k), [set(), set()])[1].add(a[0])
     fmt = lambda v: (', '.join(sorted(v[0])), ', '.join(f'A{n:02d}' for n in sorted(v[1]))) if v else ('', '')
     return cap, con, criterios, fmt
 
@@ -65,7 +64,8 @@ def ok_formula(ws, faixa):
 
 def gerar():
     wb = novo_wb()
-    cap_log, con_log, crit_log, fmt = uso_log()
+    cap_uso, con_uso, crit_uso, fmt = uso()
+    planos = pr.aprovados()
 
     ws = wb.create_sheet('LEIA-ME')
     texto(ws, [
@@ -89,7 +89,7 @@ def gerar():
         ('s', 'Abas'),
         'UCs; Modulos; Carga_Horaria_3S e Carga_Horaria_4S (com conferência por fórmula); Perfil_Profissional; '
         'Socioemocionais_Perfil; Capacidades; Conhecimentos; Rastreabilidade_UC_Subfuncao (PROPOSTA); '
-        'Rastreabilidade_LOG (capacidade → SA → aula → critério); Ambientes_Recomendacoes; Referencias; '
+        ', '.join(f'Rastreabilidade_{u}' for u in planos) + ' (capacidade → SA → aula → critério); Ambientes_Recomendacoes; Referencias; '
         'Divergencias; Pendencias.',
         ('n', f'Gerado por _fontes/gerar_matriz.py em {date.today():%d/%m/%Y}.'),
     ])
@@ -208,11 +208,11 @@ def gerar():
     for u in UCS:
         for c in EM[u[0]]['capacidades']:
             idc = po.id_capacidade(u[0], c)
-            sas, aulas = fmt(cap_log.get(idc)) if u[0] == 'LOG' else ('', '')
+            sas, aulas = fmt(cap_uso.get(idc))
             reg.append([idc, u[0], c['tipo'], int(c['numero']), c['texto'], c['pagina'], sas, aulas,
-                        ', '.join(crit_log.get(idc, [])),
-                        'Coberta na proposta' if u[0] == 'LOG' and sas else (
-                            'Plano de ensino não elaborado' if u[0] != 'LOG' else 'SEM COBERTURA')])
+                        ', '.join(crit_uso.get(idc, [])),
+                        'Coberta na proposta' if sas else (
+                            'SEM COBERTURA' if u[0] in planos else 'Plano de ensino não elaborado')])
     fim = tabela(ws, ['IdCapacidade', 'SiglaUC', 'Tipo', 'Numero', 'Capacidade', 'Pagina', 'SAs (proposta)',
                       'Aulas (proposta)', 'Criterios (proposta)', 'SituacaoCobertura'], reg, 'tbCapacidades',
                  larguras={'Capacidade': 70, 'SAs (proposta)': 22, 'Aulas (proposta)': 30,
@@ -223,12 +223,12 @@ def gerar():
     reg = []
     for u in UCS:
         for k in EM[u[0]]['conhecimentos']:
-            sas, aulas = fmt(con_log.get(k['codigo'])) if u[0] == 'LOG' else ('', '')
+            sas, aulas = fmt(con_uso.get((u[0], k['codigo'])))
             pai = k['codigo'].rsplit('.', 1)[0] if '.' in k['codigo'] else ''
             reg.append([po.id_conhecimento(u[0], k), u[0], k['codigo'], k['nivel'],
                         po.id_conhecimento(u[0], {'codigo': pai}) if pai else '', k['texto'], k['pagina'], sas, aulas,
-                        'Coberto na proposta' if u[0] == 'LOG' and sas else (
-                            'Plano de ensino não elaborado' if u[0] != 'LOG' else 'SEM COBERTURA')])
+                        'Coberto na proposta' if sas else (
+                            'SEM COBERTURA' if u[0] in planos else 'Plano de ensino não elaborado')])
     tabela(ws, ['IdConhecimento', 'SiglaUC', 'Codigo', 'Nivel', 'IdConhecimentoPai', 'Conhecimento', 'Pagina',
                 'SAs (proposta)', 'Aulas (proposta)', 'SituacaoCobertura'], reg, 'tbConhecimentos',
            larguras={'Conhecimento': 60, 'IdConhecimentoPai': 16, 'SAs (proposta)': 22, 'Aulas (proposta)': 30,
@@ -247,19 +247,20 @@ def gerar():
                 'Categoria', 'Situacao'], reg, 'tbUCSubfuncao',
            larguras={'TextoSubfuncao': 42, 'Justificativa': 60, 'Categoria': 44, 'Situacao': 22}, quebra=('Justificativa',))
 
-    # Rastreabilidade LOG: capacidade → SA → aula → critério → instrumento
-    ws = wb.create_sheet('Rastreabilidade_LOG')
-    reg = []
-    for s in pl.SAS:
-        for i, (tipo, caps, txt) in enumerate(s['criterios'], start=1):
-            for c in caps:
-                aulas = sorted(a[0] for a in pl.AULAS if a[1] == s['id'] and c in a[3])
-                reg.append([c, s['id'], s['titulo'], s['estrategia'], ', '.join(f'A{n:02d}' for n in aulas),
-                            f"{s['id']}-CR{i:02d}", 'Dicotômico' if tipo == 'D' else 'Gradual (rubrica)', txt,
-                            '; '.join(s['instrumentos']), 'Proposta'])
-    tabela(ws, ['IdCapacidade', 'IdSA', 'TituloSA', 'Estrategia', 'Aulas', 'IdCriterio', 'TipoCriterio', 'Criterio',
-                'Instrumentos', 'Categoria'], reg, 'tbRastreabilidadeLOG',
-           larguras={'TituloSA': 36, 'Criterio': 70, 'Instrumentos': 60, 'Aulas': 24}, quebra=('Criterio',))
+    # Rastreabilidade de cada UC com plano aprovado: capacidade → SA → aula → critério → instrumento
+    for uc in planos:
+        ws = wb.create_sheet(f'Rastreabilidade_{uc}')
+        reg = []
+        for s in pr.sas(uc):
+            for i, (tipo, caps, txt) in enumerate(s['criterios'], start=1):
+                for c in caps:
+                    aulas = sorted(a[0] for a in pr.aulas(uc) if a[1] == s['id'] and c in a[3])
+                    reg.append([c, s['id'], s['titulo'], s['estrategia'], ', '.join(f'A{n:02d}' for n in aulas),
+                                f"{s['id']}-CR{i:02d}", 'Dicotômico' if tipo == 'D' else 'Gradual (rubrica)', txt,
+                                '; '.join(s['instrumentos']), 'Proposta'])
+        tabela(ws, ['IdCapacidade', 'IdSA', 'TituloSA', 'Estrategia', 'Aulas', 'IdCriterio', 'TipoCriterio', 'Criterio',
+                    'Instrumentos', 'Categoria'], reg, f'tbRastreabilidade{uc}',
+               larguras={'TituloSA': 36, 'Criterio': 70, 'Instrumentos': 60, 'Aulas': 24}, quebra=('Criterio',))
 
     # Ambientes e recomendações
     ws = wb.create_sheet('Ambientes_Recomendacoes')

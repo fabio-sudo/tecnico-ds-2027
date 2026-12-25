@@ -16,6 +16,7 @@ import gerar_trilha
 import plano_oficial as po
 import proposta_be as pb
 import proposta_log as pl
+import propostas as pr
 import tecnologias as tc
 import verificar_log
 from estilo import RAIZ
@@ -152,8 +153,9 @@ def matriz_md():
         L.append(f'| {s} | {", ".join(c for c, _ in lst)} | {"; ".join(j for _, j in lst)} |')
     L += ['', '## Mapeamento de capacidades e conhecimentos', '',
           'A lista completa (164 capacidades e 700 conhecimentos, com página) está nas abas `Capacidades` e '
-          '`Conhecimentos` da planilha. Na proposta de LOG, as 18 capacidades e os 53 conhecimentos estão cobertos '
-          '(aba `Rastreabilidade_LOG`). As demais UCs aguardam os seus planos de ensino.']
+          '`Conhecimentos` da planilha. Unidades com plano de ensino aprovado, em que tudo está coberto: ' +
+          '; '.join(f'**{u}**, {len(EM[u]["capacidades"])} capacidades e {len(EM[u]["conhecimentos"])} conhecimentos (aba '
+                    f'`Rastreabilidade_{u}`)' for u in pr.aprovados()) + '. As demais UCs aguardam os seus planos de ensino.']
     return escrever('01_Analise_Curricular/03_Matriz_Curricular.md', L)
 
 
@@ -183,11 +185,12 @@ def tecnologias_tabela():
 
 def referencias_tecnicas():
     L = ['# Referências técnicas (documentação oficial)', '',
-         f'Consultadas em {HOJE}. "HTTP 200" indica apenas que a página respondeu; as informações de versão, '
+         f'Consultadas nas datas indicadas. "HTTP 200" indica apenas que a página respondeu; as informações de versão, '
          'licença e suporte foram lidas na página indicada.', '']
     for x in tc.TECNOLOGIAS:
         if x[8]:
-            L.append(f'- {x[1]}. {x[8]} (acesso em {HOJE}). {x[9]}.')
+            dia = date.fromisoformat(tc.data_verificacao(x[0]))
+            L.append(f'- {x[1]}. {x[8]} (acesso em {dia:%d/%m/%Y}). {x[9]}.')
     L += ['', '## Metodologia e currículo', '',
           '- SENAI. Departamento Nacional. *Metodologia SENAI de Educação Profissional*. Brasília: SENAI/DN, 2019. '
           '(arquivo em 00_Documentos_Oficiais).',
@@ -305,8 +308,10 @@ def pagina_planejamento():
          '## Situação', '',
          '- **Entrega 1** (análise dos documentos e estrutura do planejamento): aprovada pelo docente responsável em '
          '15/12/2026.',
-         '- **Plano de ensino de Lógica:** aprovado em 15/12/2026. A ciência das coordenações está pendente (PEN-13).',
-         '- **Aulas:** aprovadas uma a uma; a situação de cada uma está na trilha.', '',
+         '- **Planos de ensino:** Lógica, aprovado em 15/12/2026' + (
+             f'; Back-End, aprovado em {pr.data_aprovacao("BE"):%d/%m/%Y}' if pb.APROVACAO_PLANO else '') +
+         '. A ciência das coordenações está pendente (PEN-13).',
+         '- **Aulas:** aprovadas uma a uma; a situação de cada uma está na página da unidade curricular.', '',
          '## Convenções', '',
          '- **PC** = Plano de Curso (SENAI-SP, 2023); **MSEP** = Metodologia SENAI de Educação Profissional (2019). '
          'Toda definição pedagógica cita documento e página.',

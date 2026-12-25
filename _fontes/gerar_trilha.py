@@ -298,10 +298,12 @@ def pagina_inicial():
     L += ['', '## O curso inteiro', '',
           '1.200 horas em 12 unidades curriculares, na organização de 3 semestres (Plano de Curso, p. 22 e 23).', '',
           '| Unidade curricular | Horas | Semestre | Material |', '|---|---|---|---|']
+    be = sum(p['status'] == 'Aprovado' for p in pb.PRODUCAO_AULAS.values())
     for sig, _, nome, _, ch, pasta in sorted(po.UCS, key=lambda u: (min(po.QUADRO_3S[u[0]]), u[1])):
         sem = ' e '.join(f'{k}º' for k in po.QUADRO_3S[sig])
         sit = (f'{n} de {len(pl.AULAS)} aulas aprovadas' if sig == 'LOG' else
-               ('Plano de ensino aprovado' if pb.APROVACAO_PLANO else 'Plano de ensino em validação') if sig == 'BE' else
+               (f'Plano de ensino aprovado; {be} de {len(pb.AULAS)} aulas aprovadas' if pb.APROVACAO_PLANO else
+                'Plano de ensino em validação') if sig == 'BE' else
                'A iniciar')
         L.append(f'| [{nome}]({P}/{U}/{pasta}/README.md) | {ch} | {sem} | {sit} |')
     L += ['', '## Como uma aula é organizada', '', '```text',
@@ -368,6 +370,10 @@ def como_usar():
         ok = p['status'] == 'Aprovado'
         L.append(f'| {k} | Aula {n} {p["versao"]} — {tema} | ' + (f'`LOG-A{n:03d}`' if ok else f'ramo `aula-{n:03d}`') + ' | ' +
                  (f'Aprovada em {date(*p["validacoes"][-1][1]):%d/%m/%Y}' if ok else situacao(n)) + ' |')
+    if pb.APROVACAO_PLANO:
+        k = len(pl.PRODUCAO_AULAS) + 3
+        L.append(f'| {k} | Plano de ensino de Programação Back-End {pb.APROVACAO_PLANO["versao_plano"]} e as {len(pb.SAS)} situações '
+                 f'de aprendizagem | `plano-BE` | Aprovado em {date(*pb.APROVACAO_PLANO["data"]):%d/%m/%Y} |')
     L += ['', 'As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na '
           'mensagem do commit.', '',
           '## Quem pode entrar', '',
