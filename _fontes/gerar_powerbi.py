@@ -701,6 +701,11 @@ HISTORICO = [
      'aula de Lógica mudou',
      'Aprovação do plano de ensino em 24/12/2026 ("Aprovo a v0.1"), com o início da Aula 1. Status: aguardando validação',
      'Equipe (Claude)', 'v2.33'],
+    ['ALT-0069', date(2026, 12, 25), 'Aula 1 de Programação Back-End (BE-A001) v0.1',
+     'Status de produção: Aprovado. Primeira das 52 aulas da unidade',
+     'Aprovação do docente responsável em 25/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-001 foi juntado ao main, com a tag BE-A001, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.34'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

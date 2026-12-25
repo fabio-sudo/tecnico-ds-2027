@@ -2,7 +2,7 @@
 
 [Programação Back-End](../README.md)
 
-**Aguardando validação** · v0.1 · 25/12/2026 · BE-A001 · aula 1 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
+**Aprovada** · v0.1 · 25/12/2026 · BE-A001 · aula 1 de 6 da [SA1](../Situacoes_de_Aprendizagem/BE-SA1.md) (Da planilha ao objeto: o cadastro da oficina)
 
 ## O que o aluno vai fazer
 

@@ -1,6 +1,6 @@
 # Aula 1 — Critérios e instrumentos de avaliação
 
-**BE-A001 · BE-SA1 (Etapa 1) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A001 · BE-SA1 (Etapa 1) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -74,7 +74,7 @@ O texto do BE-SA1-CR01 é: "As classes Maquina e OrdemDeServico reúnem os dados
 | V5 | O aluno explica a diferença entre a classe e o objeto e sabe em que lugar entra um dado novo. | | |
 | V6 | O `git log --oneline` mostra dois commits com mensagens que dizem o que foi feito, e o `git status` mostra `working tree clean`. | | |
 
-**Casos de dúvida** (proposta da v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **Os nomes dos atributos são outros**, como `Limite` ou `Temperatura`: V2 atende, se o nome diz o que é. `Temperatura` pede uma pergunta: "é a de agora ou a máxima?".
 - **O aluno criou os objetos direto no vetor**, com `maquinas[0] = new Maquina();`: está certo. V3 pede três fichas e um vetor, e não três variáveis.

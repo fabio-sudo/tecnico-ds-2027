@@ -621,8 +621,12 @@ APROVACAO_PLANO = {
 # Produção das aulas (Etapa 5 do briefing), no mesmo formato de proposta_log.py. As demais seguem "Não iniciado".
 PRODUCAO_AULAS = {
     1: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (classe no fim do '
+                        'Program.cs, atributos públicos até a Aula 3, a palavra "ficha" ao lado de "objeto", programa antigo no '
+                        'primeiro commit, repositório local e nenhum critério da SA1 fechado nesta aula)')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Diagnóstico: o elenco em três vetores (papel e Visual Studio)', ['BE-CT01']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: soltos ou em ficha?, em grupos de quatro (cartas impressas)',
