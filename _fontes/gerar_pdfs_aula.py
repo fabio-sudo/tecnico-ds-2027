@@ -14,10 +14,11 @@ import markdown
 
 EDGE = r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 BUILD = Path(__file__).resolve().parent / 'build' / 'pdf'
+PASTAS_UC = {'07_Programacao_Backend': 'BE'}   # sigla no rodapé; sem correspondência, LOG
 
 CSS = """
 @page { size: A4; margin: 16mm 15mm 18mm 15mm;
-  @bottom-left { content: "SENAI · Técnico em Desenvolvimento de Sistemas · LOG"; font: 8pt Arial; color: #5B6B7F; }
+  @bottom-left { content: "SENAI · Técnico em Desenvolvimento de Sistemas · @UC@"; font: 8pt Arial; color: #5B6B7F; }
   @bottom-right { content: "Página " counter(page) " de " counter(pages); font: 8pt Arial; color: #5B6B7F; } }
 body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; line-height: 1.45; color: #1B2430; }
 h1 { font-family: Arial, sans-serif; color: #0B3C73; font-size: 20pt; margin: 0 0 6pt; }
@@ -46,6 +47,9 @@ p:has(+ pre), p:has(+ table), p:has(+ ul), p:has(+ ol), p:has(+ p > img:first-ch
 img[src*='cartoes_at'] { max-height: 225mm; }
 hr { border: 0; border-top: 1px solid #D0D5DD; margin: 14pt 0; }
 .cartoes table { font-size: 13pt; }
+.plano table { font-size: 9pt; }
+.plano table.longa { break-inside: auto; }
+.plano code { font-size: 8.5pt; }
 .cartoes td { border: 2px dashed #5B6B7F; height: 24mm; width: 50%; padding: 3mm 4mm; vertical-align: middle; background: #fff !important; }
 .cartoes th { display: none; }
 """
@@ -60,10 +64,15 @@ def para_html(md_path: Path) -> str:
     # Numa tabela, o | de um código (ex.: `\|\|`) vem escapado no .md, como no GitHub; aqui o \ sobraria no texto.
     corpo = corpo.replace('\\|', '|')
     classe = 'cartoes' if 'Cartoes' in md_path.name else ''
+    if md_path.name.startswith(('Plano_de_Ensino', 'BE-SA')):   # tabelas longas podem continuar na página seguinte
+        classe = 'plano'
+        corpo = re.sub(r'<table>(?=(.*?)</table>)', lambda m: '<table class="longa">' if m.group(1).count('<tr>') > 9 or
+                       len(m.group(1)) > 3500 else m.group(0), corpo, flags=re.S)
+    uc = next((s for p, s in PASTAS_UC.items() if p in md_path.as_posix()), 'LOG')
     base = md_path.parent.as_uri() + '/'
     titulo = re.search(r'^# (.+)$', texto, re.M)
     return (f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><base href="{base}">'
-            f'<title>{titulo.group(1) if titulo else md_path.stem}</title><style>{CSS}</style></head>'
+            f'<title>{titulo.group(1) if titulo else md_path.stem}</title><style>{CSS.replace("@UC@", uc)}</style></head>'
             f'<body class="{classe}">{corpo}</body></html>')
 
 

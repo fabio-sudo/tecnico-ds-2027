@@ -1,6 +1,6 @@
 # Referências técnicas (documentação oficial)
 
-Consultadas em 15/12/2026. "HTTP 200" indica apenas que a página respondeu; as informações de versão, licença e suporte foram lidas na página indicada.
+Consultadas nas datas indicadas. "HTTP 200" indica apenas que a página respondeu; as informações de versão, licença e suporte foram lidas na página indicada.
 
 - C# e .NET 10 (LTS) — SDK. https://dotnet.microsoft.com/platform/support/policy/dotnet-core (acesso em 15/12/2026). Verificada na política oficial; SDK 10.0.100 instalado e testado neste computador.
 - Visual Studio 2026 Community (versão 18.x). https://visualstudio.microsoft.com/vs/community/ (acesso em 15/12/2026). Licença verificada na página oficial; não instalado neste computador.
@@ -23,6 +23,9 @@ Consultadas em 15/12/2026. "HTTP 200" indica apenas que a página respondeu; as 
 - Entity Framework Core 10. https://learn.microsoft.com/ef/core/ (acesso em 15/12/2026). Página oficial respondeu (HTTP 200).
 - OpenAPI no ASP.NET Core. https://learn.microsoft.com/aspnet/core/fundamentals/openapi/overview (acesso em 15/12/2026). Página oficial respondeu (HTTP 200).
 - Postman. https://learning.postman.com/docs/billing/about-plans (acesso em 15/12/2026). Verificada na documentação oficial.
+- Swagger UI no ASP.NET Core. https://learn.microsoft.com/en-us/aspnet/core/fundamentals/openapi/using-openapi-documents (acesso em 24/12/2026). Página oficial respondeu (HTTP 200) em 24/12/2026; testado neste computador com o .NET 10.
+- Insomnia. https://developer.konghq.com/insomnia/ (acesso em 24/12/2026). Página oficial respondeu (HTTP 200) em 24/12/2026; não instalado neste computador.
+- SignalR (ASP.NET Core). https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction (acesso em 24/12/2026). Página oficial respondeu (HTTP 200) em 24/12/2026; canal de avisos testado neste computador.
 - OWASP Top 10. https://owasp.org/www-project-top-ten/ (acesso em 15/12/2026). Página oficial respondeu (HTTP 200).
 - JavaScript moderno (ECMAScript). https://developer.mozilla.org/pt-BR/docs/Web (acesso em 15/12/2026). MDN respondeu (HTTP 200).
 - TypeScript. https://www.typescriptlang.org/docs/ (acesso em 15/12/2026). Página oficial respondeu (HTTP 200).

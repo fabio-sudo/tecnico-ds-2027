@@ -11,6 +11,13 @@ Verificação: consulta às páginas oficiais em 15/12/2026 (pesquisa web e resp
 """
 
 DATA_VERIFICACAO = '2026-12-15'
+VERIFICADAS_DEPOIS = {'TEC-SIGNALR': '2026-12-24', 'TEC-SWAGGER': '2026-12-24', 'TEC-INSOMNIA': '2026-12-24'}
+
+
+def data_verificacao(codigo):
+    return VERIFICADAS_DEPOIS.get(codigo, DATA_VERIFICACAO)
+
+
 CLASSIFICACAO = {
     'CITADA': 'Citada no Plano de Curso',
     'ESCOLHA': 'Escolha do projeto compatível com a ementa',
@@ -103,6 +110,20 @@ TECNOLOGIAS = [
      'Plano gratuito limitado a 1 usuário desde março/2026 (sem equipes)',
      'https://learning.postman.com/docs/billing/about-plans', 'Verificada na documentação oficial',
      'Uso individual atende; para trabalho em equipe, usar arquivos .http do Visual Studio.'),
+    ('TEC-SWAGGER', 'Swagger UI no ASP.NET Core', 'Documentação de API', 'CITADA', ['BE'],
+     'BE conhecimento 5.2.1 Swagger (p. 50)', 'Swashbuckle.AspNetCore 10.2.3', 'MIT',
+     'https://learn.microsoft.com/en-us/aspnet/core/fundamentals/openapi/using-openapi-documents',
+     'Página oficial respondeu (HTTP 200) em 24/12/2026; testado neste computador com o .NET 10',
+     'Entrou com a aprovação do plano de ensino de BE. É um pacote do NuGet: o laboratório precisa de acesso ou de cópia local.'),
+    ('TEC-INSOMNIA', 'Insomnia', 'Teste de API', 'CITADA', ['BE'],
+     'BE conhecimento 5.2.3 Insomnia (p. 50)', 'Aplicativo desktop vigente', 'Uso sem conta: a confirmar no laboratório (PEN-05)',
+     'https://developer.konghq.com/insomnia/', 'Página oficial respondeu (HTTP 200) em 24/12/2026; não instalado neste computador',
+     'Entrou com a aprovação do plano de ensino de BE.'),
+    ('TEC-SIGNALR', 'SignalR (ASP.NET Core)', 'Notificação em tempo real', 'ESCOLHA', ['BE'],
+     'BE capacidade 11 Estabelecer envio de notificações entre cliente e servidor (p. 48)', 'ASP.NET Core SignalR 10', 'MIT',
+     'https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction',
+     'Página oficial respondeu (HTTP 200) em 24/12/2026; canal de avisos testado neste computador',
+     'Entrou com a aprovação do plano de ensino de BE.'),
     ('TEC-OWASP', 'OWASP Top 10', 'Segurança', 'ESCOLHA', ['SO', 'BE', 'TST'],
      'BE recomendação cita autenticação, autorização e criptografia (p. 51); SO capacidade 8 (p. 38)',
      'Edição vigente', 'Conteúdo aberto', 'https://owasp.org/www-project-top-ten/',

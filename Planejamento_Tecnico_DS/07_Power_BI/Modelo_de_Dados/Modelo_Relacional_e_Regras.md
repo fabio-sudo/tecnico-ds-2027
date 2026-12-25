@@ -108,7 +108,7 @@ Essas duas ligações estavam previstas como relacionamentos na versão anterior
 
 ## 6. Resultados esperados (conferidos no Power BI em 15/12/2026)
 
-Todos os valores abaixo foram obtidos por consulta DAX no modelo carregado e conferem com o esperado. O detalhamento está em `../Dashboard/Verificacao_PBIP_2026-12-15.md`.
+Todos os valores abaixo foram obtidos por consulta DAX no modelo carregado e conferem com o esperado. O detalhamento está em `../Dashboard/Verificacao_PBIP_2026-12-15.md`. Os valores depois do plano de Back-End estão em `../Dashboard/Verificacao_PBIP_2026-12-24.md`.
 
 | Medida (sem filtros) | Valor esperado | Fonte |
 |---|---|---|
@@ -117,6 +117,6 @@ Todos os valores abaixo foram obtidos por consulta DAX no modelo carregado e con
 | Aulas Planejadas | 300 (3S) | 100 encontros por semestre |
 | Capacidades Previstas | 164 | Ementas (113 básicas ou técnicas e 51 socioemocionais) |
 | Conhecimentos Previstos | 700 | Ementas |
-| Capacidades Contempladas | 18 (somente LOG, 100% da UC) | Proposta de LOG |
-| Materiais Previstos | 2.700 | 300 aulas × 9 tipos |
+| Capacidades Contempladas | 18 em 15/12/2026 (LOG); 36 desde 24/12/2026 (LOG e BE, 100% das duas) | Planos de ensino aprovados |
+| Materiais Previstos | 2.700 em 15/12/2026; 2.698 desde a produção de LOG | 300 aulas × 9 tipos, menos os que não se aplicam |
 | Registros de Avaliação | 0 | Sem dados de alunos |

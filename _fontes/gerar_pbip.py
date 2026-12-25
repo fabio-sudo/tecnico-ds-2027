@@ -614,7 +614,7 @@ def paginas():
            'columnHeaders': [{'properties': {'fontSize': lit(8)}}],
            'subTotals': [{'properties': {'rowSubtotals': lit(False), 'columnSubtotals': lit(False)}}]},
           titulo='Matriz de rastreabilidade: capacidade × aula',
-          sub='Só aparecem capacidades e aulas com vínculo planejado (hoje, LOG)')
+          sub='Só aparecem capacidades e aulas das UCs com plano de ensino aprovado')
     tabela(p, 'criterios', X0, 620, 700, 372, [
         ('DimCriterio.IdCriterio', 'Critério'), ('DimCriterio.IdSA', 'SA'), ('DimCriterio.TipoCriterio', 'Tipo'),
         ('DimCriterio.Criterio', 'Descrição'), ('DimCriterio.Instrumentos', 'Instrumentos')],

@@ -13,6 +13,7 @@ import gerar_cronograma as gc
 import calendario as cal
 import plano_oficial as po
 import proposta_log as pl
+import propostas as pr
 import tecnologias as tc
 from estilo import FMT_DATA, FMT_HORAS, RAIZ, novo_wb, salvar, tabela, texto
 
@@ -65,6 +66,9 @@ def reg_tab(nome, gran, chave, origem, colunas):
 
 def montar():
     linhas_crono, _ = gc.montar(cal.VARIANTE_3S)
+    planos = pr.aprovados()
+    todas_sas = [s for uc in planos for s in pr.sas(uc)]
+    todas_aulas = [(uc, a) for uc in planos for a in pr.aulas(uc)]
     aulas_presenciais = [x for x in linhas_crono if x[14] == 'Presencial']
     t = {}
 
@@ -93,7 +97,7 @@ def montar():
         ('StatusPlanoEnsino', 'Texto', 'Status de produção do plano de ensino da UC')])
     t['DimUnidadeCurricular'] = (cols, [
         [u[0], u[1], u[2], po.MODULO_COD[u[3]], u[4], EM[u[0]]['pagina_inicial'], EM[u[0]]['pagina_final'],
-         EM[u[0]]['objetivo'], u[5], 'Aprovado' if u[0] == 'LOG' else 'Não iniciado'] for u in po.UCS])
+         EM[u[0]]['objetivo'], u[5], 'Aprovado' if u[0] in planos else 'Não iniciado'] for u in po.UCS])
 
     cols = reg_tab('DimCapacidade', 'Uma capacidade de uma UC', 'IdCapacidade', 'Ementas (PC p. 29-64)', [
         ('IdCapacidade', 'Texto', '<UC>-CBnn, -CTnn ou -CSnn'), ('IdUC', 'Texto', 'UC'),
@@ -117,19 +121,19 @@ def montar():
 
     cols = reg_tab('DimSituacaoAprendizagem', 'Uma SA', 'IdSA', 'Planos de ensino (proposta)', [
         ('IdSA', 'Texto', '<UC>-SAn'), ('IdUC', 'Texto', 'UC'), ('Titulo', 'Texto', 'Título'),
-        ('Estrategia', 'Texto', 'Estratégia desafiadora (MSEP p. 114-120)'), ('CargaHoraria', 'Decimal', 'Horas'),
+        ('Estrategia', 'Texto', 'Estratégia desafiadora (MSEP p. 114-120)'), ('CargaHoraria', 'Decimal', 'Horas da SA, com as não presenciais'),
         ('AulaInicial', 'Inteiro', 'Primeira aula'), ('AulaFinal', 'Inteiro', 'Última aula'),
         ('StatusProducao', 'Texto', 'Status de produção'), ('Desafio', 'Texto', 'Desafio proposto')])
-    t['DimSituacaoAprendizagem'] = (cols, [[s['id'], 'LOG', s['titulo'], s['estrategia'], s['horas'], s['aulas'][0],
-                                            s['aulas'][1], 'Aprovado', s['desafio']] for s in pl.SAS])
+    t['DimSituacaoAprendizagem'] = (cols, [[s['id'], s['uc'], s['titulo'], s['estrategia'], s['horas_totais'], s['aulas'][0],
+                                            s['aulas'][1], 'Aprovado', s['desafio']] for s in todas_sas])
 
     cols = reg_tab('DimCriterio', 'Um critério de avaliação de uma SA', 'IdCriterio', 'Planos de ensino (proposta)', [
         ('IdCriterio', 'Texto', '<IdSA>-CRnn'), ('IdSA', 'Texto', 'SA'), ('IdUC', 'Texto', 'UC'),
         ('TipoCriterio', 'Texto', 'Dicotômico ou Gradual (MSEP p. 129-133)'), ('Criterio', 'Texto', 'Texto'),
         ('Instrumentos', 'Texto', 'Instrumentos da SA')])
-    t['DimCriterio'] = (cols, [[f"{s['id']}-CR{i:02d}", s['id'], 'LOG', 'Dicotômico' if tp == 'D' else 'Gradual',
+    t['DimCriterio'] = (cols, [[f"{s['id']}-CR{i:02d}", s['id'], s['uc'], 'Dicotômico' if tp == 'D' else 'Gradual',
                                 txt, '; '.join(s['instrumentos'])]
-                               for s in pl.SAS for i, (tp, _, txt) in enumerate(s['criterios'], start=1)])
+                               for s in todas_sas for i, (tp, _, txt) in enumerate(s['criterios'], start=1)])
 
     cols = reg_tab('DimTecnologia', 'Uma tecnologia', 'IdTecnologia', '_fontes/tecnologias.py', [
         ('IdTecnologia', 'Texto', 'Código'), ('Tecnologia', 'Texto', 'Nome'), ('Categoria', 'Texto', 'Categoria'),
@@ -139,7 +143,7 @@ def montar():
         ('URL', 'Texto', 'Página oficial'), ('Verificacao', 'Texto', 'Como foi verificada'),
         ('DataVerificacao', 'Data', 'Data da verificação')])
     t['DimTecnologia'] = (cols, [[x[0], x[1], x[2], tc.CLASSIFICACAO[x[3]], ', '.join(x[4]), x[5], x[6], x[7],
-                                  x[8], x[9], date.fromisoformat(tc.DATA_VERIFICACAO)] for x in tc.TECNOLOGIAS])
+                                  x[8], x[9], date.fromisoformat(tc.data_verificacao(x[0]))] for x in tc.TECNOLOGIAS])
 
     cols = reg_tab('DimStatus', 'Um status de um tipo', 'IdStatus', 'Briefing, seção 15 (produção); proposta '
                                                                    '(execução)', [
@@ -163,18 +167,18 @@ def montar():
         ('Descricao', 'Texto', 'Descrição'), ('StatusProducao', 'Texto', 'Status de produção'),
         ('Caminho', 'Texto', 'Pasta da atividade')])
     lin, ativ_cap = [], []
-    for a in pl.AULAS:
-        pasta = f'04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/Aula_{a[0]:03d}/Atividades'
-        prod = pl.PRODUCAO_AULAS.get(a[0])
+    pasta_uc = {u[0]: u[5] for u in po.UCS}
+    for uc, a in todas_aulas:
+        cod = pr.codigo(uc, a[0])
+        pasta = f'04_Unidades_Curriculares_AULAS/{pasta_uc[uc]}/Aula_{a[0]:03d}/Atividades'
+        prod = pr.producao(uc).get(a[0])
         if prod:  # aula produzida: as atividades reais da seção F
             for n, tipo, desc, caps in prod['atividades']:
-                lin.append([f'LOG-A{a[0]:03d}-AT{n:02d}', f'LOG-A{a[0]:03d}', 'LOG', a[1], tipo, desc, prod['status'],
-                            pasta])
-                ativ_cap += [[f'LOG-A{a[0]:03d}-AT{n:02d}', c] for c in caps]
+                lin.append([f'{cod}-AT{n:02d}', cod, uc, a[1], tipo, desc, prod['status'], pasta])
+                ativ_cap += [[f'{cod}-AT{n:02d}', c] for c in caps]
         else:  # aula ainda não produzida: a atividade principal prevista no plano de ensino
-            lin.append([f'LOG-A{a[0]:03d}-AT01', f'LOG-A{a[0]:03d}', 'LOG', a[1], 'Atividade principal', a[6],
-                        'Não iniciado', pasta])
-            ativ_cap += [[f'LOG-A{a[0]:03d}-AT01', c] for c in a[3]]
+            lin.append([f'{cod}-AT01', cod, uc, a[1], 'Atividade principal', a[6], 'Não iniciado', pasta])
+            ativ_cap += [[f'{cod}-AT01', c] for c in a[3]]
     t['FatoAtividades'] = (cols, lin)
 
     cols = reg_tab('FatoMateriais', 'Um tipo de material de uma aula presencial', 'IdMaterial',
@@ -187,8 +191,7 @@ def montar():
     lin = []
     for x in aulas_presenciais:
         for m in TIPOS_MATERIAL:
-            num = int(x[1][-3:]) if x[1].startswith('LOG-A') else None
-            prod = pl.PRODUCAO_AULAS.get(num)
+            prod = pr.producao(x[11]).get(x[3]) if x[11] in planos else None
             if prod:
                 na = prod['nao_aplicavel'].get(m[0])
                 lin.append([f'{x[1]}-{m[0].replace("-", "")}', x[1], x[11], m[0], 'Não' if na else 'Sim',
@@ -237,6 +240,28 @@ def montar():
             lin.append([f'VAL-{len(lin) + 1:04d}', 'Aula', f'LOG-A{num:03d}', f'LOG-A{num:03d}', 'LOG',
                         f'Aula {num} — {a[2]} (plano de aula e materiais)', envio, resp,
                         date(*dt) if resp else None, status, parecer, versao])
+    # Demais planos de ensino: envio e aprovação do plano, das SAs e, depois, das aulas (LOG fica acima, na ordem em que foi feito).
+    for uc, m in planos.items():
+        if uc == 'LOG':
+            continue
+        ap, dt = m.APROVACAO_PLANO, pr.data_aprovacao(uc)
+        nome = f'Plano de ensino de {uc}'
+        itens = [('Plano de ensino', f'{uc}-PLANO', nome, ap['versao_plano'], ap['parecer'])] + [
+            ('SA', s['id'], s['titulo'], ap['versao_sas'], f'Aprovada com o plano de ensino de {uc} {ap["versao_plano"]}.')
+            for s in pr.sas(uc)]
+        for tipo, ref, desc, versao, _ in itens:
+            lin.append([f'VAL-{len(lin) + 1:04d}', tipo, ref, None, uc, desc, dt, None, None, 'Aguardando validação', None, versao])
+        for tipo, ref, desc, versao, parecer in itens:
+            lin.append([f'VAL-{len(lin) + 1:04d}', tipo, ref, None, uc, desc, dt, ap['responsavel'], dt, 'Aprovado', parecer,
+                        versao])
+        for num, prod in sorted(m.PRODUCAO_AULAS.items()):
+            envio, cod = None, pr.codigo(uc, num)
+            for versao, d, status, resp, parecer in prod['validacoes']:
+                if status == 'Aguardando validação':
+                    envio = date(*d)
+                lin.append([f'VAL-{len(lin) + 1:04d}', 'Aula', cod, cod, uc,
+                            f'Aula {num} — {pr.aula(uc, num)[2]} (plano de aula e materiais)', envio, resp,
+                            date(*d) if resp else None, status, parecer, versao])
     t['FatoValidacao'] = (cols, lin)
 
     cols = reg_tab('FatoAvaliacoes', 'Um resultado de um aluno em um critério (estrutura vazia)', 'IdRegistro',
@@ -252,25 +277,25 @@ def montar():
 
     # Associações
     cols = reg_tab('AulaCapacidade', 'Uma capacidade trabalhada em uma aula', 'CodigoAula + IdCapacidade',
-                   'Planos de aula / proposta de LOG', [
+                   'Planos de aula e planos de ensino aprovados', [
         ('CodigoAula', 'Texto', 'Aula'), ('IdCapacidade', 'Texto', 'Capacidade'),
         ('Avaliada', 'Texto', 'Sim quando a aula tem avaliação somativa que verifica a capacidade')])
-    crit_caps = {s['id']: {c for _, cs, _ in s['criterios'] for c in cs} for s in pl.SAS}
-    t['AulaCapacidade'] = (cols, [[f'LOG-A{a[0]:03d}', c, 'Sim' if 'Somativa' in a[8] and c in crit_caps[a[1]] else
-                                   'Não'] for a in pl.AULAS for c in a[3]])
+    crit_caps = {s['id']: {c for _, cs, _ in s['criterios'] for c in cs} for s in todas_sas}
+    t['AulaCapacidade'] = (cols, [[pr.codigo(uc, a[0]), c, 'Sim' if 'Somativa' in a[8] and c in crit_caps[a[1]] else
+                                   'Não'] for uc, a in todas_aulas for c in a[3]])
     cols = reg_tab('AulaConhecimento', 'Um conhecimento tratado em uma aula', 'CodigoAula + IdConhecimento',
-                   'Planos de aula / proposta de LOG', [('CodigoAula', 'Texto', 'Aula'),
+                   'Planos de aula e planos de ensino aprovados', [('CodigoAula', 'Texto', 'Aula'),
                                                         ('IdConhecimento', 'Texto', 'Conhecimento')])
-    t['AulaConhecimento'] = (cols, [[f'LOG-A{a[0]:03d}', f'LOG-K{k}'] for a in pl.AULAS for k in a[4]])
+    t['AulaConhecimento'] = (cols, [[pr.codigo(uc, a[0]), f'{uc}-K{k}'] for uc, a in todas_aulas for k in a[4]])
     cols = reg_tab('AulaSituacaoAprendizagem', 'Uma aula em uma SA', 'CodigoAula + IdSA', 'Planos de ensino', [
         ('CodigoAula', 'Texto', 'Aula'), ('IdSA', 'Texto', 'SA')])
-    t['AulaSituacaoAprendizagem'] = (cols, [[f'LOG-A{a[0]:03d}', a[1]] for a in pl.AULAS])
+    t['AulaSituacaoAprendizagem'] = (cols, [[pr.codigo(uc, a[0]), a[1]] for uc, a in todas_aulas])
     cols = reg_tab('AtividadeCapacidade', 'Uma capacidade mobilizada por uma atividade', 'IdAtividade + IdCapacidade',
                    'Planos de aula', [('IdAtividade', 'Texto', 'Atividade'), ('IdCapacidade', 'Texto', 'Capacidade')])
     t['AtividadeCapacidade'] = (cols, ativ_cap)
     cols = reg_tab('CriterioCapacidade', 'Uma capacidade verificada por um critério', 'IdCriterio + IdCapacidade',
                    'Planos de ensino', [('IdCriterio', 'Texto', 'Critério'), ('IdCapacidade', 'Texto', 'Capacidade')])
-    t['CriterioCapacidade'] = (cols, [[f"{s['id']}-CR{i:02d}", c] for s in pl.SAS
+    t['CriterioCapacidade'] = (cols, [[f"{s['id']}-CR{i:02d}", c] for s in todas_sas
                                       for i, (_, cs, _) in enumerate(s['criterios'], start=1) for c in cs])
 
     # Referência
@@ -656,6 +681,19 @@ HISTORICO = [
      'mudaram',
      'Autorizado pelo docente responsável em 24/12/2026 ("Pode fazer e enviar"). O texto da folha complementar ainda aguarda a '
      'validação dele', 'Equipe (Claude)', 'v2.30'],
+    ['ALT-0066', date(2026, 12, 24), 'Plano de ensino de Programação Back-End v0.1',
+     'Proposta com 6 situações de aprendizagem, 52 aulas (195 h) e 6 atividades não presenciais (30 h), distribuídas como no '
+     'quadro do Plano (PC p. 23). As 18 capacidades e os 98 conhecimentos têm aula, e cada capacidade tem critério. Documentos: '
+     'plano em md, PDF e xlsx, SAs com os 18 campos, referências e página da unidade. O cronograma, a matriz e as tabelas de '
+     'aulas do painel não mudaram: recebem os dados depois da aprovação',
+     'Continuidade autorizada pelo docente responsável ("Pode começar"). Status: aguardando validação', 'Equipe (Claude)', 'v2.31'],
+    ['ALT-0067', date(2026, 12, 24), 'Plano de ensino de Programação Back-End v0.1: aprovação',
+     'Plano e 6 situações de aprendizagem aprovados sem ajustes. Os temas, as situações de aprendizagem, os critérios e as '
+     'atividades previstas das 52 aulas, mais as 6 atividades não presenciais, entraram no cronograma mestre, na matriz (aba '
+     'Rastreabilidade_BE) e na base do painel. Swagger UI, Insomnia e SignalR entraram na sequência tecnológica. As datas simuladas, '
+     'as cargas horárias e os dados de LOG não mudaram. Painel conferido em uma cópia no Power BI Desktop: atualizou sem erro',
+     'Aprovação do docente responsável em 24/12/2026 ("Aprovo a v0.1"). Ciência das coordenações pendente (PEN-13)',
+     'Docente responsável', 'v2.32'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

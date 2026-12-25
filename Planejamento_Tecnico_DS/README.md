@@ -21,8 +21,8 @@ Os documentos que sustentam as aulas: a análise do Plano de Curso, o cronograma
 ## Situação
 
 - **Entrega 1** (análise dos documentos e estrutura do planejamento): aprovada pelo docente responsável em 15/12/2026.
-- **Plano de ensino de Lógica:** aprovado em 15/12/2026. A ciência das coordenações está pendente (PEN-13).
-- **Aulas:** aprovadas uma a uma; a situação de cada uma está na trilha.
+- **Planos de ensino:** Lógica, aprovado em 15/12/2026; Back-End, aprovado em 24/12/2026. A ciência das coordenações está pendente (PEN-13).
+- **Aulas:** aprovadas uma a uma; a situação de cada uma está na página da unidade curricular.
 
 ## Convenções
 
