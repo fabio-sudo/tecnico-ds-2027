@@ -1,6 +1,6 @@
 # Aula 5 — Critérios e instrumentos de avaliação
 
-**BE-A005 · BE-SA1 (Etapa 4) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A005 · BE-SA1 (Etapa 4) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -78,7 +78,7 @@ O texto do BE-SA1-CR03 é: "O diagrama mostra classes, atributos, métodos e vis
 | D6 | A seta está presa nas duas caixas e sai de quem guarda. | | |
 | D7 | O `.drawio` e o `.png` estão na pasta `Diagramas`, no commit, e foram enviados ao GitHub, ou o envio foi combinado. | | |
 
-**Casos de dúvida** (propostas da v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **O projeto do aluno é diferente do gabarito,** com um método a mais ou outro nome: atende, se o diagrama mostra o código **dele**.
 - **O dado e o método estão em outra ordem:** D2 e D3 atendem. A ordem não muda o que existe.

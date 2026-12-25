@@ -816,8 +816,12 @@ PRODUCAO_AULAS = {
                         'acompanham o material do aluno.',
     },
     5: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (só os sinais + e -, private set '
+                        'fora do desenho, lista sem seta, números da seta prontos na peça, revisão de um colega antes do docente, '
+                        '.drawio e imagem no repositório e nenhum critério da SA1 fechado nesta aula)')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Retomada: no código ou na página? (Visual Studio e diagrama impresso, em duplas)',
              ['BE-CT02']),

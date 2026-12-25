@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 4 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 5 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -19,7 +19,7 @@
 | 2 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Métodos e construtor: o objeto que sabe fazer](Aula_002/README.md) | Classe Maquina com construtor e métodos | Aprovada | [Guia](Aula_002/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_002/Apresentacao.pptx) · [Atividades](Aula_002/Atividades/Atividades_Aula_002.pdf) |
 | 3 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Encapsulamento: o dado protegido](Aula_003/README.md) | Classe Maquina que recusa dado inválido | Aprovada | [Guia](Aula_003/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_003/Apresentacao.pptx) · [Atividades](Aula_003/Atividades/Atividades_Aula_003.pdf) |
 | 4 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Enumerações e organização em pacotes: a ordem de serviço](Aula_004/README.md) | Classe OrdemDeServico e projeto organizado | Aprovada | [Guia](Aula_004/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_004/Apresentacao.pptx) · [Atividades](Aula_004/Atividades/Atividades_Aula_004.pdf) |
-| 5 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Diagrama de classes no draw.io](Aula_005/README.md) | Diagrama de classes (versão 1) | Aguardando validação | [Guia](Aula_005/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_005/Apresentacao.pptx) · [Atividades](Aula_005/Atividades/Atividades_Aula_005.pdf) |
+| 5 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Diagrama de classes no draw.io](Aula_005/README.md) | Diagrama de classes (versão 1) | Aprovada | [Guia](Aula_005/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_005/Apresentacao.pptx) · [Atividades](Aula_005/Atividades/Atividades_Aula_005.pdf) |
 
 As outras 47 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
