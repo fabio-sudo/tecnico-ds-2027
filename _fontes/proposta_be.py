@@ -667,6 +667,54 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do '
                         'aluno.',
     },
+    2: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (métodos antes do '
+                        'construtor, "faz ou responde", situação calculada e status guardado, dados públicos até a Aula 3, this '
+                        'só no depurador, repositório local e nenhum critério da SA1 fechado nesta aula)')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Retomada: o método longe da ficha (papel e Visual Studio)', ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Dinâmica: a ficha que responde, em grupos de quatro (fichas e chamadas '
+             'impressas)', ['BE-CT01']),
+            (3, 'Atividade prática guiada', 'AT03 — A ficha que sabe fazer: três métodos na classe (Visual Studio)',
+             ['BE-CT01', 'BE-CT03']),
+            (4, 'Atividade prática guiada', 'AT04 — A batalha do castelo: o construtor e a regra dentro da ficha (Visual Studio)',
+             ['BE-CT01', 'BE-CT03']),
+            (5, 'Desafio profissional', 'AT05 — A máquina que sabe fazer: construtor, quatro métodos e dois commits',
+             ['BE-CT01', 'BE-CT03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A máquina que ninguém mediu', ['BE-CT01']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com as telas esperadas',
+             ['BE-CT01', 'BE-CT03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o método dentro da classe, quem está antes do ponto, faz ou '
+                      'responde, o construtor, a regra dentro da ficha, guardar ou calcular, o this no depurador e código limpo',
+            'MAT-03': '50 slides em sequência didática (abertura de cada atividade), com notas; as respostas das atividades e o '
+                      'código pronto da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a002.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, com o semáforo da aula; as fichas e as chamadas da AT02 '
+                      '(Cartas_A_Ficha_que_Responde_AT02.pdf)',
+            'MAT-05': '9 projetos para o aluno (5 exemplos e os pontos de partida da AT01, da AT03, da AT04 e da AT06); 64 '
+                      'programas testados com o .NET 10 em 25/12/2026: 44 compilam, 1 deles para de propósito com exceção, e 20 '
+                      'não compilam de propósito; gerados por _fontes/codigo_be_a002.py',
+            'MAT-06': 'Retomada com tabela de decisão, sem nota; critérios formativos (lista V1 a V6 com casos de dúvida); primeira '
+                      'observação do código limpo (BE-CT03), sem nível; registro vazio. Nenhum critério da SA1 é fechado nesta aula',
+            'MAT-07': 'Gabarito com as respostas das atividades, as saídas reais, as soluções da AT03 à AT06, a demonstração '
+                      'pronta e 34 situações de erro testadas, cada uma com uma pergunta para o aluno',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o projeto Demonstracao_QuemTrabalha, '
+                      'o ponto de partida para quem está sem o projeto da Aula 1, as telas reais do Visual Studio, perguntas para '
+                      'ajudar sem dar a resposta e a tabela de problemas de laboratório',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Material_Teorico.pdf`, `Atividades/Atividades_Aula_002.pdf`, a pasta '
+                        '`Codigo_Fonte`, `Apresentacao.pdf` (só os slides) e `Referencias.md`. As fichas e as chamadas da AT02 são '
+                        'entregues em papel, na hora da dinâmica. O ponto de partida da Aula 1 é entregue só a quem está sem o '
+                        'projeto. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), '
+                        '`Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
+                        'material do aluno.',
+    },
 }
 
 

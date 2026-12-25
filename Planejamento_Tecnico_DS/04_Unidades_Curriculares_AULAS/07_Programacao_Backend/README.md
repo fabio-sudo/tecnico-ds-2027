@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 1 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 2 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -16,8 +16,9 @@
 | Aula | SA | Tema | O que o aluno entrega | Situação | Atalhos |
 |---|---|---|---|---|---|
 | 1 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Classes e objetos: dos vetores soltos à ficha da máquina](Aula_001/README.md) | Projeto da oficina com a classe Maquina | Aprovada | [Guia](Aula_001/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_001/Apresentacao.pptx) · [Atividades](Aula_001/Atividades/Atividades_Aula_001.pdf) |
+| 2 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Métodos e construtor: o objeto que sabe fazer](Aula_002/README.md) | Classe Maquina com construtor e métodos | Aprovada | [Guia](Aula_002/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_002/Apresentacao.pptx) · [Atividades](Aula_002/Atividades/Atividades_Aula_002.pdf) |
 
-As outras 51 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 50 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 
