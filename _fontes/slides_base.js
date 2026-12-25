@@ -334,6 +334,7 @@ function arquivoTexto(s, nome, linhas, x, y, w, hLinha, o = {}) {
 }
 // Cartões lado a lado, com ícone (ou número) em cima.
 function emLinha(s, y, h, itens, o = {}) {
+  if (h <= 2.4) throw new Error('emLinha: altura mínima de 2,4 pol. (use tresAoLado); menos que isso, o PowerPoint não abre o arquivo');
   const n = itens.length, vao = 0.2, w = (12.1 - vao * (n - 1)) / n;
   itens.forEach((b, i) => {
     const x = 0.6 + i * (w + vao);

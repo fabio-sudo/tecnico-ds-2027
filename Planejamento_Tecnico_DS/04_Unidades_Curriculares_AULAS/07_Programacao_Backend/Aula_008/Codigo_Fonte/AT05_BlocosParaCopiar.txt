@@ -1,0 +1,53 @@
+﻿AULA 8 - BLOCOS PARA COPIAR (AT05, Parte C)
+Copie só o bloco que o passo pede e cole no Program.cs. Não copie os títulos.
+
+========== BLOCO 1 - todos os equipamentos numa lista só ==========
+
+List<Equipamento> equipamentos = new List<Equipamento>();   // cabe prensa e cabe torno
+
+foreach (Prensa prensa in prensas)
+{
+    equipamentos.Add(prensa);
+}
+
+foreach (Torno torno in tornos)
+{
+    equipamentos.Add(torno);
+}
+
+int emManutencao = 0;   // contador
+
+Console.WriteLine("CADASTRO DA OFICINA");
+Console.WriteLine("Equipamento    Ano   Status");
+
+foreach (Equipamento equipamento in equipamentos)
+{
+    Console.WriteLine($"{equipamento.Nome,-12}{equipamento.Ano,6}   {equipamento.DescreverStatus()}");
+
+    if (equipamento.Status == StatusDaMaquina.EmManutencao)
+    {
+        emManutencao = emManutencao + 1;
+    }
+}
+
+Console.WriteLine($"Em manutenção: {emManutencao}");
+
+========== BLOCO 2 - as prensas e os tornos, cada um com o que é seu ==========
+
+Console.WriteLine();
+Console.WriteLine("PRENSAS");
+Console.WriteLine("Nome          Limite    Leitura   Situação");
+
+foreach (Prensa prensa in prensas)
+{
+    Console.WriteLine($"{prensa.Nome,-10}{prensa.LimiteDeTemperatura,7} °C{prensa.UltimaLeitura,8} °C   {prensa.CalcularSituacao()}");
+}
+
+Console.WriteLine();
+Console.WriteLine("TORNOS");
+Console.WriteLine("Nome          Limite    Rotação   Situação");
+
+foreach (Torno torno in tornos)
+{
+    Console.WriteLine($"{torno.Nome,-10}{torno.LimiteDeRotacao,6} rpm{torno.UltimaRotacao,7} rpm   {torno.CalcularSituacao()}");
+}

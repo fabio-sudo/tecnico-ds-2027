@@ -972,6 +972,58 @@ PRODUCAO_AULAS = {
                         'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
                         'material do aluno.',
     },
+    8: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (a herança que nasce de um '
+                        'defeito de copiar e colar, a frase todo ___ é um ___, o base() que nasce de um erro planejado, Maquina que '
+                        'vira Prensa com o Renomear, papéis invertidos, blocos prontos da tela, CalcularSituacao repetido até a '
+                        'Aula 9, diagrama até a Aula 9, tornos e limites fictícios e nenhum critério da SA2 fechado na aula')],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — O guerreiro e o mago: achar o que está escrito duas vezes (papel e Visual Studio)',
+             ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — É um ou tem? Dez frases e três placas, em grupos de quatro',
+             ['BE-CT02']),
+            (3, 'Atividade prática guiada', 'AT03 — Os personagens do jogo: a classe base, as duas peças da derivada e o abstract',
+             ['BE-CT01']),
+            (4, 'Atividade prática guiada', 'AT04 — Os jogos escolares: do diagrama para o código, e o triângulo da herança no draw.io',
+             ['BE-CT01', 'BE-CT02']),
+            (5, 'Desafio profissional', 'AT05 — A oficina recebe os tornos: separar o que é comum em Equipamento, em dupla',
+             ['BE-CT01', 'BE-CT02', 'BE-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A estante de jogos: criar a classe base sem mudar a tela',
+             ['BE-CT01']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com o código para completar',
+             ['BE-CT01', 'BE-CT02', 'BE-CS03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o teste da frase "todo ___ é um ___", a classe base e a derivada, o '
+                      'base(...), a classe abstrata, a lista que cabe todos, o triângulo no diagrama, como mudar um programa sem quebrar, '
+                      '2 telas do Visual Studio e 3 do draw.io, capturadas em 25/12/2026',
+            'MAT-03': '49 slides em sequência didática (abertura de cada atividade), com notas; as respostas da AT01 e das frases da AT02 e '
+                      'o código da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a008.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2, em dupla), o semáforo da aula e da dupla, e as três placas com o '
+                      'cartão de regras da AT02 (Placas_AT02.pdf, 2 páginas por grupo)',
+            'MAT-05': '5 projetos para o aluno, os blocos de texto da AT05 e 3 arquivos do draw.io; 48 programas testados com o .NET 10 em '
+                      '25/12/2026: 30 compilam e 18 não compilam de propósito; o roteiro de Git com duas pessoas foi executado; gerados por '
+                      '_fontes/codigo_be_a008.py e _fontes/drawio_be_a008.py',
+            'MAT-06': 'Critérios e instrumentos: a leitura da AT01, a lista de verificação V1 a V8, os casos de dúvida, a ficha de '
+                      'observação da dupla (BE-CS03, sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas, as telas reais dos cartões X e Y, os testes T1 a T4, os diagramas da AT04 e da AT05, a '
+                      'solução da AT06, os erros testados e as perguntas que podem surgir',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com a dinâmica das placas, os gestos do draw.io, a '
+                      'rota da AT05, o plano B sem internet ou sem conta e a tabela de problemas comuns. O atalho Ctrl + R, Ctrl + R '
+                      'precisa ser conferido no laboratório (PEN-05), e os tempos da AT05 são estimativas',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_008.pdf`, as placas da AT02 (um jogo por grupo), '
+                        '`Material_Teorico.pdf` (depois da AT02), a pasta `Codigo_Fonte`, a pasta `Atividades/drawio`, '
+                        '`Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. O ponto de partida da Aula 7 é entregue só à '
+                        'dupla que está sem o projeto. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem '
+                        'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
+                        'material do aluno.',
+    },
 }
 
 

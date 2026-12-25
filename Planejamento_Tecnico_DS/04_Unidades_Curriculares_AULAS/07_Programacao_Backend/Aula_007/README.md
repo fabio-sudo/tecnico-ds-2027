@@ -1,6 +1,6 @@
 # Aula 7 — Objetos que se juntam: composição, agregação e listas
 
-[← Aula 6](../Aula_006/README.md) · [Programação Back-End](../README.md)
+[← Aula 6](../Aula_006/README.md) · [Programação Back-End](../README.md) · [Aula 8 →](../Aula_008/README.md)
 
 **Aprovada** · v0.1 · 25/12/2026 · BE-A007 · aula 1 de 6 da [SA2](../Situacoes_de_Aprendizagem/BE-SA2.md) (Uma oficina, muitos equipamentos)
 
