@@ -1,0 +1,48 @@
+﻿AULA 9 - BLOCOS PARA COPIAR (AT05, Parte C)
+Copie só o bloco que o passo pede. Não copie os títulos.
+
+========== BLOCO 1 - na classe Prensa, logo abaixo da constante ==========
+
+const int VibracaoMaxima = 50;    // em mm/s: o que o sensor consegue medir
+const int LimiteDeVibracao = 7;   // em mm/s: igual para todas as prensas
+public int UltimaVibracao { get; private set; }   // em mm/s
+
+========== BLOCO 1 - na classe Prensa, antes do Inspecionar ==========
+
+public void RegistrarVibracao(int vibracao)
+{
+    if (vibracao < 0 || vibracao > VibracaoMaxima)
+    {
+        throw new ArgumentException($"Vibração inválida na {Nome}: {vibracao} mm/s. Use de 0 a {VibracaoMaxima}.");
+    }
+
+    UltimaVibracao = vibracao;
+}
+
+========== BLOCO 2 - na classe Torno, logo abaixo da constante ==========
+
+const int DesgasteMaximo = 80;   // em %: passou disso, a ferramenta de corte é trocada
+public int Desgaste { get; private set; }   // em %: 0 é ferramenta nova
+
+========== BLOCO 2 - na classe Torno, antes do Inspecionar ==========
+
+public void RegistrarDesgaste(int desgaste)
+{
+    if (desgaste < 0 || desgaste > 100)
+    {
+        throw new ArgumentException($"Desgaste inválido no {Nome}: {desgaste}%. Use de 0 a 100.");
+    }
+
+    Desgaste = desgaste;
+}
+
+========== BLOCO 3 - no Program.cs, antes de equipamentos.Add(torno01) ==========
+
+// a segunda medida do dia
+prensa02.RegistrarVibracao(4);
+prensa05.RegistrarVibracao(2);
+prensa08.RegistrarVibracao(6);
+prensa11.RegistrarVibracao(9);
+prensa12.RegistrarVibracao(3);
+torno01.RegistrarDesgaste(35);
+torno02.RegistrarDesgaste(60);

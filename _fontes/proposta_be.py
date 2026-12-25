@@ -1024,6 +1024,53 @@ PRODUCAO_AULAS = {
                         'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o '
                         'material do aluno.',
     },
+    9: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — A fila de if: prever a resposta de cada tipo e achar quem foi esquecido (papel e Visual Studio)',
+             ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — O mesmo pedido: três pedidos e oito cartas, em grupos de quatro',
+             ['BE-CT01']),
+            (3, 'Atividade prática guiada', 'AT03 — Todos atacam, cada um do seu jeito: a promessa (abstract) e a resposta (override)',
+             ['BE-CT01', 'BE-CT03']),
+            (4, 'Atividade prática guiada', 'AT04 — A sala do barril: família ou habilidade, e a primeira interface',
+             ['BE-CT01']),
+            (5, 'Desafio profissional', 'AT05 — Façam a sua inspeção: cada tipo responde do seu jeito, com a interface IInspecionavel, em dupla',
+             ['BE-CT01', 'BE-CT03', 'BE-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A playlist misturada: trocar a fila de if sem mudar a tela',
+             ['BE-CT01', 'BE-CT03']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com o código para completar',
+             ['BE-CT01', 'BE-CT03', 'BE-CS03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a fila de if, um pedido e muitas respostas, abstract e override, '
+                      'virtual, "é um" ou "sabe", a interface como contrato, os três sinais novos do diagrama, 9 figuras e diagramas e '
+                      '2 telas do Visual Studio, capturadas em 25/12/2026',
+            'MAT-03': '54 slides em sequência didática (abertura de cada atividade), com notas; as respostas dos pares da AT04 e o código da '
+                      'AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a009.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2, em dupla), o semáforo da aula e da dupla, as cartas da AT02 '
+                      '(1 página por grupo), as placas da AT04 (1 página por dupla) e o roteiro da atividade não presencial BE-NP1b, de 5 h',
+            'MAT-05': '6 projetos para o aluno, os três blocos de texto da AT05 e 2 arquivos do draw.io; 67 programas testados com o .NET 10 '
+                      'em 25/12/2026: 39 compilam e 28 não compilam de propósito; o roteiro de Git com duas pessoas foi executado; gerados '
+                      'por _fontes/codigo_be_a009.py e _fontes/drawio_be_a009.py',
+            'MAT-06': 'Critérios e instrumentos: a leitura da AT01, a lista de verificação V1 a V8, os casos de dúvida, a ficha de '
+                      'observação da dupla (BE-CS03, sem nível), a lista N1 a N6 da BE-NP1b e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas, as telas reais dos cartões X e Y, os testes T1 a T4, o diagrama versão 4, a solução da '
+                      'AT06, um exemplo da BE-NP1b, os erros testados e as perguntas que podem surgir',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com a dinâmica das cartas, as placas, a rota da '
+                      'AT05, o plano B sem internet ou sem conta e a tabela de problemas comuns. O atalho Ctrl + R, Ctrl + R num método '
+                      'precisa ser conferido no laboratório (PEN-05), e os tempos da AT05 são estimativas',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_009.pdf`, as cartas da AT02 (um jogo por grupo), as '
+                        'placas da AT04 (um par por dupla), `Atividades/Roteiro_BE-NP1b.pdf` (no fechamento), `Material_Teorico.pdf` '
+                        '(depois da AT02), a pasta `Codigo_Fonte`, a pasta `Atividades/drawio`, `Apresentacao.pdf` (só os slides, depois '
+                        'da aula) e `Referencias.md`. O ponto de partida da Aula 8 é entregue só à dupla que está sem o projeto. São do '
+                        'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 
