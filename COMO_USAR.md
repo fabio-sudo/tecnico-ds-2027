@@ -70,6 +70,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 29 | Back-End, Aula 6 v0.1 — Entrega da SA1: cadastro da oficina | `BE-A006` | Aprovada em 25/12/2026 |
 | 30 | Back-End, Aula 7 v0.1 — Objetos que se juntam: composição, agregação e listas | `BE-A007` | Aprovada em 25/12/2026 |
 | 31 | Back-End, Aula 8 v0.1 — Herança e classe abstrata: prensa e torno são equipamentos | `BE-A008` | Aprovada em 25/12/2026 |
+| 32 | Back-End, Aula 9 v0.1 — Polimorfismo e interface: o mesmo pedido, respostas diferentes | `BE-A009` | Aprovada em 25/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

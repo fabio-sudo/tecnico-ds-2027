@@ -178,7 +178,7 @@ function bloco(s, linhas, x, y, w, h, tam = 15, valign = 'top') {
 // Código C# com as cores do tema escuro do Visual Studio (o mesmo das capturas).
 const VS = { controle: 'D8A0DF', fundo: '1E1E1E', comentario: '57A64A', texto: 'D69D85', tipo: '4EC9B0', metodo: 'DCDCAA', normal: 'DCDCDC', palavra: '569CD6', numero: 'B5CEA8', variavel: '9CDCFE' };
 const TIPOS = ['Console', 'Convert', 'File', 'CultureInfo'].concat(o.tipos || []).join('|');
-const EXPR = String.raw`(\/\/.*$)|(\$?"[^"]*"?|'[^']*')|\b(int|double|string|const|bool|void|out|true|false|new|using|class|public|private|null|namespace|enum|this|static|get|set)\b|\b(${TIPOS})\b|\b([A-Z][A-Za-z0-9]*)(?=\()|\b(\d+(?:\.\d+)?)\b|\b(if|else|while|for|foreach|in|return|throw|try|catch)\b|\b([A-Za-z][A-Za-z0-9]*)\b`;
+const EXPR = String.raw`(\/\/.*$)|(\$?"[^"]*"?|'[^']*')|\b(int|double|string|const|bool|void|out|true|false|new|using|class|public|private|null|namespace|enum|this|static|get|set|abstract|override|virtual|interface|base)\b|\b(${TIPOS})\b|\b([A-Z][A-Za-z0-9]*)(?=\()|\b(\d+(?:\.\d+)?)\b|\b(if|else|while|for|foreach|in|return|throw|try|catch)\b|\b([A-Za-z][A-Za-z0-9]*)\b`;
 function trechosCs(linha) {
   if (linha.trim() === '') return [{ text: ' ', options: { color: VS.normal } }];
   const runs = [];
