@@ -19,7 +19,7 @@ def escrever(pasta, codigo):
     (pasta / f'{pasta.name}.csproj').write_text(c5.CSPROJ, encoding='utf-8')
     for arq, texto in (codigo if isinstance(codigo, dict) else {'Program.cs': codigo}).items():
         (pasta / arq).parent.mkdir(parents=True, exist_ok=True)
-        (pasta / arq).write_text(texto, encoding='utf-8-sig')  # com BOM, como o Visual Studio grava
+        (pasta / arq).write_text(texto, encoding='utf-8' if arq.endswith('.json') else 'utf-8-sig')  # .cs com BOM, como o Visual Studio grava
 
 
 def gerar(aula, programas):
@@ -28,7 +28,10 @@ def gerar(aula, programas):
         print('projeto:', pasta.relative_to(aula))
 
 
-def um_programa(build, nome, codigo):
+def um_programa(build, nome, codigo, sessoes=None):
+    """Compila e executa. Sem sessoes, executa uma vez, sem digitar nada. Cada sessão é um dicionário: caso; digita (o que entra pelo
+    teclado) e pergunta (o texto que vem antes, para a tela sair como a pessoa vê); antes ({'arquivo.json': texto ou None para apagar});
+    le (arquivos do projeto para guardar depois)."""
     destino = build / 'programas' / nome
     escrever(destino, codigo)
     b = subprocess.run(['dotnet', 'build', '-nologo', '-v', 'q', '-clp:NoSummary'], cwd=destino, capture_output=True,
@@ -39,14 +42,23 @@ def um_programa(build, nome, codigo):
     if res['build_ok']:
         saida = destino / 'bin' / 'Debug' / 'net10.0'
         pagina = f'cp{ctypes.windll.kernel32.GetOEMCP()}'
-        r = subprocess.run([str(saida / f'{nome}.exe')], cwd=saida, capture_output=True, timeout=30, creationflags=subprocess.CREATE_NO_WINDOW)
-        erro = [l.replace(str(saida), '...') for l in r.stderr.decode(pagina).strip().splitlines()]
-        res['execucoes'].append({'caso': 'nada digitado', 'codigo_saida': r.returncode, 'tela': r.stdout.decode(pagina).replace('\r\n', '\n'),
-                                 'erro': erro[:2], 'linha_do_erro': next((m[1] for l in reversed(erro) if (m := re.search(r'\.cs:(.*)$', l))), '')})
+        for s in sessoes or [{}]:
+            for arq, texto in s.get('antes', {}).items():
+                (destino / arq).unlink(missing_ok=True) if texto is None else (destino / arq).write_text(texto, encoding='utf-8')
+            r = subprocess.run([str(saida / f'{nome}.exe')], cwd=saida, capture_output=True, timeout=30, creationflags=subprocess.CREATE_NO_WINDOW,
+                               input=s.get('digita', '').encode(pagina))
+            erro = [l.replace(str(saida), '...').replace(str(destino), '...') for l in r.stderr.decode(pagina).strip().splitlines()]
+            tela = r.stdout.decode(pagina).replace('\r\n', '\n')
+            if s.get('pergunta'):   # se o programa parou antes de perguntar, a tela fica como está
+                tela = tela.replace(s['pergunta'], s['pergunta'] + s['digita'].rstrip('\n') + '\n', 1)
+            res['execucoes'].append({'caso': s.get('caso', 'nada digitado'), 'codigo_saida': r.returncode, 'tela': tela,
+                                     'erro': erro[:2], 'linha_do_erro': next((m[1] for l in reversed(erro) if (m := re.search(r'\.cs:(.*)$', l))), '')})
+            if s.get('le'):
+                res['execucoes'][-1]['arquivos'] = {a: (destino / a).read_text(encoding='utf-8').replace('\r\n', '\n') if (destino / a).exists() else None for a in s['le']}
     return nome, res
 
 
-def testar(build, codigos, roteiro=None, nomes=()):
+def testar(build, codigos, roteiro=None, nomes=(), sessoes={}):
     """Compila e executa os programas (todos ou só os indicados) e, na rodada completa, o roteiro do Git."""
     arq = build / 'execucoes.json'
     t0 = time.time()
@@ -63,7 +75,7 @@ def testar(build, codigos, roteiro=None, nomes=()):
                  'dotnet_versao': subprocess.run(['dotnet', '--version'], capture_output=True, text=True).stdout.strip()}
     with ThreadPoolExecutor(9) as ex:   # 8 programas por vez e o roteiro do Git ao lado
         rot = ex.submit(roteiro) if roteiro and not nomes else None
-        for n, r in ex.map(lambda i: um_programa(build, *i), [(n, codigos[n]) for n in (nomes or codigos)]):
+        for n, r in ex.map(lambda i: um_programa(build, *i), [(n, codigos[n], sessoes.get(n)) for n in (nomes or codigos)]):
             dados['programas'][n] = r
             print(f'\n[{n}]' + ('' if r['build_ok'] else ' NÃO COMPILA'), *r['avisos_erros'], sep='\n  ' if r['avisos_erros'] else '')
             for e in r['execucoes']:

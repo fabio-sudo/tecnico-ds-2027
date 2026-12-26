@@ -1,0 +1,8 @@
+[
+  { "Nome": "Raio Azul", "Pontos": 21, "Vitorias": 6, "Saldo": 9 },
+  { "Nome": "Onda Verde", "Pontos": 24, "Vitorias": 7, "Saldo": 12 },
+  { "Nome": "Brasa", "Pontos": 13, "Vitorias": 4, "Saldo": -2 },
+  { "Nome": "Trovão", "Pontos": 18, "Vitorias": 5, "Saldo": 4 },
+  { "Nome": "Maré Alta", "Pontos": 9, "Vitorias": 2, "Saldo": -7 },
+  { "Nome": "Pedra Branca", "Pontos": 24, "Vitorias": 7, "Saldo": 8 }
+]

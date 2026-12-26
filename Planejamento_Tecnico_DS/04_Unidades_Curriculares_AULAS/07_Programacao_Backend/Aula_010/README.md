@@ -1,6 +1,6 @@
 # Aula 10 — Consultas na lista (LINQ), classe interna e tipo anônimo
 
-[← Aula 9](../Aula_009/README.md) · [Programação Back-End](../README.md)
+[← Aula 9](../Aula_009/README.md) · [Programação Back-End](../README.md) · [Aula 11 →](../Aula_011/README.md)
 
 **Aprovada** · v0.1 · 25/12/2026 · BE-A010 · aula 4 de 6 da [SA2](../Situacoes_de_Aprendizagem/BE-SA2.md) (Uma oficina, muitos equipamentos)
 

@@ -821,6 +821,18 @@ HISTORICO = [
      'mudaram',
      'Erro encontrado ao produzir a Aula 10. Correção autorizada pelo docente responsável em 26/12/2026, junto com a aprovação da Aula 10',
      'Equipe (Claude)', 'v2.53'],
+    ['ALT-0089', date(2026, 12, 26), 'Aula 11 de Programação Back-End (BE-A011) v0.1',
+     'Pacote completo da Aula 11 (A oficina não esquece: salvar e carregar em JSON), quinta da BE-SA2: plano, material teórico, 7 atividades '
+     'com a devolutiva da BE-NP1b, o jogo do fiscal de JSON e o desafio em dupla que guarda e recupera as ordens, 52 slides, programas, '
+     'gabarito, critérios e guia do docente. Status de produção: Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 10 ("Aprovo a v0.1", 26/12/2026). '
+     'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.54'],
+    ['ALT-0090', date(2026, 12, 26), 'Aula 11 de Programação Back-End (BE-A011) v0.1',
+     'Status de produção: Aprovado. Décima primeira das 52 aulas da unidade. Quinta da BE-SA2 (Aulas 7 a 12)',
+     'Aprovação do docente responsável em 26/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-011 foi juntado ao main, com a tag BE-A011, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.55'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

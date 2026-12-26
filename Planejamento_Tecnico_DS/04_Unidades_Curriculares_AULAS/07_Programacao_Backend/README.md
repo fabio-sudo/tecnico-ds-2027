@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 10 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 11 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -25,8 +25,9 @@
 | 8 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Herança e classe abstrata: prensa e torno são equipamentos](Aula_008/README.md) | Hierarquia de equipamentos e diagrama atualizado | Aprovada | [Guia](Aula_008/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_008/Apresentacao.pptx) · [Atividades](Aula_008/Atividades/Atividades_Aula_008.pdf) |
 | 9 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Polimorfismo e interface: o mesmo pedido, respostas diferentes](Aula_009/README.md) | Inspeção polimórfica com a interface IInspecionavel | Aprovada | [Guia](Aula_009/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_009/Apresentacao.pptx) · [Atividades](Aula_009/Atividades/Atividades_Aula_009.pdf) |
 | 10 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Consultas na lista (LINQ), classe interna e tipo anônimo](Aula_010/README.md) | Consultas da oficina | Aprovada | [Guia](Aula_010/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_010/Apresentacao.pptx) · [Atividades](Aula_010/Atividades/Atividades_Aula_010.pdf) |
+| 11 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [JSON: salvar e carregar os objetos](Aula_011/README.md) | Sistema que guarda e recupera as ordens | Aprovada | [Guia](Aula_011/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_011/Apresentacao.pptx) · [Atividades](Aula_011/Atividades/Atividades_Aula_011.pdf) |
 
-As outras 42 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 41 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 

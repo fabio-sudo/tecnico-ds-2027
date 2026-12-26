@@ -1,0 +1,17 @@
+[
+  {
+    "Jogador": "Bia",
+    "Fase": 4,
+    "Zerado": false
+  },
+  {
+    "Jogador": "Rafa"
+    "Fase": 10,
+    "Zerado": true
+  },
+  {
+    "Jogador": "Nina",
+    "Fase": 2,
+    "Zerado": false
+  }
+]
