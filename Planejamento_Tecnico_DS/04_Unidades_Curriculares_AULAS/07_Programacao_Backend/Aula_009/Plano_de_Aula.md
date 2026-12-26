@@ -62,7 +62,7 @@ Ao final da aula, o aluno deverá:
 | Código | Capacidade (texto do PC) | Fonte | Como aparece na aula |
 |---|---|---|---|
 | BE-CT01 | Utilizar o paradigma da programação orientada a objetos | PC p. 48 | A promessa da base e a resposta de cada um; a interface `IInspecionavel` na oficina |
-| BE-CT03 | Utilizar técnicas de código limpo (clean code) | PC p. 48 | A fila de `if` por tipo e as tabelas repetidas saem do programa; incluir uma medida não mexe no relatório |
+| BE-CT03 | Aplicar técnicas de código limpo (clean code) | PC p. 48 | A fila de `if` por tipo e as tabelas repetidas saem do programa; incluir uma medida não mexe no relatório |
 
 São as capacidades da linha BE-A009 do plano de ensino aprovado.
 
@@ -409,3 +409,4 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 |---|---|---|
 | v0.1 | 25/12/2026 | Primeira versão completa, enviada para validação. |
 | v0.1 | 25/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
+| v0.1 | 26/12/2026 | Correção de texto, autorizada pelo docente: a BE-CT03 é "**Aplicar** técnicas de código limpo (clean code)" (PC p. 48). Estava "Utilizar" neste plano, no caderno e no roteiro da BE-NP1b. Atividades, tempos e critérios não mudaram. |
