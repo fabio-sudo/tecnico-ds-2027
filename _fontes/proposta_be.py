@@ -1129,6 +1129,51 @@ PRODUCAO_AULAS = {
                         'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham '
                         'o material do aluno.',
     },
+    11: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — Devolutiva da BE-NP1b: ler o projeto de outra pessoa e contar o que entendeu',
+             ['BE-CT01', 'BE-CT03']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — O jogo do fiscal de JSON: achar a regra quebrada em seis arquivos (papel e Visual Studio)',
+             ['BE-CT01']),
+            (3, 'Atividade prática guiada', 'AT03 — O jogo que lembra: gravar uma lista de objetos em JSON e carregar de volta',
+             ['BE-CT01', 'BE-CT03']),
+            (4, 'Atividade prática guiada', 'AT04 — O save estragado: tratar o arquivo com erro e descobrir o que volta dele',
+             ['BE-CT01', 'BE-CT03']),
+            (5, 'Desafio profissional', 'AT05 — A oficina não esquece: guardar e recuperar as ordens, em dupla',
+             ['BE-CT01', 'BE-CT03', 'BE-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A tabela que veio de outro programa: criar a classe que combina com um JSON pronto',
+             ['BE-CT01', 'BE-CT03']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com o código para completar',
+             ['BE-CT01', 'BE-CT03', 'BE-CS03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com as regras do JSON, onde o arquivo mora, gravar e carregar, o que volta '
+                      'do arquivo, o arquivo com erro, a ficha e a classe que cuida do arquivo, 7 figuras e 3 telas do Visual Studio, '
+                      'capturadas em 26/12/2026',
+            'MAT-03': '52 slides em sequência didática (abertura de cada atividade), com notas; as respostas do fiscal de JSON e o código '
+                      'da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a011.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT01 = devolutiva da BE-NP1b; AT05 = desafio da SA2, em dupla) e o semáforo da aula e da dupla',
+            'MAT-05': '5 projetos para o aluno e a pasta AT05_Arquivos, com duas classes; 45 programas testados com o .NET 10 em 26/12/2026: '
+                      '38 compilam e 7 não compilam de propósito; o roteiro de Git com duas pessoas foi executado; gerados por '
+                      '_fontes/codigo_be_a011.py',
+            'MAT-06': 'Critérios e instrumentos: a lista N1 a N6 da BE-NP1b, a tabela do fiscal, a lista de verificação V1 a V8, os casos de '
+                      'dúvida, a ficha de observação da dupla (BE-CS03, sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas, as telas reais dos cartões X e Y, os testes T1 a T4, a solução da AT06, os erros testados e '
+                      'as perguntas que podem surgir',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com a leitura do projeto do colega, a rota da AT05, '
+                      'o plano B sem internet ou sem conta e a tabela de problemas comuns. O aviso do Visual Studio quando o arquivo aberto '
+                      'muda precisa ser conferido no laboratório (PEN-05), e os tempos da AT05 são estimativas',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_011.pdf`, `Material_Teorico.pdf` (depois da AT02), a pasta '
+                        '`Codigo_Fonte`, `Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. O ponto de partida da Aula 10 '
+                        'é entregue só à dupla que está sem o projeto. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações '
+                        'trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                        'acompanham o material do aluno.',
+    },
 }
 
 
