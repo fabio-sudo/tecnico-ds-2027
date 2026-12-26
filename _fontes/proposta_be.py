@@ -1181,8 +1181,14 @@ PRODUCAO_AULAS = {
                         'acompanham o material do aluno.',
     },
     12: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 26), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (produto da dupla e critério de '
+                        'cada pessoa, dois cartões da mesma dificuldade, nomes escolhidos pela dupla, ensaio com o ninja, git status '
+                        'como prova do CR01, ordem 111 escrita à mão, peças prontas no diagrama, consulta livre ao próprio material, '
+                        'apresentação sem nota, avaliação por pares lida só pelo docente, recuperação por critério com outro tema e '
+                        'README para quem não tem critério aberto)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — Jogo: quantos arquivos mudam? (cinco novidades no projeto do time)',
              ['BE-CT01']),

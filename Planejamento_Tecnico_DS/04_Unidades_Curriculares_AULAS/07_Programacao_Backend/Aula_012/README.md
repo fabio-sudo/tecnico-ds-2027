@@ -2,7 +2,7 @@
 
 [← Aula 11](../Aula_011/README.md) · [Programação Back-End](../README.md)
 
-**Aguardando validação** · v0.1 · 26/12/2026 · BE-A012 · aula 6 de 6 da [SA2](../Situacoes_de_Aprendizagem/BE-SA2.md) (Uma oficina, muitos equipamentos)
+**Aprovada** · v0.1 · 26/12/2026 · BE-A012 · aula 6 de 6 da [SA2](../Situacoes_de_Aprendizagem/BE-SA2.md) (Uma oficina, muitos equipamentos)
 
 ## O que o aluno vai fazer
 

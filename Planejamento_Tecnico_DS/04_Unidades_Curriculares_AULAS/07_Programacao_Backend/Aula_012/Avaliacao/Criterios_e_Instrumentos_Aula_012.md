@@ -1,6 +1,6 @@
 # Aula 12 — Critérios e instrumentos de avaliação
 
-**BE-A012 · BE-SA2 (Etapa 6) · Status de produção: Aguardando validação (v0.1, 26/12/2026)**
+**BE-A012 · BE-SA2 (Etapa 6) · Status de produção: Aprovado (v0.1, 26/12/2026)**
 
 Fundamentos:
 
@@ -76,7 +76,7 @@ Testado em 26/12/2026 com versões erradas de propósito:
 | Sem `try` | O arquivo com erro derruba o programa | CR02 |
 | O `Gravar` sem o `formato` | Na segunda vez, o arquivo não é entendido | CR02 |
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 26/12/2026):
 
 - **Mudaram uma classe antiga só para arrumar um nome ou apagar uma linha:** CR01 atende. O critério fala do que o equipamento novo **exigiu**. Pergunte: "se eu desfizer essa mudança, a ponte continua funcionando?".
 - **Usaram `virtual` ou acrescentaram algo na base que serve a todos:** pergunte por quê. Se a prensa e o torno também passaram a usar, é uma decisão de projeto. Se só o tipo novo usa, o lugar era a classe nova: CR01 "não atende" até mudar.
