@@ -132,7 +132,7 @@ public string Defender()
 - **Tempo estimado:** 40 min.
 - **Recursos:** o projeto `AT03_TodosAtacam`; Material Teórico, seções 3 a 7.
 - **Conhecimentos envolvidos:** 4.6 Polimorfismo (PC p. 50); retomada de 4.8.1 Herança.
-- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Utilizar técnicas de código limpo (clean code) (PC p. 48).
+- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Aplicar técnicas de código limpo (clean code) (PC p. 48).
 - **Requisitos:** AT01.
 - **Entregáveis:** o projeto em `BE\Aula09`, com os quatro personagens na tela.
 - **Critérios de avaliação:** formativa, sem nota. O programa se comporta como esperado em cada passo.
@@ -303,7 +303,7 @@ Porta do castelo: arrombada
 - **Tempo estimado:** 76 min (preparação 6, Parte A 24, Parte B 22, Parte C 10, Parte D 14).
 - **Recursos:** o repositório da dupla; Visual Studio; draw.io; Terminal; `AT05_BlocosParaCopiar.txt`; `AT05_Oficina_v4.drawio`; as suas AT03 e AT04, abertas ao lado; Material Teórico, seções 3 a 16.
 - **Conhecimentos envolvidos:** 4.6 Polimorfismo e 4.5 Interface (PC p. 50).
-- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Utilizar técnicas de código limpo (clean code) (PC p. 48); BE-CS03 — Demonstrar inteligência emocional (PC p. 49).
+- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Aplicar técnicas de código limpo (clean code) (PC p. 48); BE-CS03 — Demonstrar inteligência emocional (PC p. 49).
 - **Requisitos:** AT03 e AT04; a oficina da Aula 8.
 - **Entregáveis:** o repositório da dupla com quatro commits novos e o diagrama versão 4.
 - **Critérios de avaliação:** formativa, sem nota. Lista V1 a V8, no fim da atividade.
@@ -466,7 +466,7 @@ O supervisor voltou: "a prensa também **vibra**, e a ferramenta do torno **gast
 - **Tempo estimado:** 15 min.
 - **Recursos:** o projeto `AT06_PlaylistMisturada`; Material Teórico, seções 3 a 7 e 15.
 - **Conhecimentos envolvidos:** 4.6 Polimorfismo (PC p. 50).
-- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Utilizar técnicas de código limpo (clean code) (PC p. 48).
+- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Aplicar técnicas de código limpo (clean code) (PC p. 48).
 - **Requisitos:** AT05.
 - **Entregáveis:** o projeto com quatro classes e a mesma tela.
 - **Critérios de avaliação:** formativa, sem nota. A tela não muda, e não sobra `if` que pergunte o tipo.

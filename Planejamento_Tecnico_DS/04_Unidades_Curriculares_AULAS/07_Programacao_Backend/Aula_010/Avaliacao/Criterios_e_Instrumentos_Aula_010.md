@@ -1,6 +1,6 @@
 # Aula 10 — Critérios e instrumentos de avaliação
 
-**BE-A010 · BE-SA2 (Etapa 4) · Status de produção: Aguardando validação (v0.1, 25/12/2026)**
+**BE-A010 · BE-SA2 (Etapa 4) · Status de produção: Aprovado (v0.1, 26/12/2026)**
 
 Fundamentos:
 
@@ -111,7 +111,7 @@ A gameficação precisa de um objetivo de aprendizagem claro (MSEP p. 123). Aqui
 
 V1 a V6 são a segunda verificação do BE-SA2-CR04. V2 a V7 mostram a BE-CT01 em uso. V7 e V8 ajudam a observação do CR05.
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 26/12/2026):
 
 - **A resposta está certa, mas veio de um `foreach` com `if`:** o item "ainda não", porque a aula é sobre a consulta. Elogie a resposta e pergunte: "qual é a parte amarela desse `foreach`?".
 - **O `Where` foi repetido nos cartões 1, 2 e 3:** V4 "ainda não". Pergunte: "e se o supervisor mudar o que é pendente?".

@@ -9,7 +9,7 @@
 - **Tempo estimado:** 5 h (ler o roteiro e escolher o elenco 1 h; programar 3 h; explicar por escrito 1 h).
 - **Recursos:** este roteiro; Material Teórico das Aulas 8 e 9; o projeto `NP1b_CadaUmDoSeuJeito`; Visual Studio; GitHub.
 - **Conhecimentos envolvidos:** 4.6 Polimorfismo; 4.8.1 Herança (PC p. 50); 4.3.1 Classe abstrata (PC p. 49).
-- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Utilizar técnicas de código limpo (clean code) (PC p. 48).
+- **Capacidades desenvolvidas:** BE-CT01 — Utilizar o paradigma da programação orientada a objetos; BE-CT03 — Aplicar técnicas de código limpo (clean code) (PC p. 48).
 - **Requisitos:** Aulas 8 e 9 de Back-End.
 - **Entregáveis:** o projeto num repositório **privado** no GitHub (ou num pen drive, se combinado) e a explicação de meia página.
 - **Critérios de avaliação:** formativa. Lista N1 a N6, no fim do roteiro.

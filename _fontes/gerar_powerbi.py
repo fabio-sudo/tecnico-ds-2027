@@ -810,6 +810,17 @@ HISTORICO = [
      'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 9 ("Aprovo a v0.1", 25/12/2026). '
      'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
      'Equipe (Claude)', 'v2.51'],
+    ['ALT-0087', date(2026, 12, 26), 'Aula 10 de Programação Back-End (BE-A010) v0.1',
+     'Status de produção: Aprovado. Décima das 52 aulas da unidade. Quarta da BE-SA2 (Aulas 7 a 12)',
+     'Aprovação do docente responsável em 26/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-010 foi juntado ao main, com a tag BE-A010, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.52'],
+    ['ALT-0088', date(2026, 12, 26), 'Correção de texto na Aula 9 de Programação Back-End, já aprovada',
+     'O texto oficial da BE-CT03 é "Aplicar técnicas de código limpo (clean code)" (PC p. 48). Estava "Utilizar" no plano de aula, no '
+     'caderno de atividades (3 vezes) e no roteiro da BE-NP1b. Os dois PDFs foram gerados de novo. Atividades, tempos e critérios não '
+     'mudaram',
+     'Erro encontrado ao produzir a Aula 10. Correção autorizada pelo docente responsável em 26/12/2026, junto com a aprovação da Aula 10',
+     'Equipe (Claude)', 'v2.53'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

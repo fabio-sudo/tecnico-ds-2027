@@ -1078,8 +1078,14 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     10: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 26), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (a consulta que entra pela '
+                        'repetição, os gestos antes dos nomes em inglês, o jogo com pontos e sem nota, a seta com o nome inteiro, uma '
+                        'regra para o ToList e uma para o var, o tipo anônimo pelo mural, a classe aninhada só como leitura, as cinco '
+                        'ordens novas prontas, o monte sem nome de propósito, os papéis invertidos, o diagrama sem mudança e nenhum '
+                        'critério da SA2 fechado na aula)')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — Três perguntas, três foreach: dizer o que cada bloco pergunta e o que se repete (papel e Visual Studio)',
              ['BE-CT01']),
