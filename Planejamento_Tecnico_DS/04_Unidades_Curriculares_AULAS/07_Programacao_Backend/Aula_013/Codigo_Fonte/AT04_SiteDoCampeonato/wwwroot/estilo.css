@@ -1,0 +1,6 @@
+body { font-family: Calibri, Arial, sans-serif; max-width: 760px; margin: 32px auto; padding: 0 16px; color: #1F2933; }
+h1 { background: #0B4F9E; color: white; padding: 14px 20px; border-radius: 10px; }
+.jogo { display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 30px; padding: 14px; margin: 12px 0; border: 2px solid #D5DBE1; border-radius: 10px; }
+.jogo img { width: 64px; height: 64px; }
+.time { width: 130px; text-align: center; }
+.rodape { color: #56606B; }

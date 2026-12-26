@@ -1,0 +1,14 @@
+[
+  {
+    "Casa": "Azul",
+    "GolsCasa": 2,
+    "Visitante": "Verde",
+    "GolsVisitante": 1
+  },
+  {
+    "Casa": "Laranja",
+    "GolsCasa": 3,
+    "Visitante": "Roxo",
+    "GolsVisitante": 3
+  }
+]

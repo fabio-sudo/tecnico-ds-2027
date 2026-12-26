@@ -846,6 +846,19 @@ HISTORICO = [
      'Aprovação do docente responsável em 26/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-012 foi juntado ao main, com a tag BE-A012, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.57'],
+    ['ALT-0093', date(2026, 12, 26), 'Aula 13 de Programação Back-End (BE-A013) v0.1',
+     'Pacote completo da Aula 13 (O que acontece quando o navegador pede uma página), primeira da BE-SA3 e do 2º semestre: plano, material '
+     'teórico, 8 atividades com a dinâmica da lanchonete e a diagnóstica do 1º semestre, 53 slides, dois servidores prontos em C#, kit e cartões '
+     'para imprimir, modelo da devolutiva individual da SA2, gabarito, critérios com a primeira observação da autonomia e guia do docente. Status '
+     'de produção: Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 12 ("Aprovo a v0.1", 26/12/2026). '
+     'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.58'],
+    ['ALT-0094', date(2026, 12, 26), 'Aula 13 de Programação Back-End (BE-A013) v0.1',
+     'Status de produção: Aprovado. Décima terceira das 52 aulas da unidade. Primeira da BE-SA3 (Aulas 13 a 18)',
+     'Aprovação do docente responsável em 26/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-013 foi juntado ao main, com a tag BE-A013, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.59'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

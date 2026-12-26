@@ -1237,6 +1237,57 @@ PRODUCAO_AULAS = {
                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), o restante de `Avaliacao/` e '
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    13: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 26), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (ninguém digita C# no dia, a lanchonete antes da '
+                        'tela, servidor pronto com a janela que mostra cada pedido, o mesmo mapa no começo e no fim, diagnóstica contada por '
+                        'questão, as ordens da dupla no site, linha do tempo com a turma em pé, duplas novas formadas pelo docente, regra '
+                        'dos três para a autonomia, pergunta escrita antes da pesquisa e o docente sem dizer o framework preferido)')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — O mapa do pedido: o palpite no começo da aula e o mapa completo no fim', ['BE-CT04']),
+            (2, 'Atividade individual', 'AT02 — O que ficou do primeiro semestre: seis questões diagnósticas, sem nota', ['BE-CT01']),
+            (3, 'Atividade em dupla ou equipe', 'AT03 — Na lanchonete: cinco rodadas com cliente, garçom, cozinha e observador',
+             ['BE-CT04']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O site do campeonato por dentro: contar pedidos, ler o F12 e fazer quatro '
+             'experiências', ['BE-CT04', 'BE-CS04']),
+            (5, 'Atividade em dupla ou equipe', 'AT05 — A oficina no navegador: o trabalho do navegador e o do servidor',
+             ['BE-CT04', 'BE-CS04']),
+            (6, 'Desafio profissional', 'AT06 — A pergunta da pesquisa: fatos, critérios, pergunta e fontes (abre o parecer da SA3)',
+             ['BE-CS04']),
+            (7, 'Atividade complementar (alunos avançados)', 'AT07 — A resposta por escrito: o mesmo pedido, feito com o curl', ['BE-CT04']),
+            (8, 'Atividade de apoio (alunos com dificuldades)', 'AT08 — A AT04 com pistas: respostas para escolher', ['BE-CT04']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a lanchonete e a web, o caminho de um pedido, o endereço por partes, '
+                      'o HTTP, o F12, o 404 e o servidor desligado, a cópia e a verdade, o ambiente de desenvolvimento web, o histórico em seis '
+                      'momentos, a pergunta de pesquisa e a autonomia, com 11 imagens, entre figuras e telas reais',
+            'MAT-03': '53 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a013.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT08 em .md e .pdf (a AT01 tem uma parte no começo e outra no fim da aula) e o kit da lanchonete em .pdf, '
+                      'com 3 folhas por grupo',
+            'MAT-05': '2 servidores prontos em C# (site do campeonato e oficina na web), que mostram na janela cada pedido recebido; '
+                      'compilados, executados e testados com o .NET 10 em 26/12/2026 por _fontes/codigo_be_a013.py; as telas do navegador '
+                      'saem dos servidores ligados, por _fontes/capturas_be_a013.py',
+            'MAT-06': 'Critérios e instrumentos: diagnóstica do 1º semestre com contagem por questão, formação das duplas novas, listas de '
+                      'verificação do mapa e da pergunta, ficha de observação da autonomia sem nível e registro vazio; modelo em branco da '
+                      'devolutiva individual da SA2, em .md e .pdf',
+            'MAT-07': 'Gabarito com as respostas das oito atividades, da linha do tempo e do Material Teórico, com as telas reais dos dois '
+                      'servidores e do curl',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o assunto em uma página, o F12 explicado com '
+                      'telas reais, a condução da lanchonete e da linha do tempo, a tabela de problemas comuns e o plano B; cartões da linha do '
+                      'tempo em .pdf. Falta conferir no laboratório se o navegador abre sozinho e se o F12 está liberado (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_013.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_da_Lanchonete_AT03.pdf`, as pastas `Codigo_Fonte/AT04_SiteDoCampeonato` e '
+                        '`Codigo_Fonte/AT05_OficinaNaWeb`, `Material_Teorico.pdf` (depois da AT03, porque traz as respostas dela), '
+                        '`Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. A devolutiva da SA2 é entregue preenchida, só à '
+                        'própria pessoa. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), o restante '
+                        'de `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material '
+                        'do aluno.',
+    },
 }
 
 
