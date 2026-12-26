@@ -1238,8 +1238,13 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     13: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 26), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (ninguém digita C# no dia, a lanchonete antes da '
+                        'tela, servidor pronto com a janela que mostra cada pedido, o mesmo mapa no começo e no fim, diagnóstica contada por '
+                        'questão, as ordens da dupla no site, linha do tempo com a turma em pé, duplas novas formadas pelo docente, regra '
+                        'dos três para a autonomia, pergunta escrita antes da pesquisa e o docente sem dizer o framework preferido)')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — O mapa do pedido: o palpite no começo da aula e o mapa completo no fim', ['BE-CT04']),
             (2, 'Atividade individual', 'AT02 — O que ficou do primeiro semestre: seis questões diagnósticas, sem nota', ['BE-CT01']),

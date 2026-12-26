@@ -1,6 +1,6 @@
 # Aula 13 — Critérios e instrumentos de avaliação
 
-**BE-A013 · BE-SA3 (Etapa 1) · Status de produção: Aguardando validação (v0.1, 26/12/2026)**
+**BE-A013 · BE-SA3 (Etapa 1) · Status de produção: Aprovado (v0.1, 26/12/2026)**
 
 Fundamentos:
 
@@ -83,7 +83,7 @@ A dupla da SA3 pesquisa e escreve um parecer junta, até a Aula 18. Olhe três c
 | M5 | Diz que a resposta volta com um **código**. | | |
 | M6 | Explica por que uma página faz vários pedidos (o passo 6 volta ao 2). | | |
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 26/12/2026):
 
 - **Usou as palavras da lanchonete** ("o garçom leva o papel"): M1 e M2 atendem. No M3, pergunte: "e na web, como se chama?".
 - **Trocou "rede" por "internet":** atende. Hoje os dois lados estavam no mesmo computador, mas a ideia é a mesma.
