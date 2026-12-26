@@ -1,6 +1,6 @@
 # Aula 11 — Critérios e instrumentos de avaliação
 
-**BE-A011 · BE-SA2 (Etapa 5) · Status de produção: Aguardando validação (v0.1, 26/12/2026)**
+**BE-A011 · BE-SA2 (Etapa 5) · Status de produção: Aprovado (v0.1, 26/12/2026)**
 
 Fundamentos:
 
@@ -126,7 +126,7 @@ Se mais da metade da turma errar o arquivo E (vírgula sobrando), escreva no qua
 
 V1 a V6 são a primeira verificação do BE-SA2-CR02: V1 a V4 mostram que as ordens voltam iguais; V6, que o arquivo com erro não derruba o programa. V2 e V7 são a terceira verificação do BE-SA2-CR04. V8 ajuda a observação do CR05.
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 26/12/2026):
 
 - **O arquivo tem mais ou menos de dez ordens:** a dupla já fez outros testes. Pergunte o que aconteceu. Se ela sabe explicar, V1 atende.
 - **O status está como `2`, e não `"Concluida"`:** V1 "ainda não". Faltou o `formato` no `Serialize`. "Quem lê esse arquivo entende o 2?"

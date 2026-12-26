@@ -1130,8 +1130,14 @@ PRODUCAO_AULAS = {
                         'o material do aluno.',
     },
     11: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 26), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (a devolutiva da BE-NP1b como '
+                        'retomada, seis arquivos no papel, o jogo salvo como treino, o arquivo na pasta do projeto, o try e o catch '
+                        'escritos pela primeira vez, o programa que apaga os dados de propósito, uma regra para o dia todo, a ficha no '
+                        'lugar da ordem, metade da ArquivoDeOrdens pronta, uma pergunta só no fim do turno, os papéis invertidos, o '
+                        'diagrama sem mudança e nenhum critério da SA2 fechado na aula)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — Devolutiva da BE-NP1b: ler o projeto de outra pessoa e contar o que entendeu',
              ['BE-CT01', 'BE-CT03']),
