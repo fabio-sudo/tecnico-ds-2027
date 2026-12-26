@@ -1,0 +1,20 @@
+[
+  {
+    "Numero": 1,
+    "Espaco": "QUADRA-01",
+    "Pessoa": "Rita",
+    "Paga": false
+  },
+  {
+    "Numero": 2,
+    "Espaco": "PISCINA-01",
+    "Pessoa": "Caio",
+    "Paga": true
+  },
+  {
+    "Numero": 3,
+    "Espaco": "QUADRA-02",
+    "Pessoa": "Lina",
+    "Paga": false
+  }
+]

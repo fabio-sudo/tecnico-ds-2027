@@ -18,7 +18,9 @@ LINK = r'!?\[(?:[^\[\]]|\[[^\]]*\])*\]\(<?([^)\s>]+)>?(?: "[^"]*")?\)'
 
 # Modelos que o aluno copia para uma pasta onde já estão os arquivos de outra aula: o link vale lá, e é lá que se confere.
 LOG = 'Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/01_Logica_de_Programacao/'
-CONTINUA_DE = {LOG + 'Aula_020/Codigo_Fonte/parecer': LOG + 'Aula_019/Codigo_Fonte/parecer'}
+BE = 'Planejamento_Tecnico_DS/04_Unidades_Curriculares_AULAS/07_Programacao_Backend/'
+CONTINUA_DE = {LOG + 'Aula_020/Codigo_Fonte/parecer': LOG + 'Aula_019/Codigo_Fonte/parecer',
+               BE + 'Aula_012/Codigo_Fonte/AT05_Modelo_README': BE + 'Aula_012/Material_do_Docente/PontoDePartida_Aula11/SA1_CadastroDaOficina'}
 
 
 def no_repositorio():

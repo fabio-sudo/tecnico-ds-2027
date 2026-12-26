@@ -1,6 +1,6 @@
 # Aula 11 — JSON: salvar e carregar os objetos
 
-[← Aula 10](../Aula_010/README.md) · [Programação Back-End](../README.md)
+[← Aula 10](../Aula_010/README.md) · [Programação Back-End](../README.md) · [Aula 12 →](../Aula_012/README.md)
 
 **Aprovada** · v0.1 · 26/12/2026 · BE-A011 · aula 5 de 6 da [SA2](../Situacoes_de_Aprendizagem/BE-SA2.md) (Uma oficina, muitos equipamentos)
 

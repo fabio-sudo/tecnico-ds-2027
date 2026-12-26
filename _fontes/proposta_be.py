@@ -1180,6 +1180,57 @@ PRODUCAO_AULAS = {
                         'trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
                         'acompanham o material do aluno.',
     },
+    12: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 26), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 26), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — Jogo: quantos arquivos mudam? (cinco novidades no projeto do time)',
+             ['BE-CT01']),
+            (2, 'Desafio profissional', 'AT02 — Prova prática da SA2, em dupla: o equipamento surpresa, a ordem 111, o diagrama versão 5 e '
+             'a explicação individual', ['BE-CT01', 'BE-CT02', 'BE-CT03', 'BE-CS03']),
+            (3, 'Atividade em dupla ou equipe', 'AT03 — Dois minutos de oficina: apresentar o resultado e contar uma divergência',
+             ['BE-CS03']),
+            (4, 'Atividade individual', 'AT04 — O meu roteiro de recuperação: os critérios em aberto das SAs 1 e 2, com outro tema',
+             ['BE-CT01', 'BE-CT02', 'BE-CT03']),
+            (5, 'Atividade individual', 'AT05 — A vitrine do projeto: o README da oficina, com o diagrama', ['BE-CT03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — O painel da oficina: outro programa que lê o ordens.json',
+             ['BE-CT01', 'BE-CT03']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT02 com o código para completar',
+             ['BE-CT01', 'BE-CT02', 'BE-CT03', 'BE-CS03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o tipo novo que não muda o resto, o git status curto, os sinais do '
+                      'diagrama, o dado escrito à mão, ouvir e discordar com respeito, a rubrica de código limpo da SA2, a apresentação em '
+                      'dois minutos, o README, o semestre em doze aulas e a recuperação, com 6 figuras',
+            'MAT-03': '49 slides em sequência didática (abertura de cada atividade), com notas; a correção da prova está nos slides 37 a 44; '
+                      'Apresentacao.pdf para os alunos, depois da aula; gerado por _fontes/slides_be_a012.js, com a base comum '
+                      'slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT02 = prova prática da SA2, em quatro partes e em folhas próprias), a folha de '
+                      'autoavaliação com a avaliação por pares e o arquivo com as peças do diagrama (AT02_Pecas_v5.drawio)',
+            'MAT-05': '1 exemplo, 1 ponto de partida e o modelo do README; 40 programas testados com o .NET 10 em 26/12/2026: 37 compilam e '
+                      '3 não compilam de propósito; o roteiro de Git com duas pessoas foi executado; gerados por _fontes/codigo_be_a012.py. '
+                      'Os diagramas saem do mesmo código, por _fontes/drawio_be_a012.py',
+            'MAT-06': 'Critérios e instrumentos da SA2 (cartões X e Y, lista de verificação, casos de dúvida, rubricas do CR04 e do CR05 com '
+                      '4 níveis, ficha da apresentação, registro vazio por pessoa), os cartões da prova em .pdf, o conferidor opcional '
+                      'Conferir_SA2.ps1, o roteiro individual de recuperação e a recuperação da SA2 (clube do bairro), em .md e .pdf, com os '
+                      'projetos de partida',
+            'MAT-07': 'Gabarito com as respostas das atividades, as telas reais dos cartões X e Y, os testes T1 a T3, os erros testados, as '
+                      'soluções do painel e das cinco partes da recuperação e os três diagramas prontos',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com a demonstração do ninja, a rota da prova em '
+                      'dupla, a condução da recuperação com cada um num ponto diferente, o uso do conferidor e a tabela de problemas comuns. '
+                      'Os tempos da prova são estimativas; o conferidor precisa ser testado no laboratório (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_012.pdf` (páginas 1 a 3 no começo; a prova, páginas 4 a 9, '
+                        'só na hora dela; páginas 10 a 14 e 18 depois), `Atividades/drawio/AT02_Pecas_v5.drawio`, '
+                        '`Atividades/Autoavaliacao_SA2.pdf`, `Codigo_Fonte/AT05_Modelo_README`, `Material_Teorico.pdf` e '
+                        '`Codigo_Fonte/Exemplo_ChegouONinja` (depois da AT01, porque trazem a resposta do jogo), '
+                        '`Codigo_Fonte/AT06_PainelDaOficina` (depois da prova, porque traz a ordem 111 de um cartão), `Apresentacao.pdf` (só os '
+                        'slides, depois da aula) e `Referencias.md`. Os cartões da prova são entregues em papel, só na E3. Quem recupera '
+                        'recebe só as partes marcadas de `Avaliacao/Recuperacao_SA2` ou da loja de jogos (Aula 6). São do docente: '
+                        '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), o restante de `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 
