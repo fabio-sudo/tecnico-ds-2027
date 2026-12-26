@@ -1,6 +1,6 @@
 # Aula 9 — Critérios e instrumentos de avaliação
 
-**BE-A009 · BE-SA2 (Etapa 3) · Status de produção: Aguardando validação (v0.1)**
+**BE-A009 · BE-SA2 (Etapa 3) · Status de produção: Aprovado (v0.1, 25/12/2026)**
 
 Fundamentos:
 
@@ -108,7 +108,7 @@ A dinâmica de grupo serve para introduzir um assunto e precisa ter objetivo cla
 
 V1, V3, V4 e V5 são a segunda verificação do BE-SA2-CR01. V2 e V6 são a primeira do BE-SA2-CR04. V7 mantém o diagrama em dia, sem verificar o critério dele.
 
-**Casos de dúvida** (propostas da v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 25/12/2026):
 
 - **`virtual` no lugar de `abstract` na `Equipamento`:** funciona, e V1 "ainda não". Pergunte: "e se alguém esquecer o torno, o programa avisa?". A troca é de uma palavra, mais apagar as chaves.
 - **Sobrou a tabela PRENSAS "para conferir":** V2 "ainda não". Pergunte: "o que ela diz que a inspeção não diz?".

@@ -1025,8 +1025,14 @@ PRODUCAO_AULAS = {
                         'material do aluno.',
     },
     9: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 25), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (o polimorfismo que entra por '
+                        'um esquecimento, as cartas antes do computador, a Lista de Erros como lista de tarefas, virtual só em '
+                        'demonstração, é um ou sabe, o quadro de ferramentas como exemplo da interface, as tabelas antigas apagadas, '
+                        'a segunda medida e os limites fictícios, os papéis invertidos, o diagrama até a Aula 10, a BE-NP1b com a '
+                        'classe base pronta e nenhum critério da SA2 fechado na aula')],
         'atividades': [
             (1, 'Atividade de fixação', 'AT01 — A fila de if: prever a resposta de cada tipo e achar quem foi esquecido (papel e Visual Studio)',
              ['BE-CT01']),

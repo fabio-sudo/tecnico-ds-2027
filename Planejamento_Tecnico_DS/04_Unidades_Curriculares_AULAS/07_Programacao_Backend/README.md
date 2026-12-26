@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 8 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 9 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -23,7 +23,7 @@
 | 6 | [SA1](Situacoes_de_Aprendizagem/BE-SA1.md) | [Entrega da SA1: cadastro da oficina](Aula_006/README.md) | Programa da SA1, diagrama e tabela de testes | Aprovada | [Guia](Aula_006/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_006/Apresentacao.pptx) · [Atividades](Aula_006/Atividades/Atividades_Aula_006.pdf) |
 | 7 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Objetos que se juntam: composição, agregação e listas](Aula_007/README.md) | Ordem com serviços e equipe com técnicos | Aprovada | [Guia](Aula_007/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_007/Apresentacao.pptx) · [Atividades](Aula_007/Atividades/Atividades_Aula_007.pdf) |
 | 8 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Herança e classe abstrata: prensa e torno são equipamentos](Aula_008/README.md) | Hierarquia de equipamentos e diagrama atualizado | Aprovada | [Guia](Aula_008/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_008/Apresentacao.pptx) · [Atividades](Aula_008/Atividades/Atividades_Aula_008.pdf) |
-| 9 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Polimorfismo e interface: o mesmo pedido, respostas diferentes](Aula_009/README.md) | Inspeção polimórfica com a interface IInspecionavel | Aguardando validação | [Guia](Aula_009/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_009/Apresentacao.pptx) · [Atividades](Aula_009/Atividades/Atividades_Aula_009.pdf) |
+| 9 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Polimorfismo e interface: o mesmo pedido, respostas diferentes](Aula_009/README.md) | Inspeção polimórfica com a interface IInspecionavel | Aprovada | [Guia](Aula_009/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_009/Apresentacao.pptx) · [Atividades](Aula_009/Atividades/Atividades_Aula_009.pdf) |
 
 As outras 43 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
