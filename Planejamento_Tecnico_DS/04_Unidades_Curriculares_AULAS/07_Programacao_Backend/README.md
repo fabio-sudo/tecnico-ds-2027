@@ -27,8 +27,9 @@
 | 10 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Consultas na lista (LINQ), classe interna e tipo anônimo](Aula_010/README.md) | Consultas da oficina | Aprovada | [Guia](Aula_010/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_010/Apresentacao.pptx) · [Atividades](Aula_010/Atividades/Atividades_Aula_010.pdf) |
 | 11 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [JSON: salvar e carregar os objetos](Aula_011/README.md) | Sistema que guarda e recupera as ordens | Aprovada | [Guia](Aula_011/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_011/Apresentacao.pptx) · [Atividades](Aula_011/Atividades/Atividades_Aula_011.pdf) |
 | 12 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Entrega da SA2, apresentação e recuperação do semestre](Aula_012/README.md) | Sistema da oficina em console, no GitHub | Aprovada | [Guia](Aula_012/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_012/Apresentacao.pptx) · [Atividades](Aula_012/Atividades/Atividades_Aula_012.pdf) |
+| 13 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [O que acontece quando o navegador pede uma página](Aula_013/README.md) | Mapa do caminho de um pedido e pergunta da pesquisa | Aguardando validação | [Guia](Aula_013/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_013/Apresentacao.pptx) · [Atividades](Aula_013/Atividades/Atividades_Aula_013.pdf) |
 
-As outras 40 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 39 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 

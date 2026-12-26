@@ -1,0 +1,146 @@
+[
+  {
+    "Numero": 101,
+    "Equipamento": "PRENSA-02",
+    "Tecnico": "Carla Dias",
+    "Status": "Concluida",
+    "Servicos": [
+      {
+        "Descricao": "Trocar o sensor de temperatura",
+        "Minutos": 40
+      },
+      {
+        "Descricao": "Testar a leitura do sensor",
+        "Minutos": 15
+      }
+    ]
+  },
+  {
+    "Numero": 102,
+    "Equipamento": "PRENSA-05",
+    "Tecnico": "Davi Reis",
+    "Status": "Concluida",
+    "Servicos": [
+      {
+        "Descricao": "Trocar a correia do motor",
+        "Minutos": 60
+      }
+    ]
+  },
+  {
+    "Numero": 103,
+    "Equipamento": "PRENSA-08",
+    "Tecnico": "",
+    "Status": "Aberta",
+    "Servicos": [
+      {
+        "Descricao": "Lubrificar as guias",
+        "Minutos": 20
+      }
+    ]
+  },
+  {
+    "Numero": 104,
+    "Equipamento": "PRENSA-11",
+    "Tecnico": "Carla Dias",
+    "Status": "EmAndamento",
+    "Servicos": [
+      {
+        "Descricao": "Instalar a grade de proteção",
+        "Minutos": 90
+      }
+    ]
+  },
+  {
+    "Numero": 105,
+    "Equipamento": "TORNO-02",
+    "Tecnico": "",
+    "Status": "Aberta",
+    "Servicos": [
+      {
+        "Descricao": "Trocar a ferramenta de corte",
+        "Minutos": 25
+      }
+    ]
+  },
+  {
+    "Numero": 106,
+    "Equipamento": "TORNO-01",
+    "Tecnico": "Davi Reis",
+    "Status": "Concluida",
+    "Servicos": [
+      {
+        "Descricao": "Trocar o óleo",
+        "Minutos": 35
+      }
+    ]
+  },
+  {
+    "Numero": 107,
+    "Equipamento": "PRENSA-08",
+    "Tecnico": "Carla Dias",
+    "Status": "EmAndamento",
+    "Servicos": [
+      {
+        "Descricao": "Trocar a válvula de pressão",
+        "Minutos": 40
+      },
+      {
+        "Descricao": "Testar a pressão",
+        "Minutos": 10
+      }
+    ]
+  },
+  {
+    "Numero": 108,
+    "Equipamento": "PRENSA-02",
+    "Tecnico": "Davi Reis",
+    "Status": "Concluida",
+    "Servicos": [
+      {
+        "Descricao": "Regular o freio",
+        "Minutos": 40
+      }
+    ]
+  },
+  {
+    "Numero": 109,
+    "Equipamento": "PRENSA-11",
+    "Tecnico": "",
+    "Status": "Aberta",
+    "Servicos": [
+      {
+        "Descricao": "Apertar os parafusos da base",
+        "Minutos": 15
+      }
+    ]
+  },
+  {
+    "Numero": 110,
+    "Equipamento": "TORNO-02",
+    "Tecnico": "",
+    "Status": "Aberta",
+    "Servicos": [
+      {
+        "Descricao": "Alinhar o eixo",
+        "Minutos": 70
+      }
+    ]
+  },
+  {
+    "Numero": 111,
+    "Equipamento": "PONTE-02",
+    "Tecnico": "Davi Reis",
+    "Status": "EmAndamento",
+    "Servicos": [
+      {
+        "Descricao": "Trocar o cabo de aço",
+        "Minutos": 90
+      },
+      {
+        "Descricao": "Testar o freio",
+        "Minutos": 30
+      }
+    ]
+  }
+]
