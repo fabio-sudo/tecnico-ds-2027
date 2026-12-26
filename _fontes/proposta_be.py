@@ -1077,6 +1077,52 @@ PRODUCAO_AULAS = {
                         'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    10: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 25), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 25), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade de fixação', 'AT01 — Três perguntas, três foreach: dizer o que cada bloco pergunta e o que se repete (papel e Visual Studio)',
+             ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — O jogo das cartas do campeonato: separar, pôr em fila, contar, somar e fazer montes',
+             ['BE-CT01']),
+            (3, 'Atividade prática guiada', 'AT03 — As perguntas do campeonato: Where, Count, Sum e OrderByDescending',
+             ['BE-CT01', 'BE-CT03']),
+            (4, 'Atividade prática guiada', 'AT04 — Montes, mural e súmula: GroupBy, tipo anônimo e classe aninhada',
+             ['BE-CT01', 'BE-CT03']),
+            (5, 'Desafio profissional', 'AT05 — Os cartões do supervisor: cinco perguntas sobre a lista de ordens e uma de outra dupla, em dupla',
+             ['BE-CT01', 'BE-CT03', 'BE-CS03']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — A biblioteca de jogos: escolher sozinho a consulta para cada pergunta',
+             ['BE-CT01', 'BE-CT03']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Roteiro da AT05 com o código para completar',
+             ['BE-CT01', 'BE-CT03', 'BE-CS03']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a leitura da seta, a lista nova, contar, somar, pôr em fila, fazer '
+                      'montes, o tipo anônimo, a classe aninhada, qual foreach sai e qual fica, 7 figuras e 2 telas do Visual Studio, '
+                      'capturadas em 25/12/2026',
+            'MAT-03': '52 slides em sequência didática (abertura de cada atividade), com notas; as respostas do jogo das cartas e o código '
+                      'da AT05 ficam só nas anotações e no gabarito; Apresentacao.pdf para os alunos; gerado por '
+                      '_fontes/slides_be_a010.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (AT05 = desafio da SA2, em dupla), o semáforo da aula e da dupla, as 12 cartas da AT02 '
+                      '(1 página por grupo) e os cartões do supervisor da AT05 (1 página por dupla)',
+            'MAT-05': '5 projetos para o aluno e o bloco de texto da AT05; 60 programas testados com o .NET 10 em 25/12/2026: 43 compilam e '
+                      '17 não compilam de propósito; o roteiro de Git com duas pessoas foi executado; gerados por _fontes/codigo_be_a010.py',
+            'MAT-06': 'Critérios e instrumentos: a leitura da AT01, o jogo das cartas, a lista de verificação V1 a V8 com os cartões de '
+                      'pergunta e resposta, os casos de dúvida, a ficha de observação da dupla (BE-CS03, sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas, as telas reais dos cartões X e Y, o teste T1, o cartão extra, a solução da AT06, os erros '
+                      'testados e as perguntas que podem surgir',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o jogo das cartas, a rota da AT05, o plano B '
+                      'sem internet ou sem conta e a tabela de problemas comuns. O texto que aparece com o mouse em cima do var precisa ser '
+                      'conferido no laboratório (PEN-05), e os tempos da AT05 são estimativas',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_010.pdf`, as cartas da AT02 (um jogo por grupo), os '
+                        'cartões da AT05 (uma folha por dupla), `Material_Teorico.pdf` (depois da AT02), a pasta `Codigo_Fonte`, '
+                        '`Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. O ponto de partida da Aula 9 é entregue só à '
+                        'dupla que está sem o projeto. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem '
+                        'respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham '
+                        'o material do aluno.',
+    },
 }
 
 

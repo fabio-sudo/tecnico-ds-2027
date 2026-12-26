@@ -1,0 +1,33 @@
+﻿AULA 10 - BLOCO PARA COPIAR (AT05, Parte B)
+Copie só o que está entre as duas linhas de sinais de igual.
+
+========== no Program.cs, logo abaixo de ordens.Add(ordem105); ==========
+
+// chegaram mais cinco ordens
+OrdemDeServico ordem106 = new OrdemDeServico(106, torno01);
+ordem106.AdicionarServico("Trocar o óleo", 35);
+ordem106.Iniciar(davi.Nome);
+ordem106.Concluir();
+
+OrdemDeServico ordem107 = new OrdemDeServico(107, prensa08);
+ordem107.AdicionarServico("Trocar a válvula de pressão", 40);
+ordem107.AdicionarServico("Testar a pressão", 10);
+ordem107.Iniciar(carla.Nome);
+
+OrdemDeServico ordem108 = new OrdemDeServico(108, prensa02);
+ordem108.AdicionarServico("Regular o freio", 40);
+ordem108.Iniciar(davi.Nome);
+
+OrdemDeServico ordem109 = new OrdemDeServico(109, prensa11);
+ordem109.AdicionarServico("Apertar os parafusos da base", 15);
+
+OrdemDeServico ordem110 = new OrdemDeServico(110, torno02);
+ordem110.AdicionarServico("Alinhar o eixo", 70);
+
+ordens.Add(ordem106);
+ordens.Add(ordem107);
+ordens.Add(ordem108);
+ordens.Add(ordem109);
+ordens.Add(ordem110);
+
+=========================================================================

@@ -803,6 +803,13 @@ HISTORICO = [
      'Aprovação do docente responsável em 25/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-009 foi juntado ao main, com a tag BE-A009, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.50'],
+    ['ALT-0086', date(2026, 12, 25), 'Aula 10 de Programação Back-End (BE-A010) v0.1',
+     'Pacote completo da Aula 10 (Perguntas para a lista: consultas, tipo anônimo e classe aninhada), quarta da BE-SA2: plano, material '
+     'teórico, 7 atividades com o jogo das cartas e o desafio em dupla com os cartões do supervisor, 52 slides, programas, gabarito, '
+     'critérios e guia do docente. Status de produção: Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 9 ("Aprovo a v0.1", 25/12/2026). '
+     'Orientação do docente em 23/12/2026 para continuar no mesmo padrão. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.51'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
