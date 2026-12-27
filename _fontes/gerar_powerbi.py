@@ -859,6 +859,20 @@ HISTORICO = [
      'Aprovação do docente responsável em 26/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-013 foi juntado ao main, com a tag BE-A013, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.59'],
+    ['ALT-0095', date(2026, 12, 27), 'Aula 14 de Programação Back-End (BE-A014) v0.1',
+     'Pacote completo da Aula 14 (Ver, criar, trocar e apagar: os métodos HTTP), segunda da BE-SA3: plano, material teórico, 8 atividades com a '
+     'dinâmica da secretaria, 49 slides, uma API pronta em C#, o arquivo de pedidos .http, kit para imprimir, roteiro da atividade não '
+     'presencial BE-NP2a (5 h), gabarito, critérios com seis pedidos de recuperação e guia do docente com o Postman passo a passo. A evidência '
+     '"Coleção do Postman" é entregue como arquivo .http, sem conta; o plano de ensino aprovado não foi alterado. Status de produção: '
+     'Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 13 ("Aprovo a v0.1", 26/12/2026). Escolhas do docente '
+     'em 27/12/2026: instalar o Postman e guardar os pedidos num arquivo .http, sem conta. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.60'],
+    ['ALT-0096', date(2026, 12, 27), 'Aula 14 de Programação Back-End (BE-A014) v0.1',
+     'Status de produção: Aprovado. Décima quarta das 52 aulas da unidade. Segunda da BE-SA3 (Aulas 13 a 18)',
+     'Aprovação do docente responsável em 27/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-014 foi juntado ao main, com a tag BE-A014, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.61'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

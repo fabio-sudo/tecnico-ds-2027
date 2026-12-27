@@ -1,0 +1,39 @@
+# Dia de transferência: os pedidos da secretaria do campeonato
+# Dupla:
+#
+# Como funciona:
+#   - cada pedido começa numa linha com ###;
+#   - o método e o endereço ficam na mesma linha;
+#   - se tiver corpo: a linha Content-Type, uma linha em branco e o JSON.
+# Para enviar, clique em "Enviar solicitação", em cima do pedido.
+
+@api = http://localhost:5080/api/jogadores
+
+### a) Quem joga no Verde? (pronto: é o modelo)
+GET {{api}}?time=Verde
+
+### b) Chegou gente nova: Nina, do Roxo, Ala, nenhum gol
+POST {{api}}
+Content-Type: application/json
+
+{
+  "nome": "Nina",
+  "time": "Roxo",
+  "posicao": "Ala",
+  "gols": 0
+}
+
+### c) A ficha 2 marcou mais um gol. Agora são 6
+
+
+### d) A ficha 3 estava toda errada. O certo: Duda, do Laranja, Ala, 2 gols
+
+
+### e) A ficha 4 saiu do campeonato
+
+
+### f) O que dá para fazer no endereço da lista?
+
+
+### Para conferir: a lista no fim do dia
+GET {{api}}

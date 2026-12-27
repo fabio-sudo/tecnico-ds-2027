@@ -1288,6 +1288,60 @@ PRODUCAO_AULAS = {
                         'de `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material '
                         'do aluno.',
     },
+    14: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (pedidos num arquivo .http em vez da '
+                        'coleção do Postman, ninguém cria conta, a secretaria de papel antes do Postman, PATCH antes de PUT, PUT que esvazia '
+                        'o que não veio, erros em português, fichas na memória, o caminho ao lado da query e do corpo, palpite antes do '
+                        'envio, quatro critérios fixos na BE-NP2a, ASP.NET Core para todos, assistente de inteligência artificial não é '
+                        'fonte e o pedido repetido na atividade complementar)')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — Aquecimento, do objeto ao JSON: os dados de cada objeto, a ficha escrita à mão e dois erros',
+             ['BE-CT01']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — A secretaria do campeonato: oito cartões, três papéis e os seis tipos de pedido',
+             ['BE-CT04', 'BE-CT06']),
+            (3, 'Atividade prática guiada', 'AT03 — Ver, no Postman: a lista, uma ficha, os filtros e a diferença entre 404 e lista vazia',
+             ['BE-CT04', 'BE-CS04']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Criar, trocar e apagar: o corpo do pedido, PATCH e PUT, DELETE duas vezes e OPTIONS',
+             ['BE-CT04', 'BE-CT06']),
+            (5, 'Desafio profissional', 'AT05 — Dia de transferência: um pedido de cada método, guardado num arquivo .http do projeto',
+             ['BE-CT04', 'BE-CT06', 'BE-CS04']),
+            (6, 'Atividade individual', 'AT06 — Entrada, processamento e saída: três pedidos planejados no papel', ['BE-CT06']),
+            (7, 'Atividade complementar (alunos avançados)', 'AT07 — E se eu mandar duas vezes? Quais pedidos podem ser repetidos',
+             ['BE-CT04']),
+            (8, 'Atividade de apoio (alunos com dificuldades)', 'AT08 — A AT04 com pistas: respostas para escolher', ['BE-CT04', 'BE-CT06']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com a secretaria e a API, os seis métodos, o Postman sem conta, o dado no '
+                      'caminho, na query e no corpo, PATCH e PUT, os erros que a API explica, entrada, processamento e saída, o arquivo '
+                      '.http, o pedido repetido e o que é um framework, com figuras e telas reais capturadas em 27/12/2026',
+            'MAT-03': '49 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a014.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT08 em .md e .pdf, o kit da secretaria em .pdf, com 3 folhas por grupo, e o roteiro da atividade não '
+                      'presencial BE-NP2a, de 5 h, com três fichas de coleta',
+            'MAT-05': '1 API pronta em C# (as fichas do campeonato, na memória), com página da artilharia, janela que mostra cada pedido, '
+                      'erros explicados em português e o arquivo Pedidos.http; compilada, executada e testada com o .NET 10 em 27/12/2026 por '
+                      '_fontes/codigo_be_a014.py; os pedidos também foram enviados pelo Postman 12.42.3, sem conta, por '
+                      '_fontes/capturas_be_a014.py',
+            'MAT-06': 'Critérios e instrumentos: a lista C1 a C5 do arquivo de pedidos, a lista T1 a T4 da folha individual, os casos de '
+                      'dúvida, seis pedidos para a recuperação, a ficha de observação da autonomia (segunda, sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas das oito atividades e do Material Teórico, as mensagens de erro da API, o arquivo '
+                      'Pedidos_exemplo.http completo e o que as páginas oficiais dos cinco frameworks diziam em 27/12/2026 (BE-NP2a)',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o assunto em uma página, o Postman explicado com '
+                      'telas reais e as armadilhas encontradas no teste, a condução da secretaria e da pesquisa, a tabela de problemas comuns '
+                      'e o plano B sem o Postman. Falta conferir no laboratório se o Postman abre sem conta e o clique em Enviar solicitação '
+                      'no Visual Studio (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_014.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_da_Secretaria_AT02.pdf`, a pasta `Codigo_Fonte/AT03_ApiDoCampeonato`, '
+                        '`Material_Teorico.pdf` (depois da AT02, porque traz as respostas dela), `Atividades/Roteiro_BE-NP2a.pdf` (na E7), '
+                        '`Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. São do docente: `Plano_de_Aula.md`, '
+                        '`Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
+                        '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 
