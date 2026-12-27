@@ -1342,6 +1342,58 @@ PRODUCAO_AULAS = {
                         '`Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos '
                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    15: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (uma regra no lugar de uma lista, o '
+                        'jogo antes do computador, o quadro de consulta que cresce durante o dia, erros provocados pela turma, o erro 500 '
+                        'que não conta o motivo para quem pediu, os pedidos 9 e 10 no navegador, etiqueta como nome do dia para cabeçalho, '
+                        'crachá de mentira, o 403 só no material teórico e na AT07, Insomnia sem conta e jogo sem nota)')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — De quem é a vez? Cinco respostas de um balcão e os sete códigos da Aula 14', ['BE-CT04']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Jogo dos códigos: dezesseis cartas, a regra do primeiro número e a final em dez rodadas',
+             ['BE-CT04']),
+            (3, 'Atividade prática guiada', 'AT03 — Provocar cada família: oito pedidos no Insomnia e dois endereços no navegador',
+             ['BE-CT04', 'BE-CS04']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — Mude uma etiqueta: idioma, formato, crachá e o corpo certo com a etiqueta errada',
+             ['BE-CT04', 'BE-CS04']),
+            (5, 'Atividade em dupla ou equipe', 'AT05 — Que tipo é este arquivo? Seis arquivos e o Content-Type de cada um', ['BE-CT04']),
+            (6, 'Atividade individual', 'AT06 — Meu quadro de consulta: código, significado e quem precisa agir', ['BE-CT04']),
+            (7, 'Atividade complementar (alunos avançados)', 'AT07 — Conserte o servidor: achar a linha do erro 500 e tratar a lista vazia',
+             ['BE-CT04', 'BE-CS04']),
+            (8, 'Atividade de apoio (alunos com dificuldades)', 'AT08 — A AT03 com pistas: respostas para escolher', ['BE-CT04']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com as cinco famílias de código, os erros do pedido e do servidor, o '
+                      'Insomnia sem conta, os cabeçalhos, Accept e Content-Type, os tipos de mídia, o crachá e como investigar um erro, com '
+                      'figuras e telas reais capturadas em 27/12/2026',
+            'MAT-03': '55 slides em sequência didática (abertura de cada atividade e um slide por rodada da final do jogo), com notas; '
+                      'Apresentacao.pdf para os alunos, depois da aula; gerado por _fontes/slides_be_a015.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT08 em .md e .pdf, o kit do jogo dos códigos em .pdf, com 3 folhas por grupo, e o quadro de consulta em .pdf, '
+                      'com 1 folha por pessoa',
+            'MAT-05': '1 portal pronto em C# (a API da Aula 14 com páginas, ao vivo, arquivos, uma área com crachá e um erro 500 de '
+                      'propósito), com janela que mostra cada pedido; compilado, executado e testado com o .NET 10 em 27/12/2026 por '
+                      '_fontes/codigo_be_a015.py; os pedidos também foram enviados pelo Insomnia 13.5.0, sem conta, e as páginas foram '
+                      'abertas no Edge com o F12, por _fontes/capturas_be_a015.py',
+            'MAT-06': 'Critérios e instrumentos: a lista Q1 a Q4 do quadro de consulta, as quatro situações da folha individual, os casos de '
+                      'dúvida, seis situações para a recuperação, a leitura do jogo sem nota, a ficha de observação da autonomia (terceira, '
+                      'sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas das oito atividades, das dez rodadas do jogo e do Material Teórico, as cartas que geram '
+                      'discussão, os erros comuns e o código consertado da AT07',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o assunto em uma página, o Insomnia e o F12 '
+                      'explicados com telas reais e as armadilhas encontradas no teste, a condução do jogo, a tabela de problemas comuns e o '
+                      'plano B com o Postman ou com o arquivo .http. Falta conferir no laboratório se o Insomnia abre sem conta (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_015.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_do_Jogo_dos_Codigos_AT02.pdf` (um por grupo), '
+                        '`Atividades/Quadro_de_Consulta_AT06.pdf` (um por pessoa), a pasta `Codigo_Fonte/AT03_PortalDoCampeonato`, '
+                        '`Material_Teorico.pdf` (depois do primeiro tempo da AT02, porque traz as respostas dela), `Apresentacao.pdf` (só os '
+                        'slides, depois da aula) e `Referencias.md`. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações '
+                        'trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
+                        'acompanham o material do aluno.',
+    },
 }
 
 

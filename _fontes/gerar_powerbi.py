@@ -873,6 +873,19 @@ HISTORICO = [
      'Aprovação do docente responsável em 27/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-014 foi juntado ao main, com a tag BE-A014, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.61'],
+    ['ALT-0097', date(2026, 12, 27), 'Aula 15 de Programação Back-End (BE-A015) v0.1',
+     'Pacote completo da Aula 15 (De quem é a vez? Códigos de status, cabeçalhos e tipos de mídia), terceira da BE-SA3: plano, material '
+     'teórico, 8 atividades com o jogo dos códigos, 55 slides, um portal pronto em C#, kit do jogo e quadro de consulta para imprimir, '
+     'gabarito, critérios com seis situações de recuperação e guia do docente com o Insomnia e o F12 passo a passo. Status de produção: '
+     'Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 14 ("Aprovo a v0.1", 27/12/2026). Escolha do docente '
+     'em 27/12/2026: instalar o Insomnia e usar só o modo sem conta. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.62'],
+    ['ALT-0098', date(2026, 12, 27), 'Aula 15 de Programação Back-End (BE-A015) v0.1',
+     'Status de produção: Aprovado. Décima quinta das 52 aulas da unidade. Terceira da BE-SA3 (Aulas 13 a 18)',
+     'Aprovação do docente responsável em 27/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-015 foi juntado ao main, com a tag BE-A015, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.63'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

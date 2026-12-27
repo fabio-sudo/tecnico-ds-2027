@@ -1,0 +1,69 @@
+# Aula 15: os pedidos das atividades 3 e 4. Plano B, para quando o Insomnia não abrir.
+# Os itens do navegador (/ranking, /ao-vivo e /arquivos) continuam no navegador, com o F12.
+
+@portal = http://localhost:5080
+
+### AT03, 1
+GET {{portal}}/api/jogadores
+
+### AT03, 2: falta um dado
+POST {{portal}}/api/jogadores
+Content-Type: application/json
+
+{
+  "time": "Verde",
+  "posicao": "Gol",
+  "gols": 0
+}
+
+### AT03, 3: o mesmo pedido, corrigido
+POST {{portal}}/api/jogadores
+Content-Type: application/json
+
+{
+  "nome": "Gabi",
+  "time": "Verde",
+  "posicao": "Gol",
+  "gols": 0
+}
+
+### AT03, 4
+DELETE {{portal}}/api/jogadores/6
+
+### AT03, 5
+GET {{portal}}/api/jogadores/99
+
+### AT03, 6
+DELETE {{portal}}/api/jogadores
+
+### AT03, 7
+GET {{portal}}/api/sumula
+
+### AT03, 8
+GET {{portal}}/api/media?time=Amarelo
+
+### AT04: o espelho
+GET {{portal}}/api/espelho
+
+### AT04: o aviso em inglês
+GET {{portal}}/api/aviso
+Accept-Language: en
+
+### AT04: as fichas como planilha
+GET {{portal}}/api/jogadores
+Accept: text/csv
+
+### AT04: a súmula, com o crachá
+GET {{portal}}/api/sumula
+Authorization: Bearer arbitragem-2027
+
+### AT04: um corpo JSON com a etiqueta errada
+POST {{portal}}/api/jogadores
+Content-Type: text/plain
+
+{
+  "nome": "Rui",
+  "time": "Roxo",
+  "posicao": "Ala",
+  "gols": 0
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nome": "Bia",
+    "time": "Azul",
+    "posicao": "Ala",
+    "gols": 3
+  },
+  {
+    "id": 2,
+    "nome": "Caio",
+    "time": "Azul",
+    "posicao": "Pivô",
+    "gols": 5
+  },
+  {
+    "id": 3,
+    "nome": "Duda",
+    "time": "Verde",
+    "posicao": "Fixo",
+    "gols": 1
+  },
+  {
+    "id": 4,
+    "nome": "Enzo",
+    "time": "Laranja",
+    "posicao": "Gol",
+    "gols": 0
+  },
+  {
+    "id": 5,
+    "nome": "Iara",
+    "time": "Roxo",
+    "posicao": "Ala",
+    "gols": 4
+  },
+  {
+    "id": 6,
+    "nome": "Léo",
+    "time": "Verde",
+    "posicao": "Ala",
+    "gols": 2
+  }
+]
