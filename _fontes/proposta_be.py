@@ -1395,8 +1395,13 @@ PRODUCAO_AULAS = {
                         'acompanham o material do aluno.',
     },
     16: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (uma API com duas '
+                        'portas, os cartões antes do computador, um link que apaga de verdade, o endereço escrito antes do teste, REST como '
+                        'jeito de desenhar endereços, o XML pedido pelo Accept, a loja de jogos nas explicações, o material teórico no '
+                        'intervalo, o SOAP só mostrado e as rotas da oficina na AT06)')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — O que este endereço faz? Seis endereços para adivinhar só pela leitura', ['BE-CT04']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — Monte o pedido: oito missões com cartões e a regra dos cartões pretos', ['BE-CT04', 'BE-CT06']),

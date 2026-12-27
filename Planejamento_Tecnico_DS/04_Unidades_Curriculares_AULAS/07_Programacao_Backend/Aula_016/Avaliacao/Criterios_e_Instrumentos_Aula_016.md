@@ -1,6 +1,6 @@
 # Aula 16 — Critérios e instrumentos de avaliação
 
-**BE-A016 · BE-SA3 (Etapa 2) · Status de produção: Aguardando validação (v0.1)**
+**BE-A016 · BE-SA3 (Etapa 2) · Status de produção: Aprovado (v0.1, 27/12/2026)**
 
 Fundamentos:
 
@@ -48,7 +48,7 @@ Fundamentos:
 | R4 | O XML segue as quatro regras e tem **todos** os dados da ordem. | | |
 | R5 | A comparação traz uma diferença real e um uso para cada formato. | | |
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 27/12/2026):
 
 - **Escreveu `/ordem/12`, no singular:** R1 atende se o singular for igual em todas as linhas. Comente: o combinado da turma é o plural.
 - **Usou `PUT` na ordem 12:** R2 atende se a pessoa disser que manda a ordem **inteira**.

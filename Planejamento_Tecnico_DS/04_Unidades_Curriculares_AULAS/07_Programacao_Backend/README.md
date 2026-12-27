@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 15 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 16 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -30,7 +30,7 @@
 | 13 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [O que acontece quando o navegador pede uma página](Aula_013/README.md) | Mapa do caminho de um pedido e pergunta da pesquisa | Aprovada | [Guia](Aula_013/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_013/Apresentacao.pptx) · [Atividades](Aula_013/Atividades/Atividades_Aula_013.pdf) |
 | 14 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Métodos HTTP e parâmetros: conversando com uma API pronta](Aula_014/README.md) | Coleção do Postman com um pedido de cada método | Aprovada | [Guia](Aula_014/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_014/Apresentacao.pptx) · [Atividades](Aula_014/Atividades/Atividades_Aula_014.pdf) |
 | 15 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Códigos de status, cabeçalhos e tipos de mídia](Aula_015/README.md) | Quadro de consulta: código, significado e quem precisa agir | Aprovada | [Guia](Aula_015/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_015/Apresentacao.pptx) · [Atividades](Aula_015/Atividades/Atividades_Aula_015.pdf) |
-| 16 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Web services: REST, JSON e XML](Aula_016/README.md) | Tabela de rotas corrigida e comparação JSON × XML | Aguardando validação | [Guia](Aula_016/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_016/Apresentacao.pptx) · [Atividades](Aula_016/Atividades/Atividades_Aula_016.pdf) |
+| 16 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Web services: REST, JSON e XML](Aula_016/README.md) | Tabela de rotas corrigida e comparação JSON × XML | Aprovada | [Guia](Aula_016/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_016/Apresentacao.pptx) · [Atividades](Aula_016/Atividades/Atividades_Aula_016.pdf) |
 
 As outras 36 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 

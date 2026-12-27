@@ -2,7 +2,7 @@
 
 [← Aula 15](../Aula_015/README.md) · [Programação Back-End](../README.md)
 
-**Aguardando validação** · v0.1 · 27/12/2026 · BE-A016 · aula 4 de 6 da [SA3](../Situacoes_de_Aprendizagem/BE-SA3.md) (Qual framework a Horizonte deve adotar?)
+**Aprovada** · v0.1 · 27/12/2026 · BE-A016 · aula 4 de 6 da [SA3](../Situacoes_de_Aprendizagem/BE-SA3.md) (Qual framework a Horizonte deve adotar?)
 
 ## O que o aluno vai fazer
 
