@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jogadores>
+  <jogador>
+    <nome>Davi</nome>
+    <time>Azul</time>
+    <posicao>Gol</posicao>
+    <gols>0</gols>
+  </jogador>
+  <jogador>
+    <nome>Malu</nome>
+    <time>Azul</time>
+    <posicao>Fixo</posicao>
+    <gols>0</gols>
+  </jogador>
+</jogadores>

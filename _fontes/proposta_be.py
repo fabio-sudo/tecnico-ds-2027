@@ -1394,6 +1394,53 @@ PRODUCAO_AULAS = {
                         'trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não '
                         'acompanham o material do aluno.',
     },
+    16: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (uma API com duas '
+                        'portas, os cartões antes do computador, um link que apaga de verdade, o endereço escrito antes do teste, REST como '
+                        'jeito de desenhar endereços, o XML pedido pelo Accept, a loja de jogos nas explicações, o material teórico no '
+                        'intervalo, o SOAP só mostrado e as rotas da oficina na AT06)')],
+        'atividades': [
+            (1, 'Atividade individual', 'AT01 — O que este endereço faz? Seis endereços para adivinhar só pela leitura', ['BE-CT04']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Monte o pedido: oito missões com cartões e a regra dos cartões pretos', ['BE-CT04', 'BE-CT06']),
+            (3, 'Atividade prática guiada', 'AT03 — Conserte os endereços: a tabela de rotas da API antiga para a nova, no Insomnia', ['BE-CT04', 'BE-CS04']),
+            (4, 'Atividade em dupla ou equipe', 'AT04 — O mesmo time, em duas roupas: comparar JSON e XML', ['BE-CT04']),
+            (5, 'Atividade em dupla ou equipe', 'AT05 — Conserte o XML: quatro fichas com um erro cada e uma ficha escrita do zero', ['BE-CT04', 'BE-CS04']),
+            (6, 'Desafio profissional', 'AT06 — As rotas da oficina: corrigir quatro rotas, dizer o que entra e o que sai e escrever a ordem em XML',
+             ['BE-CT04', 'BE-CT06']),
+            (7, 'Atividade complementar (alunos avançados)', 'AT07 — A carta do serviço antigo: ler um pedido SOAP e comparar com o REST',
+             ['BE-CT04', 'BE-CS04']),
+            (8, 'Atividade de apoio (alunos com dificuldades)', 'AT08 — A AT03 com pistas: respostas para escolher', ['BE-CT04']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com web service, REST, as peças de um endereço, antes e depois, por que um '
+                      'GET nunca apaga, JSON, as quatro regras do XML, os tipos de dados, quando usar cada formato e o SOAP só para reconhecer, '
+                      'com exemplos de uma loja de jogos fictícia',
+            'MAT-03': '48 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a016.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT08 em .md e .pdf e o kit Monte o Pedido em .pdf, com 3 folhas por grupo (tabuleiro, cartões e missões)',
+            'MAT-05': '1 API pronta em C# com duas portas para o mesmo cadastro, a antiga (mal desenhada de propósito) e a nova (REST, em JSON e '
+                      'em XML), quatro fichas XML com um erro cada e uma carta SOAP; compilada, executada e testada com o .NET 10 em 27/12/2026 '
+                      'por _fontes/codigo_be_a016.py; os pedidos também foram enviados pelo Insomnia 13.5.0, sem conta, por '
+                      '_fontes/capturas_be_a016.py',
+            'MAT-06': 'Critérios e instrumentos: a lista R1 a R5 das rotas da oficina, os casos de dúvida, seis situações para a recuperação, a '
+                      'ficha de observação da autonomia (quarta, sem nível) e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas das oito atividades e do Material Teórico, os erros comuns com a mensagem de cada um e as '
+                      'quatro fichas consertadas',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o assunto em uma página, o Insomnia explicado com '
+                      'telas reais e as armadilhas encontradas no teste, a condução do kit, a tabela de problemas comuns e o plano B com o '
+                      'Postman ou com o arquivo .http. Falta conferir no laboratório se o Insomnia abre sem conta (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_016.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_Monte_o_Pedido_AT02.pdf` (um por grupo), a pasta `Codigo_Fonte/AT03_DuasPortas`, '
+                        '`Material_Teorico.pdf` (no intervalo, depois da AT03, porque traz um modelo das respostas dela), `Apresentacao.pdf` '
+                        '(só os slides, depois da aula) e `Referencias.md`. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as '
+                        'anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) '
+                        'não acompanham o material do aluno.',
+    },
 }
 
 

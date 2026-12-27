@@ -1,6 +1,6 @@
 # Aula 15 — Códigos de status, cabeçalhos e tipos de mídia
 
-[← Aula 14](../Aula_014/README.md) · [Programação Back-End](../README.md)
+[← Aula 14](../Aula_014/README.md) · [Programação Back-End](../README.md) · [Aula 16 →](../Aula_016/README.md)
 
 **Aprovada** · v0.1 · 27/12/2026 · BE-A015 · aula 3 de 6 da [SA3](../Situacoes_de_Aprendizagem/BE-SA3.md) (Qual framework a Horizonte deve adotar?)
 
