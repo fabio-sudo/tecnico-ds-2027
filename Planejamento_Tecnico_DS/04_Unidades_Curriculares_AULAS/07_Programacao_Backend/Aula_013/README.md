@@ -1,6 +1,6 @@
 # Aula 13 — O que acontece quando o navegador pede uma página
 
-[← Aula 12](../Aula_012/README.md) · [Programação Back-End](../README.md)
+[← Aula 12](../Aula_012/README.md) · [Programação Back-End](../README.md) · [Aula 14 →](../Aula_014/README.md)
 
 **Aprovada** · v0.1 · 26/12/2026 · BE-A013 · aula 1 de 6 da [SA3](../Situacoes_de_Aprendizagem/BE-SA3.md) (Qual framework a Horizonte deve adotar?)
 
