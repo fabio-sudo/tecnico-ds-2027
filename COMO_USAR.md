@@ -75,7 +75,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 34 | Back-End, Aula 11 v0.1 — JSON: salvar e carregar os objetos | `BE-A011` | Aprovada em 26/12/2026 |
 | 35 | Back-End, Aula 12 v0.1 — Entrega da SA2, apresentação e recuperação do semestre | `BE-A012` | Aprovada em 26/12/2026 |
 | 36 | Back-End, Aula 13 v0.1 — O que acontece quando o navegador pede uma página | `BE-A013` | Aprovada em 26/12/2026 |
-| 37 | Back-End, Aula 14 v0.1 — Métodos HTTP e parâmetros: conversando com uma API pronta | ramo `back-end-aula-014` | Aguardando validação |
+| 37 | Back-End, Aula 14 v0.1 — Métodos HTTP e parâmetros: conversando com uma API pronta | `BE-A014` | Aprovada em 27/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

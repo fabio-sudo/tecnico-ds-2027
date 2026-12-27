@@ -1,6 +1,6 @@
 # Aula 14 — Critérios e instrumentos de avaliação
 
-**BE-A014 · BE-SA3 (Etapa 2) · Status de produção: Aguardando validação (v0.1)**
+**BE-A014 · BE-SA3 (Etapa 2) · Status de produção: Aprovado (v0.1, 27/12/2026)**
 
 Fundamentos:
 
@@ -48,7 +48,7 @@ Fundamentos:
 
 > **Coleção ou arquivo?** O plano de ensino escreve "Coleção do Postman com um pedido de cada método". Sem conta, o Postman não guarda coleções. Por escolha do docente, em 27/12/2026, a evidência é o arquivo `.http`, a alternativa que a BE-SA3 já previa (seção 17). O que se avalia é o mesmo: **um pedido de cada método**.
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 27/12/2026):
 
 - **Usou `PUT` com a ficha inteira na notícia c:** o pedido funciona, mas C1 fica sem `PATCH`. Peça a troca e pergunte qual dos dois manda menos dados.
 - **Usou `PATCH` com os quatro campos na notícia d:** o resultado é igual. C1 fica sem `PUT`: peça a troca. A dica está na notícia: "estava **toda** errada".

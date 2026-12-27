@@ -1289,8 +1289,14 @@ PRODUCAO_AULAS = {
                         'do aluno.',
     },
     14: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (pedidos num arquivo .http em vez da '
+                        'coleção do Postman, ninguém cria conta, a secretaria de papel antes do Postman, PATCH antes de PUT, PUT que esvazia '
+                        'o que não veio, erros em português, fichas na memória, o caminho ao lado da query e do corpo, palpite antes do '
+                        'envio, quatro critérios fixos na BE-NP2a, ASP.NET Core para todos, assistente de inteligência artificial não é '
+                        'fonte e o pedido repetido na atividade complementar)')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — Aquecimento, do objeto ao JSON: os dados de cada objeto, a ficha escrita à mão e dois erros',
              ['BE-CT01']),

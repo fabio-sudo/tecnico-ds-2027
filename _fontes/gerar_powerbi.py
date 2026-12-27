@@ -868,6 +868,11 @@ HISTORICO = [
      'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 13 ("Aprovo a v0.1", 26/12/2026). Escolhas do docente '
      'em 27/12/2026: instalar o Postman e guardar os pedidos num arquivo .http, sem conta. A validação do docente continua pendente',
      'Equipe (Claude)', 'v2.60'],
+    ['ALT-0096', date(2026, 12, 27), 'Aula 14 de Programação Back-End (BE-A014) v0.1',
+     'Status de produção: Aprovado. Décima quarta das 52 aulas da unidade. Segunda da BE-SA3 (Aulas 13 a 18)',
+     'Aprovação do docente responsável em 27/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-014 foi juntado ao main, com a tag BE-A014, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.61'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)
