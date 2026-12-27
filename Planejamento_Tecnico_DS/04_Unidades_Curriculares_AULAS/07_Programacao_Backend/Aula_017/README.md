@@ -1,6 +1,6 @@
 # Aula 17 — Framework na prática: o primeiro projeto ASP.NET Core
 
-[← Aula 16](../Aula_016/README.md) · [Programação Back-End](../README.md)
+[← Aula 16](../Aula_016/README.md) · [Programação Back-End](../README.md) · [Aula 18 →](../Aula_018/README.md)
 
 **Aprovada** · v0.1 · 27/12/2026 · BE-A017 · aula 5 de 6 da [SA3](../Situacoes_de_Aprendizagem/BE-SA3.md) (Qual framework a Horizonte deve adotar?)
 

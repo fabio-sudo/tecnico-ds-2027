@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "nome": "Bola de futsal",
+    "esporte": "Futsal",
+    "armario": 1,
+    "quantidade": 6
+  },
+  {
+    "id": 2,
+    "nome": "Colete azul",
+    "esporte": "Futsal",
+    "armario": 1,
+    "quantidade": 12
+  },
+  {
+    "id": 3,
+    "nome": "Bola de basquete",
+    "esporte": "Basquete",
+    "armario": 2,
+    "quantidade": 5
+  },
+  {
+    "id": 4,
+    "nome": "Tabuleiro de xadrez",
+    "esporte": "Xadrez",
+    "armario": 4,
+    "quantidade": 8
+  },
+  {
+    "id": 5,
+    "nome": "Bola de handebol",
+    "esporte": "Handebol",
+    "armario": 2,
+    "quantidade": 4
+  },
+  {
+    "id": 6,
+    "nome": "Cone de treino",
+    "esporte": "Futsal",
+    "armario": 3,
+    "quantidade": 20
+  },
+  {
+    "id": 7,
+    "nome": "Relógio de xadrez",
+    "esporte": "Xadrez",
+    "armario": 4,
+    "quantidade": 3
+  },
+  {
+    "id": 8,
+    "nome": "Rede do gol",
+    "esporte": "Handebol",
+    "armario": 3,
+    "quantidade": 2
+  },
+  {
+    "id": 9,
+    "nome": "Placar de mesa",
+    "esporte": "Basquete",
+    "armario": 3,
+    "quantidade": 1
+  }
+]

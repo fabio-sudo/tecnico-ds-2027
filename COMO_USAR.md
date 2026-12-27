@@ -79,6 +79,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 38 | Back-End, Aula 15 v0.1 — Códigos de status, cabeçalhos e tipos de mídia | `BE-A015` | Aprovada em 27/12/2026 |
 | 39 | Back-End, Aula 16 v0.1 — Web services: REST, JSON e XML | `BE-A016` | Aprovada em 27/12/2026 |
 | 40 | Back-End, Aula 17 v0.1 — Framework na prática: o primeiro projeto ASP.NET Core | `BE-A017` | Aprovada em 27/12/2026 |
+| 41 | Back-End, Aula 18 v0.1 — Entrega da SA3: parecer sobre o framework | ramo `back-end-aula-018` | Aguardando validação |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 
