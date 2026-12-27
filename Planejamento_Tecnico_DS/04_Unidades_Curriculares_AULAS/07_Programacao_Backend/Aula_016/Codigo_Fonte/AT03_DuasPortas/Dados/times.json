@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nome": "Azul",
+    "pontos": 6,
+    "inscrito": true,
+    "cores": [
+      "azul",
+      "branco"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Verde",
+    "pontos": 1,
+    "inscrito": true,
+    "cores": [
+      "verde",
+      "preto"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Laranja",
+    "pontos": 0,
+    "inscrito": false,
+    "cores": [
+      "laranja",
+      "branco"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Roxo",
+    "pontos": 4,
+    "inscrito": true,
+    "cores": [
+      "roxo",
+      "amarelo"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+body { font-family: Calibri, Arial, sans-serif; max-width: 860px; margin: 32px auto; padding: 0 16px; color: #1F2933; }
+h1 { background: #0B4F9E; color: white; padding: 12px 20px; border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 18px; }
+th, td { border-bottom: 1px solid #D5DBE1; padding: 8px 12px; text-align: left; }
+.contador { font-size: 22px; }
+.rodape { color: #56606B; }
+a { color: #0B4F9E; }

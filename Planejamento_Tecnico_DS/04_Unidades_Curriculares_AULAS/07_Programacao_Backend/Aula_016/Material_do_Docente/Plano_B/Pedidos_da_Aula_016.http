@@ -1,0 +1,51 @@
+# Aula 16: os pedidos das atividades 4, 5 e 7. Plano B, para quando o Insomnia não abrir.
+# Este arquivo não traz as respostas da AT03: ali, quem escreve os pedidos é a dupla.
+
+@api = http://localhost:5080
+
+### AT03: a API antiga, item 5
+POST {{api}}/antiga/salvarJogador
+Content-Type: application/json
+
+{
+  "nome": "Gabi",
+  "time": "Verde",
+  "posicao": "Gol",
+  "gols": 0
+}
+
+### AT04: o time 1, em JSON
+GET {{api}}/api/times/1
+
+### AT04: o time 1, em XML
+GET {{api}}/api/times/1
+Accept: application/xml
+
+### AT04: as fichas, em XML
+GET {{api}}/api/jogadores
+Accept: application/xml
+
+### AT05: uma ficha em XML. Troque o corpo pelo de cada arquivo da pasta Fichas
+POST {{api}}/api/jogadores
+Content-Type: application/xml
+
+<?xml version="1.0" encoding="utf-8"?>
+<jogador>
+  <nome>Teca</nome>
+  <time>Verde
+  <posicao>Pivô</posicao>
+  <gols>0</gols>
+</jogador>
+
+### AT07: a carta do serviço antigo
+POST {{api}}/servico
+Content-Type: text/xml
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <BuscarTime>
+      <numero>1</numero>
+    </BuscarTime>
+  </soap:Body>
+</soap:Envelope>
