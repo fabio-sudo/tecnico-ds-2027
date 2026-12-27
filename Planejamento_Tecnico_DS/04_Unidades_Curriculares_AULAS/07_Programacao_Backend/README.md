@@ -29,8 +29,9 @@
 | 12 | [SA2](Situacoes_de_Aprendizagem/BE-SA2.md) | [Entrega da SA2, apresentação e recuperação do semestre](Aula_012/README.md) | Sistema da oficina em console, no GitHub | Aprovada | [Guia](Aula_012/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_012/Apresentacao.pptx) · [Atividades](Aula_012/Atividades/Atividades_Aula_012.pdf) |
 | 13 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [O que acontece quando o navegador pede uma página](Aula_013/README.md) | Mapa do caminho de um pedido e pergunta da pesquisa | Aprovada | [Guia](Aula_013/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_013/Apresentacao.pptx) · [Atividades](Aula_013/Atividades/Atividades_Aula_013.pdf) |
 | 14 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Métodos HTTP e parâmetros: conversando com uma API pronta](Aula_014/README.md) | Coleção do Postman com um pedido de cada método | Aprovada | [Guia](Aula_014/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_014/Apresentacao.pptx) · [Atividades](Aula_014/Atividades/Atividades_Aula_014.pdf) |
+| 15 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Códigos de status, cabeçalhos e tipos de mídia](Aula_015/README.md) | Quadro de consulta: código, significado e quem precisa agir | Aguardando validação | [Guia](Aula_015/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_015/Apresentacao.pptx) · [Atividades](Aula_015/Atividades/Atividades_Aula_015.pdf) |
 
-As outras 38 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 37 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 
