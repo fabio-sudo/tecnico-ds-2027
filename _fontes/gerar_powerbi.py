@@ -899,6 +899,19 @@ HISTORICO = [
      'Aprovação do docente responsável em 27/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
      'de aula. O ramo back-end-aula-016 foi juntado ao main, com a tag BE-A016, e enviado ao repositório privado no GitHub',
      'Docente responsável', 'v2.65'],
+    ['ALT-0101', date(2026, 12, 27), 'Aula 17 de Programação Back-End (BE-A017) v0.1',
+     'Pacote completo da Aula 17 (O seu primeiro servidor: ASP.NET Core), quinta da BE-SA3: plano, material teórico, 8 atividades com o kit '
+     'Quem Cuida Disso?, 53 slides, projetos web em C#, gabarito, critérios com a lista de verificação do ambiente (BE-SA3-CR02) e a '
+     'recuperação, e guia do docente com o Visual Studio e o Terminal passo a passo. Traz também a devolutiva da pesquisa BE-NP2a. Status de '
+     'produção: Aguardando validação. Nenhuma aula aprovada foi alterada',
+     'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 16 ("Aprovo a v0.1", 27/12/2026). O download do '
+     'pacote Humanizer 3.0.10 foi autorizado pelo docente em 27/12/2026. A validação do docente continua pendente',
+     'Equipe (Claude)', 'v2.66'],
+    ['ALT-0102', date(2026, 12, 27), 'Aula 17 de Programação Back-End (BE-A017) v0.1',
+     'Status de produção: Aprovado. Décima sétima das 52 aulas da unidade. Quinta da BE-SA3 (Aulas 13 a 18)',
+     'Aprovação do docente responsável em 27/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-017 foi juntado ao main, com a tag BE-A017, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.67'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

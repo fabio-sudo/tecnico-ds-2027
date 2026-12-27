@@ -1441,6 +1441,56 @@ PRODUCAO_AULAS = {
                         'anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) '
                         'não acompanham o material do aluno.',
     },
+    17: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (modelo Vazio, HTTPS '
+                        'desmarcado só no laboratório, solução e projeto na mesma pasta, o pacote Humanizer em português, a instalação pelo '
+                        'Terminal, a regra do BE-SA3-CR02, a consulta livre ao próprio material na AT06, o voto provisório, o tema livre e o '
+                        'Git só no computador, com o GitHub na Aula 19)')],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — As três fichas na mesa: conferir as fontes da BE-NP2a, comparar três frameworks e dar '
+             'um voto provisório', ['BE-CT08']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — Quem cuida disso? Doze cartões: o que já vem pronto e o que é com você', ['BE-CT08']),
+            (3, 'Atividade prática guiada', 'AT03 — O primeiro servidor: conferir o ambiente, criar o projeto, ligar e criar um endereço',
+             ['BE-CT05']),
+            (4, 'Atividade prática guiada', 'AT04 — Os endereços do time: devolver uma lista em JSON e testar o que o framework faz sozinho',
+             ['BE-CT05', 'BE-CT08']),
+            (5, 'Atividade prática guiada', 'AT05 — A peça de fora: escolher, instalar e usar um pacote do NuGet', ['BE-CT05']),
+            (6, 'Desafio profissional', 'AT06 — Do zero, sem ajuda: um projeto web novo, com dois endereços e um pacote',
+             ['BE-CT05', 'BE-CS04']),
+            (7, 'Atividade complementar (alunos avançados)', 'AT07 — Uma linha, e ele entrega arquivos: a página do time no próprio servidor',
+             ['BE-CT05', 'BE-CS04']),
+            (8, 'Atividade de apoio (alunos com dificuldades)', 'AT08 — Complete o servidor: a AT04 com linhas para escolher',
+             ['BE-CT05', 'BE-CT08']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o que é um framework, o ambiente, o projeto criado passo a passo, as '
+                      'quatro linhas, o caminho do pedido à resposta, o pacote e a dependência, biblioteca e framework e os erros comuns, com o '
+                      'exemplo de um jogo de corrida fictício',
+            'MAT-03': '53 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a017.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT08 em .md e .pdf e o kit Quem Cuida Disso? em .pdf, com 2 folhas por grupo (tabuleiro e doze cartões)',
+            'MAT-05': 'O que não vale a pena digitar: a classe Jogador e a lista do elenco (AT04), a página do time com HTML, CSS, JavaScript e '
+                      'escudo (AT07) e um projeto com linhas para escolher (AT08); compilado, executado e testado com o .NET 10 em 27/12/2026 '
+                      'por _fontes/codigo_be_a017.py',
+            'MAT-06': 'Critérios e instrumentos: a lista de verificação do ambiente V1 a V6 (BE-SA3-CR02), o que é e o que não é ajuda, os casos '
+                      'de dúvida, a lista N1 a N6 da pesquisa, a recuperação testada, a ficha de observação da autonomia e o registro vazio',
+            'MAT-07': 'Gabarito com as respostas das oito atividades e do Material Teórico, os erros comuns com a mensagem de cada um e seis '
+                      'projetos ASP.NET Core prontos, um para cada momento',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o assunto em uma página, o Visual Studio e o '
+                      'Terminal explicados com telas reais, a demonstração Quem chama quem?, a tabela de problemas comuns e o plano B sem '
+                      'internet. Falta conferir no laboratório o modelo web, o NuGet e o idioma do Windows (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_017.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_Quem_Cuida_Disso_AT02.pdf` (um por grupo), a pasta `Codigo_Fonte/`, '
+                        '`Material_Teorico.pdf` (no intervalo, depois da AT03, porque explica as quatro linhas), `Apresentacao.pdf` '
+                        '(só os slides, depois da aula) e `Referencias.md`. São do docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as '
+                        'anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) '
+                        'não acompanham o material do aluno.',
+    },
 }
 
 

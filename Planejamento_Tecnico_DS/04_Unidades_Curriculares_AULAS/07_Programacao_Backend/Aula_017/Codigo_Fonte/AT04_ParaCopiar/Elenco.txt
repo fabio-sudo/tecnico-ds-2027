@@ -1,0 +1,7 @@
+// Copie para o Program.cs, embaixo da linha do Build. Os nomes são fictícios: troque pelos do seu time.
+List<Jogador> elenco = new List<Jogador>
+{
+    new Jogador("Lia", "Gol", 0),
+    new Jogador("Bia", "Pivô", 5),
+    new Jogador("Caio", "Ala", 3)
+};
