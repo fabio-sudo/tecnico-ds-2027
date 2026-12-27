@@ -30,7 +30,7 @@ Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AU
 | Diagramas do draw.io | `drawio_a001.py` e os seguintes, com `drawio_fluxo.py` |
 | Telas reais das ferramentas | `capturas_*.py`, `telas_*.py` e `capturar_janela.ps1` |
 | Slides de Lógica | `slides_log_a001.js` a `slides_log_a020.js` (Node com pptxgenjs; `npm install` na primeira vez) |
-| Slides de Back-End | `slides_be_a001.js` a `slides_be_a016.js`, com a base comum `slides_base.js` |
+| Slides de Back-End | `slides_be_a001.js` a `slides_be_a017.js`, com a base comum `slides_base.js` |
 | Programas, planilha, figuras e telas da Aula 1 de Back-End | `codigo_be_a001.py`, `planilha_be_a001.py`, `figuras_be_a001.py` e `telas_be_a001.py` |
 | Programas, figuras e telas da Aula 2 de Back-End | `codigo_be_a002.py`, com a base comum `codigo_be_base.py`; `figuras_be_a002.py` e `telas_be_a002.py` |
 | Programas, figuras e telas da Aula 3 de Back-End | `codigo_be_a003.py`, com a base comum `codigo_be_base.py`; `figuras_be_a003.py` e `telas_be_a003.py` |
@@ -47,6 +47,7 @@ Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AU
 | API, figuras, kit e telas do Postman da Aula 14 de Back-End | `codigo_be_a014.py` (gera, compila e testa a API e os arquivos `.http`), `figuras_be_a014.py` (figuras e kit da secretaria), `postman_sem_conta.py` e `capturas_be_a014.py` (abrem o Postman num perfil vazio, **sem conta**, enviam os pedidos e fotografam) |
 | Portal, arquivos, figuras, jogo e telas do Insomnia da Aula 15 de Back-End | `arquivos_be_a015.py` (escudo, vídeo, PDF e planilha fictícios), `codigo_be_a015.py` (gera, compila e testa o portal), `figuras_be_a015.py` (figuras, kit do jogo e quadro de consulta), `insomnia_sem_conta.py` e `capturas_be_a015.py` (abrem o Insomnia num perfil vazio, **sem conta**, e o Edge com o F12) |
 | API de duas portas, fichas XML, figuras, kit e telas da Aula 16 de Back-End | `codigo_be_a016.py` (gera, compila e testa a API; `conferir` testa a AT08 e a recuperação), `figuras_be_a016.py` (figuras e kit Monte o Pedido) e `capturas_be_a016.py` (Insomnia num perfil vazio, **sem conta**, e o Edge) |
+| Projetos ASP.NET Core, figuras, kit e telas da Aula 17 de Back-End | `codigo_be_a017.py` (compila, liga e testa os projetos; `laboratorio` provoca os erros comuns; `gerar` escreve as pastas da aula), `figuras_be_a017.py` (figuras e kit Quem Cuida Disso?) e `capturas_be_a017.py` (Visual Studio, Terminal, Edge e Insomnia, **sem conta**) |
 | Conferência das telas citadas nos textos de Back-End com as execuções reais | `confere_textos_be.py` |
 | PDF dos slides sem anotações | `exportar_pptx_pdf.ps1` (usa o PowerPoint) |
 | PDF dos textos | `gerar_pdfs_aula.py <pasta da aula> <arquivos .md>` (usa o Microsoft Edge) |

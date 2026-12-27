@@ -31,8 +31,9 @@
 | 14 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Métodos HTTP e parâmetros: conversando com uma API pronta](Aula_014/README.md) | Coleção do Postman com um pedido de cada método | Aprovada | [Guia](Aula_014/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_014/Apresentacao.pptx) · [Atividades](Aula_014/Atividades/Atividades_Aula_014.pdf) |
 | 15 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Códigos de status, cabeçalhos e tipos de mídia](Aula_015/README.md) | Quadro de consulta: código, significado e quem precisa agir | Aprovada | [Guia](Aula_015/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_015/Apresentacao.pptx) · [Atividades](Aula_015/Atividades/Atividades_Aula_015.pdf) |
 | 16 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Web services: REST, JSON e XML](Aula_016/README.md) | Tabela de rotas corrigida e comparação JSON × XML | Aprovada | [Guia](Aula_016/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_016/Apresentacao.pptx) · [Atividades](Aula_016/Atividades/Atividades_Aula_016.pdf) |
+| 17 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Framework na prática: o primeiro projeto ASP.NET Core](Aula_017/README.md) | Primeiro projeto web executando | Aguardando validação | [Guia](Aula_017/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_017/Apresentacao.pptx) · [Atividades](Aula_017/Atividades/Atividades_Aula_017.pdf) |
 
-As outras 36 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 35 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 
