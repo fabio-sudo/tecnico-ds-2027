@@ -1442,8 +1442,13 @@ PRODUCAO_AULAS = {
                         'não acompanham o material do aluno.',
     },
     17: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (modelo Vazio, HTTPS '
+                        'desmarcado só no laboratório, solução e projeto na mesma pasta, o pacote Humanizer em português, a instalação pelo '
+                        'Terminal, a regra do BE-SA3-CR02, a consulta livre ao próprio material na AT06, o voto provisório, o tema livre e o '
+                        'Git só no computador, com o GitHub na Aula 19)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — As três fichas na mesa: conferir as fontes da BE-NP2a, comparar três frameworks e dar '
              'um voto provisório', ['BE-CT08']),

@@ -1,6 +1,6 @@
 # BE-A017 — Framework na prática: o primeiro projeto ASP.NET Core
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 27/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 27/12/2026 · **Validação:** aprovada pelo docente responsável em 27/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -355,7 +355,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (aguardando validação)
+### Decisões propostas na v0.1 (aprovadas em 27/12/2026)
 
 1. **O modelo é o ASP.NET Core Vazio.** São quatro linhas de código, e a turma entende todas. Os outros modelos trazem muitos arquivos de uma vez.
 2. **HTTPS desmarcado, só no laboratório.** Cliente e servidor estão no mesmo computador. O certificado atrapalharia a primeira aula. O material diz que, num site publicado, ele é indispensável.
@@ -409,10 +409,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: quatro linhas, um passo por vez, o papel antes da tela; apoio (AT08) e extra (AT07). |
 | Possui conexão com as aulas anteriores? | Sim: a lambda da Aula 10, o JSON da Aula 11, os códigos das Aulas 13 a 16, o pacote da Aula 13 de Lógica e o palpite da Aula 16. |
 | Está registrada no cronograma? | Sim, BE-A017 no cronograma mestre (ENC-0111, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 8 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 8 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 27/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 27/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

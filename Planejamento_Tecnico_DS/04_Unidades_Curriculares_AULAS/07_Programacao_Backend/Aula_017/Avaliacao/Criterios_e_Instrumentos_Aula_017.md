@@ -1,6 +1,6 @@
 # Aula 17 — Critérios e instrumentos de avaliação
 
-**BE-A017 · BE-SA3 (Etapa 3) · Status de produção: Aguardando validação (v0.1)**
+**BE-A017 · BE-SA3 (Etapa 3) · Status de produção: Aprovado (v0.1, 27/12/2026)**
 
 Fundamentos:
 
@@ -82,7 +82,7 @@ As AT01 a AT05 são **formativas**. Nada do que acontece nelas entra no BE-SA3-C
 
 **Ajude sem demora quem precisar.** Ficar 20 minutos parado não ensina. A anotação é só para saber o que refazer.
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 27/12/2026):
 
 - **O NuGet caiu, e a pessoa usou a pasta `Pacotes`:** V5 atende. O caminho é outro, e o comando também é dela.
 - **Copiou o `Program.cs` do próprio projeto da AT05 e adaptou:** V2 atende se o projeto é novo e os endereços são outros. É assim que se trabalha.
