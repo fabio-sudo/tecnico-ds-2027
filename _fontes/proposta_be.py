@@ -1343,8 +1343,13 @@ PRODUCAO_AULAS = {
                         '(`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     15: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 27), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (uma regra no lugar de uma lista, o '
+                        'jogo antes do computador, o quadro de consulta que cresce durante o dia, erros provocados pela turma, o erro 500 '
+                        'que não conta o motivo para quem pediu, os pedidos 9 e 10 no navegador, etiqueta como nome do dia para cabeçalho, '
+                        'crachá de mentira, o 403 só no material teórico e na AT07, Insomnia sem conta e jogo sem nota)')],
         'atividades': [
             (1, 'Atividade individual', 'AT01 — De quem é a vez? Cinco respostas de um balcão e os sete códigos da Aula 14', ['BE-CT04']),
             (2, 'Atividade em dupla ou equipe', 'AT02 — Jogo dos códigos: dezesseis cartas, a regra do primeiro número e a final em dez rodadas',

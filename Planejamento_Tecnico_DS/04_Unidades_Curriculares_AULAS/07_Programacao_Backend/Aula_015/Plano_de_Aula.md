@@ -1,6 +1,6 @@
 # BE-A015 — De quem é a vez? Códigos de status, cabeçalhos e tipos de mídia
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 27/12/2026 · **Validação:** pendente do docente responsável.
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 27/12/2026 · **Validação:** aprovada pelo docente responsável em 27/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -344,7 +344,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1 (aguardando validação)
+### Decisões propostas na v0.1 (aprovadas em 27/12/2026)
 
 1. **Uma regra no lugar de uma lista.** O primeiro número diz de quem é a vez. Os códigos exatos ficam no quadro.
 2. **O jogo vem antes do computador, e o número só é olhado depois.** Se a turma separar pelo número, não há conversa.
@@ -398,10 +398,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: uma regra só; o papel antes da tela; quadro para consultar; apoio (AT08) e extra (AT07). |
 | Possui conexão com as aulas anteriores? | Sim: os códigos da Aula 14, o F12 da Aula 13, a mesma API e as mesmas fichas. |
 | Está registrada no cronograma? | Sim, BE-A015 no cronograma mestre (ENC-0106, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 8 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 8 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 27/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 27/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

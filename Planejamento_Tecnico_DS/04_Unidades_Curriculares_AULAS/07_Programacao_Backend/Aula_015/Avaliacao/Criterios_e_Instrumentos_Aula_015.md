@@ -1,6 +1,6 @@
 # Aula 15 — Critérios e instrumentos de avaliação
 
-**BE-A015 · BE-SA3 (Etapa 2) · Status de produção: Aguardando validação (v0.1)**
+**BE-A015 · BE-SA3 (Etapa 2) · Status de produção: Aprovado (v0.1, 27/12/2026)**
 
 Fundamentos:
 
@@ -47,7 +47,7 @@ Fundamentos:
 | Q3 | As seis etiquetas dizem para que servem. | | |
 | Q4 | Há um exemplo de cada um dos cinco tipos de mídia. | | |
 
-**Casos de dúvida** (propostas da v0.1, aguardando validação):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 27/12/2026):
 
 - **Um ou dois códigos em branco:** Q2 atende se os que estão lá têm significado e ação. O quadro continua crescendo nas próximas aulas.
 - **Significado copiado do Material Teórico:** Q2 "ainda não". Peça um exemplo falado. Se vier, atende.
