@@ -1,0 +1,23 @@
+# Prova prática de HTTP: a sala de esportes
+# Use este arquivo se você preferir o Visual Studio ao Postman ou ao Insomnia.
+# Cada pedido começa numa linha com ###. Para enviar, clique em "Enviar solicitação", em cima do pedido.
+# Tem corpo? Uma linha com Content-Type: application/json, uma linha em branco e o JSON.
+
+@api = http://localhost:5080/api/materiais
+
+### O exemplo: mostre a ficha 1
+GET {{api}}/1
+
+### Missão 1
+
+
+### Missão 2
+
+
+### Missão 3
+
+
+### Missão 4
+
+
+### Missão 5

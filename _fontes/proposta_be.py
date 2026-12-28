@@ -1491,6 +1491,56 @@ PRODUCAO_AULAS = {
                         'anotações trazem respostas), `Avaliacao/` e `Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) '
                         'não acompanham o material do aluno.',
     },
+    18: {
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 28), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (treino com o parecer da chuteira, '
+                        'Word ou papel, a parte 5 individual, a correção até o fim do painel, a fala não avaliada, a ferramenta livre na '
+                        'prova, quatro cartões e dois na recuperação, errar e corrigir sem perder o critério, a regra do BE-SA3-CR01 e o '
+                        'curso com ASP.NET Core)')],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — O parecer da chuteira: conferir um parecer com o catálogo, achar três defeitos e '
+             'consertar duas razões', ['BE-CT08']),
+            (2, 'Desafio profissional', 'AT02 — O parecer da Horizonte: comparar três frameworks e recomendar um, com fontes',
+             ['BE-CT08', 'BE-CS04']),
+            (3, 'Atividade em dupla ou equipe', 'AT03 — O painel: defender a escolha em um minuto e responder a um "E se..."', ['BE-CT08']),
+            (4, 'Atividade individual', 'AT04 — A sala de esportes: prova prática com cinco pedidos HTTP e a explicação de cada um',
+             ['BE-CT04', 'BE-CT06']),
+            (5, 'Atividade de apoio (alunos com dificuldades)', 'AT05 — Recuperação: só o critério da SA3 que ficou aberto',
+             ['BE-CT04', 'BE-CT05', 'BE-CT06', 'BE-CT08', 'BE-CS04']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Por dentro do servidor da prova: achar as linhas e criar um endereço que '
+             'soma', ['BE-CT04', 'BE-CT05', 'BE-CT06']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — O parecer com começos de frase, no lugar da folha em branco',
+             ['BE-CT08']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com as seis partes de um parecer, fato, fonte e por isso, um parecer '
+                      'inteiro sobre jogos, como comparar, como anotar uma página, o painel e a revisão de HTTP para a prova',
+            'MAT-03': '44 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a018.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf, o kit do parecer da chuteira, o modelo de parecer em Word, a mesma folha em papel e a '
+                      'autoavaliação da SA3',
+            'MAT-05': 'A API pronta da prova (AT04_SalaDeEsportes), com página, comprovante automático e o arquivo Pedidos.http; compilada, '
+                      'executada e testada com o .NET 10 em 27/12/2026 por _fontes/codigo_be_a018.py, com os seis cartões do começo ao fim',
+            'MAT-06': 'Critérios BE-SA3-CR01 a CR05 com casos de dúvida, lista P1 a P8 do parecer, rubrica da autonomia, seis cartões e folha '
+                      'da prova, conferidor de comprovantes, recuperação em cinco partes e devolutiva individual, com o registro vazio',
+            'MAT-07': 'Gabarito das sete atividades e do Material Teórico, um parecer de exemplo em Word e PDF, os pedidos dos seis cartões e '
+                      'o projeto da AT06 pronto',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com o servidor da prova e o conferidor explicados '
+                      'com telas reais, os cartões do painel e o plano B (sem Word, sem fichas, sem Postman ou com poucos computadores). '
+                      'Falta conferir os programas no laboratório (PEN-05)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_018.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_do_Parecer_da_Chuteira_AT01.pdf` (um por dupla), '
+                        '`Atividades/Modelo_de_Parecer_AT02.docx` ou `Atividades/Folha_do_Parecer_AT02.pdf`, '
+                        '`Atividades/Autoavaliacao_SA3.pdf`, a pasta `Codigo_Fonte/`, `Material_Teorico.pdf` (no começo da AT02), '
+                        '`Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. Na hora da prova, o docente entrega o cartão e a '
+                        '`Folha_da_Prova_AT04.pdf`; depois, a parte da recuperação que for o caso e a devolutiva. São do docente: '
+                        '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), o resto de `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 
