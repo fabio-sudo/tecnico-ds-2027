@@ -1,0 +1,11 @@
+@Exemplo_ApiDeJogos_HostAddress = http://localhost:5080
+
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos
+Accept: application/json
+
+###
+
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos/mais-jogado
+Accept: application/json
+
+###

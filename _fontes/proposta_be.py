@@ -1541,6 +1541,47 @@ PRODUCAO_AULAS = {
                         '`Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), o resto de `Avaliacao/` e '
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    19: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — Cada um por si: escrever três pedidos sem combinar e comparar letra por letra',
+             ['BE-CT06']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — A tabela de rotas da oficina: o que entra, o que a API faz e o que sai em cada rota',
+             ['BE-CT06']),
+            (3, 'Atividade em dupla ou equipe', 'AT03 — O quadro do projeto: doze cartões em ordem, com dono e com "pronto quando"',
+             ['BE-CS01']),
+            (4, 'Atividade prática guiada', 'AT04 — A primeira rota do campeonato: criar o projeto com controllers, a lista e o líder',
+             ['BE-CT05', 'BE-CT12']),
+            (5, 'Desafio profissional', 'AT05 — A API da oficina nasce: a rota dos equipamentos, o GitHub e a execução no segundo computador',
+             ['BE-CT05', 'BE-CT06', 'BE-CT12', 'BE-CS01']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — As partidas: um segundo controller no projeto do campeonato',
+             ['BE-CT06', 'BE-CT12']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Complete o controller: a AT04 com linhas para escolher',
+             ['BE-CT05', 'BE-CT12']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o combinado antes do código, a tabela de rotas, o quadro do projeto, '
+                      'criar um projeto de API, o controller por partes, os erros comuns e os papéis do projeto; exemplo de uma coleção de jogos',
+            'MAT-03': '53 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a019.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (17 páginas), com o projeto em uma página, e o kit do quadro para recortar (12 cartões)',
+            'MAT-05': 'A classe Time e as listas para copiar, os três papéis do projeto (README, ROTAS e QUADRO), o projeto da AT07 e a API de '
+                      'jogos do Material Teórico; compilados e executados com o .NET 10 em 28/12/2026 por _fontes/codigo_be_a019.py',
+            'MAT-06': 'Listas T1 a T5 (tabela de rotas) e G1 a G6 (primeira peça do portfólio), rubrica de autogestão do BE-SA4-CR08, '
+                      'recuperação, semáforo e registro vazio; mais o Acompanhamento da SA4, para as Aulas 19 a 34',
+            'MAT-07': 'Gabarito das sete atividades e do Material Teórico, com as mensagens de erro reais, e quatro projetos prontos',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com telas reais do Visual Studio 2026 e do Edge, e o '
+                      'plano B (criar pelo Terminal, projeto pronto, sem internet ou sem conta no GitHub). Falta conferir o laboratório '
+                      '(PEN-05) e as contas dos alunos (PEN-10)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_019.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_do_Quadro_AT03.pdf` (um por dupla), a pasta `Codigo_Fonte/`, '
+                        '`Material_Teorico.pdf` (no intervalo), `Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. São do '
+                        'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 

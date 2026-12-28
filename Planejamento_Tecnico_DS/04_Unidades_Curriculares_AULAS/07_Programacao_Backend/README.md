@@ -33,8 +33,9 @@
 | 16 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Web services: REST, JSON e XML](Aula_016/README.md) | Tabela de rotas corrigida e comparação JSON × XML | Aprovada | [Guia](Aula_016/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_016/Apresentacao.pptx) · [Atividades](Aula_016/Atividades/Atividades_Aula_016.pdf) |
 | 17 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Framework na prática: o primeiro projeto ASP.NET Core](Aula_017/README.md) | Primeiro projeto web executando | Aprovada | [Guia](Aula_017/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_017/Apresentacao.pptx) · [Atividades](Aula_017/Atividades/Atividades_Aula_017.pdf) |
 | 18 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Entrega da SA3: parecer sobre o framework](Aula_018/README.md) | Parecer técnico com fontes e prova prática de HTTP | Aprovada | [Guia](Aula_018/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_018/Apresentacao.pptx) · [Atividades](Aula_018/Atividades/Atividades_Aula_018.pdf) |
+| 19 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [Projeto da API: planejamento e primeira rota](Aula_019/README.md) | Quadro do projeto, tabela de rotas e projeto no GitHub | Aguardando validação | [Guia](Aula_019/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_019/Apresentacao.pptx) · [Atividades](Aula_019/Atividades/Atividades_Aula_019.pdf) |
 
-As outras 34 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 33 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 

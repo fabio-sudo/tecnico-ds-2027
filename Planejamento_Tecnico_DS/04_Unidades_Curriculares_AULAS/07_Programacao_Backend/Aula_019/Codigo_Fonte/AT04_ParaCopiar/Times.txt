@@ -1,0 +1,8 @@
+// Copie para dentro da classe do controller, antes do [HttpGet]. Os times são fictícios: troque pelos seus.
+        private List<Time> times = new List<Time>
+        {
+            new Time(1, "Azul", 7),
+            new Time(2, "Verde", 4),
+            new Time(3, "Laranja", 9),
+            new Time(4, "Roxo", 1)
+        };
