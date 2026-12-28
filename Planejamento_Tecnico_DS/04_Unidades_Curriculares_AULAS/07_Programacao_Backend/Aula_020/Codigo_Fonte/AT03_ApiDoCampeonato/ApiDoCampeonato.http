@@ -1,0 +1,11 @@
+@ApiDoCampeonato_HostAddress = http://localhost:5080
+
+GET {{ApiDoCampeonato_HostAddress}}/api/times
+Accept: application/json
+
+###
+
+GET {{ApiDoCampeonato_HostAddress}}/api/times/lider
+Accept: application/json
+
+###

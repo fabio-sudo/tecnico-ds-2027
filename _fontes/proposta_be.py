@@ -1587,6 +1587,47 @@ PRODUCAO_AULAS = {
                         'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    20: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — O álbum de figurinhas: pedir uma ou pedir algumas, 404 ou lista vazia',
+             ['BE-CT06']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — O quebra-cabeça do método: seis tiras em ordem e o caminho de três pedidos',
+             ['BE-CT06', 'BE-CT12']),
+            (3, 'Atividade prática guiada', 'AT03 — Os jogadores do campeonato: a lista, a busca de um, o filtro e os pedidos no arquivo .http',
+             ['BE-CT12']),
+            (4, 'Desafio profissional', 'AT04 — As ordens da oficina: listar, buscar e filtrar, em revezamento, com a tabela de rotas',
+             ['BE-CT06', 'BE-CT12', 'BE-CS01']),
+            (5, 'Atividade em dupla ou equipe', 'AT05 — A outra dupla testa: oito pedidos pelo combinado, um bilhete e a correção',
+             ['BE-CT06', 'BE-CT12']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Só os tornos: filtro e busca nos equipamentos',
+             ['BE-CT06', 'BE-CT12']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Complete o controller: a busca e o filtro com linhas para escolher',
+             ['BE-CT12']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com uma ou algumas, o número no endereço, FirstOrDefault e null, o 404 '
+                      'pelo método, o filtro, os códigos do dia, testar o certo e o errado e os erros comuns; exemplo de uma coleção de jogos',
+            'MAT-03': '50 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a020.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (15 páginas) e o kit do método para recortar (nove tiras e o tabuleiro)',
+            'MAT-05': 'Os jogadores e as ordens para copiar, o projeto do campeonato para quem não tem, o projeto da AT07 e a API de jogos do '
+                      'Material Teórico; compilados e executados com o .NET 10 em 28/12/2026 por _fontes/codigo_be_a020.py',
+            'MAT-06': 'Lista B1 a B6 (segunda peça do portfólio), casos de dúvida, fatos de autogestão do BE-SA4-CR08, recuperação, semáforo '
+                      'e registro vazio',
+            'MAT-07': 'Gabarito das sete atividades e do Material Teórico, com as mensagens de erro reais, e quatro projetos prontos',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com telas reais do Postman sem conta, e o plano B '
+                      '(testar sem o Postman, projeto pronto, sem internet ou sem conta no GitHub). Falta conferir o laboratório (PEN-05) e '
+                      'as contas dos alunos (PEN-10)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_020.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_do_Metodo_AT02.pdf` (um por dupla), a pasta `Codigo_Fonte/`, '
+                        '`Material_Teorico.pdf` (no intervalo), `Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. São do '
+                        'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 

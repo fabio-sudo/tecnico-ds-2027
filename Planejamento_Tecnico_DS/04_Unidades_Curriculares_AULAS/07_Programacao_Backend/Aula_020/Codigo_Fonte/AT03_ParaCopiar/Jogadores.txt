@@ -1,0 +1,10 @@
+// Copie para dentro da classe do controller, antes do [HttpGet]. Os jogadores são fictícios.
+        private List<Jogador> jogadores = new List<Jogador>
+        {
+            new Jogador(1, "Bia", "Azul", "Ala", 3),
+            new Jogador(2, "Caio", "Azul", "Pivô", 5),
+            new Jogador(3, "Duda", "Verde", "Fixo", 1),
+            new Jogador(4, "Enzo", "Laranja", "Gol", 0),
+            new Jogador(5, "Iara", "Roxo", "Ala", 4),
+            new Jogador(6, "Léo", "Verde", "Ala", 2)
+        };

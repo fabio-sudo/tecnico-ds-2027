@@ -1,0 +1,12 @@
+// Copie para dentro da classe do controller, antes do [HttpGet]. A oficina, as pessoas e as ordens são fictícias.
+        private List<OrdemDeServico> ordens = new List<OrdemDeServico>
+        {
+            new OrdemDeServico(8, "PRENSA-02", "Sensor de temperatura falhando", StatusDaOrdem.Concluida, "Carla Dias", new DateOnly(2027, 8, 19)),
+            new OrdemDeServico(9, "TORNO-01", "Vazamento de óleo", StatusDaOrdem.Concluida, "Davi Reis", new DateOnly(2027, 8, 20)),
+            new OrdemDeServico(10, "PRENSA-08", "Barulho forte no motor", StatusDaOrdem.EmAndamento, "Carla Dias", null),
+            new OrdemDeServico(11, "PRENSA-05", "Correia gasta", StatusDaOrdem.Aberta, null, null),
+            new OrdemDeServico(12, "PRENSA-11", "Grade de proteção solta", StatusDaOrdem.EmAndamento, "Davi Reis", null),
+            new OrdemDeServico(13, "TORNO-02", "Luz de aviso queimada", StatusDaOrdem.Aberta, null, null),
+            new OrdemDeServico(14, "PRENSA-08", "Guias sem lubrificação", StatusDaOrdem.Aberta, null, null),
+            new OrdemDeServico(15, "PRENSA-08", "Guias sem lubrificação", StatusDaOrdem.Aberta, null, null)
+        };

@@ -1,0 +1,37 @@
+@ApiDaOficina_HostAddress = http://localhost:5080
+
+### Os equipamentos: 200 e a lista
+GET {{ApiDaOficina_HostAddress}}/api/equipamentos
+Accept: application/json
+
+### Só os tornos: 200 e dois
+GET {{ApiDaOficina_HostAddress}}/api/equipamentos?tipo=Torno
+Accept: application/json
+
+### A máquina 5: 200 e o torno
+GET {{ApiDaOficina_HostAddress}}/api/equipamentos/5
+Accept: application/json
+
+### A máquina 99 não existe: 404
+GET {{ApiDaOficina_HostAddress}}/api/equipamentos/99
+Accept: application/json
+
+### Todas as ordens: 200 e a lista
+GET {{ApiDaOficina_HostAddress}}/api/ordens
+Accept: application/json
+
+### A ordem 12: 200 e a ordem
+GET {{ApiDaOficina_HostAddress}}/api/ordens/12
+Accept: application/json
+
+### A ordem 99 não existe: 404
+GET {{ApiDaOficina_HostAddress}}/api/ordens/99
+Accept: application/json
+
+### Só as abertas: 200 e a lista
+GET {{ApiDaOficina_HostAddress}}/api/ordens?status=Aberta
+Accept: application/json
+
+### Um status que não existe: 400
+GET {{ApiDaOficina_HostAddress}}/api/ordens?status=Banana
+Accept: application/json

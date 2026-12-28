@@ -1,6 +1,6 @@
 # Aula 19 — Projeto da API: planejamento e primeira rota
 
-[← Aula 18](../Aula_018/README.md) · [Programação Back-End](../README.md)
+[← Aula 18](../Aula_018/README.md) · [Programação Back-End](../README.md) · [Aula 20 →](../Aula_020/README.md)
 
 **Aprovada** · v0.1 · 28/12/2026 · BE-A019 · aula 1 de 16 da [SA4](../Situacoes_de_Aprendizagem/BE-SA4.md) (API de ordens de serviço)
 
