@@ -1,0 +1,24 @@
+@AT07_CompleteOPost_HostAddress = http://localhost:5080
+
+### Inscrever a Nina: 201 e a jogadora
+POST {{AT07_CompleteOPost_HostAddress}}/api/jogadores
+Content-Type: application/json
+
+{
+    "nome": "Nina",
+    "time": "Roxo",
+    "posicao": "Ala"
+}
+
+### Sem o nome: 400 e a mensagem
+POST {{AT07_CompleteOPost_HostAddress}}/api/jogadores
+Content-Type: application/json
+
+{
+    "time": "Roxo",
+    "posicao": "Ala"
+}
+
+### Todos: 200 e a lista, com a Nina
+GET {{AT07_CompleteOPost_HostAddress}}/api/jogadores
+Accept: application/json

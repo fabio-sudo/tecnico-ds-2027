@@ -30,7 +30,7 @@ Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AU
 | Diagramas do draw.io | `drawio_a001.py` e os seguintes, com `drawio_fluxo.py` |
 | Telas reais das ferramentas | `capturas_*.py`, `telas_*.py` e `capturar_janela.ps1` |
 | Slides de Lógica | `slides_log_a001.js` a `slides_log_a020.js` (Node com pptxgenjs; `npm install` na primeira vez) |
-| Slides de Back-End | `slides_be_a001.js` a `slides_be_a020.js`, com a base comum `slides_base.js` |
+| Slides de Back-End | `slides_be_a001.js` a `slides_be_a021.js`, com a base comum `slides_base.js` |
 | Programas, planilha, figuras e telas da Aula 1 de Back-End | `codigo_be_a001.py`, `planilha_be_a001.py`, `figuras_be_a001.py` e `telas_be_a001.py` |
 | Programas, figuras e telas da Aula 2 de Back-End | `codigo_be_a002.py`, com a base comum `codigo_be_base.py`; `figuras_be_a002.py` e `telas_be_a002.py` |
 | Programas, figuras e telas da Aula 3 de Back-End | `codigo_be_a003.py`, com a base comum `codigo_be_base.py`; `figuras_be_a003.py` e `telas_be_a003.py` |
@@ -51,6 +51,7 @@ Depois de aprovar ou produzir uma aula, atualize `proposta_log.py` (`PRODUCAO_AU
 | API da prova, parecer, figuras, cartões e telas da Aula 18 de Back-End | `codigo_be_a018.py` (compila, liga e faz os seis cartões da prova; provoca os erros comuns; `gerar` escreve as pastas da aula), `parecer_be_a018.py` (modelo, folha e parecer de exemplo em Word e PDF), `figuras_be_a018.py` (figuras, kit e cartões) e `capturas_be_a018.py` (Edge e Insomnia, **sem conta**) |
 | APIs, figuras, kit e telas da Aula 19 de Back-End | `codigo_be_a019.py` (cria os projetos pelo modelo, compila, liga, envia os pedidos, provoca os erros comuns e faz o caminho do Git com duas pessoas; `gerar` escreve as pastas da aula), `figuras_be_a019.py` (figuras e kit do quadro) e `capturas_be_a019.py` (Visual Studio, Edge e janela do servidor) |
 | APIs, figuras, kit e telas da Aula 20 de Back-End | `codigo_be_a020.py` (compila, liga, envia os pedidos, provoca os erros comuns e faz o revezamento no Git com duas pessoas; `gerar` escreve as pastas da aula), `figuras_be_a020.py` (figuras e kit do método) e `capturas_be_a020.py` (Postman sem conta) |
+| APIs, figuras, kit e telas da Aula 21 de Back-End | `codigo_be_a021.py` (compila, liga, envia os pedidos, provoca os erros comuns e faz o revezamento no Git com duas pessoas; `gerar` escreve as pastas da aula), `figuras_be_a021.py` (figuras e kit do balcão) e `capturas_be_a021.py` (Postman sem conta) |
 | Conferência das telas citadas nos textos de Back-End com as execuções reais | `confere_textos_be.py` |
 | PDF dos slides sem anotações | `exportar_pptx_pdf.ps1` (usa o PowerPoint) |
 | PDF dos textos | `gerar_pdfs_aula.py <pasta da aula> <arquivos .md>` (usa o Microsoft Edge) |
