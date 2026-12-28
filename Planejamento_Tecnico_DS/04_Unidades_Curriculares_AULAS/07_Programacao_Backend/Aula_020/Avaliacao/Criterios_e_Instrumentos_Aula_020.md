@@ -1,7 +1,7 @@
 
 # Aula 20 — Critérios e instrumentos de avaliação
 
-**BE-A020 · BE-SA4 (Etapa 1) · Status de produção: Aguardando validação (v0.1, 28/12/2026)**
+**BE-A020 · BE-SA4 (Etapa 1) · Status de produção: Aprovado (v0.1, 28/12/2026)**
 
 Fundamentos:
 
@@ -60,7 +60,7 @@ As capacidades técnicas da aula são **BE-CT12** e **BE-CT06**. O texto oficial
 
 **Faltou item?** A dupla escreve o novo plano na AT04. A peça fica **completa** até o começo da Aula 21, que precisa do `GET` para ver a ordem nova na lista.
 
-**Casos de dúvida** (propostas da v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 28/12/2026):
 
 - **404 para o filtro sem ninguém:** B3 ainda não atende. O combinado diz "a lista, mesmo vazia". Pergunte: "a tela vai mostrar um erro?".
 - **O endereço é `/api/ordens/abertas`:** responde, mas não é o da tabela. B3 ainda não atende.

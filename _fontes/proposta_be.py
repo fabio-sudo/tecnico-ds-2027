@@ -1588,8 +1588,13 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     20: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 28), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (404 e lista vazia antes do código, o método montado em papel, treino individual e '
+                        'projeto em dupla, um filtro só no método da lista, FirstOrDefault com o teste do null, o engano do 204 '
+                        'provocado, 400 para o status errado, pedidos no arquivo .http, o revezamento, a conferência por outra dupla e '
+                        'os dados das ordens prontos)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — O álbum de figurinhas: pedir uma ou pedir algumas, 404 ou lista vazia',
              ['BE-CT06']),

@@ -1,7 +1,7 @@
 
 # BE-A020 — GET: listar e buscar ordens
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 28/12/2026
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 28/12/2026 · **Validação:** aprovada pelo docente responsável em 28/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -365,7 +365,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1
+### Decisões propostas na v0.1 (aprovadas em 28/12/2026)
 
 1. **A diferença entre 404 e lista vazia vem antes do código,** com um álbum de figurinhas. É o centro da aula.
 2. **O método é montado em papel** antes de ser digitado. O tabuleiro fica na mesa e serve de cola na AT03.
@@ -420,10 +420,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: o papel antes da tela, uma rota por vez, a mesma ideia quatro vezes; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: a tabela de rotas e os dois projetos da Aula 19, o Postman da Aula 14, os códigos da Aula 15, os endereços da Aula 16 e as consultas da Aula 10. |
 | Está registrada no cronograma? | Sim, BE-A020 no cronograma mestre (ENC-0118, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 28/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 28/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |
