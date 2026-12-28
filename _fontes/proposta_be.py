@@ -1542,8 +1542,13 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     19: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 28), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (controllers desde o primeiro dia, a '
+                        'primeira metade sem computador, treino individual e projeto em dupla, /api e plural, endereço por extenso, HTTPS e '
+                        'OpenAPI desmarcados, a lista provisória no controller, repositório privado por dupla, o quadro em QUADRO.md, o '
+                        'projeto na pasta BE, a rubrica da autogestão e as duplas formadas pelo docente)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — Cada um por si: escrever três pedidos sem combinar e comparar letra por letra',
              ['BE-CT06']),

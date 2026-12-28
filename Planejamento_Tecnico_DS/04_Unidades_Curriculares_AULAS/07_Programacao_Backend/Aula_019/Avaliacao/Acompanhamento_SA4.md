@@ -1,7 +1,7 @@
 
 # Acompanhamento da SA4 — Aulas 19 a 34
 
-**Programação Back-End (BE) · BE-SA4 — API de ordens de serviço · uso do docente · v0.1, aguardando validação**
+**Programação Back-End (BE) · BE-SA4 — API de ordens de serviço · uso do docente · v0.1, aprovado em 28/12/2026**
 
 > Imprima uma vez e use até a Aula 34. São três folhas: a **autogestão** (por pessoa), o **portfólio** (por dupla) e os **combinados**. Os nomes são preenchidos na escola: não há dados de alunos neste material. As datas são as do cronograma da turma (PEN-01).
 

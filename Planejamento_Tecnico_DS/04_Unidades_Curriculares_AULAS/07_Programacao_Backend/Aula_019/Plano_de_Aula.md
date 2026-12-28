@@ -1,7 +1,7 @@
 
 # BE-A019 — Projeto da API: planejamento e primeira rota
 
-> **Status de produção:** **Aguardando validação** · **Versão:** v0.1 · **Elaborado em:** 28/12/2026
+> **Status de produção:** **Aprovado** · **Versão:** v0.1 · **Elaborado em:** 28/12/2026 · **Validação:** aprovada pelo docente responsável em 28/12/2026 ("Aprovo a v0.1"). Alterações a partir daqui só com registro no histórico.
 >
 > **Base:**
 >
@@ -364,7 +364,7 @@ Anexos:
 
 A conversão dos critérios em menção ou nota segue o Regimento da unidade (PEN-04). Este material não define nota mínima, peso nem data da recuperação.
 
-### Decisões propostas na v0.1
+### Decisões propostas na v0.1 (aprovadas em 28/12/2026)
 
 1. **O projeto usa *controllers* desde o primeiro dia.** As próximas aulas (regras, testes, documentação) são mais simples com cada coisa no seu lugar. O estilo da Aula 17 foi a porta de entrada, e continua certo.
 2. **A primeira metade é sem computador.** A tabela e o quadro vêm antes do código.
@@ -419,10 +419,11 @@ Pasta `Material_do_Docente/` (não distribuir), mais a pasta `Avaliacao/`:
 | Está adequada ao nível do aluno? | Sim: o papel antes da tela, uma rota por vez, a mesma tarefa duas vezes; apoio (AT07) e extra (AT06). |
 | Possui conexão com as aulas anteriores? | Sim: os endereços da Aula 16, o projeto da Aula 17, os pedidos da Aula 18, a classe e a lista das Aulas 2 a 10 e o Git em dupla de Lógica. |
 | Está registrada no cronograma? | Sim, BE-A019 no cronograma mestre (ENC-0116, data simulada, PEN-01). |
-| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aguardando validação) na base `Base_Planejamento_DS.xlsx`. |
+| Está vinculada à base de dados do Power BI? | Sim: materiais, 7 atividades com capacidades e o registro de validação (v0.1 Aprovado) na base `Base_Planejamento_DS.xlsx`. |
 
 ## Histórico
 
 | Versão | Data | Alteração |
 |---|---|---|
 | v0.1 | 28/12/2026 | Primeira versão completa, enviada para validação. |
+| v0.1 | 28/12/2026 | **Aprovada** pelo docente responsável, sem ajustes ("Aprovo a v0.1"), com as decisões da seção G. |

@@ -1,7 +1,7 @@
 
 # Aula 19 — Critérios e instrumentos de avaliação
 
-**BE-A019 · BE-SA4 (Etapa 1) · Status de produção: Aguardando validação (v0.1, 28/12/2026)**
+**BE-A019 · BE-SA4 (Etapa 1) · Status de produção: Aprovado (v0.1, 28/12/2026)**
 
 Fundamentos:
 
@@ -74,7 +74,7 @@ Outra dupla confere primeiro. O docente passa nas mesas e olha **a linha de abri
 
 **Faltou item?** A dupla escreve o novo plano no caderno: o que falta, quem faz, até quando. A peça fica **completa** até o começo da Aula 20.
 
-**Casos de dúvida** (propostas da v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 28/12/2026):
 
 - **O endereço da tabela da dupla é bom, mas diferente do da turma:** T1 e T2 atendem. No projeto, usa-se o da turma: combinado é combinado.
 - **`PUT` para concluir:** aceite na AT02, se a dupla mandar a ordem inteira. Pergunte o que acontece se ela esquecer um campo. A tabela da turma usa `PATCH`.
@@ -97,7 +97,7 @@ Outra dupla confere primeiro. O docente passa nas mesas e olha **a linha de abri
 | 2 — Em desenvolvimento | Atualiza quando o docente pede | Parte fica para depois, sem aviso | Só replaneja com ajuda, ou promete sem dizer quando |
 | 1 — Não desenvolvida | O quadro não mostra o que está acontecendo | Não sabe dizer o que falta | Esconde o atraso, ou espera que o outro resolva |
 
-**Regras de uso** (propostas da v0.1):
+**Regras de uso** (propostas da v0.1, aprovadas em 28/12/2026):
 
 - **O nível é da pessoa,** e não da dupla. O quadro é dos dois; o que cada um faz com ele, não.
 - **Hoje não há nível.** São os primeiros fatos. O primeiro nível **parcial** é dado no fim da Etapa 1, na Aula 25, e conversado com a pessoa.
