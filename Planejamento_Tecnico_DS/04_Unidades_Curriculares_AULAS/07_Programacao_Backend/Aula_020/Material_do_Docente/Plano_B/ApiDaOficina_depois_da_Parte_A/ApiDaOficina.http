@@ -1,0 +1,6 @@
+@ApiDaOficina_HostAddress = http://localhost:5080
+
+GET {{ApiDaOficina_HostAddress}}/api/equipamentos
+Accept: application/json
+
+###

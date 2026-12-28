@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 19 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 20 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -34,8 +34,9 @@
 | 17 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Framework na prática: o primeiro projeto ASP.NET Core](Aula_017/README.md) | Primeiro projeto web executando | Aprovada | [Guia](Aula_017/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_017/Apresentacao.pptx) · [Atividades](Aula_017/Atividades/Atividades_Aula_017.pdf) |
 | 18 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Entrega da SA3: parecer sobre o framework](Aula_018/README.md) | Parecer técnico com fontes e prova prática de HTTP | Aprovada | [Guia](Aula_018/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_018/Apresentacao.pptx) · [Atividades](Aula_018/Atividades/Atividades_Aula_018.pdf) |
 | 19 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [Projeto da API: planejamento e primeira rota](Aula_019/README.md) | Quadro do projeto, tabela de rotas e projeto no GitHub | Aprovada | [Guia](Aula_019/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_019/Apresentacao.pptx) · [Atividades](Aula_019/Atividades/Atividades_Aula_019.pdf) |
+| 20 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [GET: listar e buscar ordens](Aula_020/README.md) | Rotas GET testadas no Postman | Aprovada | [Guia](Aula_020/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_020/Apresentacao.pptx) · [Atividades](Aula_020/Atividades/Atividades_Aula_020.pdf) |
 
-As outras 33 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
+As outras 32 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 
 ## Situações de aprendizagem
 

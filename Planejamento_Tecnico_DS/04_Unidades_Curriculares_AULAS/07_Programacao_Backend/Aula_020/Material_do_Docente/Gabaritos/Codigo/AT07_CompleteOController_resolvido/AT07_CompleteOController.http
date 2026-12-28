@@ -1,0 +1,21 @@
+@AT07_CompleteOController_HostAddress = http://localhost:5080
+
+### Todos: 200 e a lista
+GET {{AT07_CompleteOController_HostAddress}}/api/jogadores
+Accept: application/json
+
+### O 3: 200 e o jogador
+GET {{AT07_CompleteOController_HostAddress}}/api/jogadores/3
+Accept: application/json
+
+### O 99 não existe: 404
+GET {{AT07_CompleteOController_HostAddress}}/api/jogadores/99
+Accept: application/json
+
+### Só os do Azul: 200 e dois
+GET {{AT07_CompleteOController_HostAddress}}/api/jogadores?time=Azul
+Accept: application/json
+
+### Amarelo não tem ninguém: 200 e lista vazia
+GET {{AT07_CompleteOController_HostAddress}}/api/jogadores?time=Amarelo
+Accept: application/json
