@@ -1,6 +1,6 @@
 # Aula 20 — GET: listar e buscar ordens
 
-[← Aula 19](../Aula_019/README.md) · [Programação Back-End](../README.md)
+[← Aula 19](../Aula_019/README.md) · [Programação Back-End](../README.md) · [Aula 21 →](../Aula_021/README.md)
 
 **Aprovada** · v0.1 · 28/12/2026 · BE-A020 · aula 2 de 16 da [SA4](../Situacoes_de_Aprendizagem/BE-SA4.md) (API de ordens de serviço)
 

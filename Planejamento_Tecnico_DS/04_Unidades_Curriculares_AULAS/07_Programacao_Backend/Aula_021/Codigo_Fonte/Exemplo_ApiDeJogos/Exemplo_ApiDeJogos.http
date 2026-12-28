@@ -1,0 +1,42 @@
+@Exemplo_ApiDeJogos_HostAddress = http://localhost:5080
+
+### Todos: 200 e a lista
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos
+Accept: application/json
+
+### Só os de futebol: 200 e um
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos?estilo=Futebol
+Accept: application/json
+
+### Nenhum de xadrez: 200 e lista vazia
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos?estilo=Xadrez
+Accept: application/json
+
+### O 2: 200 e o jogo
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos/2
+Accept: application/json
+
+### O 99 não existe: 404
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos/99
+Accept: application/json
+
+### Guardar um jogo: 201 e o jogo
+POST {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos
+Content-Type: application/json
+
+{
+    "nome": "Defesa Total",
+    "estilo": "Luta"
+}
+
+### Sem o estilo: 400 e a mensagem
+POST {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos
+Content-Type: application/json
+
+{
+    "nome": "Defesa Total"
+}
+
+### Todos: 200 e a lista, com o jogo novo
+GET {{Exemplo_ApiDeJogos_HostAddress}}/api/jogos
+Accept: application/json

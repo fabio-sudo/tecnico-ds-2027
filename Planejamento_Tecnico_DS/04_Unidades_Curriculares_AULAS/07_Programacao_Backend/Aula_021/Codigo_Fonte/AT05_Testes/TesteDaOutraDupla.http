@@ -1,0 +1,60 @@
+@ApiDaOficina_HostAddress = http://localhost:5080
+
+### 1. Uma ordem certa
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "PRENSA-02",
+    "problema": "Vazamento de óleo no cilindro"
+}
+
+### 2. A ordem que nasceu: troque o 16 pelo número que voltou
+GET {{ApiDaOficina_HostAddress}}/api/ordens/16
+Accept: application/json
+
+### 3. Sem o problema
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "PRENSA-02"
+}
+
+### 4. O problema só com espaços
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "PRENSA-02",
+    "problema": "   "
+}
+
+### 5. Um esperto: escolheu o número e já veio concluída
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "numero": 1,
+    "equipamento": "PRENSA-02",
+    "problema": "Trocar a correia",
+    "status": "Concluida"
+}
+
+### 6. Falta uma vírgula
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "TORNO-01"
+    "problema": "Faz barulho quando liga"
+}
+
+### 7. Uma máquina que a oficina não tem
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "PRENSA-99",
+    "problema": "Não liga"
+}

@@ -1,0 +1,55 @@
+@ApiDaOficina_HostAddress = http://localhost:5080
+
+### Os equipamentos: 200 e a lista
+GET {{ApiDaOficina_HostAddress}}/api/equipamentos
+Accept: application/json
+
+### Todas as ordens: 200 e a lista
+GET {{ApiDaOficina_HostAddress}}/api/ordens
+Accept: application/json
+
+### A ordem 12: 200 e a ordem
+GET {{ApiDaOficina_HostAddress}}/api/ordens/12
+Accept: application/json
+
+### A ordem 99 não existe: 404
+GET {{ApiDaOficina_HostAddress}}/api/ordens/99
+Accept: application/json
+
+### Só as abertas: 200 e a lista
+GET {{ApiDaOficina_HostAddress}}/api/ordens?status=Aberta
+Accept: application/json
+
+### Um status que não existe: 400
+GET {{ApiDaOficina_HostAddress}}/api/ordens?status=Banana
+Accept: application/json
+
+### Abrir uma ordem: 201 e a ordem 16
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "TORNO-01",
+    "problema": "Faz barulho quando liga"
+}
+
+### A ordem nova: 200
+GET {{ApiDaOficina_HostAddress}}/api/ordens/16
+Accept: application/json
+
+### Sem o problema: 400 e a mensagem
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "TORNO-01"
+}
+
+### Equipamento vazio: 400 e a mensagem
+POST {{ApiDaOficina_HostAddress}}/api/ordens
+Content-Type: application/json
+
+{
+    "equipamento": "",
+    "problema": "Faz barulho quando liga"
+}

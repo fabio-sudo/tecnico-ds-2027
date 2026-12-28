@@ -1633,6 +1633,49 @@ PRODUCAO_AULAS = {
                         'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
+    21: {
+        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None)],
+        'atividades': [
+            (1, 'Atividade em dupla ou equipe', 'AT01 — A tela do personagem: o que a pessoa escreve e o que o sistema decide',
+             ['BE-CT06']),
+            (2, 'Atividade em dupla ou equipe', 'AT02 — O balcão de inscrições: oito pedidos em papel, 201, 400 e 415',
+             ['BE-CT06', 'BE-CT12']),
+            (3, 'Atividade prática guiada', 'AT03 — A inscrição no campeonato: o formulário, o POST, a lista que esquece, a regra e os pedidos '
+             'no arquivo .http',
+             ['BE-CT12']),
+            (4, 'Desafio profissional', 'AT04 — Abrir uma ordem: a rota POST da oficina, com validação, em revezamento',
+             ['BE-CT06', 'BE-CT12', 'BE-CS01']),
+            (5, 'Atividade em dupla ou equipe', 'AT05 — A outra dupla tenta enganar a API: oito pedidos, um bilhete e a correção',
+             ['BE-CT06', 'BE-CT12']),
+            (6, 'Atividade complementar (alunos avançados)', 'AT06 — Cadastrar uma máquina: outro POST, com a faixa do ano',
+             ['BE-CT06', 'BE-CT12']),
+            (7, 'Atividade de apoio (alunos com dificuldades)', 'AT07 — Complete o POST: o controller com linhas para escolher',
+             ['BE-CT12']),
+        ],
+        'materiais': {
+            'MAT-02': 'PDF para distribuição: Material_Teorico.pdf, com o formulário e a ficha, o método que cria, o 201 e o Location, a '
+                      'lista static, a regra em cima do dado, o pedido com corpo, os códigos do dia e os erros comuns; exemplo de uma '
+                      'coleção de jogos',
+            'MAT-03': '46 slides em sequência didática (abertura de cada atividade), com notas; Apresentacao.pdf para os alunos, depois da '
+                      'aula; gerado por _fontes/slides_be_a021.js, com a base comum slides_base.js',
+            'MAT-04': 'AT01 a AT07 em .md e .pdf (18 páginas) e o kit do balcão para recortar (oito cartões, a conferência e o caderno)',
+            'MAT-05': 'O projeto do campeonato para quem não tem, os pedidos da AT05, o projeto da AT07 e a API de jogos do Material '
+                      'Teórico; compilados e executados com o .NET 10 em 28/12/2026 por _fontes/codigo_be_a021.py',
+            'MAT-06': 'Lista C1 a C6 (terceira peça do portfólio), casos de dúvida, fatos de autogestão do BE-SA4-CR08, recuperação, '
+                      'semáforo e registro vazio',
+            'MAT-07': 'Gabarito das sete atividades e do Material Teórico, com as mensagens de erro reais, e quatro projetos prontos',
+            'MAT-08': 'Guia do docente em formato de tutorial passo a passo (.md e .pdf), com telas reais do Postman sem conta, e o plano B '
+                      '(testar sem o Postman, projeto pronto, sem internet ou sem conta no GitHub). Falta conferir o laboratório (PEN-05) e '
+                      'as contas dos alunos (PEN-10)',
+        },
+        'nao_aplicavel': {},
+        'distribuicao': '**Distribuição aos alunos:** `Atividades/Atividades_Aula_021.pdf` (as páginas de cada momento estão no Guia do '
+                        'Docente, seção 3), `Atividades/Kit_do_Balcao_AT02.pdf` (um por grupo de quatro), a pasta `Codigo_Fonte/`, '
+                        '`Material_Teorico.pdf` (no intervalo), `Apresentacao.pdf` (só os slides, depois da aula) e `Referencias.md`. São do '
+                        'docente: `Plano_de_Aula.md`, `Apresentacao.pptx` (as anotações trazem respostas), `Avaliacao/` e '
+                        '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
+    },
 }
 
 
