@@ -2,7 +2,7 @@
 
 [← Aula 20](../Aula_020/README.md) · [Programação Back-End](../README.md)
 
-**Aguardando validação** · v0.1 · 28/12/2026 · BE-A021 · aula 3 de 16 da [SA4](../Situacoes_de_Aprendizagem/BE-SA4.md) (API de ordens de serviço)
+**Aprovada** · v0.1 · 28/12/2026 · BE-A021 · aula 3 de 16 da [SA4](../Situacoes_de_Aprendizagem/BE-SA4.md) (API de ordens de serviço)
 
 ## O que o aluno vai fazer
 

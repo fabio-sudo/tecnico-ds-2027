@@ -1634,8 +1634,13 @@ PRODUCAO_AULAS = {
                         '`Material_do_Docente/`; os gabaritos (`Material_do_Docente/Gabaritos/`) não acompanham o material do aluno.',
     },
     21: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 28), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 28), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 28), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (quem sabe cada dado antes do código, '
+                        '"formulário" como palavra da aula, o balcão de papel, a lista que esquece antes do static, a lista static '
+                        'provisória, duas regras com mensagem para o operador, o dado a mais ignorado, a PRENSA-99 que entra de propósito, '
+                        'o 201 com Created, o revezamento e os pedidos no arquivo .http)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — A tela do personagem: o que a pessoa escreve e o que o sistema decide',
              ['BE-CT06']),

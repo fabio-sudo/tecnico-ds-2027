@@ -2,7 +2,7 @@
 
 [← Início do repositório](../../../README.md)
 
-> **Plano de ensino aprovado em 24/12/2026.** 20 de 52 aulas aprovadas.
+> **Plano de ensino aprovado em 24/12/2026.** 21 de 52 aulas aprovadas.
 
 ## Por onde começar
 
@@ -35,7 +35,7 @@
 | 18 | [SA3](Situacoes_de_Aprendizagem/BE-SA3.md) | [Entrega da SA3: parecer sobre o framework](Aula_018/README.md) | Parecer técnico com fontes e prova prática de HTTP | Aprovada | [Guia](Aula_018/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_018/Apresentacao.pptx) · [Atividades](Aula_018/Atividades/Atividades_Aula_018.pdf) |
 | 19 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [Projeto da API: planejamento e primeira rota](Aula_019/README.md) | Quadro do projeto, tabela de rotas e projeto no GitHub | Aprovada | [Guia](Aula_019/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_019/Apresentacao.pptx) · [Atividades](Aula_019/Atividades/Atividades_Aula_019.pdf) |
 | 20 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [GET: listar e buscar ordens](Aula_020/README.md) | Rotas GET testadas no Postman | Aprovada | [Guia](Aula_020/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_020/Apresentacao.pptx) · [Atividades](Aula_020/Atividades/Atividades_Aula_020.pdf) |
-| 21 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [POST: abrir uma ordem com dados validados](Aula_021/README.md) | Rota POST com validação | Aguardando validação | [Guia](Aula_021/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_021/Apresentacao.pptx) · [Atividades](Aula_021/Atividades/Atividades_Aula_021.pdf) |
+| 21 | [SA4](Situacoes_de_Aprendizagem/BE-SA4.md) | [POST: abrir uma ordem com dados validados](Aula_021/README.md) | Rota POST com validação | Aprovada | [Guia](Aula_021/Material_do_Docente/Guia_do_Docente.md) · [Slides](Aula_021/Apresentacao.pptx) · [Atividades](Aula_021/Atividades/Atividades_Aula_021.pdf) |
 
 As outras 31 aulas entram nesta tabela quando forem produzidas. O tema de cada uma está no plano de ensino.
 

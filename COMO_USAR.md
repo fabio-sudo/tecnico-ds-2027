@@ -82,7 +82,7 @@ O ramo `main` só tem material aprovado. Cada aula nova é feita num ramo própr
 | 41 | Back-End, Aula 18 v0.1 — Entrega da SA3: parecer sobre o framework | `BE-A018` | Aprovada em 28/12/2026 |
 | 42 | Back-End, Aula 19 v0.1 — Projeto da API: planejamento e primeira rota | `BE-A019` | Aprovada em 28/12/2026 |
 | 43 | Back-End, Aula 20 v0.1 — GET: listar e buscar ordens | `BE-A020` | Aprovada em 28/12/2026 |
-| 44 | Back-End, Aula 21 v0.1 — POST: abrir uma ordem com dados validados | ramo `back-end-aula-021` | Aguardando validação |
+| 44 | Back-End, Aula 21 v0.1 — POST: abrir uma ordem com dados validados | `BE-A021` | Aprovada em 28/12/2026 |
 
 As etapas 1 a 7 foram gravadas em 22/12/2026, quando o repositório foi criado; a data de cada aprovação está na mensagem do commit.
 

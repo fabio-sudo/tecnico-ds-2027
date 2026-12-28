@@ -1,7 +1,7 @@
 
 # Aula 21 — Critérios e instrumentos de avaliação
 
-**BE-A021 · BE-SA4 (Etapa 1) · Status de produção: Aguardando validação (v0.1, 28/12/2026)**
+**BE-A021 · BE-SA4 (Etapa 1) · Status de produção: Aprovado (v0.1, 28/12/2026)**
 
 Fundamentos:
 
@@ -60,7 +60,7 @@ As capacidades técnicas da aula são **BE-CT12** e **BE-CT06**. O texto oficial
 
 **Faltou item?** A dupla escreve o novo plano na AT04. A peça fica **completa** até o começo da Aula 22, que muda e apaga ordens.
 
-**Casos de dúvida** (propostas da v0.1):
+**Casos de dúvida** (propostas da v0.1, aprovadas em 28/12/2026):
 
 - **O 201 vem, e a lista não muda:** C1 atende, e C2 ainda não. Pergunte: "quem levou o caderno?".
 - **`return Ok(ordem)`, com 200:** C1 ainda não atende. A tabela combina 201 e o endereço.
