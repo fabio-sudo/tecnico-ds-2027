@@ -1,6 +1,6 @@
 # Aula 18 — Critérios e instrumentos de avaliação
 
-**BE-A018 · BE-SA3 (Etapas 4 e 5) · Status de produção: Aguardando validação (v0.1)**
+**BE-A018 · BE-SA3 (Etapas 4 e 5) · Status de produção: Aprovado (v0.1, 28/12/2026)**
 
 Fundamentos:
 
@@ -67,7 +67,7 @@ A Parte B ajuda na conversa e **não decide sozinha**.
 | 4. Apagar | Achou a ficha e tirou da lista | "Não voltou nada" (isso é a saída) |
 | 5. A que não existe | Procurou e não achou. Não mudou nada | "Deu erro" (de quem?) |
 
-### Casos de dúvida (propostas da v0.1, aguardando validação)
+### Casos de dúvida (propostas da v0.1, aprovadas em 28/12/2026)
 
 - **Errou três vezes e acertou na quarta:** atende. Vale o que fica no fim.
 - **Usou `PUT` com a ficha inteira na missão 3:** atende. O resto continuou igual.
@@ -118,7 +118,7 @@ Lê todos os comprovantes de uma pasta e mostra, em segundos, quais missões che
 
 A parte 5 vem do desafio da SA3 ("diga também em que situação você recomendaria outro"). Ela não está no texto do critério: sozinha, não derruba ninguém.
 
-### Casos de dúvida (propostas da v0.1, aguardando validação)
+### Casos de dúvida (propostas da v0.1, aprovadas em 28/12/2026)
 
 - **Recomendou outro *framework*:** pode atender. A SA3 diz isso. Olhe as razões, e não o nome.
 - **As duas razões usam o mesmo fato da Horizonte:** atende, se são duas razões diferentes.

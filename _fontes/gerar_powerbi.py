@@ -920,6 +920,11 @@ HISTORICO = [
      'Próxima aula na ordem do plano de ensino aprovado, iniciada com a aprovação da Aula 17 ("Aprovo a v0.1", 27/12/2026). Em 27/12/2026 o '
      'docente confirmou a ordem: seguir no Back-End, com as aulas na sequência do plano de ensino. A validação do docente continua pendente',
      'Equipe (Claude)', 'v2.68'],
+    ['ALT-0104', date(2026, 12, 28), 'Aula 18 de Programação Back-End (BE-A018) v0.1',
+     'Status de produção: Aprovado. Décima oitava das 52 aulas da unidade. Fecha a produção da BE-SA3 (Aulas 13 a 18)',
+     'Aprovação do docente responsável em 28/12/2026, sem ajustes ("Aprovo a v0.1"), com as decisões propostas na seção G do plano '
+     'de aula. O ramo back-end-aula-018 foi juntado ao main, com a tag BE-A018, e enviado ao repositório privado no GitHub',
+     'Docente responsável', 'v2.69'],
 ]
 
 # ---------------------------------------------------------------- Power Query (M)

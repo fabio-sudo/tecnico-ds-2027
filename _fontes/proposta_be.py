@@ -1492,8 +1492,13 @@ PRODUCAO_AULAS = {
                         'não acompanham o material do aluno.',
     },
     18: {
-        'status': 'Aguardando validação', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
-        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None)],
+        'status': 'Aprovado', 'versao': 'v0.1', 'data': (2026, 12, 27), 'responsavel': 'Equipe (Claude)',
+        'validacoes': [('v0.1', (2026, 12, 27), 'Aguardando validação', None, None),
+                       ('v0.1', (2026, 12, 28), 'Aprovado', 'Docente responsável',
+                        'Aprovado sem ajustes ("Aprovo a v0.1"), com as decisões da seção G do plano (treino com o parecer da chuteira, '
+                        'Word ou papel, a parte 5 individual, a correção até o fim do painel, a fala não avaliada, a ferramenta livre na '
+                        'prova, quatro cartões e dois na recuperação, errar e corrigir sem perder o critério, a regra do BE-SA3-CR01 e o '
+                        'curso com ASP.NET Core)')],
         'atividades': [
             (1, 'Atividade em dupla ou equipe', 'AT01 — O parecer da chuteira: conferir um parecer com o catálogo, achar três defeitos e '
              'consertar duas razões', ['BE-CT08']),
